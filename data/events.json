@@ -24607,7 +24607,10 @@
     ],
     "contact": "3176608742",
     "confidence": "high",
-    "doubts": [],
+    "doubts": [
+      "hora no especificada",
+      "sin información de precio o cover"
+    ],
     "id": "la-charanga-new-york-28-nov",
     "account": "galeriacafelibro",
     "media": [
@@ -24620,6 +24623,16 @@
         "caption": "Positivo para salseros ❤️‍🔥 Esta semana rematamos noviembre con todos los poderes 🎶 Y dice así:\n\nEn vivo: lacharanganewyork orquestapuntobare ns.orquesta septimba_salsa_javeriana 🎹\n\n💿 En el tornamesa: los djs de la casa 🏠 johanancines elgordocastillo Beto DJ y Eduardo Moya\n\n¡Nos vemos para gozarnos la semanita! 💃",
         "preview": null,
         "slides": 8
+      },
+      {
+        "post_id": "18131435071893505",
+        "permalink": "https://www.instagram.com/reel/DgTJAtUs61x/",
+        "media_type": "VIDEO",
+        "published": "2026-11-28T20:44:23+0000",
+        "flyer": "flyers/18131435071893505-0.webp",
+        "caption": "HOY ES EL DÍA 🔥\n\n lacharanganewyork se toma Galería Café Libro esta noche.\n\nSalsa en vivo, ambiente brutal y la mejor rumba de Bogotá.\n\n¿Te lo vas a perder?",
+        "preview": "previews/18131435071893505-0.mp4",
+        "slides": null
       }
     ],
     "bar": true
@@ -24714,6 +24727,52 @@
         "caption": "💃🏽🎶 ¡La salsa no termina cuando acaba el festival!\n\nEste 28 y 29 de noviembre, después de disfrutar Salsa al Parque, cambia de escenario y continúa la rumba en Babou. Te esperamos en el Chorro de Quevedo con música, baile y toda la energía salsera que se vive en Bogotá.\n\n¡Que siga la salsa, que la noche es joven! ❤️\n\n📲 Reserva tu mesa: 311 530 2604 | 📍 Babou – Cra. 2 # 12B - 31, Chorro de Quevedo 🎶\n\n#SalsaAlParque #SalsaEnBogotá #ChorroDeQuevedo #LaCandelaria elespíritudelmundo",
         "preview": "previews/18133052731877331-0.mp4",
         "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Salsa en vivo: Fredy Gri & La Rockola",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Quema Que Quema",
+    "venue": "Quema Que Quema",
+    "address": null,
+    "area": null,
+    "date": "2026-11-28",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [
+      "Fredy Gri & La Rockola"
+    ],
+    "activities": [
+      "música en vivo"
+    ],
+    "contact": "@quemaquequema",
+    "confidence": "medium",
+    "doubts": [
+      "sin hora de inicio",
+      "sin precio informado"
+    ],
+    "id": "salsa-en-vivo-fredy-gri-la-rockola-28-nov",
+    "account": "quemaquequema",
+    "media": [
+      {
+        "post_id": "18143510458619349",
+        "permalink": "https://www.instagram.com/p/DgTAvCTmv0l/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-11-28T19:31:18+0000",
+        "flyer": "flyers/18143510458619349-1.webp",
+        "caption": "Esta noche Quema enciende la pista 🔥\n\nÚltimo sábado de noviembre con Banda de Salsa en vivo 🎹 Hoy llega con ganas de bailar 🕺 y con quien quieras compartir una mesa 🍽️\n\n🥘 Cocina del Caribe y del Pacífico\n🍸 Más de 100 cocteles clásicos\n🎺 Salsa en vivo - Fredy Gri & La Rockola\n\nEtiqueta a tu pareja de baile y reserva ya 👇\n\n#restaurantequemaquequema #salsa #salsaenvivo #musicaenvivo #comidademar",
+        "preview": null,
+        "slides": 4
       }
     ],
     "bar": true
@@ -27272,6 +27331,48 @@
     "bar": true
   },
   {
+    "title": "Masterclass Navideña",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [],
+    "organizer": "La Fábrica Dance Academy",
+    "venue": "La Fábrica Dance Academy",
+    "address": "Calle 19 Sur #18-50",
+    "area": null,
+    "date": "2026-12-12",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "10:00",
+    "end_time": null,
+    "prices": [],
+    "artists": [],
+    "activities": [
+      "masterclass",
+      "clases de baile"
+    ],
+    "contact": "320 417 3779",
+    "confidence": "high",
+    "doubts": [
+      "sin precio especificado"
+    ],
+    "id": "masterclass-navidena-12-dic",
+    "account": "dannysalsita.lafabrica",
+    "media": [
+      {
+        "post_id": "18173996245471948",
+        "permalink": "https://www.instagram.com/reel/DgTS8g4B1bh/",
+        "media_type": "VIDEO",
+        "published": "2026-11-28T22:14:02+0000",
+        "flyer": "flyers/18173996245471948-0.webp",
+        "caption": "🎄🔥 ¡LLEGA NUESTRA MASTERCLASS NAVIDEÑA! 🔥🎄\n\nEste 12 de diciembre queremos regalarte una experiencia llena de baile, aprendizaje y mucha energía.\n\n✨ 4 maestros invitados.\n🎁 Un valor especial: ¡tu regalo es aprender y disfrutar!\n\nDOS CLASES = 2 REGALOS\nCUATRO CLASES = 4 REGALOS\n\n🕙 Iniciamos a partir de las 10:00 a. m.\n\n📍 La Fábrica Dance Academy\nCalle 19 Sur #18-50.\n\n📲 Separa tu cupo: 320 417 3779.\n\n¡Ven a compartir, aprender y celebrar la Navidad bailando!\n\n¡Te esperamos en La Fábrica! ❤️💃🕺",
+        "preview": "previews/18173996245471948-0.mp4",
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
     "title": "Baila Que Baila",
     "event_type": "social",
     "is_recurring": false,
@@ -27746,6 +27847,71 @@
       }
     ],
     "bar": true
+  },
+  {
+    "title": "La Fiesta de los Hogares Colombianos - La 33 en vivo",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "La Pámpara",
+    "venue": "La Pámpara",
+    "address": "Cra 13 #64-79",
+    "area": null,
+    "date": "2026-12-18",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": null,
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Free cover",
+        "amount_cop": 0,
+        "condition": "hasta las 11 PM con registro previo"
+      }
+    ],
+    "artists": [
+      "La 33",
+      "La Compli",
+      "Grandsaid",
+      "Coxsone",
+      "Bhang"
+    ],
+    "activities": [
+      "concierto de salsa en vivo"
+    ],
+    "contact": "312 542 29 34",
+    "confidence": "high",
+    "doubts": [
+      "precio VIP no especificado"
+    ],
+    "id": "la-fiesta-de-los-hogares-colombianos-la-33-en-vivo-18-dic",
+    "account": "salsabravadancehallpicante",
+    "media": [
+      {
+        "post_id": "18157463131534535",
+        "permalink": "https://www.instagram.com/p/DgD8Sm1iF2Q/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-11-22T23:03:51+0000",
+        "flyer": "flyers/18157463131534535-0.webp",
+        "caption": "LA FIESTA DE LOS HOGARES COLOMBIANOS . 🔥🇨🇴\n\nla33orquesta la icónica banda de salsa de la capital, llega al escenario de La Pámpara para una noche donde la música y la esencia salsera se encuentran en un solo lugar. \n\nFREE COVER hasta las 11:00 PM.\nAdquiere tu entrada VIP a través de AllTickets y prepárate para vivir una noche a otro nivel.\n\nLa 33 en vivo. La Pámpara",
+        "preview": "previews/18157463131534535-0.mp4",
+        "slides": 3
+      },
+      {
+        "post_id": "18101826281451192",
+        "permalink": "https://www.instagram.com/reel/DgF2vyiRLkW/",
+        "media_type": "VIDEO",
+        "published": "2026-11-23T16:58:03+0000",
+        "flyer": "flyers/18101826281451192-0.webp",
+        "caption": "¡La fiesta de los hogares colombianos llega a La Pámpara! 🇨🇴🔥\n\nEste 18 de Diciembre , Bogotá se prepara para vivir una noche de esas que saben a diciembre, a baile y a salsa de verdad.\n\n la33orquesta en vivo, poniendo a sonar la casa con todo su sabor, y sus clásicos.🪊\n\nUna noche para cantar a grito herido, bailar sin parar y darle la bienvenida a diciembre como se merece.\n\n📍 La Pámpara \nKra 13 # 64-79 \n🎺 La 33 en vivo🔴\n\nFree cover hasta las 11 PM. Registra tu entrada gratis a través del link en nuestra bio o historias.🕚\n\nAdquiere tu entrada VIP en AllTickets.🎫\n\nDiciembre tiene su fiesta. Y es en La Pámpara.🎄",
+        "preview": "previews/18101826281451192-0.mp4",
+        "slides": null
+      }
+    ],
+    "bar": false
   },
   {
     "title": "Clausura 2026 Studio Latin Dance",
