@@ -26193,6 +26193,110 @@
     "bar": true
   },
   {
+    "title": "Movimiento Irregular - Clínica de Experimentación Coreográfica",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "afro"
+    ],
+    "organizer": "Orbitante Plataforma Danza Bogotá",
+    "venue": "La Casona de la Danza",
+    "address": "Carrera 1 No. 17 - 01",
+    "area": null,
+    "date": "2026-11-30",
+    "end_date": "2026-12-03",
+    "sessions": null,
+    "weekday": "lunes",
+    "start_time": "18:00",
+    "end_time": "21:00",
+    "prices": [],
+    "artists": [
+      "Zarabanda Danza Afro"
+    ],
+    "activities": [
+      "laboratorio de exploración corporal y sonora",
+      "exploración afrocontemporánea",
+      "experimentación coreográfica"
+    ],
+    "contact": "@danzaenlaciudad",
+    "confidence": "high",
+    "doubts": [
+      "sin precio"
+    ],
+    "id": "movimiento-irregular-clinica-de-experimentacion-30-nov",
+    "account": "danzaenlaciudad",
+    "media": [
+      {
+        "post_id": "17977196877176032",
+        "permalink": "https://www.instagram.com/p/DgSjOFhxJE0/",
+        "media_type": "IMAGE",
+        "published": "2026-11-28T15:15:01+0000",
+        "flyer": "flyers/17977196877176032-0.webp",
+        "caption": "💥 ¿Qué nuevas posibilidades surgen cuando el cuerpo explora ritmos irregulares?\n\nOrbitante Plataforma Danza Bogotá presenta Movimiento Irregular, una Clínica de Experimentación Coreográfica dirigida por Zarabanda Danza Afro, que propone un laboratorio de exploración corporal y sonora desde el movimiento afrocontemporáneo y las métricas rítmicas musicales.\n\nA través de ejercicios corporales en métricas de 9/8, 5/4 y 7/8, las personas participantes podrán ampliar sus herramientas técnicas, descubrir nuevas dinámicas de movimiento y experimentar otras posibilidades de composición escénica y coreográfica.\n\nUn espacio de creación e investigación dirigido a personas con experiencia en danza contemporánea, tradicional y afro.\n\n📅 30 de noviembre y 1, 2 y 3 de diciembre\n🕕 6 p.m. a 9 p.m.\n📍 La Casona de la Danza (Carrera 1 No. 17- 01)\n\n#BogotáMiCiudadMiCasa",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Workshop con Julia Pericas",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "urbano"
+    ],
+    "organizer": "Bureo Dance Studio",
+    "venue": null,
+    "address": null,
+    "area": null,
+    "date": "2026-12-01",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "martes",
+    "start_time": "19:00",
+    "end_time": "21:00",
+    "prices": [
+      {
+        "label": "Members Bureo",
+        "amount_cop": 70000,
+        "condition": null
+      },
+      {
+        "label": "Externos",
+        "amount_cop": 85000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Julia Pericas"
+    ],
+    "activities": [
+      "clase de danza"
+    ],
+    "contact": "@bureodancestudio",
+    "confidence": "high",
+    "doubts": [
+      "lugar por confirmar",
+      "estilo de danza no especificado explícitamente"
+    ],
+    "id": "workshop-con-julia-pericas-1-dic",
+    "account": "bureodancestudio",
+    "media": [
+      {
+        "post_id": "18134756905787532",
+        "permalink": "https://www.instagram.com/p/DgTgblqRGIq/",
+        "media_type": "IMAGE",
+        "published": "2026-11-29T00:11:37+0000",
+        "flyer": "flyers/18134756905787532-0.webp",
+        "caption": "✨ WORKSHOP con Julia Pericas ✨ juulsperi \n\nUna artista que queremos muchísimo en casa. \nCoreógrafa y bailarina de Karol G y Ryan Castro, llega a Bureo para compartir una clase llena de talento, energía y movimiento.\n\n📅 1 de diciembre\n🕖 7:00 PM – 9:00 PM\n📍 Lugar por confirmar\n\n💛 Members Bureo: $70.000\n✨ Externos: $85.000\n\nCupos limitados. Nos vemos bailando. 🔥",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
     "title": "Pegar un grito vagabundo",
     "event_type": "party",
     "is_recurring": false,
@@ -26379,6 +26483,61 @@
       }
     ],
     "bar": false
+  },
+  {
+    "title": "14 Cañonazos con Pastor López & Friends",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "merengue"
+    ],
+    "organizer": "Bilongo",
+    "venue": "Bilongo",
+    "address": null,
+    "area": null,
+    "date": "2026-12-03",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": null,
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 25000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Pastor López & Friends",
+      "La Guabalosa"
+    ],
+    "activities": [
+      "música en vivo",
+      "baile"
+    ],
+    "contact": "@bilongocolombia",
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio",
+      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+    ],
+    "id": "14-canonazos-con-pastor-lopez-friends-3-dic",
+    "account": "bilongocolombia",
+    "media": [
+      {
+        "post_id": "18171169438486059",
+        "permalink": "https://www.instagram.com/p/DgTT_DThPiq/",
+        "media_type": "IMAGE",
+        "published": "2026-11-28T22:20:35+0000",
+        "flyer": "flyers/18171169438486059-0.webp",
+        "caption": "DICIEMBRE SIN ESTOS CAÑONAZOS NO ES DICIEMBRE, MIJO. 👑🎺\n\nEsos clásicos que sonaban en la casa con toda la familia bailando en la sala.\n\nCaiga los JUEVES a los 14 Cañonazos con Pastor López & Friends.\n\nCover 25k\nReservas por DM 📩\n\n#14Cañonazos #PastorLópez #MúsicaDecembrina #Bilongo",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
   },
   {
     "title": "Taller - Las fábulas de Tamalameque",
@@ -27331,6 +27490,61 @@
     "bar": true
   },
   {
+    "title": "14 Cañonazos con Pastor López & Friends",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "merengue"
+    ],
+    "organizer": "Bilongo",
+    "venue": "Bilongo",
+    "address": null,
+    "area": null,
+    "date": "2026-12-10",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": null,
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 25000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Pastor López & Friends",
+      "La Guabalosa"
+    ],
+    "activities": [
+      "música en vivo",
+      "baile"
+    ],
+    "contact": "@bilongocolombia",
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio",
+      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+    ],
+    "id": "14-canonazos-con-pastor-lopez-friends-10-dic",
+    "account": "bilongocolombia",
+    "media": [
+      {
+        "post_id": "18171169438486059",
+        "permalink": "https://www.instagram.com/p/DgTT_DThPiq/",
+        "media_type": "IMAGE",
+        "published": "2026-11-28T22:20:35+0000",
+        "flyer": "flyers/18171169438486059-0.webp",
+        "caption": "DICIEMBRE SIN ESTOS CAÑONAZOS NO ES DICIEMBRE, MIJO. 👑🎺\n\nEsos clásicos que sonaban en la casa con toda la familia bailando en la sala.\n\nCaiga los JUEVES a los 14 Cañonazos con Pastor López & Friends.\n\nCover 25k\nReservas por DM 📩\n\n#14Cañonazos #PastorLópez #MúsicaDecembrina #Bilongo",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
     "title": "Masterclass Navideña",
     "event_type": "workshop",
     "is_recurring": false,
@@ -27615,6 +27829,16 @@
         "slides": null
       },
       {
+        "post_id": "18401506633164735",
+        "permalink": "https://www.instagram.com/reel/DgTXpzYhxHE/",
+        "media_type": "VIDEO",
+        "published": "2026-11-28T22:52:35+0000",
+        "flyer": "flyers/18401506633164735-0.webp",
+        "caption": "🌀ECOS EN MOVIMIENTO🌀\n.\n.\n.\n⭐️Clausura Mover-sé 2026⭐️\n\nUn espacio para compartir mucho movimiento, te esperamos! 🤗\n\n⏰Hora: 4pm\n📍Lugar: Academia de baile Alma de Tango\n📅 Día: Domingo 13 de Diciembre \n\nAdquiere tus entradas 💌\n+info al 3138442219",
+        "preview": null,
+        "slides": null
+      },
+      {
         "post_id": "18180816733443976",
         "permalink": "https://www.instagram.com/reel/DfgLosKtnoj/",
         "media_type": "VIDEO",
@@ -27842,6 +28066,61 @@
         "published": "2026-11-26T23:29:25+0000",
         "flyer": "flyers/18001748325018235-0.webp",
         "caption": "LOS MIÉRCOLES DE DICIEMBRE SE PEGA EL GRITO, VE. 🥃🔥\n\nPa’l que se gozó el año y pa’l que le tocó llorarlo: guaro y canciones pa’ cantarle a todo lo vivido.\n\nCaiga los MIÉRCOLES a “Pegar un grito vagabundo” en Bilongo.\n\nCover 25k\nReservas por DM 📩\n\n#DiciembreSalsero #MúsicaDecembrina #SalsaBogotá #Bilongo",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "14 Cañonazos con Pastor López & Friends",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "merengue"
+    ],
+    "organizer": "Bilongo",
+    "venue": "Bilongo",
+    "address": null,
+    "area": null,
+    "date": "2026-12-17",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": null,
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 25000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Pastor López & Friends",
+      "La Guabalosa"
+    ],
+    "activities": [
+      "música en vivo",
+      "baile"
+    ],
+    "contact": "@bilongocolombia",
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio",
+      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+    ],
+    "id": "14-canonazos-con-pastor-lopez-friends-17-dic",
+    "account": "bilongocolombia",
+    "media": [
+      {
+        "post_id": "18171169438486059",
+        "permalink": "https://www.instagram.com/p/DgTT_DThPiq/",
+        "media_type": "IMAGE",
+        "published": "2026-11-28T22:20:35+0000",
+        "flyer": "flyers/18171169438486059-0.webp",
+        "caption": "DICIEMBRE SIN ESTOS CAÑONAZOS NO ES DICIEMBRE, MIJO. 👑🎺\n\nEsos clásicos que sonaban en la casa con toda la familia bailando en la sala.\n\nCaiga los JUEVES a los 14 Cañonazos con Pastor López & Friends.\n\nCover 25k\nReservas por DM 📩\n\n#14Cañonazos #PastorLópez #MúsicaDecembrina #Bilongo",
         "preview": null,
         "slides": null
       }
@@ -28450,6 +28729,16 @@
         "flyer": "flyers/18064275404674703-0.webp",
         "caption": "🚨 BACHATA SOCIAL CONGRESS 2027 🚨\n\nWE ARE BACK! 🔥🇨🇴\n\nUna nueva edición está en camino y queremos que seas parte de esta historia.\n\n🌎 Artistas internacionales\n\n🎶 Workshops & Social Dancing\n\n🏆 Bachata Jam Session\n\n❤️ Una comunidad, una pasión.\n\nCOMING SOON… 🔜\n\n👇 ¿Desde qué país nos acompañarías?\n\n#BachataSocialCongress #BSC2027 #BachataJamSession #BachataColombia",
         "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18417162580088373",
+        "permalink": "https://www.instagram.com/reel/DgSa6xPvCzP/",
+        "media_type": "VIDEO",
+        "published": "2026-11-28T14:00:04+0000",
+        "flyer": "flyers/18417162580088373-0.webp",
+        "caption": "🇨🇱🔥 ¡DESDE CHILE, DIRECTAMENTE AL BACHATA SOCIAL CONGRESS 2027! 🇨🇴\n\n💎 ¡MAI & CAMILO CONFIRMADOS PARA BACHATA SOCIAL CONGRESS 2027! 💜\n\n¡Seguimos sumando grandes talentos latinoamericanos a nuestro congreso!\n\n🔥 Desde Chile llegan MAI & CAMILO, una pareja que destaca por su excelente técnica, elegancia y calidad de movimiento.\n\nSu forma de bailar combina precisión, fluidez y conexión, cuidando cada detalle sin perder la naturalidad y la esencia del baile social.\n\nEstamos muy felices de contar con ellos en esta edición y de seguir compartiendo el increíble talento que tenemos en Latinoamérica. 🙌\n\n🇨🇱🇨🇴 ¡Bienvenidos a Colombia, Mai & Camilo! Los esperamos con los brazos abiertos. 🔥\n\n💜 BACHATA SOCIAL CONGRESS 2027\n\n#bachatasocialcongress #BSC2027 #MaiYCamilo #BachataChile #BachataColombia",
+        "preview": "previews/18417162580088373-0.mp4",
         "slides": null
       },
       {
