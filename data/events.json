@@ -26260,9 +26260,7 @@
     "title": "Workshop con Julia Pericas",
     "event_type": "workshop",
     "is_recurring": false,
-    "styles": [
-      "urbano"
-    ],
+    "styles": [],
     "organizer": "Bureo Dance Studio",
     "venue": null,
     "address": null,
@@ -26289,13 +26287,13 @@
       "Julia Pericas"
     ],
     "activities": [
-      "clase de danza"
+      "workshop",
+      "clase de baile"
     ],
     "contact": "@bureodancestudio",
     "confidence": "high",
     "doubts": [
-      "lugar por confirmar",
-      "estilo de danza no especificado explícitamente"
+      "lugar por confirmar"
     ],
     "id": "workshop-con-julia-pericas-1-dic",
     "account": "bureodancestudio",
@@ -26506,8 +26504,7 @@
     "event_type": "concert",
     "is_recurring": false,
     "styles": [
-      "salsa",
-      "merengue"
+      "salsa"
     ],
     "organizer": "Bilongo",
     "venue": "Bilongo",
@@ -26530,15 +26527,12 @@
       "Pastor López & Friends",
       "La Guabalosa"
     ],
-    "activities": [
-      "música en vivo",
-      "baile"
-    ],
+    "activities": [],
     "contact": "@bilongocolombia",
     "confidence": "high",
     "doubts": [
       "sin hora de inicio",
-      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+      "estilos deducidos del texto o de la cuenta, no leídos en el post"
     ],
     "id": "14-canonazos-con-pastor-lopez-friends-3-dic",
     "account": "bilongocolombia",
@@ -27533,8 +27527,7 @@
     "event_type": "concert",
     "is_recurring": false,
     "styles": [
-      "salsa",
-      "merengue"
+      "salsa"
     ],
     "organizer": "Bilongo",
     "venue": "Bilongo",
@@ -27557,15 +27550,12 @@
       "Pastor López & Friends",
       "La Guabalosa"
     ],
-    "activities": [
-      "música en vivo",
-      "baile"
-    ],
+    "activities": [],
     "contact": "@bilongocolombia",
     "confidence": "high",
     "doubts": [
       "sin hora de inicio",
-      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+      "estilos deducidos del texto o de la cuenta, no leídos en el post"
     ],
     "id": "14-canonazos-con-pastor-lopez-friends-10-dic",
     "account": "bilongocolombia",
@@ -28163,8 +28153,7 @@
     "event_type": "concert",
     "is_recurring": false,
     "styles": [
-      "salsa",
-      "merengue"
+      "salsa"
     ],
     "organizer": "Bilongo",
     "venue": "Bilongo",
@@ -28187,15 +28176,12 @@
       "Pastor López & Friends",
       "La Guabalosa"
     ],
-    "activities": [
-      "música en vivo",
-      "baile"
-    ],
+    "activities": [],
     "contact": "@bilongocolombia",
     "confidence": "high",
     "doubts": [
       "sin hora de inicio",
-      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+      "estilos deducidos del texto o de la cuenta, no leídos en el post"
     ],
     "id": "14-canonazos-con-pastor-lopez-friends-17-dic",
     "account": "bilongocolombia",
