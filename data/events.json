@@ -26612,24 +26612,49 @@
     "end_time": null,
     "prices": [
       {
-        "label": "Cada taller",
+        "label": "Clase suelta individual",
         "amount_cop": 30000,
         "condition": null
       },
       {
-        "label": "Promoción pareja",
-        "amount_cop": 40000,
-        "condition": "hasta el 30 de noviembre"
-      },
-      {
-        "label": "3 talleres",
+        "label": "Paquete 3 clases individual",
         "amount_cop": 75000,
         "condition": null
       },
       {
-        "label": "Full Pass Conspiraciones (10 actividades)",
+        "label": "Full Pass individual",
         "amount_cop": 130000,
         "condition": null
+      },
+      {
+        "label": "Clase suelta pareja",
+        "amount_cop": 50000,
+        "condition": null
+      },
+      {
+        "label": "Combo 3 clases pareja",
+        "amount_cop": 140000,
+        "condition": null
+      },
+      {
+        "label": "Full Pass pareja",
+        "amount_cop": 250000,
+        "condition": null
+      },
+      {
+        "label": "Jams aporte voluntario desde",
+        "amount_cop": 5000,
+        "condition": null
+      },
+      {
+        "label": "Promo Black Friday 3 actividades individual",
+        "amount_cop": 65000,
+        "condition": "hasta el lunes 30 de nov. 12 am"
+      },
+      {
+        "label": "Promo Black Friday clase suelta pareja",
+        "amount_cop": 40000,
+        "condition": "hasta el lunes 30 de nov. 12 am"
       }
     ],
     "artists": [
@@ -26657,6 +26682,16 @@
     "id": "conspiraciones-encuentro-de-cuerpo-y-memoria-3-dic",
     "account": "fogal_arte",
     "media": [
+      {
+        "post_id": "17947873923127135",
+        "permalink": "https://www.instagram.com/p/DgVLvLWIJ99/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-11-29T15:45:55+0000",
+        "flyer": "flyers/17947873923127135-0.webp",
+        "caption": "¡¿No te has inscrito!? 🫢 Te tenemos unos descuenticos especiales hasta hoy. Atrévete a probar, moverte, cantar y nombrarte desde distintas expresiones 🎨\n\nEmpezamos el jueves 3 a las 8 pm con el Jam de Voz y Cuerpo, aportes desde 5K ❤️‍🔥\n\nLink de inscripción en la BIO. Más info en fogal_arte 🌬️",
+        "preview": null,
+        "slides": 2
+      },
       {
         "post_id": "18660636766041424",
         "permalink": "https://www.instagram.com/p/DgJQmJjxrbw/",
@@ -26992,6 +27027,56 @@
         "flyer": "flyers/17958678258274343-0.webp",
         "caption": "🤍🔥 ¡BOGOTÁ, NOS VAMOS DE BLANCO! 🔥🤍\n\nEste 5 de diciembre  llega a Pachanga una noche para bailar, disfrutar y vivir la rumba como se debe.\n\nUna nómina de lujo para poner a vibrar la pista:\n🎧 losdelat \n🎧 soydjwilo \n🎧 joel \n🎧 Chilo\n🔥 jeisson_dj_salsa \n\n🎁 Y esta noche también tiene un propósito especial: estaremos recibiendo regalos para llevar alegría a los niños del Pacífico. ❤️🌊\n\n🎥 leyder_torres_ \n\n🤍 Prepara tu mejor outfit blanco, invita a tu parche y ven a vivir una noche inolvidable.\n\n📲 Reservas: 313 289 1788 – 314 482 2623",
         "preview": "previews/17958678258274343-0.mp4",
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Latin Sessions con el Trío Bilonguero",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "son"
+    ],
+    "organizer": "Bilongo",
+    "venue": "Bilongo",
+    "address": null,
+    "area": null,
+    "date": "2026-12-05",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": null,
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 25000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Trío Bilonguero"
+    ],
+    "activities": [
+      "música en vivo"
+    ],
+    "contact": "@bilongocolombia",
+    "confidence": "high",
+    "doubts": [],
+    "id": "latin-sessions-con-el-trio-bilonguero-5-dic",
+    "account": "bilongocolombia",
+    "media": [
+      {
+        "post_id": "18102450026393911",
+        "permalink": "https://www.instagram.com/p/DgVor0TyxlG/",
+        "media_type": "IMAGE",
+        "published": "2026-11-29T19:59:16+0000",
+        "flyer": "flyers/18102450026393911-0.webp",
+        "caption": "EL AÑO SE DESPIDE BAILANDO, NO SENTADO, VE. 💃🏽🔥\n\nJuntemos el parche completo una vez más, que el 2026 no se va sin su última bailadita.\n\nCaiga los SÁBADOS a Latin Sessions.\n\nCover 25k\nReservas por DM 📩\n\n#LatinSessions #SalsaEnVivo #CaliEnBogotá #Bilongo",
+        "preview": null,
         "slides": null
       }
     ],
@@ -27356,6 +27441,61 @@
     "bar": false
   },
   {
+    "title": "Salsa en Vinilo",
+    "event_type": "social",
+    "is_recurring": false,
+    "styles": [
+      "salsa cubana",
+      "bachata",
+      "merengue"
+    ],
+    "organizer": "Salsa & Ritmo Latino",
+    "venue": "Escuela Salsa y Ritmo Latino",
+    "address": "Calle 6A Sur #71D-79, 2do piso",
+    "area": null,
+    "date": "2026-12-05",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "21:00",
+    "end_time": "03:00",
+    "prices": [
+      {
+        "label": "Individual",
+        "amount_cop": 25000,
+        "condition": null
+      },
+      {
+        "label": "Pareja",
+        "amount_cop": 40000,
+        "condition": null
+      }
+    ],
+    "artists": [],
+    "activities": [
+      "clase de baile",
+      "social"
+    ],
+    "contact": "@salsayritmolatino",
+    "confidence": "high",
+    "doubts": [],
+    "id": "salsa-en-vinilo-5-dic",
+    "account": "salsayritmolatino",
+    "media": [
+      {
+        "post_id": "18134230810868266",
+        "permalink": "https://www.instagram.com/p/DgVFKMChQOv/",
+        "media_type": "IMAGE",
+        "published": "2026-11-29T14:48:29+0000",
+        "flyer": "flyers/18134230810868266-0.webp",
+        "caption": "¡Prepárate para vivir una noche llena de sabor, música y mucho ritmo! 🔥💃🕺\n\nEste SÁBADO 5 DE DICIEMBRE tenemos una cita especial NUESTRO SOCIAL SALSA EN VINILO. Una noche para disfrutar de los mejores clásicos, bailar sin parar y compartir al ritmo de la salsa, timba, bachata, merengue y mucho más. 🎶\n\n¡Y esto no termina ahí! Tendremos CLASE DE BAILE + SOCIAL para que pongas a prueba tus mejores pasos y disfrutes de la pista.\n\n🎟️ ENTRADAS:\n✨ Individual: $25.000\n❤️ Pareja: $40.000\n\n📅 Sábado 5 de diciembre\n🕘 9:00 p. m. a 3:00 a. m.\n\n📍 Escuela Salsa y Ritmo Latino\nCalle 6A Sur #71D-79, segundo piso.\n\n🔥 ¡Invita a tu pareja, reúne a tus amigos y prepárate para una noche donde el vinilo pone la música y tú pones el sabor! ¡Nos vemos en la pista! ❤️\n\n#SalsaEnVinilo #SalsaBogotá #SalsaYRitmoLatino #SocialDeBaile BachataBogotá",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
     "title": "Cubanía Segunda Edición",
     "event_type": "congress",
     "is_recurring": false,
@@ -27619,6 +27759,56 @@
       }
     ],
     "bar": false
+  },
+  {
+    "title": "Latin Sessions con el Trío Bilonguero",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "son"
+    ],
+    "organizer": "Bilongo",
+    "venue": "Bilongo",
+    "address": null,
+    "area": null,
+    "date": "2026-12-12",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": null,
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 25000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Trío Bilonguero"
+    ],
+    "activities": [
+      "música en vivo"
+    ],
+    "contact": "@bilongocolombia",
+    "confidence": "high",
+    "doubts": [],
+    "id": "latin-sessions-con-el-trio-bilonguero-12-dic",
+    "account": "bilongocolombia",
+    "media": [
+      {
+        "post_id": "18102450026393911",
+        "permalink": "https://www.instagram.com/p/DgVor0TyxlG/",
+        "media_type": "IMAGE",
+        "published": "2026-11-29T19:59:16+0000",
+        "flyer": "flyers/18102450026393911-0.webp",
+        "caption": "EL AÑO SE DESPIDE BAILANDO, NO SENTADO, VE. 💃🏽🔥\n\nJuntemos el parche completo una vez más, que el 2026 no se va sin su última bailadita.\n\nCaiga los SÁBADOS a Latin Sessions.\n\nCover 25k\nReservas por DM 📩\n\n#LatinSessions #SalsaEnVivo #CaliEnBogotá #Bilongo",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
   },
   {
     "title": "Masterclass Navideña",
@@ -28428,19 +28618,69 @@
     "bar": true
   },
   {
-    "title": "El último Vacilón del año",
-    "event_type": "social",
+    "title": "Latin Sessions con el Trío Bilonguero",
+    "event_type": "concert",
     "is_recurring": false,
-    "styles": [],
-    "organizer": "D'Living Studio",
-    "venue": null,
+    "styles": [
+      "salsa",
+      "son"
+    ],
+    "organizer": "Bilongo",
+    "venue": "Bilongo",
     "address": null,
     "area": null,
     "date": "2026-12-19",
     "end_date": null,
     "sessions": null,
     "weekday": "sábado",
-    "start_time": "18:00",
+    "start_time": null,
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 25000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Trío Bilonguero"
+    ],
+    "activities": [
+      "música en vivo"
+    ],
+    "contact": "@bilongocolombia",
+    "confidence": "high",
+    "doubts": [],
+    "id": "latin-sessions-con-el-trio-bilonguero-19-dic",
+    "account": "bilongocolombia",
+    "media": [
+      {
+        "post_id": "18102450026393911",
+        "permalink": "https://www.instagram.com/p/DgVor0TyxlG/",
+        "media_type": "IMAGE",
+        "published": "2026-11-29T19:59:16+0000",
+        "flyer": "flyers/18102450026393911-0.webp",
+        "caption": "EL AÑO SE DESPIDE BAILANDO, NO SENTADO, VE. 💃🏽🔥\n\nJuntemos el parche completo una vez más, que el 2026 no se va sin su última bailadita.\n\nCaiga los SÁBADOS a Latin Sessions.\n\nCover 25k\nReservas por DM 📩\n\n#LatinSessions #SalsaEnVivo #CaliEnBogotá #Bilongo",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "El último Vacilón del año",
+    "event_type": "social",
+    "is_recurring": false,
+    "styles": [],
+    "organizer": "D'Living Studio",
+    "venue": "d'Living Studio",
+    "address": null,
+    "area": null,
+    "date": "2026-12-19",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "21:00",
     "end_time": null,
     "prices": [],
     "artists": [
@@ -28457,6 +28697,16 @@
     "id": "el-ultimo-vacilon-del-ano-19-dic",
     "account": "dlivingstudio",
     "media": [
+      {
+        "post_id": "18123310072961654",
+        "permalink": "https://www.instagram.com/p/DgVyYDUnStj/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-11-29T21:23:33+0000",
+        "flyer": "flyers/18123310072961654-0.webp",
+        "caption": "¡Se viene el ÚLTIMO VACILÓN DEL AÑO! 🪩🔥\n\nY como todo lo bueno merece un buen cierre, este 19 de diciembre nos volvemos a encontrar para bailar, celebrar y despedir el año como se debe. ❤️\n\nEsta es la programación de nuestra noche de clausura:\n\n🕘 9:00 p. m. — Clase de baile para entrar en ambiente.\n💃 10:30 p. m. — Shows preparados para ustedes.\n🐓 12:00 a. m. — ¡Gallito d’Living! Nuestra competencia de improvisación. 12 competidores imperdibles.\n\nY, por supuesto, antes-después-y durante seguimos bailando, compartiendo y disfrutando hasta que el cuerpo aguante. 🥳\n\nAsí que ve separando la fecha, arma tu parche y ven a cerrar este año con nosotros.\n\n19 DE DICIEMBRE | LA ÚLTIMA Y NOS VAMOS… \n\n¡Nos vemos en el Vacilón! ❤️‍🔥",
+        "preview": null,
+        "slides": 5
+      },
       {
         "post_id": "18118235822469472",
         "permalink": "https://www.instagram.com/p/DgJHADRP_pW/",
@@ -28801,6 +29051,16 @@
         "flyer": "flyers/18064275404674703-0.webp",
         "caption": "🚨 BACHATA SOCIAL CONGRESS 2027 🚨\n\nWE ARE BACK! 🔥🇨🇴\n\nUna nueva edición está en camino y queremos que seas parte de esta historia.\n\n🌎 Artistas internacionales\n\n🎶 Workshops & Social Dancing\n\n🏆 Bachata Jam Session\n\n❤️ Una comunidad, una pasión.\n\nCOMING SOON… 🔜\n\n👇 ¿Desde qué país nos acompañarías?\n\n#BachataSocialCongress #BSC2027 #BachataJamSession #BachataColombia",
         "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18381395128241601",
+        "permalink": "https://www.instagram.com/reel/DgVjf_2xBBT/",
+        "media_type": "VIDEO",
+        "published": "2026-11-29T19:14:23+0000",
+        "flyer": "flyers/18381395128241601-0.webp",
+        "caption": "🇩🇴🔥 ¡DESDE REPÚBLICA DOMINICANA, LLEGA LA AUTÉNTICA ESENCIA DE LA BACHATA! 🇨🇴\n\nEl sabor, la cultura y las raíces de la bachata tradicional llegan al BACHATA SOCIAL CONGRESS 2027. 💎\n\n¡Con ustedes, nuestro artista internacional confirmado… EL BONITILLO! 🔥\n\nUno de los mejores profesores y representantes de la cultura dominicana, que transmite a través de su baile y enseñanza la auténtica esencia de la bachata, respetando sus raíces y manteniendo viva su tradición. ❤️‍🔥\n\nPrepárense para aprender de la mano de un gran exponente de la bachata dominicana, conectar con sus orígenes y disfrutar de todo ese sabor, musicalidad y flow que caracterizan este hermoso género. 🙌\n\n🇩🇴 ¡REPÚBLICA DOMINICANA EN LA CASA!\n⭐️ EL BONITILLO\n\n💬 ¿Quién está listo para aprender bachata tradicional directamente de sus raíces? 👀🔥\n\nPara más información y compras, comunícate al +57 3212499241 o al +57 3203302008. También puedes enviarnos un mensaje al inbox 📨 y te daremos toda la info. 🥹😍\n\n💜 BACHATA SOCIAL CONGRESS 2027\n\n#BachataSocialCongress #BSC2027 #ElBonitillo #BachataSocialStyle #BachataDominicana BachataTradicional",
+        "preview": "previews/18381395128241601-0.mp4",
         "slides": null
       },
       {
