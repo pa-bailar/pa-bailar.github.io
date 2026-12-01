@@ -26262,7 +26262,7 @@
     "is_recurring": false,
     "styles": [],
     "organizer": "Bureo Dance Studio",
-    "venue": null,
+    "venue": "Bureo 109",
     "address": null,
     "area": null,
     "date": "2026-12-01",
@@ -26287,14 +26287,12 @@
       "Julia Pericas"
     ],
     "activities": [
-      "workshop",
-      "clase de baile"
+      "clase",
+      "workshop"
     ],
     "contact": "@bureodancestudio",
     "confidence": "high",
-    "doubts": [
-      "lugar por confirmar"
-    ],
+    "doubts": [],
     "id": "workshop-con-julia-pericas-1-dic",
     "account": "bureodancestudio",
     "media": [
@@ -26304,7 +26302,7 @@
         "media_type": "IMAGE",
         "published": "2026-11-29T00:11:37+0000",
         "flyer": "flyers/18134756905787532-0.webp",
-        "caption": "✨ WORKSHOP con Julia Pericas ✨ juulsperi \n\nUna artista que queremos muchísimo en casa. \nCoreógrafa y bailarina de Karol G y Ryan Castro, llega a Bureo para compartir una clase llena de talento, energía y movimiento.\n\n📅 1 de diciembre\n🕖 7:00 PM – 9:00 PM\n📍 Lugar por confirmar\n\n💛 Members Bureo: $70.000\n✨ Externos: $85.000\n\nCupos limitados. Nos vemos bailando. 🔥",
+        "caption": "✨ WORKSHOP con Julia Pericas ✨ juulsperi \n\nUna artista que queremos muchísimo en casa. \nCoreógrafa y bailarina de Karol G y Ryan Castro, llega a Bureo para compartir una clase llena de talento, energía y movimiento.\n\n📅 1 de diciembre\n🕖 7:00 PM – 9:00 PM\n📍 Bureo 109 \n\n💛 Members Bureo: $70.000\n✨ Externos: $85.000\n\nCupos limitados. Nos vemos bailando. 🔥",
         "preview": null,
         "slides": null
       }
@@ -26339,10 +26337,15 @@
       "Triana Music",
       "La Guabalosa"
     ],
-    "activities": [],
+    "activities": [
+      "salsa en vivo"
+    ],
     "contact": "@bilongocolombia",
     "confidence": "high",
-    "doubts": [],
+    "doubts": [
+      "sin hora de inicio",
+      "sin precio"
+    ],
     "id": "pegar-un-grito-vagabundo-2-dic",
     "account": "bilongocolombia",
     "media": [
@@ -26354,6 +26357,16 @@
         "flyer": "flyers/18001748325018235-0.webp",
         "caption": "LOS MIÉRCOLES DE DICIEMBRE SE PEGA EL GRITO, VE. 🥃🔥\n\nPa’l que se gozó el año y pa’l que le tocó llorarlo: guaro y canciones pa’ cantarle a todo lo vivido.\n\nCaiga los MIÉRCOLES a “Pegar un grito vagabundo” en Bilongo.\n\nCover 25k\nReservas por DM 📩\n\n#DiciembreSalsero #MúsicaDecembrina #SalsaBogotá #Bilongo",
         "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18405527482202734",
+        "permalink": "https://www.instagram.com/reel/DgYhDzrBWdL/",
+        "media_type": "VIDEO",
+        "published": "2026-11-30T22:50:27+0000",
+        "flyer": "flyers/18405527482202734-0.webp",
+        "caption": "CHACRAS ALINEADOS Y LISTOS PA’ DICIEMBRE. 🙏🏽🍾 Un poquito de energía, un poquito de guaro y ya quedamos listos pa’ cerrar el año.\n\nVenga a hacerse la limpieza este MIÉRCOLES, que con salsa en vivo eso queda bendecido.\n\nReservas por DM 📩\n\n#SalsaBogotá #SalsaEnVivo #DiciembreSalsero #Bilongo",
+        "preview": "previews/18405527482202734-0.mp4",
         "slides": null
       }
     ],
@@ -26590,6 +26603,58 @@
         "caption": "En diciembre todos los días parecen viernes 🎄💃 Aprovecha nuestra programación en vivo para celebrar tus fiestas de empresa y despedidas de año 🪇\n\nTodos los jueves y sábados: orquestas en vivo 🎺\nAbiertos desde los martes con la rumba de nuestros djs 💿 \n⭐️ ¡Abrimos 24 y 31 de diciembre con fiesta y cena! \n\n➡️ Reservas: DM / 3176608742 / galeriacafelibro.com.co\n\n#Diciembre #GaleriaCafeLibro #Navidad #Fiesta #Salsa",
         "preview": null,
         "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Jueves de Son Gozón con Rumbankere",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "son",
+      "salsa"
+    ],
+    "organizer": "Salsa Camará",
+    "venue": "Salsa Camará",
+    "address": "Carrera 11 #70A-22",
+    "area": "Quinta Camacho",
+    "date": "2026-12-03",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": "16:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Aporte cultural",
+        "amount_cop": 15000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Rumbankere"
+    ],
+    "activities": [
+      "música en vivo"
+    ],
+    "contact": "WhatsApp 313 830 8844",
+    "confidence": "high",
+    "doubts": [
+      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+    ],
+    "id": "jueves-de-son-gozon-con-rumbankere-3-dic",
+    "account": "salsacamaraoficial",
+    "media": [
+      {
+        "post_id": "18036809492911477",
+        "permalink": "https://www.instagram.com/p/DgYUkQGld2d/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-11-30T21:00:03+0000",
+        "flyer": "flyers/18036809492911477-0.webp",
+        "caption": "Conoce nuestro repertorio salsero de este fin de semana\n🎺 Rumbankere\n📆 Jueves 03 de Diciembre\n🎟️ Aporte cultural: 15K\n\n🎺Orlando y Su Sonora \nHOMENAJE A LA SONORA MATANCERA\n📆 Sábado 05 de Diciembre\n🎟️ Aporte cultural: 20K\n\n⏳ Desde las 4 PM\n📍 Carrera 11 #70A-22\n📲 Reserva por WhatsApp: 313 830 8844",
+        "preview": null,
+        "slides": 4
       }
     ],
     "bar": true
@@ -26920,6 +26985,54 @@
         "flyer": "flyers/18076805384787944-0.webp",
         "caption": "En Pachanga 🔥queremos llevar alegría, amor y muchas sonrisas a los niños del Pacífico. ❤️🌊\n\nJunto a nuestro invitado especial  luiguitexidorpr que estará con todos sus éxitos que nos a puesto a bailar por tanto tiempo …\n\nAdemás se unen con todo el flow djchuchosalsa  y jeisson_dj_salsa \nTe  invitamos a sumarte a esta campaña de recolección de regalos.\n✨🔥🙏🏿\n\n🎟️ +57 313 2891788 - +57 314 4822623 Boletos.  #pachanga #lasalsavuelveabrillar",
         "preview": "previews/18076805384787944-0.mp4",
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Jacobo Velez & La Mambanegra: Lanzamiento Radio Mamba Internacional",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Casa Quiebra Canto",
+    "venue": "Casa Quiebra Canto",
+    "address": "Cra. 5 # 17-76",
+    "area": null,
+    "date": "2026-12-04",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [
+      "Jacobo Velez",
+      "La Mambanegra"
+    ],
+    "activities": [
+      "Lanzamiento mundial de su tercer vinilo",
+      "concierto"
+    ],
+    "contact": "3132155551",
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio",
+      "sin precio"
+    ],
+    "id": "jacobo-velez-la-mambanegra-lanzamiento-radio-mamba-4-dic",
+    "account": "casaquiebracanto",
+    "media": [
+      {
+        "post_id": "18064065887549594",
+        "permalink": "https://www.instagram.com/p/DgX7eYQxK8F/",
+        "media_type": "IMAGE",
+        "published": "2026-11-30T17:21:34+0000",
+        "flyer": "flyers/18064065887549594-0.webp",
+        "caption": "44.000 toneladas de pura gozadera llegan este viernes 4 de diciembre a la casa Quiebra canto , candela te vamos a dar !",
+        "preview": null,
         "slides": null
       }
     ],
@@ -27289,6 +27402,112 @@
       }
     ],
     "bar": false
+  },
+  {
+    "title": "Velitas Party – Tinder Bailable",
+    "event_type": "social",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Bogotá Dance Club",
+    "venue": "Bogotá Dance Club",
+    "address": "Calle 25F #36-15",
+    "area": null,
+    "date": "2026-12-05",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "15:00",
+    "end_time": "22:00",
+    "prices": [
+      {
+        "label": "Preventa",
+        "amount_cop": 25000,
+        "condition": null
+      },
+      {
+        "label": "Taquilla",
+        "amount_cop": 30000,
+        "condition": null
+      }
+    ],
+    "artists": [],
+    "activities": [
+      "clase de baile para romper el hielo",
+      "dinámicas para conocerse",
+      "fiesta"
+    ],
+    "contact": "@bogotadanceclub",
+    "confidence": "high",
+    "doubts": [],
+    "id": "velitas-party-tinder-bailable-5-dic",
+    "account": "bogotadanceclub",
+    "media": [
+      {
+        "post_id": "17998886597841457",
+        "permalink": "https://www.instagram.com/reel/DgYytfOOHlu/",
+        "media_type": "VIDEO",
+        "published": "2026-12-01T01:26:11+0000",
+        "flyer": "flyers/17998886597841457-0.webp",
+        "caption": "🕯️❤️ ¡Este 5 de diciembre tenemos una cita! ¿Todavía no tienes con quién pasar el Día de las Velitas? Ven a conocer gente nueva, hacer match y encender la chispa en nuestro TINDER BAILABLE edición Navidad. 🔥\n\n🎄 VELITAS PARTY – TINDER BAILABLE\n\n📢 Comunidad bailadora de 18 a 45 años\n🗓️ Sábado 5 de diciembre\n🕒 De 3 PM a 10 PM\n📍 Calle 25F #36-15 – Bogotá Dance Club\n\n🎟️ Preventa: $25.000\n💰 Taquilla: $30.000\n\n✨ Tu entrada incluye:\n💃🏻 Clase de baile para romper el hielo\n❤️ Dinámicas para conocerse\n🍹 1 bebida\n🕯️ 1 velita\n🎉 ¡Y toda la fiesta!\n\nEste año no prendas las velitas solo en casa. Ven, baila, conoce personas nuevas y deja que la magia haga lo suyo. 😉\n\n#tinder #Bogotá #baile #salsa",
+        "preview": "previews/17998886597841457-0.mp4",
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Homenaje a la Sonora Matancera con Orlando y Su Sonora",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "son"
+    ],
+    "organizer": "Salsa Camará",
+    "venue": "Salsa Camará",
+    "address": "Carrera 11 #70A-22",
+    "area": "Quinta Camacho",
+    "date": "2026-12-05",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "16:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Aporte cultural",
+        "amount_cop": 20000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Orlando y Su Sonora"
+    ],
+    "activities": [
+      "música en vivo"
+    ],
+    "contact": "WhatsApp 313 830 8844",
+    "confidence": "high",
+    "doubts": [
+      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+    ],
+    "id": "homenaje-a-la-sonora-matancera-con-orlando-y-su-5-dic",
+    "account": "salsacamaraoficial",
+    "media": [
+      {
+        "post_id": "18036809492911477",
+        "permalink": "https://www.instagram.com/p/DgYUkQGld2d/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-11-30T21:00:03+0000",
+        "flyer": "flyers/18036809492911477-2.webp",
+        "caption": "Conoce nuestro repertorio salsero de este fin de semana\n🎺 Rumbankere\n📆 Jueves 03 de Diciembre\n🎟️ Aporte cultural: 15K\n\n🎺Orlando y Su Sonora \nHOMENAJE A LA SONORA MATANCERA\n📆 Sábado 05 de Diciembre\n🎟️ Aporte cultural: 20K\n\n⏳ Desde las 4 PM\n📍 Carrera 11 #70A-22\n📲 Reserva por WhatsApp: 313 830 8844",
+        "preview": null,
+        "slides": 4
+      }
+    ],
+    "bar": true
   },
   {
     "title": "Jam de Fuego \"Afro y Selva\" - Cuerpas que recuerdan",
@@ -27695,6 +27914,53 @@
     "bar": false
   },
   {
+    "title": "Running Party de Los Morochos",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "otro"
+    ],
+    "organizer": "Los Morochos",
+    "venue": "Bulevar Salsa Rooftop",
+    "address": "Carrera 13 # 82 - 37",
+    "area": null,
+    "date": "2026-12-06",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "domingo",
+    "start_time": "09:00",
+    "end_time": null,
+    "prices": [],
+    "artists": [
+      "Los Morochos"
+    ],
+    "activities": [
+      "Running Party"
+    ],
+    "contact": "@soywiwioficial",
+    "confidence": "high",
+    "doubts": [
+      "el evento parece ser una integración de fitness y baile dado el lugar y los organizadores",
+      "no se menciona precio"
+    ],
+    "id": "running-party-de-los-morochos-6-dic",
+    "account": "soywiwioficial",
+    "media": [
+      {
+        "post_id": "18390945805235566",
+        "permalink": "https://www.instagram.com/reel/DgXycGLxDtr/",
+        "media_type": "VIDEO",
+        "published": "2026-11-30T16:05:07+0000",
+        "flyer": "flyers/18390945805235566-0.webp",
+        "caption": "Amiga nos vemos este próximo domingo 6 de diciembre en la Running Party de Los Morochos🍫\n\nPunto de encuentro:\nbulevarsalsarooftop \n📍Carrera 13 # 82 - 37\n⏰ 9 AM\n\n🔗Confirma tu asistencia en el link de nuestro perfil",
+        "preview": "previews/18390945805235566-0.mp4",
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
     "title": "Coca-Cola Bailable",
     "event_type": "social",
     "is_recurring": false,
@@ -27730,6 +27996,16 @@
     "account": "germanbaila",
     "media": [
       {
+        "post_id": "18211570249371697",
+        "permalink": "https://www.instagram.com/p/DgX-BXxTqzw/",
+        "media_type": "IMAGE",
+        "published": "2026-11-30T17:43:51+0000",
+        "flyer": "flyers/18211570249371697-0.webp",
+        "caption": "🐻‍❄️ Vuelve la Coca-cola Bailable de germanbaila en elgocepagano 🥤 Recibamos Navidad bailando Salsa en familia. 📆 Este domingo 6 de diciembre desde las 2PM con clase de baile, fiesta y lo más importante un ambiente familiar para celebrar nuestro amor por el baile. 🎄 \n🎟️ Cover $20mil (Desde los 3 años)\n🕺🥤 Incluye clase y bebida\n📍 Diagonal 20A #0-83 Bogotá",
+        "preview": null,
+        "slides": null
+      },
+      {
         "post_id": "18131335391475991",
         "permalink": "https://www.instagram.com/reel/DgNmTgwh8Nr/",
         "media_type": "VIDEO",
@@ -27741,6 +28017,55 @@
       }
     ],
     "bar": false
+  },
+  {
+    "title": "VELITAS HOLIDAY",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Afternoon",
+    "venue": "El Ratón Salsa Club",
+    "address": "Cra. 14A #82-14",
+    "area": null,
+    "date": "2026-12-07",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "lunes",
+    "start_time": "21:00",
+    "end_time": null,
+    "prices": [],
+    "artists": [
+      "Diego Carvajal",
+      "Jaime Quijano",
+      "Gerard",
+      "Ratón band"
+    ],
+    "activities": [
+      "salsa en vivo",
+      "fiesta"
+    ],
+    "contact": "WhatsApp 3128447099",
+    "confidence": "high",
+    "doubts": [
+      "sin precio"
+    ],
+    "id": "velitas-holiday-7-dic",
+    "account": "elratonsalsaclub",
+    "media": [
+      {
+        "post_id": "18051092273824340",
+        "permalink": "https://www.instagram.com/p/DgYA8fDSA2Q/",
+        "media_type": "IMAGE",
+        "published": "2026-11-30T18:09:23+0000",
+        "flyer": "flyers/18051092273824340-0.webp",
+        "caption": "🌇 AFTERNOON PRESENTA:  VELITAS HOLIDAY 🔥\n\n¡Inicia diciembre festejando! ⭐\n\n📍 Tres ambientes: salsa, house y world music.\n\n🌇 Desde las 9 PM 🌙🎶\n\n🔥 ¡Y lo mejor! Es festivo, así que no hay excusas para irse temprano🥂\n\n🎉 Etiqueta a tu combo y prepárense para bailar.\n\nRESERVA YA EN WHATSAPP: 312 844 7099 / 312 833 3069 / 320 6356047\n\n📍 Cra. 14A #82-14",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
   },
   {
     "title": "Pegar un grito vagabundo",
@@ -27884,6 +28209,57 @@
       }
     ],
     "bar": true
+  },
+  {
+    "title": "Fiesta de Fin de Año",
+    "event_type": "social",
+    "is_recurring": false,
+    "styles": [],
+    "organizer": "Ritmos Academia de Baile",
+    "venue": "Pachanga y Pochola",
+    "address": null,
+    "area": null,
+    "date": "2026-12-11",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": "20:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 30000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Artistas invitados",
+      "DJ invitados"
+    ],
+    "activities": [
+      "fiesta de fin de año",
+      "artistas y dj invitados"
+    ],
+    "contact": "3505158564",
+    "confidence": "high",
+    "doubts": [
+      "estilos de baile no especificados"
+    ],
+    "id": "fiesta-de-fin-de-ano-11-dic",
+    "account": "ritmosacademiadebaile",
+    "media": [
+      {
+        "post_id": "18121644779041962",
+        "permalink": "https://www.instagram.com/p/DgYEQMFTE85/",
+        "media_type": "IMAGE",
+        "published": "2026-11-30T18:38:18+0000",
+        "flyer": "flyers/18121644779041962-0.webp",
+        "caption": "Queremos cerrar este año con alegría, energía y muchas sonrisas, porque los mejores recuerdos se construyen cuando compartimos. \n\n¡Prepárate para una noche llena de ritmo, diversión ! En nuestro cierre 2026 💃🕺✨",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
   },
   {
     "title": "Salsa Latina Awards 2026 - La Gala del Baile",
@@ -28964,6 +29340,62 @@
     "bar": true
   },
   {
+    "title": "Bachatamanía Social - Edición Navideña",
+    "event_type": "social",
+    "is_recurring": false,
+    "styles": [
+      "bachata"
+    ],
+    "organizer": "Bachatamanía Bogotá",
+    "venue": "Distrito Social",
+    "address": "Cra 29 #68-18",
+    "area": null,
+    "date": "2026-12-19",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "20:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Preventa",
+        "amount_cop": 30000,
+        "condition": null
+      },
+      {
+        "label": "Puerta",
+        "amount_cop": 35000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Duane y Aleja",
+      "DJ Jonn Stiven"
+    ],
+    "activities": [
+      "clase de bachata",
+      "social de bachata"
+    ],
+    "contact": "appdanza.com",
+    "confidence": "high",
+    "doubts": [],
+    "id": "bachatamania-social-edicion-navidena-19-dic",
+    "account": "bachatamania_bogota",
+    "media": [
+      {
+        "post_id": "18175104076421544",
+        "permalink": "https://www.instagram.com/p/DgTclGMBdVV/",
+        "media_type": "IMAGE",
+        "published": "2026-11-30T14:30:04+0000",
+        "flyer": "flyers/18175104076421544-0.webp",
+        "caption": "🔥 ¡Último Bachatamanía del 2026! 🔥\n\nCerramos el año con nuestro último social de Bachatamanía, agradeciendo a toda la comunidad por un 2026 lleno de eventos increíbles y noches 100% bachateras 🤩\n\nArrancamos con una clase especial junto a los patrones Duane y Aleja para despedir el año como se debe 🥳🎄\n\nNo dejes pasar la oportunidad de cerrar el 2026 en la pista, bailando con todos los artistas invitados a esta edición navideña 👑✨\n\n🗓️ Fecha: 19 de diciembre\n🕗 Hora: 8:00 PM (Inicio de clase)\n📍 Lugar: Distrito Social – Cra 29 #68-18\n🎅 Dress code: Vestimenta navideña\n🎟️ Preventa: $30.000 | Puerta: $35.000\n\n👉 Reserva tu entrada en: appdanza.com",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
     "title": "El último Vacilón del año",
     "event_type": "social",
     "is_recurring": false,
@@ -29481,6 +29913,16 @@
         "flyer": "flyers/18064275404674703-0.webp",
         "caption": "🚨 BACHATA SOCIAL CONGRESS 2027 🚨\n\nWE ARE BACK! 🔥🇨🇴\n\nUna nueva edición está en camino y queremos que seas parte de esta historia.\n\n🌎 Artistas internacionales\n\n🎶 Workshops & Social Dancing\n\n🏆 Bachata Jam Session\n\n❤️ Una comunidad, una pasión.\n\nCOMING SOON… 🔜\n\n👇 ¿Desde qué país nos acompañarías?\n\n#BachataSocialCongress #BSC2027 #BachataJamSession #BachataColombia",
         "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18130971706857252",
+        "permalink": "https://www.instagram.com/reel/DgYhTsECxKj/",
+        "media_type": "VIDEO",
+        "published": "2026-11-30T22:53:43+0000",
+        "flyer": "flyers/18130971706857252-0.webp",
+        "caption": "🇨🇴🔥 ¡DESDE MEDELLÍN, LLEGAN YERIN & NATI AL BACHATA SOCIAL CONGRESS 2027! 💎\n\n¡Seguimos anunciando a los grandes artistas que nos acompañarán en esta nueva edición!\n\nDesde la ciudad de la eterna primavera llegan YERIN & NATI, una pareja que viene a compartir su talento, energía y pasión por la bachata. ❤️‍🔥\n\nPrepárense para aprender, disfrutar y seguir creciendo junto al talento colombiano.\n\nNos llena de alegría seguir abriendo espacios para nuestros artistas nacionales y demostrar el gran talento que tenemos en Colombia. 🙌🏻\n\n🇨🇴 ¡MEDELLÍN EN LA CASA!\n\n💜 BACHATA SOCIAL CONGRESS 2027 📅 24 al 28 de junio 🌎 Different Styles, One Passion.\n\n#BachataSocialCongress #BSC2027 #Bachata #Medellín #Colombia YerinYNati",
+        "preview": "previews/18130971706857252-0.mp4",
         "slides": null
       },
       {
