@@ -26513,6 +26513,63 @@
     "bar": false
   },
   {
+    "title": "Clases de baile: Salsa & Bachata",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "bachata"
+    ],
+    "organizer": "A Seis Manos",
+    "venue": "A Seis Manos",
+    "address": "Calle 22 # 8 - 60",
+    "area": "Centro",
+    "date": "2026-12-02",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "miércoles",
+    "start_time": "19:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Individual",
+        "amount_cop": 25000,
+        "condition": "$5.000 consumibles"
+      },
+      {
+        "label": "Pareja",
+        "amount_cop": 30000,
+        "condition": "Sin consumibles"
+      }
+    ],
+    "artists": [
+      "@esteban_1024"
+    ],
+    "activities": [
+      "clase de salsa",
+      "clase de bachata",
+      "rumba"
+    ],
+    "contact": "313 3682909",
+    "confidence": "high",
+    "doubts": [],
+    "id": "clases-de-baile-salsa-bachata-2-dic",
+    "account": "aseismanos",
+    "media": [
+      {
+        "post_id": "18143864521711010",
+        "permalink": "https://www.instagram.com/p/DgX_sH9hsA5/",
+        "media_type": "IMAGE",
+        "published": "2026-11-30T17:58:33+0000",
+        "flyer": "flyers/18143864521711010-0.webp",
+        "caption": "💃🔥 ¡MIÉRCOLES 02 de Diciembre • 7:00 P.M.\nNOCHE DE SALSA Y BACHATA EN A SEIS MANOS! \n\n¿Mitad de semana? ¡Perfecta excusa para bailar! Con el mejor profe esteban_1024\n\nVen a aprender, practicar y disfrutar una noche llena de salsa, bachata, buena música y mucho sabor. No importa si estás empezando o ya tienes tus pasos: aquí vienes a bailar, soltar el cuerpo y pasarla bueno. \n\n📅 Miércoles 02 de Diciembre \n⏰ 7:00 p. m.\n💃 Clase de Salsa + Bachata\n\n🎟️$25.000 por persona ($5.000 consumibles)\n👫 Promo pareja: $30.000 (Sin consumibles)\n🍹 Happy hour para participantes toda la noche \n📞Reservas 313 3682909\n\nY después de la clase… ¡que siga la rumba! 🎶🍸\n\n📍 A Seis Manos \nCalle 22 # 8-60 • Bogotá Centro\n\nVen solo, con tu parche o con tu pareja. Aquí siempre hay con quién bailar. 💃🕺",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
     "title": "14 Cañonazos con Pastor López & Friends",
     "event_type": "concert",
     "is_recurring": false,
@@ -27155,7 +27212,13 @@
     "weekday": "sábado",
     "start_time": null,
     "end_time": null,
-    "prices": [],
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 50000,
+        "condition": null
+      }
+    ],
     "artists": [
       "San Los de la T",
       "DJ Wilo",
@@ -27182,8 +27245,18 @@
         "media_type": "IMAGE",
         "published": "2026-11-25T13:29:35+0000",
         "flyer": "flyers/17928920538201336-0.webp",
-        "caption": "🤍🔥 ¡BOGOTÁ, NOS VAMOS DE BLANCO! 🔥🤍\n\nEste 5 de diciembre  llega a Pachanga & Pochola una noche para bailar, disfrutar y vivir la rumba como se debe. 🎶🥂\n\nUna nómina de lujo para poner a vibrar la pista:\n🎧 San Los de la T\n🎧 DJ Wilo\n🎧 JMilo\n🎧 Joel\n🎧 Chilo\n🔥 DJ Jeisson\n\n🎁 Y esta noche también tiene un propósito especial: estaremos recibiendo regalos para llevar alegría a los niños del Pacífico. ❤️🌊\n\n🤍 Prepara tu mejor outfit blanco, invita a tu parche y ven a vivir una noche inolvidable.\n\n📲 Reservas: 313 289 1788 – 314 482 2623",
+        "caption": "🤍🔥 ¡BOGOTÁ, NOS VAMOS DE BLANCO! 🔥🤍\n\nEste 5 de diciembre  llega a Pachanga & Pochola una noche para bailar, disfrutar y vivir la rumba como se debe. 🎶🥂. Cover 50K 💵\n\nUna nómina de lujo para poner a vibrar la pista:\n🎧 San Los de la T\n🎧 DJ Wilo\n🎧 JMilo\n🎧 Joel\n🎧 Chilo\n🔥 DJ Jeisson\n\n🎁 Y esta noche también tiene un propósito especial: estaremos recibiendo regalos para llevar alegría a los niños del Pacífico. ❤️🌊\n\n🤍 Prepara tu mejor outfit blanco, invita a tu parche y ven a vivir una noche inolvidable.\n\n📲 Reservas: 313 289 1788 – 314 482 2623",
         "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "17915878872480943",
+        "permalink": "https://www.instagram.com/reel/DgYl-fURj_0/",
+        "media_type": "VIDEO",
+        "published": "2026-11-30T23:36:30+0000",
+        "flyer": "flyers/17915878872480943-0.webp",
+        "caption": "¡La Noche de Blanco se viste de sabor! 🤍🔥 \n05 de Diciembre \n\nLos losdelat llegan a Pachanga&Pochola para ponerle ritmo a una noche que promete ser inolvidable, cantarán todos esos éxitos que por generaciones han puesto a cantar a toda una audiencia… 🎁🔥 Cover 50K 💵\n\nRecuerda traer tu regalo para los niños del Pacífico🙏🏾🎁\n📲 Reserva tú cupo 313 2891788- 314 4822623",
+        "preview": "previews/17915878872480943-0.mp4",
         "slides": null
       },
       {
@@ -27192,7 +27265,7 @@
         "media_type": "VIDEO",
         "published": "2026-11-29T01:45:06+0000",
         "flyer": "flyers/17958678258274343-0.webp",
-        "caption": "🤍🔥 ¡BOGOTÁ, NOS VAMOS DE BLANCO! 🔥🤍\n\nEste 5 de diciembre  llega a Pachanga una noche para bailar, disfrutar y vivir la rumba como se debe.\n\nUna nómina de lujo para poner a vibrar la pista:\n🎧 losdelat \n🎧 soydjwilo \n🎧 joel \n🎧 Chilo\n🔥 jeisson_dj_salsa \n\n🎁 Y esta noche también tiene un propósito especial: estaremos recibiendo regalos para llevar alegría a los niños del Pacífico. ❤️🌊\n\n🎥 leyder_torres_ \n\n🤍 Prepara tu mejor outfit blanco, invita a tu parche y ven a vivir una noche inolvidable.\n\n📲 Reservas: 313 289 1788 – 314 482 2623",
+        "caption": "🤍🔥 ¡BOGOTÁ, NOS VAMOS DE BLANCO! 🔥🤍\n\nEste 5 de diciembre  llega a Pachanga una noche para bailar, disfrutar y vivir la rumba como se debe.\n\nCover 50K 💵\nUna nómina de lujo para poner a vibrar la pista:\n🎧 losdelat \n🎧 soydjwilo \n🎧 joel \n🎧 Chilo\n🔥 jeisson_dj_salsa \n\n🎁 Y esta noche también tiene un propósito especial: estaremos recibiendo regalos para llevar alegría a los niños del Pacífico. ❤️🌊\n\n🎥 leyder_torres_ \n\n🤍 Prepara tu mejor outfit blanco, invita a tu parche y ven a vivir una noche inolvidable.\n\n📲 Reservas: 313 289 1788 – 314 482 2623",
         "preview": "previews/17958678258274343-0.mp4",
         "slides": null
       }
@@ -27645,6 +27718,16 @@
         "slides": null
       },
       {
+        "post_id": "18132222113510973",
+        "permalink": "https://www.instagram.com/reel/DgYomletHCC/",
+        "media_type": "VIDEO",
+        "published": "2026-12-01T00:14:29+0000",
+        "flyer": "flyers/18132222113510973-0.webp",
+        "caption": "👑 CARTELERA OFICIAL ELYSIUM MADYUM 👑\n\nPresentamos nuestro line up Madyum 2026. Simplemente una auténtica locura. Te esperamos el 05 de diciembre ⏳️ \n\n#Salsa #bachata #aniversario #show #escueladebaile",
+        "preview": null,
+        "slides": null
+      },
+      {
         "post_id": "17929042158201095",
         "permalink": "https://www.instagram.com/reel/DgWNAcNtjd7/",
         "media_type": "VIDEO",
@@ -28013,6 +28096,56 @@
         "flyer": "flyers/18131335391475991-0.webp",
         "caption": "En Bogotá las familias tienen un lugar donde bailar en cada mes y es la Coca-Cola bailable de Germán Baila y El Goce Pagano.\n💃. Nuestro próximo encuentro será el domingo 6 de diciembre 📅 celebrando la llegada de la temporada de Navidad 🎄. Ven con tu familia 👨‍👩‍👧‍👦 y disfruta de una tarde de baile 🕺 y alegría con clase y actividades para todos \n✨. Cover $20,000 incluye clase y una bebida 🥤. Consigue tu entrada en tubaile.com/eventos; cupos limitados 🎟️.",
         "preview": "previews/18131335391475991-0.mp4",
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Los Titanes de la Salsa 2",
+    "event_type": "social",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Fernando España y Chepe",
+    "venue": "El Goce Pagano",
+    "address": "Diagonal 20 A # 0 - 82",
+    "area": null,
+    "date": "2026-12-06",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "domingo",
+    "start_time": "18:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 20000,
+        "condition": "incluye cerveza"
+      }
+    ],
+    "artists": [
+      "Fernando España",
+      "Chepe"
+    ],
+    "activities": [
+      "rumba"
+    ],
+    "contact": "@fernandoespanadj",
+    "confidence": "high",
+    "doubts": [],
+    "id": "los-titanes-de-la-salsa-2-6-dic",
+    "account": "fernandoespanadj",
+    "media": [
+      {
+        "post_id": "18131632532512446",
+        "permalink": "https://www.instagram.com/reel/DgY9JrNTMdJ/",
+        "media_type": "VIDEO",
+        "published": "2026-12-01T02:55:30+0000",
+        "flyer": "flyers/18131632532512446-0.webp",
+        "caption": "Este domingo 6 de diciembre, 6 de la tarde, Chepe y Fernando España les esperamos en El Goce Pagano.",
+        "preview": null,
         "slides": null
       }
     ],
