@@ -27164,6 +27164,58 @@
     "bar": true
   },
   {
+    "title": "Guajeo",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "El Goce Pagano",
+    "venue": "El Goce Pagano",
+    "address": "Diagonal 20A #0-82",
+    "area": null,
+    "date": "2026-12-04",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": "22:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 20000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Guajeo"
+    ],
+    "activities": [
+      "concierto",
+      "show"
+    ],
+    "contact": "WhatsApp 3168710646",
+    "confidence": "high",
+    "doubts": [
+      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+    ],
+    "id": "guajeo-4-dic",
+    "account": "elgocepagano",
+    "media": [
+      {
+        "post_id": "18118446635026496",
+        "permalink": "https://www.instagram.com/p/DgatvSAH0J3/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-01T19:19:14+0000",
+        "flyer": "flyers/18118446635026496-0.webp",
+        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
+        "preview": null,
+        "slides": 2
+      }
+    ],
+    "bar": true
+  },
+  {
     "title": "Fiesta de Blanco",
     "event_type": "party",
     "is_recurring": false,
@@ -27803,6 +27855,16 @@
         "slides": null
       },
       {
+        "post_id": "18118875593159058",
+        "permalink": "https://www.instagram.com/reel/DgbeZ1StWI-/",
+        "media_type": "VIDEO",
+        "published": "2026-12-02T02:29:16+0000",
+        "flyer": "flyers/18118875593159058-0.webp",
+        "caption": "🎤 MC OFICIAL 🎤\n\nPresentamos a nuestro segundo DJ que estará a cargo de la música del social (salsa y bachata). Nos vemos este 05 de diciembre ⏳️\n\n#dj #salsa #bachata #aniversario #academiadebaile",
+        "preview": "previews/18118875593159058-0.mp4",
+        "slides": null
+      },
+      {
         "post_id": "18132222113510973",
         "permalink": "https://www.instagram.com/reel/DgYomletHCC/",
         "media_type": "VIDEO",
@@ -28056,6 +28118,58 @@
       }
     ],
     "bar": false
+  },
+  {
+    "title": "Conclave Orq.",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "El Goce Pagano",
+    "venue": "El Goce Pagano",
+    "address": "Diagonal 20A No. 82",
+    "area": null,
+    "date": "2026-12-05",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "23:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 20000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Conclave Orq."
+    ],
+    "activities": [
+      "concierto",
+      "show"
+    ],
+    "contact": "WhatsApp 3168710646",
+    "confidence": "high",
+    "doubts": [
+      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+    ],
+    "id": "conclave-orq-5-dic",
+    "account": "elgocepagano",
+    "media": [
+      {
+        "post_id": "18118446635026496",
+        "permalink": "https://www.instagram.com/p/DgatvSAH0J3/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-01T19:19:14+0000",
+        "flyer": "flyers/18118446635026496-1.webp",
+        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
+        "preview": null,
+        "slides": 2
+      }
+    ],
+    "bar": true
   },
   {
     "title": "Cubanía Segunda Edición",
@@ -28342,6 +28456,58 @@
     "bar": false
   },
   {
+    "title": "Titanes de la salsa",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "El Goce Pagano",
+    "venue": "El Goce Pagano",
+    "address": "Diagonal 20A No. 82",
+    "area": null,
+    "date": "2026-12-06",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "domingo",
+    "start_time": "23:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 20000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Titanes de la salsa"
+    ],
+    "activities": [
+      "concierto",
+      "show"
+    ],
+    "contact": "WhatsApp 3168710646",
+    "confidence": "high",
+    "doubts": [
+      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+    ],
+    "id": "titanes-de-la-salsa-6-dic",
+    "account": "elgocepagano",
+    "media": [
+      {
+        "post_id": "18118446635026496",
+        "permalink": "https://www.instagram.com/p/DgatvSAH0J3/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-01T19:19:14+0000",
+        "flyer": "flyers/18118446635026496-1.webp",
+        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
+        "preview": null,
+        "slides": 2
+      }
+    ],
+    "bar": true
+  },
+  {
     "title": "VELITAS HOLIDAY",
     "event_type": "concert",
     "is_recurring": false,
@@ -28583,6 +28749,58 @@
       }
     ],
     "bar": false
+  },
+  {
+    "title": "Bongolaye Salsa Band",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "El Goce Pagano",
+    "venue": "El Goce Pagano",
+    "address": "Diagonal 20A No. 82",
+    "area": null,
+    "date": "2026-12-11",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": "23:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 20000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Bongolaye Salsa Band"
+    ],
+    "activities": [
+      "concierto",
+      "show"
+    ],
+    "contact": "WhatsApp 3168710646",
+    "confidence": "high",
+    "doubts": [
+      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+    ],
+    "id": "bongolaye-salsa-band-11-dic",
+    "account": "elgocepagano",
+    "media": [
+      {
+        "post_id": "18118446635026496",
+        "permalink": "https://www.instagram.com/p/DgatvSAH0J3/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-01T19:19:14+0000",
+        "flyer": "flyers/18118446635026496-1.webp",
+        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
+        "preview": null,
+        "slides": 2
+      }
+    ],
+    "bar": true
   },
   {
     "title": "Salsa Latina Awards 2026 - La Gala del Baile",
@@ -28977,6 +29195,107 @@
       }
     ],
     "bar": false
+  },
+  {
+    "title": "La Pambelé - Monte Adentro (Cerro Arriba)",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Planetario de Bogotá",
+    "venue": "Planetario de Bogotá",
+    "address": null,
+    "area": null,
+    "date": "2026-12-12",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "20:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Preventa",
+        "amount_cop": 45000,
+        "condition": "+ servicio TuBoleta"
+      }
+    ],
+    "artists": [
+      "La Pambelé"
+    ],
+    "activities": [
+      "concierto de salsa"
+    ],
+    "contact": "@planetariobog",
+    "confidence": "high",
+    "doubts": [],
+    "id": "la-pambele-monte-adentro-cerro-arriba-12-dic",
+    "account": "lanenamagdalena",
+    "media": [
+      {
+        "post_id": "18165194128513384",
+        "permalink": "https://www.instagram.com/reel/Dga-lm4vBnc/",
+        "media_type": "VIDEO",
+        "published": "2026-12-01T21:50:50+0000",
+        "flyer": "flyers/18165194128513384-0.webp",
+        "caption": "Qué maravilla la forma en que la vida me hace llegar a conexiones rarísimas pero tan satisfactorias como esta entre la salsa, Bogotá, y sus estrellas: “Monte Adentro” o más bien “Cerro Arriba” de lapambele el próximo 12 de diciembre en planetariobog 🔥⭐️🫰🏼\n\n¡Salsa como pocas veces! ¿caen?\n\nPD: La camiseta top top top vía la nueva merch de elmarchante 🖤\n\n#Salsa #Bogotá #Música",
+        "preview": "previews/18165194128513384-0.mp4",
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Ajisocios",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "El Goce Pagano",
+    "venue": "El Goce Pagano",
+    "address": "Diagonal 20A No. 82",
+    "area": null,
+    "date": "2026-12-12",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "23:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 20000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Ajisocios"
+    ],
+    "activities": [
+      "concierto",
+      "show"
+    ],
+    "contact": "WhatsApp 3168710646",
+    "confidence": "high",
+    "doubts": [
+      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+    ],
+    "id": "ajisocios-12-dic",
+    "account": "elgocepagano",
+    "media": [
+      {
+        "post_id": "18118446635026496",
+        "permalink": "https://www.instagram.com/p/DgatvSAH0J3/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-01T19:19:14+0000",
+        "flyer": "flyers/18118446635026496-1.webp",
+        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
+        "preview": null,
+        "slides": 2
+      }
+    ],
+    "bar": true
   },
   {
     "title": "Salsa al Aire Libre",
@@ -29598,6 +29917,58 @@
     "bar": false
   },
   {
+    "title": "Zapato viejo",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "El Goce Pagano",
+    "venue": "El Goce Pagano",
+    "address": "Diagonal 20A No. 82",
+    "area": null,
+    "date": "2026-12-18",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": "23:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 20000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Zapato viejo"
+    ],
+    "activities": [
+      "concierto",
+      "show"
+    ],
+    "contact": "WhatsApp 3168710646",
+    "confidence": "high",
+    "doubts": [
+      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+    ],
+    "id": "zapato-viejo-18-dic",
+    "account": "elgocepagano",
+    "media": [
+      {
+        "post_id": "18118446635026496",
+        "permalink": "https://www.instagram.com/p/DgatvSAH0J3/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-01T19:19:14+0000",
+        "flyer": "flyers/18118446635026496-1.webp",
+        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
+        "preview": null,
+        "slides": 2
+      }
+    ],
+    "bar": true
+  },
+  {
     "title": "Los Melódicos",
     "event_type": "concert",
     "is_recurring": false,
@@ -29849,6 +30220,58 @@
     "bar": false
   },
   {
+    "title": "Gaiteros de San Jacinto IV generación",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "otro"
+    ],
+    "organizer": "El Goce Pagano",
+    "venue": "El Goce Pagano",
+    "address": "Diagonal 20A No. 82",
+    "area": null,
+    "date": "2026-12-19",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "23:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 20000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Gaiteros de San Jacinto IV generación"
+    ],
+    "activities": [
+      "concierto",
+      "show"
+    ],
+    "contact": "WhatsApp 3168710646",
+    "confidence": "high",
+    "doubts": [
+      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+    ],
+    "id": "gaiteros-de-san-jacinto-iv-generacion-19-dic",
+    "account": "elgocepagano",
+    "media": [
+      {
+        "post_id": "18118446635026496",
+        "permalink": "https://www.instagram.com/p/DgatvSAH0J3/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-01T19:19:14+0000",
+        "flyer": "flyers/18118446635026496-1.webp",
+        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
+        "preview": null,
+        "slides": 2
+      }
+    ],
+    "bar": true
+  },
+  {
     "title": "Gran Clausura 2026 - 12° Aniversario",
     "event_type": "show",
     "is_recurring": false,
@@ -29945,6 +30368,55 @@
         "caption": "LOS MIÉRCOLES DE DICIEMBRE SE PEGA EL GRITO, VE. 🥃🔥\n\nPa’l que se gozó el año y pa’l que le tocó llorarlo: guaro y canciones pa’ cantarle a todo lo vivido.\n\nCaiga los MIÉRCOLES a “Pegar un grito vagabundo” en Bilongo.\n\nCover 25k\nReservas por DM 📩\n\n#DiciembreSalsero #MúsicaDecembrina #SalsaBogotá #Bilongo",
         "preview": null,
         "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Rumba Pagana",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "El Goce Pagano",
+    "venue": "El Goce Pagano",
+    "address": "Diagonal 20A No. 82",
+    "area": null,
+    "date": "2026-12-23",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "miércoles",
+    "start_time": "23:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 20000,
+        "condition": null
+      }
+    ],
+    "artists": [],
+    "activities": [
+      "fiesta"
+    ],
+    "contact": "WhatsApp 3168710646",
+    "confidence": "high",
+    "doubts": [
+      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+    ],
+    "id": "rumba-pagana-23-dic",
+    "account": "elgocepagano",
+    "media": [
+      {
+        "post_id": "18118446635026496",
+        "permalink": "https://www.instagram.com/p/DgatvSAH0J3/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-01T19:19:14+0000",
+        "flyer": "flyers/18118446635026496-1.webp",
+        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
+        "preview": null,
+        "slides": 2
       }
     ],
     "bar": true
@@ -30067,6 +30539,55 @@
         "published": "2026-12-02T01:17:38+0000",
         "flyer": "flyers/17911434207670464-0.webp",
         "caption": "Cena de Navidad en Casa de citas ✨🍷🎄\n- Cóctel de bienvenida \n- Entrada, plato especial, bebida y postre\n- Menú infantil \nMúsica en Vivo 💃🏽🎶🪇\n¡Te esperamos!\n.\n#Cena #Bogota #lacandelaria #navidad #nochebuena",
+        "preview": null,
+        "slides": 2
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Mero Christmas",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "El Goce Pagano",
+    "venue": "El Goce Pagano",
+    "address": "Diagonal 20A No. 82",
+    "area": null,
+    "date": "2026-12-30",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "miércoles",
+    "start_time": "23:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 20000,
+        "condition": null
+      }
+    ],
+    "artists": [],
+    "activities": [
+      "fiesta de navidad"
+    ],
+    "contact": "WhatsApp 3168710646",
+    "confidence": "high",
+    "doubts": [
+      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+    ],
+    "id": "mero-christmas-30-dic",
+    "account": "elgocepagano",
+    "media": [
+      {
+        "post_id": "18118446635026496",
+        "permalink": "https://www.instagram.com/p/DgatvSAH0J3/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-01T19:19:14+0000",
+        "flyer": "flyers/18118446635026496-1.webp",
+        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
         "preview": null,
         "slides": 2
       }
