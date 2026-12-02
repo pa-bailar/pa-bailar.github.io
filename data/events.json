@@ -1,135 +1,5 @@
 [
   {
-    "title": "Taller de Juzgamiento para la Improvisación - Bachata",
-    "event_type": "workshop",
-    "is_recurring": false,
-    "styles": [
-      "bachata"
-    ],
-    "organizer": "El Parche",
-    "venue": "Academia de baile Show Stars",
-    "address": "Av calle 24 #75-25",
-    "area": null,
-    "date": "2026-10-02",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "viernes",
-    "start_time": "20:30",
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Participantes de EP_CREW - 1 taller",
-        "amount_cop": 30000,
-        "condition": null
-      },
-      {
-        "label": "Otras escuelas - 1 taller",
-        "amount_cop": 45000,
-        "condition": null
-      },
-      {
-        "label": "Participantes de EP_CREW - 2 talleres",
-        "amount_cop": 50000,
-        "condition": null
-      },
-      {
-        "label": "Otras escuelas - 2 talleres",
-        "amount_cop": 65000,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "Fredy Ospina"
-    ],
-    "activities": [
-      "taller de bachata",
-      "taller con certificación"
-    ],
-    "contact": "@elparche.se",
-    "confidence": "high",
-    "doubts": [],
-    "id": "taller-de-juzgamiento-para-la-improvisacion-2-oct",
-    "account": "elparche.se",
-    "media": [
-      {
-        "post_id": "18100177298369892",
-        "permalink": "https://www.instagram.com/p/Ddw8b9cGv3R/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-09-26T20:56:47+0000",
-        "flyer": "flyers/18100177298369892-0.webp",
-        "caption": "💥Juzgamiento para la IMPRO💥\nEsta vez contaremos con el apoyo de los maestros fredyospina y nicolasc.pasolatino en el estudio del Jueceo a la hora de votar por algún participante en batallas de improvisación, puntos claves que ellos consideran a la hora de ser un buen jurado desde lo teórico y lo práctico. \n\nAportamos en la construcción de una comunidad más objetiva y clara, al momento de calificar la puesta en escena de otro participante. \n \nAsí que, si eres bailarín, maestro, director, entrenador, aparta tu cupo para contar con tu certificación y acompáñanos a  este espacio para seguir construyendo escenarios calificados y proyectados para los bailarines. \n\nEP_Crew \n#improvisación #danza #bogota",
-        "preview": null,
-        "slides": 2
-      }
-    ],
-    "bar": false
-  },
-  {
-    "title": "Taller de Juzgamiento para la Improvisación - Salsa",
-    "event_type": "workshop",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "El Parche",
-    "venue": "Academia de baile Show Stars",
-    "address": "Av calle 24 #75-25",
-    "area": null,
-    "date": "2026-10-02",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "viernes",
-    "start_time": "21:30",
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Participantes de EP_CREW - 1 taller",
-        "amount_cop": 30000,
-        "condition": null
-      },
-      {
-        "label": "Otras escuelas - 1 taller",
-        "amount_cop": 45000,
-        "condition": null
-      },
-      {
-        "label": "Participantes de EP_CREW - 2 talleres",
-        "amount_cop": 50000,
-        "condition": null
-      },
-      {
-        "label": "Otras escuelas - 2 talleres",
-        "amount_cop": 65000,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "Nicolás Carreño"
-    ],
-    "activities": [
-      "taller de salsa",
-      "taller con certificación"
-    ],
-    "contact": "@elparche.se",
-    "confidence": "high",
-    "doubts": [],
-    "id": "taller-de-juzgamiento-para-la-improvisacion-salsa-2-oct",
-    "account": "elparche.se",
-    "media": [
-      {
-        "post_id": "18100177298369892",
-        "permalink": "https://www.instagram.com/p/Ddw8b9cGv3R/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-09-26T20:56:47+0000",
-        "flyer": "flyers/18100177298369892-0.webp",
-        "caption": "💥Juzgamiento para la IMPRO💥\nEsta vez contaremos con el apoyo de los maestros fredyospina y nicolasc.pasolatino en el estudio del Jueceo a la hora de votar por algún participante en batallas de improvisación, puntos claves que ellos consideran a la hora de ser un buen jurado desde lo teórico y lo práctico. \n\nAportamos en la construcción de una comunidad más objetiva y clara, al momento de calificar la puesta en escena de otro participante. \n \nAsí que, si eres bailarín, maestro, director, entrenador, aparta tu cupo para contar con tu certificación y acompáñanos a  este espacio para seguir construyendo escenarios calificados y proyectados para los bailarines. \n\nEP_Crew \n#improvisación #danza #bogota",
-        "preview": null,
-        "slides": 2
-      }
-    ],
-    "bar": false
-  },
-  {
     "title": "Fiesta Temática Diablitos",
     "event_type": "social",
     "is_recurring": false,
@@ -27094,6 +26964,55 @@
     "bar": true
   },
   {
+    "title": "¡Se prende la verbena! Imperial Weekend",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Casa Van Der",
+    "venue": "Casa Van Der",
+    "address": "Carrera 16 #35-08",
+    "area": "Teusaquillo",
+    "date": "2026-12-04",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [
+      "Orquesta en vivo"
+    ],
+    "activities": [
+      "salsa",
+      "parranda navideña",
+      "orquesta en vivo"
+    ],
+    "contact": "301 162 0492",
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio",
+      "sin precio",
+      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+    ],
+    "id": "se-prende-la-verbena-imperial-weekend-4-dic",
+    "account": "casavander_",
+    "media": [
+      {
+        "post_id": "18124244513068649",
+        "permalink": "https://www.instagram.com/p/DgbLeKroLEk/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-01T23:39:02+0000",
+        "flyer": "flyers/18124244513068649-5.webp",
+        "caption": "Y SI COMO ES ESO QUE YA ES DICIEMBRE!? \nEl fin de semana más IMPERIAL del año llegó! \nY con Uds Imperial Weekend 3, 4 y 5 de Diciembre. \n\nBuena agenda cultural y buenos jugos saliendo por esos grifos! \n\nArmé su combo y caiga a probar buenas cosas! \nSiempre a la fija, ya tiene la excusa para unir al grupete y despedir el año.",
+        "preview": null,
+        "slides": 7
+      }
+    ],
+    "bar": true
+  },
+  {
     "title": "VI Festival de Velitas y Tambores 2026",
     "event_type": "festival",
     "is_recurring": false,
@@ -27192,6 +27111,57 @@
       }
     ],
     "bar": false
+  },
+  {
+    "title": "Cubanero en vivo",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "son",
+      "salsa"
+    ],
+    "organizer": "Casa de Citas Restaurante y Centro Cultural",
+    "venue": "Casa de Citas Restaurante y Centro Cultural",
+    "address": "Cra 3 #12B - 35",
+    "area": "La Candelaria",
+    "date": "2026-12-04",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": "20:30",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 15000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Cubanero",
+      "DJ Carlos"
+    ],
+    "activities": [
+      "música en vivo"
+    ],
+    "contact": "315 212 5733",
+    "confidence": "high",
+    "doubts": [],
+    "id": "cubanero-en-vivo-4-dic",
+    "account": "restaurantecasadecitas",
+    "media": [
+      {
+        "post_id": "18022875242963297",
+        "permalink": "https://www.instagram.com/p/DgaKHpJPMEe/",
+        "media_type": "IMAGE",
+        "published": "2026-12-01T14:08:02+0000",
+        "flyer": "flyers/18022875242963297-0.webp",
+        "caption": "Noche de Salsa, Son y Bolero con Cubanero 🎶🪇✨\nLes esperamos el próximo viernes con deliciosa comida y bebidas para todos los gustos. 🍷\n.\n#musicaenvivo #lacandelaria #centro #bogota #rumba",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
   },
   {
     "title": "Fiesta de Blanco",
@@ -27363,6 +27333,124 @@
       }
     ],
     "bar": true
+  },
+  {
+    "title": "Fuego salsero y novena bailable",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Casa Van Der",
+    "venue": "Casa Van Der",
+    "address": "Carrera 16 #35-08",
+    "area": "Teusaquillo",
+    "date": "2026-12-05",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [
+      "DJ de vinilos"
+    ],
+    "activities": [
+      "novena bailable",
+      "fuego salsero"
+    ],
+    "contact": "301 162 0492",
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio",
+      "sin precio",
+      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+    ],
+    "id": "fuego-salsero-y-novena-bailable-5-dic",
+    "account": "casavander_",
+    "media": [
+      {
+        "post_id": "18124244513068649",
+        "permalink": "https://www.instagram.com/p/DgbLeKroLEk/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-01T23:39:02+0000",
+        "flyer": "flyers/18124244513068649-5.webp",
+        "caption": "Y SI COMO ES ESO QUE YA ES DICIEMBRE!? \nEl fin de semana más IMPERIAL del año llegó! \nY con Uds Imperial Weekend 3, 4 y 5 de Diciembre. \n\nBuena agenda cultural y buenos jugos saliendo por esos grifos! \n\nArmé su combo y caiga a probar buenas cosas! \nSiempre a la fija, ya tiene la excusa para unir al grupete y despedir el año.",
+        "preview": null,
+        "slides": 7
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Salsa desde cero",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Ilé Danza",
+    "venue": "Ilé Danza",
+    "address": "Carrera 16 # 52-46, piso 2",
+    "area": null,
+    "date": "2026-12-05",
+    "end_date": "2027-01-16",
+    "sessions": [
+      {
+        "date": "2026-12-05",
+        "start_time": "09:00",
+        "end_time": null
+      },
+      {
+        "date": "2026-12-12",
+        "start_time": "09:00",
+        "end_time": null
+      },
+      {
+        "date": "2026-12-19",
+        "start_time": "09:00",
+        "end_time": null
+      },
+      {
+        "date": "2027-01-16",
+        "start_time": "09:00",
+        "end_time": null
+      }
+    ],
+    "weekday": "sábado",
+    "start_time": "09:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Valor",
+        "amount_cop": 165000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Milena Moreno"
+    ],
+    "activities": [
+      "clase de salsa"
+    ],
+    "contact": "WhatsApp 3052891847",
+    "confidence": "high",
+    "doubts": [],
+    "id": "salsa-desde-cero-5-dic",
+    "account": "iledanza",
+    "media": [
+      {
+        "post_id": "18155522920475648",
+        "permalink": "https://www.instagram.com/reel/Dga8-H-Prch/",
+        "media_type": "VIDEO",
+        "published": "2026-12-01T21:39:55+0000",
+        "flyer": "flyers/18155522920475648-0.webp",
+        "caption": "💃🕺 ¡TERMINA EL AÑO BAILANDO Y GOZANDO EN ILÉ DANZA!\n\n¡Llega nuestro último curso de Salsa para principiantes! No necesitas experiencia, solo muchas ganas de aprender, disfrutar y dejarte llevar por la música. ❤️\n\n📅 Fechas: sábados 5, 12 y 19 de diciembre y 16 de enero.\n⏰ Hora: 9:00 a. m.\n📍 Lugar: Carrera 16 #52-46, piso 2.\n🎫 Valor: $165.000\n📅 Inscríbete: 3052891847\n\n¡No dejes pasar la oportunidad de comenzar a bailar salsa!\n\n🎶 ¡Te esperamos en Ilé Danza para aprender, disfrutar y cerrar el año con mucho sabor!",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
   },
   {
     "title": "Tardeo Salsero - Simulacro Decembrino",
@@ -28196,6 +28284,64 @@
     "bar": false
   },
   {
+    "title": "Fiesta Cumbiera",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "otro"
+    ],
+    "organizer": "Fogal Arte",
+    "venue": "La Telamarilla",
+    "address": null,
+    "area": null,
+    "date": "2026-12-06",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": "18:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Aporte voluntario",
+        "amount_cop": 5000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Cris",
+      "Dracuila",
+      "El Wicho",
+      "Astrópico",
+      "Mona"
+    ],
+    "activities": [
+      "música en vivo",
+      "jam escénico",
+      "conversatorio"
+    ],
+    "contact": "@fogal_arte",
+    "confidence": "low",
+    "doubts": [
+      "El día de la semana y el número de fecha no coinciden (Viernes 6 de diciembre)",
+      "posible cambio de fecha: Gemini lo une a fiesta-cumbiera-4-dic"
+    ],
+    "id": "fiesta-cumbiera-6-dic",
+    "account": "fogal_arte",
+    "media": [
+      {
+        "post_id": "18104917811641689",
+        "permalink": "https://www.instagram.com/p/DgaSksjIIBE/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-01T15:21:51+0000",
+        "flyer": "flyers/18104917811641689-0.webp",
+        "caption": "Estamos a nada de empezar Conspiraciones 🤩 y nuestros músicos de la FIESTA CUMBIERA están más que listxs 🔥\n\nelwi_cho dracuila mariaalealejandra cris_musik astropico.music \n\nVen, escucha y sumérgete en las sonoridades del Río Magdalena 🐟 APORTE VOLUNTARIO desde 5K \n\nAgradecemos el apoyo a cada una de las personas que ha creído en esta apuesta a la cultura y la juntanza. \n\nEspacio aliado: la_telamarilla7 \n\n¿Quieres saber más sobre la programación de música, danza y escritura creativa? ⚡️ Aún estás a tiempo de inscribirte 😍\n\n¿Qué pasará esta tarde? 🌙\nEstará maju_aerea_ maga.sarmiento29 & anfibia_danza march.rgz moviéndo, intencionando & provocando la ritualidad viva del Magdalena. Con sus movimientos circulares y polleras. Todes podrán ser parte de este vaivén y dejarse llevar por el ritmo de los cuerpos en conspiración. \n\nAdemás, habrá dos proyecciones de poesía y danza por maga.sarmiento29 & anfibia_danza, más un pequeño conversatorio en apertura al Laboratorio de Danzas Anfibias el Sábado 5 a las 12 pm.\n\n¿Aún piensas perdértelo? 😍",
+        "preview": null,
+        "slides": 2
+      }
+    ],
+    "bar": false
+  },
+  {
     "title": "VELITAS HOLIDAY",
     "event_type": "concert",
     "is_recurring": false,
@@ -28771,6 +28917,63 @@
         "caption": "🎄✨ AGUINALDO NAVIDEÑO | SOCIAL SBK ✨🎄\n\n¡Despidamos el 2026 haciendo lo que más nos gusta: BAILAR! ❤️\n\nQueremos invitar a toda nuestra comunidad de baile a celebrar el último Social SBK del año de Distrito Social. Una noche para compartir, reencontrarnos y agradecer por todos los momentos que vivimos juntos durante este año.\n\n🔥 CLASES ESPECIALES\n\n🕖 7:00 p. m. | Bachata con Diego y Heidy.\n diegoyheidy\n\n🕗 8:00 p. m. | Salsa On1 con Mafe Sandunguera. mafe_sandunguera\n\n 🎧 9:00 p. m. | Social SBK con DJ Duane bachataduane\n\nDisfrutaremos de una noche llena de Salsa, Bachata, Kizomba y, por supuesto, ¡Chucu Chucu navideño! 🥳\n\n🎁 BAILEMOS CON UN PROPÓSITO\n\nEn esta ocasión queremos llevar alegría a niños de bajos recursos. Por eso, tendremos dos modalidades de entrada:\n\n🎟️ Entrada general (sin regalo) • Preventa: $30.000 • Taquilla: $35.000\n\n🎁 Entrada navideña (trayendo un regalo) • Preventa: $20.000 + regalo • Taquilla: $25.000 + regalo\n\nTodos los regalos serán donados a niños de bajos recursos. No tiene que ser un regalo costoso, un detalle sencillo puede hacer feliz a un niño. ❤️\n\n📅 Sábado 12 de diciembre 🕖 Desde las 7:00 p. m. 📍 Distrito Social – Carrera 29 #68-18, Bogotá.\n\n🌐 Compra tus entradas en nuestra página web:\n\n https://distrito-social-academy.com/\n\nWhatsApp: + 57 311 2455630\n\nCerremos el año entre amigos, abrazos, buena música y mucho baile.\n\n¡Que nuestro último baile del año también sea una oportunidad para regalar sonrisas! 🎄❤️\n\n#DistritoSocial #AguinaldoNavideño #SocialSBK #bogotabaila",
         "preview": null,
         "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Clausura 2026",
+    "event_type": "social",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "bachata"
+    ],
+    "organizer": "Zafra Dance Company",
+    "venue": null,
+    "address": "Carrera 27A # 52 - 31",
+    "area": "Galerías",
+    "date": "2026-12-12",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "20:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Pre venta",
+        "amount_cop": 30000,
+        "condition": null
+      },
+      {
+        "label": "Entrada",
+        "amount_cop": 35000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "jen.ssy"
+    ],
+    "activities": [
+      "clase de salsa",
+      "shows de coreografías",
+      "baile social"
+    ],
+    "contact": "316 4952960",
+    "confidence": "high",
+    "doubts": [],
+    "id": "clausura-2026-12-dic",
+    "account": "zafradance",
+    "media": [
+      {
+        "post_id": "18029257286922819",
+        "permalink": "https://www.instagram.com/p/DgbMaJ3jeNZ/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-01T23:47:14+0000",
+        "flyer": "flyers/18029257286922819-0.webp",
+        "caption": "Ya está todo listo para nuestra Clausura 2026\nSábado 12 de diciembre \n\nClase de salsa 8pm  jen.ssy 💃🏽\nCoreografías de alumnos y profesores \nBaile Social Salsa y bachata 💯 \n\nbarretoalexarte lumartineeeez\ngiomonroy01  dani14_0101\nwilmarrquintero",
+        "preview": null,
+        "slides": 12
       }
     ],
     "bar": false
@@ -29570,6 +29773,16 @@
     "account": "bachatamania_bogota",
     "media": [
       {
+        "post_id": "17927974521443799",
+        "permalink": "https://www.instagram.com/p/DgTdWjAhszd/",
+        "media_type": "IMAGE",
+        "published": "2026-12-01T14:30:04+0000",
+        "flyer": "flyers/17927974521443799-0.webp",
+        "caption": "👑 Duane y Aleja 👑\n\nPara el último Bachatamanía del 2026 teníamos que empezar por todo lo alto. Duane y Aleja llegan a la pista con una clase especial pensada para que llegues con toda la energía, afines tu estilo y te prepares para una noche inolvidable 🔥💃🕺\n\nLlega puntual, saca tu mejor pinta navideña y calienta motores con nosotros desde las 8:00 PM 🎄✨\n\n🗓️ 19 de diciembre\n🕗 8:00 PM – Inicio de clase (¡puntuales!)\n📍 Distrito Social – Cra 29 #68-18\n🎅 Vestimenta navideña\n🎟️ Preventa: $30.000 | Puerta: $35.000\n\n👉 Asegura tu cupo en: appdanza.com",
+        "preview": null,
+        "slides": null
+      },
+      {
         "post_id": "18175104076421544",
         "permalink": "https://www.instagram.com/p/DgTclGMBdVV/",
         "media_type": "IMAGE",
@@ -29799,6 +30012,63 @@
         "caption": "En diciembre todos los días parecen viernes 🎄💃 Aprovecha nuestra programación en vivo para celebrar tus fiestas de empresa y despedidas de año 🪇\n\nTodos los jueves y sábados: orquestas en vivo 🎺\nAbiertos desde los martes con la rumba de nuestros djs 💿 \n⭐️ ¡Abrimos 24 y 31 de diciembre con fiesta y cena! \n\n➡️ Reservas: DM / 3176608742 / galeriacafelibro.com.co\n\n#Diciembre #GaleriaCafeLibro #Navidad #Fiesta #Salsa",
         "preview": null,
         "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Cena de Navidad en Casa de Citas",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "son"
+    ],
+    "organizer": "Casa de Citas",
+    "venue": "Casa de Citas",
+    "address": "Cra 3 #12B - 35",
+    "area": "La Candelaria",
+    "date": "2026-12-24",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": null,
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Menú Adultos",
+        "amount_cop": 240000,
+        "condition": null
+      },
+      {
+        "label": "Menú Infantil",
+        "amount_cop": 150000,
+        "condition": null
+      }
+    ],
+    "artists": [],
+    "activities": [
+      "música en vivo",
+      "cena de navidad"
+    ],
+    "contact": "315 212 5733",
+    "confidence": "medium",
+    "doubts": [
+      "fecha exacta inferida del hashtag #nochebuena",
+      "no especifica hora de inicio"
+    ],
+    "id": "cena-de-navidad-en-casa-de-citas-24-dic",
+    "account": "restaurantecasadecitas",
+    "media": [
+      {
+        "post_id": "17911434207670464",
+        "permalink": "https://www.instagram.com/p/DgbWwTPjTp0/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-02T01:17:38+0000",
+        "flyer": "flyers/17911434207670464-0.webp",
+        "caption": "Cena de Navidad en Casa de citas ✨🍷🎄\n- Cóctel de bienvenida \n- Entrada, plato especial, bebida y postre\n- Menú infantil \nMúsica en Vivo 💃🏽🎶🪇\n¡Te esperamos!\n.\n#Cena #Bogota #lacandelaria #navidad #nochebuena",
+        "preview": null,
+        "slides": 2
       }
     ],
     "bar": true
