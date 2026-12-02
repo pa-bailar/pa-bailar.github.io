@@ -2102,5 +2102,135 @@
       }
     ],
     "bar": false
+  },
+  {
+    "title": "Taller de Juzgamiento para la Improvisación - Bachata",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "bachata"
+    ],
+    "organizer": "El Parche",
+    "venue": "Academia de baile Show Stars",
+    "address": "Av calle 24 #75-25",
+    "area": null,
+    "date": "2026-10-02",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": "20:30",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Participantes de EP_CREW - 1 taller",
+        "amount_cop": 30000,
+        "condition": null
+      },
+      {
+        "label": "Otras escuelas - 1 taller",
+        "amount_cop": 45000,
+        "condition": null
+      },
+      {
+        "label": "Participantes de EP_CREW - 2 talleres",
+        "amount_cop": 50000,
+        "condition": null
+      },
+      {
+        "label": "Otras escuelas - 2 talleres",
+        "amount_cop": 65000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Fredy Ospina"
+    ],
+    "activities": [
+      "taller de bachata",
+      "taller con certificación"
+    ],
+    "contact": "@elparche.se",
+    "confidence": "high",
+    "doubts": [],
+    "id": "taller-de-juzgamiento-para-la-improvisacion-2-oct",
+    "account": "elparche.se",
+    "media": [
+      {
+        "post_id": "18100177298369892",
+        "permalink": "https://www.instagram.com/p/Ddw8b9cGv3R/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-09-26T20:56:47+0000",
+        "flyer": "archive/flyers/18100177298369892-0.webp",
+        "caption": "💥Juzgamiento para la IMPRO💥\nEsta vez contaremos con el apoyo de los maestros fredyospina y nicolasc.pasolatino en el estudio del Jueceo a la hora de votar por algún participante en batallas de improvisación, puntos claves que ellos consideran a la hora de ser un buen jurado desde lo teórico y lo práctico. \n\nAportamos en la construcción de una comunidad más objetiva y clara, al momento de calificar la puesta en escena de otro participante. \n \nAsí que, si eres bailarín, maestro, director, entrenador, aparta tu cupo para contar con tu certificación y acompáñanos a  este espacio para seguir construyendo escenarios calificados y proyectados para los bailarines. \n\nEP_Crew \n#improvisación #danza #bogota",
+        "preview": null,
+        "slides": 2
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Taller de Juzgamiento para la Improvisación - Salsa",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "El Parche",
+    "venue": "Academia de baile Show Stars",
+    "address": "Av calle 24 #75-25",
+    "area": null,
+    "date": "2026-10-02",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": "21:30",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Participantes de EP_CREW - 1 taller",
+        "amount_cop": 30000,
+        "condition": null
+      },
+      {
+        "label": "Otras escuelas - 1 taller",
+        "amount_cop": 45000,
+        "condition": null
+      },
+      {
+        "label": "Participantes de EP_CREW - 2 talleres",
+        "amount_cop": 50000,
+        "condition": null
+      },
+      {
+        "label": "Otras escuelas - 2 talleres",
+        "amount_cop": 65000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Nicolás Carreño"
+    ],
+    "activities": [
+      "taller de salsa",
+      "taller con certificación"
+    ],
+    "contact": "@elparche.se",
+    "confidence": "high",
+    "doubts": [],
+    "id": "taller-de-juzgamiento-para-la-improvisacion-salsa-2-oct",
+    "account": "elparche.se",
+    "media": [
+      {
+        "post_id": "18100177298369892",
+        "permalink": "https://www.instagram.com/p/Ddw8b9cGv3R/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-09-26T20:56:47+0000",
+        "flyer": "archive/flyers/18100177298369892-0.webp",
+        "caption": "💥Juzgamiento para la IMPRO💥\nEsta vez contaremos con el apoyo de los maestros fredyospina y nicolasc.pasolatino en el estudio del Jueceo a la hora de votar por algún participante en batallas de improvisación, puntos claves que ellos consideran a la hora de ser un buen jurado desde lo teórico y lo práctico. \n\nAportamos en la construcción de una comunidad más objetiva y clara, al momento de calificar la puesta en escena de otro participante. \n \nAsí que, si eres bailarín, maestro, director, entrenador, aparta tu cupo para contar con tu certificación y acompáñanos a  este espacio para seguir construyendo escenarios calificados y proyectados para los bailarines. \n\nEP_Crew \n#improvisación #danza #bogota",
+        "preview": null,
+        "slides": 2
+      }
+    ],
+    "bar": false
   }
 ]
