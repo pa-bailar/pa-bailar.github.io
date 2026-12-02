@@ -26674,8 +26674,8 @@
     ],
     "organizer": "Salsa Camará",
     "venue": "Salsa Camará",
-    "address": "Carrera 11 #70A-22",
-    "area": "Quinta Camacho",
+    "address": "Carrera 11 #70A - 22",
+    "area": null,
     "date": "2026-12-03",
     "end_date": null,
     "sessions": null,
@@ -26695,11 +26695,9 @@
     "activities": [
       "música en vivo"
     ],
-    "contact": "WhatsApp 313 830 8844",
+    "contact": "WhatsApp 3138308844",
     "confidence": "high",
-    "doubts": [
-      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
-    ],
+    "doubts": [],
     "id": "jueves-de-son-gozon-con-rumbankere-3-dic",
     "account": "salsacamaraoficial",
     "media": [
@@ -27048,7 +27046,7 @@
     "bar": true
   },
   {
-    "title": "Jacobo Velez & La Mambanegra: Lanzamiento Radio Mamba Internacional",
+    "title": "Jacobo Vélez & La Mambanegra - Lanzamiento Radio Mamba Internacional",
     "event_type": "concert",
     "is_recurring": false,
     "styles": [
@@ -27066,18 +27064,18 @@
     "end_time": null,
     "prices": [],
     "artists": [
-      "Jacobo Velez",
+      "Jacobo Vélez",
       "La Mambanegra"
     ],
     "activities": [
-      "Lanzamiento mundial de su tercer vinilo",
-      "concierto"
+      "concierto en vivo",
+      "lanzamiento de vinilo"
     ],
     "contact": "3132155551",
     "confidence": "high",
     "doubts": [
       "sin hora de inicio",
-      "sin precio"
+      "sin precio publicado"
     ],
     "id": "jacobo-velez-la-mambanegra-lanzamiento-radio-mamba-4-dic",
     "account": "casaquiebracanto",
@@ -27535,13 +27533,13 @@
     "event_type": "concert",
     "is_recurring": false,
     "styles": [
-      "salsa",
-      "son"
+      "son",
+      "salsa"
     ],
     "organizer": "Salsa Camará",
     "venue": "Salsa Camará",
-    "address": "Carrera 11 #70A-22",
-    "area": "Quinta Camacho",
+    "address": "Carrera 11 #70A - 22",
+    "area": null,
     "date": "2026-12-05",
     "end_date": null,
     "sessions": null,
@@ -27559,13 +27557,12 @@
       "Orlando y Su Sonora"
     ],
     "activities": [
-      "música en vivo"
+      "música en vivo",
+      "homenaje"
     ],
-    "contact": "WhatsApp 313 830 8844",
+    "contact": "WhatsApp 3138308844",
     "confidence": "high",
-    "doubts": [
-      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
-    ],
+    "doubts": [],
     "id": "homenaje-a-la-sonora-matancera-con-orlando-y-su-5-dic",
     "account": "salsacamaraoficial",
     "media": [
@@ -27865,6 +27862,53 @@
         "flyer": "flyers/18131220040809054-0.webp",
         "caption": "👑 ANIVERSARIO MADYUM 2026 👑\n\n¿Estás listo para este 05 de diciembre?\n\n#aniversario #madelena #Clausura #fiesta #dancing",
         "preview": "previews/18131220040809054-0.mp4",
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Clase Especial de Brazilian Zouk + Práctica Social",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "zouk"
+    ],
+    "organizer": "Original Step",
+    "venue": "Original Step",
+    "address": "Cra. 27a #52-31",
+    "area": null,
+    "date": "2026-12-05",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "18:00",
+    "end_time": "20:00",
+    "prices": [],
+    "artists": [
+      "Susana B",
+      "David y Laura"
+    ],
+    "activities": [
+      "clase de Brazilian Zouk",
+      "práctica social"
+    ],
+    "contact": "WhatsApp +57 321 249 9241",
+    "confidence": "high",
+    "doubts": [
+      "precio no especificado"
+    ],
+    "id": "clase-especial-de-brazilian-zouk-practica-social-5-dic",
+    "account": "originalstepdance",
+    "media": [
+      {
+        "post_id": "17984515842122077",
+        "permalink": "https://www.instagram.com/p/DgaLxOUo70I/",
+        "media_type": "IMAGE",
+        "published": "2026-12-01T14:26:06+0000",
+        "flyer": "flyers/17984515842122077-0.webp",
+        "caption": "🇧🇷🔥 ¡BRAZILIAN ZOUK EN ORIGINAL STEP! 🔥🇧🇷\n\n¡Prepárate para una experiencia llena de conexión, fluidez, musicalidad y mucho movimiento! 💚💛\n\nEste sábado tendremos clase especial de Brazilian Zouk de la mano de susanabarrientosg , donde podrás aprender nuevas herramientas, explorar este maravilloso estilo de baile y poner en práctica todo lo aprendido.\n\n📅 Sábado 5 de diciembre\n⏰ 6:00 PM – 8:00 PM\n\n💃 6:00 PM – 7:00 PM | Clase de Brazilian Zouk.\n🕺 7:00 PM – 8:00 PM | Práctica social.\n\n📍 Cra. 27a #52 -31, Bogotá, Colombia\n📲 Información y reservas: +57 321 249 9241\n\n¡Atrévete a explorar nuevas formas de bailar, conectar y disfrutar de la música! 🇧🇷❤️‍🔥\n\n#OriginalStep #BrazilianZouk #ZoukBrasil #ZoukBogotá",
+        "preview": null,
         "slides": null
       }
     ],
@@ -29407,6 +29451,16 @@
         "flyer": "flyers/18131584735879914-0.webp",
         "caption": "✨ LOS MELÓDICOS EN BOGOTÁ\n\nUna noche de lujo, elegancia y tradición tropical. \n\nEste 19 de diciembre Galería Café Libro recibe por primera vez a Los Melódicos para vivir una experiencia musical inolvidable, con sus grandes éxitos y el encanto de la música que ha hecho historia. ¡Una cita imperdible para celebrar diciembre!\n\n📍 Cra 11A#93-42\n🎟️ $150.000 Boletas disponibles en galeriacafelibro.com.co • 3176608742",
         "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18110776172274565",
+        "permalink": "https://www.instagram.com/reel/DgaaUgYBGjR/",
+        "media_type": "VIDEO",
+        "published": "2026-12-01T16:30:16+0000",
+        "flyer": "flyers/18110776172274565-0.webp",
+        "caption": "❤️‍🔥 ¡LOS MELÓDICOS LLEGAN A GALERÍA CAFÉ LIBRO!\n\nEste 19 de diciembre prepárate para una noche llena de ritmo, alegría y esas canciones que nos sabemos de memoria. 🎶\nVen a cantar, recordar y bailar al ritmo de una orquesta que ha acompañado tantas historias. ¡Arma tu parche y no te pierdas esta gran noche!\n\n🎟️ ¡BOLETAS A LA VENTA!\nPara información, compra de boletas y reservas, comunícate con nosotros:\n📲 317 660 8742\n📲 300 648 0085\n☎️ 601 285 1794\n\n¡Nos vemos en Galería Café Libro! ❤️‍🔥",
+        "preview": "previews/18110776172274565-0.mp4",
         "slides": null
       },
       {
