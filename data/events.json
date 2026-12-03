@@ -27904,6 +27904,16 @@
         "slides": null
       },
       {
+        "post_id": "17895251079455555",
+        "permalink": "https://www.instagram.com/reel/Dgd17jOsBCl/",
+        "media_type": "VIDEO",
+        "published": "2026-12-03T00:33:53+0000",
+        "flyer": "flyers/17895251079455555-0.webp",
+        "caption": "⏳️ PROGRAMACIÓN ELYSIUM ⏳️\n\nNos vemos este sábado 05 desde las 5pm. Los esperamos ✔️",
+        "preview": null,
+        "slides": null
+      },
+      {
         "post_id": "18118875593159058",
         "permalink": "https://www.instagram.com/reel/DgbeZ1StWI-/",
         "media_type": "VIDEO",
@@ -29467,6 +29477,70 @@
     "bar": false
   },
   {
+    "title": "Ajisocios",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "@elgocepagano",
+    "venue": "El Goce Pagano",
+    "address": "Diagonal 20A #0-82",
+    "area": null,
+    "date": "2026-12-12",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "20:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Preventa",
+        "amount_cop": 20000,
+        "condition": null
+      },
+      {
+        "label": "Taquilla",
+        "amount_cop": 25000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Ajisocios"
+    ],
+    "activities": [
+      "concierto de salsa"
+    ],
+    "contact": "WhatsApp 3168710646",
+    "confidence": "high",
+    "doubts": [],
+    "id": "ajisocios-12-dic",
+    "account": "elgocepagano",
+    "media": [
+      {
+        "post_id": "18118446635026496",
+        "permalink": "https://www.instagram.com/p/DgatvSAH0J3/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-01T19:19:14+0000",
+        "flyer": "flyers/18118446635026496-1.webp",
+        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
+        "preview": null,
+        "slides": 2
+      },
+      {
+        "post_id": "18378347839213288",
+        "permalink": "https://www.instagram.com/reel/DgddM97NC7J/",
+        "media_type": "VIDEO",
+        "published": "2026-12-02T20:52:36+0000",
+        "flyer": "flyers/18378347839213288-0.webp",
+        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20 preventa, 25 en la entrada\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
     "title": "Taller de Bachata Style - Retro Night",
     "event_type": "workshop",
     "is_recurring": false,
@@ -29579,49 +29653,6 @@
       }
     ],
     "bar": false
-  },
-  {
-    "title": "Ajisocios",
-    "event_type": "concert",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "@elgocepagano",
-    "venue": "El Goce Pagano",
-    "address": "Diagonal 20A #0-82",
-    "area": null,
-    "date": "2026-12-12",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "sábado",
-    "start_time": "23:00",
-    "end_time": null,
-    "prices": [],
-    "artists": [
-      "Ajisocios"
-    ],
-    "activities": [
-      "concierto de salsa"
-    ],
-    "contact": "WhatsApp 3168710646",
-    "confidence": "high",
-    "doubts": [],
-    "id": "ajisocios-12-dic",
-    "account": "elgocepagano",
-    "media": [
-      {
-        "post_id": "18118446635026496",
-        "permalink": "https://www.instagram.com/p/DgatvSAH0J3/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-12-01T19:19:14+0000",
-        "flyer": "flyers/18118446635026496-1.webp",
-        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
-        "preview": null,
-        "slides": 2
-      }
-    ],
-    "bar": true
   },
   {
     "title": "Salsa al Aire Libre",
