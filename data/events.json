@@ -26491,14 +26491,14 @@
     "bar": true
   },
   {
-    "title": "Nick Salas Orquesta",
+    "title": "Son Cubano en Vivo",
     "event_type": "concert",
     "is_recurring": false,
     "styles": [
-      "salsa"
+      "son"
     ],
-    "organizer": "Galería Café Libro",
-    "venue": "Galería Café Libro",
+    "organizer": "@restaurantequemaquequema",
+    "venue": "Quema que Quema",
     "address": null,
     "area": null,
     "date": "2026-12-03",
@@ -26508,28 +26508,29 @@
     "start_time": null,
     "end_time": null,
     "prices": [],
-    "artists": [
-      "Nick Salas Orquesta"
+    "artists": [],
+    "activities": [
+      "música en vivo",
+      "son cubano"
     ],
-    "activities": [],
-    "contact": "3176608742",
+    "contact": "@restaurantequemaquequema",
     "confidence": "high",
     "doubts": [
       "sin hora de inicio",
-      "sin precio de cover"
+      "sin precio"
     ],
-    "id": "nick-salas-orquesta-3-dic",
-    "account": "galeriacafelibro",
+    "id": "son-cubano-en-vivo-3-dic",
+    "account": "quemaquequema",
     "media": [
       {
-        "post_id": "17983957275137634",
-        "permalink": "https://www.instagram.com/p/DgXt1iFMPS-/",
-        "media_type": "IMAGE",
-        "published": "2026-11-30T15:25:42+0000",
-        "flyer": "flyers/17983957275137634-0.webp",
-        "caption": "En diciembre todos los días parecen viernes 🎄💃 Aprovecha nuestra programación en vivo para celebrar tus fiestas de empresa y despedidas de año 🪇\n\nTodos los jueves y sábados: orquestas en vivo 🎺\nAbiertos desde los martes con la rumba de nuestros djs 💿 \n⭐️ ¡Abrimos 24 y 31 de diciembre con fiesta y cena! \n\n➡️ Reservas: DM / 3176608742 / galeriacafelibro.com.co\n\n#Diciembre #GaleriaCafeLibro #Navidad #Fiesta #Salsa",
+        "post_id": "17904941085386427",
+        "permalink": "https://www.instagram.com/p/DgdoROmmrQf/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-02T22:29:10+0000",
+        "flyer": "flyers/17904941085386427-0.webp",
+        "caption": "Los mejores Clásicos del Son Cubano 🔥\n\nHoy recordamos estos Grandes Exitos 🪘 Solo porque mañana 3 de Diciembre 🎤 tenemos Son Cubano en Vivo \n\n🎶 El Carretero\n🎶 Que Bueno Baila Usted\n🎶 Guantanamera\n🎶 Chan Chan\n\nNoche de Música 🕺 Buena Mesa 🍽️ y Cócteles para brindar 🍸\n\nComenta cuál es tu favorita 👇\n\n#restaurantequemaquequema #soncubano #musicaenvivo #buenavistasocialclub #chanchan",
         "preview": null,
-        "slides": null
+        "slides": 4
       }
     ],
     "bar": true
@@ -26580,6 +26581,63 @@
         "caption": "Conoce nuestro repertorio salsero de este fin de semana\n🎺 Rumbankere\n📆 Jueves 03 de Diciembre\n🎟️ Aporte cultural: 15K\n\n🎺Orlando y Su Sonora \nHOMENAJE A LA SONORA MATANCERA\n📆 Sábado 05 de Diciembre\n🎟️ Aporte cultural: 20K\n\n⏳ Desde las 4 PM\n📍 Carrera 11 #70A-22\n📲 Reserva por WhatsApp: 313 830 8844",
         "preview": null,
         "slides": 4
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Nick Salas Orquesta",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Galería Café Libro",
+    "venue": "Galería Café Libro",
+    "address": "Carrera 11A # 93-42",
+    "area": "Parque 93",
+    "date": "2026-12-03",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": "17:00",
+    "end_time": null,
+    "prices": [],
+    "artists": [
+      "Nick Salas Orquesta"
+    ],
+    "activities": [
+      "música en vivo",
+      "rumba caribe"
+    ],
+    "contact": "3176608742",
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio",
+      "sin precio de cover"
+    ],
+    "id": "nick-salas-orquesta-3-dic",
+    "account": "galeriacafelibro",
+    "media": [
+      {
+        "post_id": "17915411367576988",
+        "permalink": "https://www.instagram.com/p/DgdlGitDE5V/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-02T22:01:29+0000",
+        "flyer": "flyers/17915411367576988-4.webp",
+        "caption": "Se metió diciembre 🌟🎄 Y en esta casa lo celebramos todos los días. Salsa sabrosa toda la semana con nuestros djs de la casa y con las mejores orquestas de la capital 🎺\n\nEn vivo: orquestalaformulasalsa ns.orquesta lacocolatina ✨\n\n¡Nos vemos para festejar! ⭐️💃\n\n#galeriacafelibro #diciembre #salsa #bogotá",
+        "preview": null,
+        "slides": 9
+      },
+      {
+        "post_id": "17983957275137634",
+        "permalink": "https://www.instagram.com/p/DgXt1iFMPS-/",
+        "media_type": "IMAGE",
+        "published": "2026-11-30T15:25:42+0000",
+        "flyer": "flyers/17983957275137634-0.webp",
+        "caption": "En diciembre todos los días parecen viernes 🎄💃 Aprovecha nuestra programación en vivo para celebrar tus fiestas de empresa y despedidas de año 🪇\n\nTodos los jueves y sábados: orquestas en vivo 🎺\nAbiertos desde los martes con la rumba de nuestros djs 💿 \n⭐️ ¡Abrimos 24 y 31 de diciembre con fiesta y cena! \n\n➡️ Reservas: DM / 3176608742 / galeriacafelibro.com.co\n\n#Diciembre #GaleriaCafeLibro #Navidad #Fiesta #Salsa",
+        "preview": null,
+        "slides": null
       }
     ],
     "bar": true
@@ -26964,7 +27022,7 @@
     "bar": true
   },
   {
-    "title": "¡Se prende la verbena! Imperial Weekend",
+    "title": "¡Se prende la verbena!",
     "event_type": "concert",
     "is_recurring": false,
     "styles": [
@@ -26973,7 +27031,7 @@
     "organizer": "Casa Van Der",
     "venue": "Casa Van Der",
     "address": "Carrera 16 #35-08",
-    "area": "Teusaquillo",
+    "area": null,
     "date": "2026-12-04",
     "end_date": null,
     "sessions": null,
@@ -26981,20 +27039,16 @@
     "start_time": null,
     "end_time": null,
     "prices": [],
-    "artists": [
-      "Orquesta en vivo"
-    ],
+    "artists": [],
     "activities": [
-      "salsa",
-      "parranda navideña",
-      "orquesta en vivo"
+      "orquesta en vivo",
+      "parranda navideña"
     ],
-    "contact": "301 162 0492",
+    "contact": "@casavander_",
     "confidence": "high",
     "doubts": [
       "sin hora de inicio",
-      "sin precio",
-      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+      "sin precio"
     ],
     "id": "se-prende-la-verbena-imperial-weekend-4-dic",
     "account": "casavander_",
@@ -27170,7 +27224,7 @@
     "styles": [
       "salsa"
     ],
-    "organizer": "El Goce Pagano",
+    "organizer": "@elgocepagano",
     "venue": "El Goce Pagano",
     "address": "Diagonal 20A #0-82",
     "area": null,
@@ -27191,14 +27245,11 @@
       "Guajeo"
     ],
     "activities": [
-      "concierto",
-      "show"
+      "concierto de salsa"
     ],
     "contact": "WhatsApp 3168710646",
     "confidence": "high",
-    "doubts": [
-      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
-    ],
+    "doubts": [],
     "id": "guajeo-4-dic",
     "account": "elgocepagano",
     "media": [
@@ -27351,19 +27402,27 @@
     ],
     "organizer": "Galería Café Libro",
     "venue": "Galería Café Libro",
-    "address": null,
-    "area": null,
+    "address": "Carrera 11A # 93-42",
+    "area": "Parque 93",
     "date": "2026-12-05",
     "end_date": null,
     "sessions": null,
     "weekday": "sábado",
     "start_time": null,
     "end_time": null,
-    "prices": [],
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 25000,
+        "condition": null
+      }
+    ],
     "artists": [
       "Orquesta La Formula"
     ],
-    "activities": [],
+    "activities": [
+      "música en vivo"
+    ],
     "contact": "3176608742",
     "confidence": "high",
     "doubts": [
@@ -27373,6 +27432,16 @@
     "id": "orquesta-la-formula-5-dic",
     "account": "galeriacafelibro",
     "media": [
+      {
+        "post_id": "17915411367576988",
+        "permalink": "https://www.instagram.com/p/DgdlGitDE5V/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-02T22:01:29+0000",
+        "flyer": "flyers/17915411367576988-7.webp",
+        "caption": "Se metió diciembre 🌟🎄 Y en esta casa lo celebramos todos los días. Salsa sabrosa toda la semana con nuestros djs de la casa y con las mejores orquestas de la capital 🎺\n\nEn vivo: orquestalaformulasalsa ns.orquesta lacocolatina ✨\n\n¡Nos vemos para festejar! ⭐️💃\n\n#galeriacafelibro #diciembre #salsa #bogotá",
+        "preview": null,
+        "slides": 9
+      },
       {
         "post_id": "17983957275137634",
         "permalink": "https://www.instagram.com/p/DgXt1iFMPS-/",
@@ -27387,6 +27456,57 @@
     "bar": true
   },
   {
+    "title": "Rumba en vivo con La Coco Latina",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Galería Café Libro",
+    "venue": "Galería Café Libro Palermo",
+    "address": "Transversal 15B # 46-38",
+    "area": "Palermo",
+    "date": "2026-12-05",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": null,
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 20000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "La Coco Latina"
+    ],
+    "activities": [
+      "música en vivo"
+    ],
+    "contact": "WhatsApp 3176608742",
+    "confidence": "high",
+    "doubts": [
+      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+    ],
+    "id": "rumba-en-vivo-con-la-coco-latina-5-dic",
+    "account": "galeriacafelibro",
+    "media": [
+      {
+        "post_id": "17915411367576988",
+        "permalink": "https://www.instagram.com/p/DgdlGitDE5V/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-02T22:01:29+0000",
+        "flyer": "flyers/17915411367576988-8.webp",
+        "caption": "Se metió diciembre 🌟🎄 Y en esta casa lo celebramos todos los días. Salsa sabrosa toda la semana con nuestros djs de la casa y con las mejores orquestas de la capital 🎺\n\nEn vivo: orquestalaformulasalsa ns.orquesta lacocolatina ✨\n\n¡Nos vemos para festejar! ⭐️💃\n\n#galeriacafelibro #diciembre #salsa #bogotá",
+        "preview": null,
+        "slides": 9
+      }
+    ],
+    "bar": true
+  },
+  {
     "title": "Fuego salsero y novena bailable",
     "event_type": "party",
     "is_recurring": false,
@@ -27396,7 +27516,7 @@
     "organizer": "Casa Van Der",
     "venue": "Casa Van Der",
     "address": "Carrera 16 #35-08",
-    "area": "Teusaquillo",
+    "area": null,
     "date": "2026-12-05",
     "end_date": null,
     "sessions": null,
@@ -27404,19 +27524,16 @@
     "start_time": null,
     "end_time": null,
     "prices": [],
-    "artists": [
-      "DJ de vinilos"
-    ],
+    "artists": [],
     "activities": [
-      "novena bailable",
-      "fuego salsero"
+      "dj de vinilos",
+      "novena bailable"
     ],
-    "contact": "301 162 0492",
+    "contact": "@casavander_",
     "confidence": "high",
     "doubts": [
       "sin hora de inicio",
-      "sin precio",
-      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+      "sin precio"
     ],
     "id": "fuego-salsero-y-novena-bailable-5-dic",
     "account": "casavander_",
@@ -28126,9 +28243,9 @@
     "styles": [
       "salsa"
     ],
-    "organizer": "El Goce Pagano",
+    "organizer": "@elgocepagano",
     "venue": "El Goce Pagano",
-    "address": "Diagonal 20A No. 82",
+    "address": "Diagonal 20A #0-82",
     "area": null,
     "date": "2026-12-05",
     "end_date": null,
@@ -28136,25 +28253,16 @@
     "weekday": "sábado",
     "start_time": "23:00",
     "end_time": null,
-    "prices": [
-      {
-        "label": "Cover",
-        "amount_cop": 20000,
-        "condition": null
-      }
-    ],
+    "prices": [],
     "artists": [
       "Conclave Orq."
     ],
     "activities": [
-      "concierto",
-      "show"
+      "concierto de salsa"
     ],
     "contact": "WhatsApp 3168710646",
     "confidence": "high",
-    "doubts": [
-      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
-    ],
+    "doubts": [],
     "id": "conclave-orq-5-dic",
     "account": "elgocepagano",
     "media": [
@@ -28462,9 +28570,9 @@
     "styles": [
       "salsa"
     ],
-    "organizer": "El Goce Pagano",
+    "organizer": "@elgocepagano",
     "venue": "El Goce Pagano",
-    "address": "Diagonal 20A No. 82",
+    "address": "Diagonal 20A #0-82",
     "area": null,
     "date": "2026-12-06",
     "end_date": null,
@@ -28472,25 +28580,16 @@
     "weekday": "domingo",
     "start_time": "23:00",
     "end_time": null,
-    "prices": [
-      {
-        "label": "Cover",
-        "amount_cop": 20000,
-        "condition": null
-      }
-    ],
+    "prices": [],
     "artists": [
       "Titanes de la salsa"
     ],
     "activities": [
-      "concierto",
-      "show"
+      "concierto de salsa"
     ],
     "contact": "WhatsApp 3168710646",
     "confidence": "high",
-    "doubts": [
-      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
-    ],
+    "doubts": [],
     "id": "titanes-de-la-salsa-6-dic",
     "account": "elgocepagano",
     "media": [
@@ -28664,8 +28763,8 @@
     ],
     "organizer": "Galería Café Libro",
     "venue": "Galería Café Libro",
-    "address": null,
-    "area": null,
+    "address": "Carrera 11A # 93-42",
+    "area": "Parque 93",
     "date": "2026-12-10",
     "end_date": null,
     "sessions": null,
@@ -28676,7 +28775,10 @@
     "artists": [
       "Nick Salas Orquesta"
     ],
-    "activities": [],
+    "activities": [
+      "música en vivo",
+      "rumba caribe"
+    ],
     "contact": "3176608742",
     "confidence": "high",
     "doubts": [
@@ -28686,6 +28788,16 @@
     "id": "nick-salas-orquesta-10-dic",
     "account": "galeriacafelibro",
     "media": [
+      {
+        "post_id": "17915411367576988",
+        "permalink": "https://www.instagram.com/p/DgdlGitDE5V/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-02T22:01:29+0000",
+        "flyer": "flyers/17915411367576988-4.webp",
+        "caption": "Se metió diciembre 🌟🎄 Y en esta casa lo celebramos todos los días. Salsa sabrosa toda la semana con nuestros djs de la casa y con las mejores orquestas de la capital 🎺\n\nEn vivo: orquestalaformulasalsa ns.orquesta lacocolatina ✨\n\n¡Nos vemos para festejar! ⭐️💃\n\n#galeriacafelibro #diciembre #salsa #bogotá",
+        "preview": null,
+        "slides": 9
+      },
       {
         "post_id": "17983957275137634",
         "permalink": "https://www.instagram.com/p/DgXt1iFMPS-/",
@@ -28757,9 +28869,9 @@
     "styles": [
       "salsa"
     ],
-    "organizer": "El Goce Pagano",
+    "organizer": "@elgocepagano",
     "venue": "El Goce Pagano",
-    "address": "Diagonal 20A No. 82",
+    "address": "Diagonal 20A #0-82",
     "area": null,
     "date": "2026-12-11",
     "end_date": null,
@@ -28767,25 +28879,16 @@
     "weekday": "viernes",
     "start_time": "23:00",
     "end_time": null,
-    "prices": [
-      {
-        "label": "Cover",
-        "amount_cop": 20000,
-        "condition": null
-      }
-    ],
+    "prices": [],
     "artists": [
       "Bongolaye Salsa Band"
     ],
     "activities": [
-      "concierto",
-      "show"
+      "concierto de salsa"
     ],
     "contact": "WhatsApp 3168710646",
     "confidence": "high",
-    "doubts": [
-      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
-    ],
+    "doubts": [],
     "id": "bongolaye-salsa-band-11-dic",
     "account": "elgocepagano",
     "media": [
@@ -28942,6 +29045,63 @@
       }
     ],
     "bar": true
+  },
+  {
+    "title": "Retro Night: The Last Dance 2026",
+    "event_type": "social",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "bachata"
+    ],
+    "organizer": "Soondanz Company",
+    "venue": "Santa Helenita",
+    "address": "Calle 72 #78-40",
+    "area": "Santa Helenita",
+    "date": "2026-12-12",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": null,
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Individual",
+        "amount_cop": 35000,
+        "condition": "incluye bebida"
+      },
+      {
+        "label": "Pareja",
+        "amount_cop": 50000,
+        "condition": null
+      }
+    ],
+    "artists": [],
+    "activities": [
+      "social",
+      "dress code: vino tinto / negro"
+    ],
+    "contact": "WhatsApp 313 485 6660",
+    "confidence": "high",
+    "doubts": [
+      "precio para alumnos no especificado",
+      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+    ],
+    "id": "retro-night-the-last-dance-2026-12-dic",
+    "account": "soondanz_company",
+    "media": [
+      {
+        "post_id": "18120724018823725",
+        "permalink": "https://www.instagram.com/reel/Dgdf7UjvYZk/",
+        "media_type": "VIDEO",
+        "published": "2026-12-02T21:20:32+0000",
+        "flyer": "flyers/18120724018823725-0.webp",
+        "caption": "🔥 ¡CERRAMOS EL AÑO BAILANDO! 💃🕺. \n\nUna noche para compartir, bailar y despedir el año con toda la energí. agradeciendo a todos los que nos apoyaron y estuvieron con nosotros este año . ❤️‍🔥\n\nTendremos 3 talleres especiales:\n\n 💃 7:00 PM | SALSA EN PAREJAS\nInstructor: Andony B.\n\n🔥 8:20 PM | BACHATA STYLE\nInstructor: Jeison B.\n\n🕺 9:20 PM | BACHATA SOCIAL\nInstructor: Cristian P.\n\n-------------SOCIAL LUEGO----------\n\n📍 Lugar: Salta Helenita\nCalle 72 #78-40\n\n🎟️ ENTRADAS\n\nIndividual: $35.000+bebida \nPareja: $50.000.\n\n 🎓 ¡ATENCIÓN ALUMNOS DE LA ACADEMIA!\nTenemos un precio especial para nuestros alumnos. ❤\n\n🍷 DRESS CODE: Vino tinto / Negro.\n\n📲 Reservas e información: 313 485 6660\n\n¿Con quién vas a vivir THE LAST DANCE? 🔥\n\n#RetroNight #TheLastDance2026 #FiestaDeFinDeAño #Salsa Bachata DanceParty",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
   },
   {
     "title": "Masterclass Navideña",
@@ -29140,6 +29300,63 @@
     "bar": false
   },
   {
+    "title": "Taller de Salsa en Parejas - Retro Night",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Soondanz Company",
+    "venue": "Santa Helenita",
+    "address": "Calle 72 #78-40",
+    "area": "Santa Helenita",
+    "date": "2026-12-12",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "19:00",
+    "end_time": "20:20",
+    "prices": [
+      {
+        "label": "Individual",
+        "amount_cop": 35000,
+        "condition": "incluye bebida"
+      },
+      {
+        "label": "Pareja",
+        "amount_cop": 50000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Andony B."
+    ],
+    "activities": [
+      "clase de salsa en parejas"
+    ],
+    "contact": "WhatsApp 313 485 6660",
+    "confidence": "high",
+    "doubts": [
+      "precio para alumnos no especificado",
+      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+    ],
+    "id": "taller-de-salsa-en-parejas-retro-night-12-dic",
+    "account": "soondanz_company",
+    "media": [
+      {
+        "post_id": "18120724018823725",
+        "permalink": "https://www.instagram.com/reel/Dgdf7UjvYZk/",
+        "media_type": "VIDEO",
+        "published": "2026-12-02T21:20:32+0000",
+        "flyer": "flyers/18120724018823725-0.webp",
+        "caption": "🔥 ¡CERRAMOS EL AÑO BAILANDO! 💃🕺. \n\nUna noche para compartir, bailar y despedir el año con toda la energí. agradeciendo a todos los que nos apoyaron y estuvieron con nosotros este año . ❤️‍🔥\n\nTendremos 3 talleres especiales:\n\n 💃 7:00 PM | SALSA EN PAREJAS\nInstructor: Andony B.\n\n🔥 8:20 PM | BACHATA STYLE\nInstructor: Jeison B.\n\n🕺 9:20 PM | BACHATA SOCIAL\nInstructor: Cristian P.\n\n-------------SOCIAL LUEGO----------\n\n📍 Lugar: Salta Helenita\nCalle 72 #78-40\n\n🎟️ ENTRADAS\n\nIndividual: $35.000+bebida \nPareja: $50.000.\n\n 🎓 ¡ATENCIÓN ALUMNOS DE LA ACADEMIA!\nTenemos un precio especial para nuestros alumnos. ❤\n\n🍷 DRESS CODE: Vino tinto / Negro.\n\n📲 Reservas e información: 313 485 6660\n\n¿Con quién vas a vivir THE LAST DANCE? 🔥\n\n#RetroNight #TheLastDance2026 #FiestaDeFinDeAño #Salsa Bachata DanceParty",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
     "title": "Clausura 2026",
     "event_type": "social",
     "is_recurring": false,
@@ -29246,15 +29463,129 @@
     "bar": false
   },
   {
+    "title": "Taller de Bachata Style - Retro Night",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "bachata"
+    ],
+    "organizer": "Soondanz Company",
+    "venue": "Santa Helenita",
+    "address": "Calle 72 #78-40",
+    "area": "Santa Helenita",
+    "date": "2026-12-12",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "20:20",
+    "end_time": "21:20",
+    "prices": [
+      {
+        "label": "Individual",
+        "amount_cop": 35000,
+        "condition": "incluye bebida"
+      },
+      {
+        "label": "Pareja",
+        "amount_cop": 50000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Jeison B."
+    ],
+    "activities": [
+      "clase de bachata style"
+    ],
+    "contact": "WhatsApp 313 485 6660",
+    "confidence": "high",
+    "doubts": [
+      "precio para alumnos no especificado",
+      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+    ],
+    "id": "taller-de-bachata-style-retro-night-12-dic",
+    "account": "soondanz_company",
+    "media": [
+      {
+        "post_id": "18120724018823725",
+        "permalink": "https://www.instagram.com/reel/Dgdf7UjvYZk/",
+        "media_type": "VIDEO",
+        "published": "2026-12-02T21:20:32+0000",
+        "flyer": "flyers/18120724018823725-0.webp",
+        "caption": "🔥 ¡CERRAMOS EL AÑO BAILANDO! 💃🕺. \n\nUna noche para compartir, bailar y despedir el año con toda la energí. agradeciendo a todos los que nos apoyaron y estuvieron con nosotros este año . ❤️‍🔥\n\nTendremos 3 talleres especiales:\n\n 💃 7:00 PM | SALSA EN PAREJAS\nInstructor: Andony B.\n\n🔥 8:20 PM | BACHATA STYLE\nInstructor: Jeison B.\n\n🕺 9:20 PM | BACHATA SOCIAL\nInstructor: Cristian P.\n\n-------------SOCIAL LUEGO----------\n\n📍 Lugar: Salta Helenita\nCalle 72 #78-40\n\n🎟️ ENTRADAS\n\nIndividual: $35.000+bebida \nPareja: $50.000.\n\n 🎓 ¡ATENCIÓN ALUMNOS DE LA ACADEMIA!\nTenemos un precio especial para nuestros alumnos. ❤\n\n🍷 DRESS CODE: Vino tinto / Negro.\n\n📲 Reservas e información: 313 485 6660\n\n¿Con quién vas a vivir THE LAST DANCE? 🔥\n\n#RetroNight #TheLastDance2026 #FiestaDeFinDeAño #Salsa Bachata DanceParty",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Taller de Bachata Social - Retro Night",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "bachata"
+    ],
+    "organizer": "Soondanz Company",
+    "venue": "Santa Helenita",
+    "address": "Calle 72 #78-40",
+    "area": "Santa Helenita",
+    "date": "2026-12-12",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "21:20",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Individual",
+        "amount_cop": 35000,
+        "condition": "incluye bebida"
+      },
+      {
+        "label": "Pareja",
+        "amount_cop": 50000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Cristian P."
+    ],
+    "activities": [
+      "clase de bachata social"
+    ],
+    "contact": "WhatsApp 313 485 6660",
+    "confidence": "high",
+    "doubts": [
+      "precio para alumnos no especificado",
+      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+    ],
+    "id": "taller-de-bachata-social-retro-night-12-dic",
+    "account": "soondanz_company",
+    "media": [
+      {
+        "post_id": "18120724018823725",
+        "permalink": "https://www.instagram.com/reel/Dgdf7UjvYZk/",
+        "media_type": "VIDEO",
+        "published": "2026-12-02T21:20:32+0000",
+        "flyer": "flyers/18120724018823725-0.webp",
+        "caption": "🔥 ¡CERRAMOS EL AÑO BAILANDO! 💃🕺. \n\nUna noche para compartir, bailar y despedir el año con toda la energí. agradeciendo a todos los que nos apoyaron y estuvieron con nosotros este año . ❤️‍🔥\n\nTendremos 3 talleres especiales:\n\n 💃 7:00 PM | SALSA EN PAREJAS\nInstructor: Andony B.\n\n🔥 8:20 PM | BACHATA STYLE\nInstructor: Jeison B.\n\n🕺 9:20 PM | BACHATA SOCIAL\nInstructor: Cristian P.\n\n-------------SOCIAL LUEGO----------\n\n📍 Lugar: Salta Helenita\nCalle 72 #78-40\n\n🎟️ ENTRADAS\n\nIndividual: $35.000+bebida \nPareja: $50.000.\n\n 🎓 ¡ATENCIÓN ALUMNOS DE LA ACADEMIA!\nTenemos un precio especial para nuestros alumnos. ❤\n\n🍷 DRESS CODE: Vino tinto / Negro.\n\n📲 Reservas e información: 313 485 6660\n\n¿Con quién vas a vivir THE LAST DANCE? 🔥\n\n#RetroNight #TheLastDance2026 #FiestaDeFinDeAño #Salsa Bachata DanceParty",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
     "title": "Ajisocios",
     "event_type": "concert",
     "is_recurring": false,
     "styles": [
       "salsa"
     ],
-    "organizer": "El Goce Pagano",
+    "organizer": "@elgocepagano",
     "venue": "El Goce Pagano",
-    "address": "Diagonal 20A No. 82",
+    "address": "Diagonal 20A #0-82",
     "area": null,
     "date": "2026-12-12",
     "end_date": null,
@@ -29262,25 +29593,16 @@
     "weekday": "sábado",
     "start_time": "23:00",
     "end_time": null,
-    "prices": [
-      {
-        "label": "Cover",
-        "amount_cop": 20000,
-        "condition": null
-      }
-    ],
+    "prices": [],
     "artists": [
       "Ajisocios"
     ],
     "activities": [
-      "concierto",
-      "show"
+      "concierto de salsa"
     ],
     "contact": "WhatsApp 3168710646",
     "confidence": "high",
-    "doubts": [
-      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
-    ],
+    "doubts": [],
     "id": "ajisocios-12-dic",
     "account": "elgocepagano",
     "media": [
@@ -29342,6 +29664,63 @@
         "flyer": "flyers/18388539292232887-0.webp",
         "caption": "¡LA SALSA SE VIVE EN LA CANDELARIA! 🔥🎺\n¡Se mueve para el 13 de diciembre! 💃🕺❤️\n⏰ Hora: 11:00 a. m. a 10:00 p. m.\n📍 Lugar: Calle 12C # 5 - 32. Bogotá (La Candelaria)\n\n🎟️ VALOR DE LA ENTRADA:\n🔥 Preventa: $10.000 Mil .\n🎫 Entrada general: $15.000 Mil.\n☎️ Info preventa: +57 317 8764059",
         "preview": "previews/18388539292232887-0.mp4",
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Intensivo de Salsa Caleña",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "salsa caleña"
+    ],
+    "organizer": "Daniel Tello y Jenssy González",
+    "venue": "Zafra Dance Company",
+    "address": "Cr 27A # 52-31 / 2° Piso",
+    "area": null,
+    "date": "2026-12-13",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "domingo",
+    "start_time": "14:00",
+    "end_time": "18:00",
+    "prices": [
+      {
+        "label": "1 Taller",
+        "amount_cop": 45000,
+        "condition": null
+      },
+      {
+        "label": "2 Talleres",
+        "amount_cop": 70000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Jenssy Gonzales",
+      "Daniel Tello"
+    ],
+    "activities": [
+      "taller de salsa caleña",
+      "pasos libres",
+      "pareja"
+    ],
+    "contact": "WhatsApp 3142057414",
+    "confidence": "high",
+    "doubts": [],
+    "id": "intensivo-de-salsa-calena-13-dic",
+    "account": "danitello22",
+    "media": [
+      {
+        "post_id": "18093526547273735",
+        "permalink": "https://www.instagram.com/p/DgdeuleggOr/",
+        "media_type": "IMAGE",
+        "published": "2026-12-02T21:21:49+0000",
+        "flyer": "flyers/18093526547273735-0.webp",
+        "caption": "¡POR FIN SE DIO ESTE JUNTЕ! 😮‍💨🔥\n\nBogotá, prepárate para vivir una jornada con mucho sabor, técnica y esencia caleña.\n\nPor primera vez, Daniel Tello y Jenssy González unen su experiencia y conocimiento en un mismo espacio de formación para compartir lo que los mueve: la Salsa Caleña.\n\nDos exponentes, dos estilos y una misma pasión por nuestra manera de bailar. Una oportunidad única para aprender, explorar y llevar tu baile a otro nivel, de la mano de dos artistas que viven y representan el sabor de Cali en la capital y el mundo. \n\n📅 13 DE DICIEMBRE\n📍 Zafra Dance Company – Bogotá\n🔥 INTENSIVO DE SALSA CALEÑA\n\nTres espacios de formación:\n🕑 2:00 p. m. – Taller básico: pasos libres.\n🕒 3:00 p. m. – Taller intermedio: pasos libres + pareja.\n🕟 4:30 p. m. – Taller avanzado: pasos libres + pareja.\n\nINVERSIÓN:\n• 1 taller: $45.000 COP\n• 2 talleres: $70.000 COP\n\n📲 Reservas: 314 205 7414 / 324 373 0413\n\nEsta vez no hay que viajar a Cali para encontrarse con su sabor. ¡El 13 de diciembre, Cali se baila en Bogotá!\n\n¡Nos vemos en la pista! ❤️‍🔥\n\n#SalsaCaleña #Bogotá #Salsa #Colombia",
+        "preview": null,
         "slides": null
       }
     ],
@@ -29923,9 +30302,9 @@
     "styles": [
       "salsa"
     ],
-    "organizer": "El Goce Pagano",
+    "organizer": "@elgocepagano",
     "venue": "El Goce Pagano",
-    "address": "Diagonal 20A No. 82",
+    "address": "Diagonal 20A #0-82",
     "area": null,
     "date": "2026-12-18",
     "end_date": null,
@@ -29933,25 +30312,16 @@
     "weekday": "viernes",
     "start_time": "23:00",
     "end_time": null,
-    "prices": [
-      {
-        "label": "Cover",
-        "amount_cop": 20000,
-        "condition": null
-      }
-    ],
+    "prices": [],
     "artists": [
       "Zapato viejo"
     ],
     "activities": [
-      "concierto",
-      "show"
+      "concierto de salsa"
     ],
     "contact": "WhatsApp 3168710646",
     "confidence": "high",
-    "doubts": [
-      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
-    ],
+    "doubts": [],
     "id": "zapato-viejo-18-dic",
     "account": "elgocepagano",
     "media": [
@@ -30226,9 +30596,9 @@
     "styles": [
       "otro"
     ],
-    "organizer": "El Goce Pagano",
+    "organizer": "@elgocepagano",
     "venue": "El Goce Pagano",
-    "address": "Diagonal 20A No. 82",
+    "address": "Diagonal 20A #0-82",
     "area": null,
     "date": "2026-12-19",
     "end_date": null,
@@ -30236,25 +30606,16 @@
     "weekday": "sábado",
     "start_time": "23:00",
     "end_time": null,
-    "prices": [
-      {
-        "label": "Cover",
-        "amount_cop": 20000,
-        "condition": null
-      }
-    ],
+    "prices": [],
     "artists": [
       "Gaiteros de San Jacinto IV generación"
     ],
     "activities": [
-      "concierto",
-      "show"
+      "concierto"
     ],
     "contact": "WhatsApp 3168710646",
     "confidence": "high",
-    "doubts": [
-      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
-    ],
+    "doubts": [],
     "id": "gaiteros-de-san-jacinto-iv-generacion-19-dic",
     "account": "elgocepagano",
     "media": [
@@ -30379,9 +30740,9 @@
     "styles": [
       "salsa"
     ],
-    "organizer": "El Goce Pagano",
+    "organizer": "@elgocepagano",
     "venue": "El Goce Pagano",
-    "address": "Diagonal 20A No. 82",
+    "address": "Diagonal 20A #0-82",
     "area": null,
     "date": "2026-12-23",
     "end_date": null,
@@ -30389,22 +30750,14 @@
     "weekday": "miércoles",
     "start_time": "23:00",
     "end_time": null,
-    "prices": [
-      {
-        "label": "Cover",
-        "amount_cop": 20000,
-        "condition": null
-      }
-    ],
+    "prices": [],
     "artists": [],
     "activities": [
-      "fiesta"
+      "rumba"
     ],
     "contact": "WhatsApp 3168710646",
     "confidence": "high",
-    "doubts": [
-      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
-    ],
+    "doubts": [],
     "id": "rumba-pagana-23-dic",
     "account": "elgocepagano",
     "media": [
@@ -30552,9 +30905,9 @@
     "styles": [
       "salsa"
     ],
-    "organizer": "El Goce Pagano",
+    "organizer": "@elgocepagano",
     "venue": "El Goce Pagano",
-    "address": "Diagonal 20A No. 82",
+    "address": "Diagonal 20A #0-82",
     "area": null,
     "date": "2026-12-30",
     "end_date": null,
@@ -30562,22 +30915,14 @@
     "weekday": "miércoles",
     "start_time": "23:00",
     "end_time": null,
-    "prices": [
-      {
-        "label": "Cover",
-        "amount_cop": 20000,
-        "condition": null
-      }
-    ],
+    "prices": [],
     "artists": [],
     "activities": [
       "fiesta de navidad"
     ],
     "contact": "WhatsApp 3168710646",
     "confidence": "high",
-    "doubts": [
-      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
-    ],
+    "doubts": [],
     "id": "mero-christmas-30-dic",
     "account": "elgocepagano",
     "media": [
