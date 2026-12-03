@@ -1,80 +1,5 @@
 [
   {
-    "title": "Fiesta Temática Diablitos",
-    "event_type": "social",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "Bogotá Dance Club",
-    "venue": "Bogotá Dance Club",
-    "address": "Calle 25F # 36-15",
-    "area": null,
-    "date": "2026-10-03",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "sábado",
-    "start_time": "15:00",
-    "end_time": "22:00",
-    "prices": [
-      {
-        "label": "Preventa",
-        "amount_cop": 25000,
-        "condition": "limitada"
-      },
-      {
-        "label": "Puerta",
-        "amount_cop": 30000,
-        "condition": null
-      }
-    ],
-    "artists": [],
-    "activities": [
-      "clase de pre fiesta de salsa"
-    ],
-    "contact": "@bogotadanceclub",
-    "confidence": "high",
-    "doubts": [
-      "sin precio",
-      "sin hora de inicio"
-    ],
-    "id": "fiesta-tematica-diablitos-3-oct",
-    "account": "bogotadanceclub",
-    "media": [
-      {
-        "post_id": "18395033200164841",
-        "permalink": "https://www.instagram.com/reel/DeAvmXbuFUM/",
-        "media_type": "VIDEO",
-        "published": "2026-10-03T00:16:01+0000",
-        "flyer": "flyers/18395033200164841-0.webp",
-        "caption": "Solter@s en Bogotá l@s estamos buscando 👀\n\nEste sábado tenemos nuestra primero fiesta temática de octubre 😈 y se vienen muchas más 🔥\n\n📢 Comunidad bailadora de 18 a 45 años ✨\n🗓️ 03 de octubre | 🕒 3PM a 10PM\n📍 Calle 25F # 36-15 – Bogotá Dance Club\n\n🤓 Clase de pre fiesta de salsa (para romper el hielo 🧊)\n\n💵 Preventa: $25.000 *(limitada)\n💰 Puerta: $30.000\n(Incluye cachitos + clase + 1 bebida)\n\n#baile #bogota #planesenbogotá #salsa",
-        "preview": "previews/18395033200164841-0.mp4",
-        "slides": null
-      },
-      {
-        "post_id": "18111747185145430",
-        "permalink": "https://www.instagram.com/reel/Dd-OGMwuNhm/",
-        "media_type": "VIDEO",
-        "published": "2026-10-02T00:44:13+0000",
-        "flyer": "flyers/18111747185145430-0.webp",
-        "caption": "Este sábado tenemos TARDEO DE DIABLITXS 😈 y literalmente nadie se va a quedar sin bailar 😂\n\nVamos a tener clase de salsa, concursos para solteros y dinámicas rompehielo 🔥\n\nSi quieres más información comenta este video 👇🏻\n\n#planesenbogotá #baile #halloween #salsa #bogota",
-        "preview": "previews/18111747185145430-0.mp4",
-        "slides": null
-      },
-      {
-        "post_id": "18027619853910745",
-        "permalink": "https://www.instagram.com/reel/Dd5IoFbuXYc/",
-        "media_type": "VIDEO",
-        "published": "2026-09-30T01:20:34+0000",
-        "flyer": "flyers/18027619853910745-0.webp",
-        "caption": "🔥 Este sábado arrancamos octubre como se debe: llega nuestra primera fiesta temática del mes… DIABLITOS 😈\n\n📢 Comunidad bailadora de 18 a 45 años ✨\n🗓️ 03 de octubre | 🕒 3PM a 10PM\n📍 Calle 25F # 36-15 – Bogotá Dance Club\n\n🤓 Clase de pre fiesta de salsa (para romper el hielo 🧊)\n\n💵 Preventa: $25.000 *(limitada)\n💰 Puerta: $30.000\n(Incluye cachitos + clase + 1 bebida)\n\n😈 Octubre se viene temático y empezamos por lo alto…prepárate para conocer gente nueva, bailar sin parar y azotar baldosa toda la noche 🔥\n\n#baile #planesenbogotá #bachata #salsa",
-        "preview": "previews/18027619853910745-0.mp4",
-        "slides": null
-      }
-    ],
-    "bar": false
-  },
-  {
     "title": "Iniciación a la Salsa en Línea",
     "event_type": "workshop",
     "is_recurring": false,
@@ -138,119 +63,6 @@
         "caption": "🙌Esta es tu señal para aprender a bailar el estilo internacional!… 🙌\n\nSi quieres aprender desde ceros y entender las bases del baile social (línea on1 en parejas) esta curso de iniciación es para ti! 🏁\n\n📔4 Sabados 3, 10, 17 y 24 de octubre\n\n⏰Hora de 5pm a 6pm\n💵Valor del paquete por persona 150k\n📍Academia de baile Efa Danza; Cra 19 #51 76, Bogotá\nefadanza \n\nPara más información deja tu mensaje al interno! 💬",
         "preview": null,
         "slides": null
-      }
-    ],
-    "bar": false
-  },
-  {
-    "title": "Salsa Freestyle con Renato Palacios",
-    "event_type": "workshop",
-    "is_recurring": false,
-    "styles": [
-      "salsa en línea",
-      "afro"
-    ],
-    "organizer": "Madyum",
-    "venue": "Escuela del Mambo",
-    "address": null,
-    "area": "Madelena",
-    "date": "2026-10-03",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "sábado",
-    "start_time": "18:00",
-    "end_time": "19:30",
-    "prices": [],
-    "artists": [
-      "Renato Palacios",
-      "renafro_"
-    ],
-    "activities": [
-      "clase de salsa fusión",
-      "improvisación",
-      "clase multinivel"
-    ],
-    "contact": "@madyumdance",
-    "confidence": "high",
-    "doubts": [
-      "No se especifica el precio de la clase",
-      "No se proporciona la dirección exacta, solo se menciona Madelena y Escuela del Mambo"
-    ],
-    "id": "salsa-freestyle-con-renato-palacios-3-oct",
-    "account": "madyumdance",
-    "media": [
-      {
-        "post_id": "18485647252129232",
-        "permalink": "https://www.instagram.com/reel/Dd6xLDsOBbj/",
-        "media_type": "VIDEO",
-        "published": "2026-09-30T16:35:05+0000",
-        "flyer": "flyers/18485647252129232.webp",
-        "caption": "🪘 SALSA FREESTYLE 🎹\n\nLlega a nuestra Escuela del Mambo una poderosa tarde de Salsa fusión con elementos de Afro, Rumba e improvisación a cargo de uno de los mejores y actual campeón en Perú, el maestro renafro_ , quien nos estará acompañando este sábado a las 6:00 pm. Una clase de mucho estudio, elementos, conceptos y aplicación para nuestra salsa y baile en general. Te esperamos ✍🏻🔥🔥😍\n\nHora: 6:00 pm\nNivel: MULTINIVEL\n\n#salsa #salsafusion #madelena #dancing #rumba",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": false
-  },
-  {
-    "title": "Social Espacio Seguro",
-    "event_type": "social",
-    "is_recurring": false,
-    "styles": [
-      "bachata",
-      "salsa caleña"
-    ],
-    "organizer": "Zafra Dance Company",
-    "venue": "Zafra Dance Company",
-    "address": "Carrera 27A # 52 - 31",
-    "area": "Galerías",
-    "date": "2026-10-03",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "sábado",
-    "start_time": "20:00",
-    "end_time": "01:00",
-    "prices": [
-      {
-        "label": "Puerta",
-        "amount_cop": 30000,
-        "condition": null
-      },
-      {
-        "label": "Pre-venta",
-        "amount_cop": 25000,
-        "condition": null
-      },
-      {
-        "label": "Zafristas Pre-venta",
-        "amount_cop": 20000,
-        "condition": "zafristas"
-      }
-    ],
-    "artists": [
-      "Daniel Tello",
-      "Gio y Dany"
-    ],
-    "activities": [
-      "clase de salsa caleña para social",
-      "social dance",
-      "actividades de integración"
-    ],
-    "contact": "3164952960",
-    "confidence": "high",
-    "doubts": [],
-    "id": "social-espacio-seguro-3-oct",
-    "account": "zafradance",
-    "media": [
-      {
-        "post_id": "18386541976234092",
-        "permalink": "https://www.instagram.com/p/Dd7ZDvZlo7o/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-09-30T22:19:17+0000",
-        "flyer": "flyers/18386541976234092.webp",
-        "caption": "Ven y baila con nosotros este sábado 3 de octubre. \n\nClase de salsa estilo caleño con el mejor \ndanitello22 🕺🏽\n\nDance partners giomonroy01 dani14_0101 \nActividades de integración\n barretoalexarte lumartineeeez\n\nSalsa y bachata 💯 \n\n#clasesdesalsaenbogota #aprendesalsa",
-        "preview": "previews/18386541976234092-0.mp4",
-        "slides": 4
       }
     ],
     "bar": false
@@ -26220,6 +26032,16 @@
     "account": "bilongocolombia",
     "media": [
       {
+        "post_id": "18433977028149679",
+        "permalink": "https://www.instagram.com/p/Dgdt7kUNikQ/",
+        "media_type": "IMAGE",
+        "published": "2026-12-02T23:18:49+0000",
+        "flyer": "flyers/18433977028149679-0.webp",
+        "caption": "NIÑO DIOS, USTED YA SABE LO QUE YO QUIERO. 🙏🏽🥃\n\nCon mi gente al lado y una salsa sonando duro, ya me doy por bien servido.\n\nCaiga este miércoles o el jueves a nuestros especiales decembrinos.\n\nCover 25k\nReservas por DM 📩\n\n#SalsaEnBogotá #NavidadSalsera #CaliEnBogotá #Bilongo",
+        "preview": null,
+        "slides": null
+      },
+      {
         "post_id": "18001748325018235",
         "permalink": "https://www.instagram.com/p/DgOSU1ABNI7/",
         "media_type": "IMAGE",
@@ -26467,16 +26289,27 @@
       "Pastor López & Friends",
       "La Guabalosa"
     ],
-    "activities": [],
+    "activities": [
+      "rumba"
+    ],
     "contact": "@bilongocolombia",
     "confidence": "high",
     "doubts": [
-      "sin hora de inicio",
-      "estilos deducidos del texto o de la cuenta, no leídos en el post"
+      "sin hora de inicio"
     ],
     "id": "14-canonazos-con-pastor-lopez-friends-3-dic",
     "account": "bilongocolombia",
     "media": [
+      {
+        "post_id": "18433977028149679",
+        "permalink": "https://www.instagram.com/p/Dgdt7kUNikQ/",
+        "media_type": "IMAGE",
+        "published": "2026-12-02T23:18:49+0000",
+        "flyer": "flyers/18433977028149679-0.webp",
+        "caption": "NIÑO DIOS, USTED YA SABE LO QUE YO QUIERO. 🙏🏽🥃\n\nCon mi gente al lado y una salsa sonando duro, ya me doy por bien servido.\n\nCaiga este miércoles o el jueves a nuestros especiales decembrinos.\n\nCover 25k\nReservas por DM 📩\n\n#SalsaEnBogotá #NavidadSalsera #CaliEnBogotá #Bilongo",
+        "preview": null,
+        "slides": null
+      },
       {
         "post_id": "18171169438486059",
         "permalink": "https://www.instagram.com/p/DgTT_DThPiq/",
@@ -26704,49 +26537,9 @@
     "end_time": null,
     "prices": [
       {
-        "label": "Clase suelta individual",
-        "amount_cop": 30000,
-        "condition": null
-      },
-      {
-        "label": "Paquete 3 clases individual",
-        "amount_cop": 75000,
-        "condition": null
-      },
-      {
-        "label": "Full Pass individual",
-        "amount_cop": 130000,
-        "condition": null
-      },
-      {
-        "label": "Clase suelta pareja",
-        "amount_cop": 50000,
-        "condition": null
-      },
-      {
-        "label": "Combo 3 clases pareja",
-        "amount_cop": 140000,
-        "condition": null
-      },
-      {
-        "label": "Full Pass pareja",
-        "amount_cop": 250000,
-        "condition": null
-      },
-      {
-        "label": "Jams aporte voluntario desde",
+        "label": "Aportes desde",
         "amount_cop": 5000,
         "condition": null
-      },
-      {
-        "label": "Promo Black Friday 3 actividades individual",
-        "amount_cop": 65000,
-        "condition": "hasta el lunes 30 de nov. 12 am"
-      },
-      {
-        "label": "Promo Black Friday clase suelta pareja",
-        "amount_cop": 40000,
-        "condition": "hasta el lunes 30 de nov. 12 am"
       }
     ],
     "artists": [
@@ -26863,6 +26656,16 @@
         "caption": "Unámonos a conspirar nuevos posibles cuerpos, más sensibles, más libres, más humanos~ \n\nLlega Conspiraciones 👋🏼 Un encuentro que reúne a más de 8 colectivos, bajo la misma premisa “¿cómo soltar y transformar aquello que he callado y heredado en mí?” \n\nPrográmate para el fin de semana del 3 al 6 de diciembre✨con: \n• 3 jams abiertas con aporte voluntario 🔥 a cargo de cuerpofonico chonta.56 anfibia_danza & entramadacreadora \n• 3 laboratorios a cargo de julianadetalparacual maga.sarmiento29 march.rgz & maju_aerea_ 🌀\n• 2 talleres a cargo de caracolalunar & power_wine 💪🏼\n• Finalizando con ceramica.nubebebe en escritura creativa ✍️\n\nEspacios aliados: lacasadelasflores_cultural la_telamarilla7 \n\nEscribe YO para más info. e inscripciones 🌞!!! \n\nUn proyecto de fogal_arte ❤️‍🔥",
         "preview": null,
         "slides": 6
+      },
+      {
+        "post_id": "17973405234200053",
+        "permalink": "https://www.instagram.com/reel/DgeE0b0xhAa/",
+        "media_type": "VIDEO",
+        "published": "2026-12-03T02:45:27+0000",
+        "flyer": "flyers/17973405234200053-0.webp",
+        "caption": "Mañana le damos apertura a nuestro Encuentro Conspiraciones ✨ entre música y cuerpo ✨ expandiremos nuestros sentidos recorriendo el pacífico sur colombiano por chonta.56 y los sonidos del caribe por el ensamble de percusión de Emmat 🫀 dirigido por el_rustico_bass 🔥 \n\nGuiando y provocando cuerpofonico yonnalizzouli 🌊 traerá las aguas de nuestros mares a confluir en nuestras cuerpas, desde la voz y el movimiento circular 🌀\n\nAPORTES DESDE 5K 🔥 Escribe YO 👋🏼 y te enviamos el link de inscripción ✨",
+        "preview": null,
+        "slides": null
       },
       {
         "post_id": "18086134160551560",
@@ -27022,51 +26825,6 @@
     "bar": true
   },
   {
-    "title": "¡Se prende la verbena!",
-    "event_type": "concert",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "Casa Van Der",
-    "venue": "Casa Van Der",
-    "address": "Carrera 16 #35-08",
-    "area": null,
-    "date": "2026-12-04",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "viernes",
-    "start_time": null,
-    "end_time": null,
-    "prices": [],
-    "artists": [],
-    "activities": [
-      "orquesta en vivo",
-      "parranda navideña"
-    ],
-    "contact": "@casavander_",
-    "confidence": "high",
-    "doubts": [
-      "sin hora de inicio",
-      "sin precio"
-    ],
-    "id": "se-prende-la-verbena-imperial-weekend-4-dic",
-    "account": "casavander_",
-    "media": [
-      {
-        "post_id": "18124244513068649",
-        "permalink": "https://www.instagram.com/p/DgbLeKroLEk/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-12-01T23:39:02+0000",
-        "flyer": "flyers/18124244513068649-5.webp",
-        "caption": "Y SI COMO ES ESO QUE YA ES DICIEMBRE!? \nEl fin de semana más IMPERIAL del año llegó! \nY con Uds Imperial Weekend 3, 4 y 5 de Diciembre. \n\nBuena agenda cultural y buenos jugos saliendo por esos grifos! \n\nArmé su combo y caiga a probar buenas cosas! \nSiempre a la fija, ya tiene la excusa para unir al grupete y despedir el año.",
-        "preview": null,
-        "slides": 7
-      }
-    ],
-    "bar": true
-  },
-  {
     "title": "VI Festival de Velitas y Tambores 2026",
     "event_type": "festival",
     "is_recurring": false,
@@ -27165,6 +26923,180 @@
       }
     ],
     "bar": false
+  },
+  {
+    "title": "Junte Desobediente Decembrino",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "dancehall",
+      "urbano",
+      "otro"
+    ],
+    "organizer": "La Parlante y El Bochinche",
+    "venue": "El Bochinche",
+    "address": "Cll 22 # 1-26",
+    "area": null,
+    "date": "2026-12-04",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": "20:00",
+    "end_time": "03:00",
+    "prices": [
+      {
+        "label": "Primerxs 30 Reales",
+        "amount_cop": 10000,
+        "condition": null
+      },
+      {
+        "label": "Preventa",
+        "amount_cop": 15000,
+        "condition": null
+      },
+      {
+        "label": "Taquilla",
+        "amount_cop": 20000,
+        "condition": "si quedan"
+      }
+    ],
+    "artists": [],
+    "activities": [
+      "rumba"
+    ],
+    "contact": "3058154627",
+    "confidence": "high",
+    "doubts": [],
+    "id": "junte-desobediente-decembrino-4-dic",
+    "account": "el_bochinche_cafe_",
+    "media": [
+      {
+        "post_id": "18112450034337593",
+        "permalink": "https://www.instagram.com/p/DgdghujpNRH/",
+        "media_type": "IMAGE",
+        "published": "2026-12-02T22:00:02+0000",
+        "flyer": "flyers/18112450034337593-0.webp",
+        "caption": "No puede acabarse el 2026 sin que antes tumbemos la casa con el Junte Desobediente Decembrino 🎄🇵🇸 \n\nEste viernes será solo apto para auras de guachafita popular y recreativa. \n\nTodo el cover apoya nuestros procesos pedagógicos y organizativos 🫀🧵 \n\n📍El Bochinche (Cll 22 # 1-26) \n🕣 8 pm - 3 am \n🎫 10k (primeras 30) \n🎫 15k preventa \n🎫 20k taquilla (si quedan) \n\nAFORO LIMITADO. EN TODOS LOS JUNTES DESOBEDIENTES QUEDA GENTE POR FUERA. NO RONQUEN 🌈 \n\n#juntedesobediente",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Salsa vs Dembow",
+    "event_type": "social",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "urbano"
+    ],
+    "organizer": "Parche x Bogotá",
+    "venue": "Viajero Bogotá",
+    "address": "Cra. 3 #20-35",
+    "area": null,
+    "date": "2026-12-04",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": "20:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Preventa Individual",
+        "amount_cop": 25000,
+        "condition": "incluye cóctel"
+      },
+      {
+        "label": "Preventa Pareja",
+        "amount_cop": 40000,
+        "condition": "incluye cóctel"
+      }
+    ],
+    "artists": [
+      "DJ Lulo Dallas",
+      "Juancho Salsita"
+    ],
+    "activities": [
+      "clase de baile",
+      "fiesta de salsa y dembow"
+    ],
+    "contact": "@parchexbogota",
+    "confidence": "high",
+    "doubts": [],
+    "id": "salsa-vs-dembow-4-dic",
+    "account": "parchexbogota",
+    "media": [
+      {
+        "post_id": "18101634953420449",
+        "permalink": "https://www.instagram.com/p/Dgbqm4_hvZ4/",
+        "media_type": "IMAGE",
+        "published": "2026-12-02T13:00:03+0000",
+        "flyer": "flyers/18101634953420449-0.webp",
+        "caption": "¿Quién pa’ bailar rico? \n\nDiciembre arranca con salsa y dembow. ¡Prográmese para aprenderse los pasos prohibidos y parchar con gente nueva!\n\nViernes 4 de diciembre · 8:00 PM\nViajero Bogotá · Cra. 3 #20-35\n Clase de baile con Juancho Salsita\n Música por DJ Lulo Dallas\n\n🎟️ Preventa: $25.000 individual · $40.000 pareja\n🍹 La entrada incluye un cóctel por persona\n\nReserve su cupo por DM o en el link de la bio de parchexbogota \n\n#ParcheXBogotá #SalsaVsDembow #PlanesBogotá #ClaseDeSalsa ViajeroBogotá",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "¡Se prende la verbena!",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Casa Van Der",
+    "venue": "Casa Van Der",
+    "address": "Carrera 16 #35-08",
+    "area": null,
+    "date": "2026-12-04",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": "20:30",
+    "end_time": null,
+    "prices": [],
+    "artists": [
+      "El Güije y su Combo"
+    ],
+    "activities": [
+      "orquesta en vivo",
+      "parranda navideña"
+    ],
+    "contact": "@casavander_",
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio",
+      "sin precio"
+    ],
+    "id": "se-prende-la-verbena-imperial-weekend-4-dic",
+    "account": "casavander_",
+    "media": [
+      {
+        "post_id": "18123278711097569",
+        "permalink": "https://www.instagram.com/p/Dgduf6HOvCO/",
+        "media_type": "IMAGE",
+        "published": "2026-12-02T23:29:28+0000",
+        "flyer": "flyers/18123278711097569-0.webp",
+        "caption": "Nos fuimos de parranda salsera y navideña, el Guije y su combo vuelven a la casa a prender el son, a brillar la baldosa y a disfrutar de lo que es la fiesta y los navideños. \n\nQue se sienta diciembre, que se sienta que lo logramos, que se goce y se disfrute lo bueno y lo no tan bueno. \n\nQué dicha este año de buenas noches con Uds. Sigamos brindando. Los esperamos. \n\nReservas al DM.",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18124244513068649",
+        "permalink": "https://www.instagram.com/p/DgbLeKroLEk/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-01T23:39:02+0000",
+        "flyer": "flyers/18124244513068649-5.webp",
+        "caption": "Y SI COMO ES ESO QUE YA ES DICIEMBRE!? \nEl fin de semana más IMPERIAL del año llegó! \nY con Uds Imperial Weekend 3, 4 y 5 de Diciembre. \n\nBuena agenda cultural y buenos jugos saliendo por esos grifos! \n\nArmé su combo y caiga a probar buenas cosas! \nSiempre a la fija, ya tiene la excusa para unir al grupete y despedir el año.",
+        "preview": null,
+        "slides": 7
+      }
+    ],
+    "bar": true
   },
   {
     "title": "Cubanero en vivo",
@@ -28182,6 +28114,58 @@
     "bar": false
   },
   {
+    "title": "Noche de Boleros con Jhon Álvaro Cardona",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "otro"
+    ],
+    "organizer": "Casa de Citas",
+    "venue": "Casa de Citas",
+    "address": "Cra 3 #12B - 35",
+    "area": "La Candelaria",
+    "date": "2026-12-05",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "20:30",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "No Cover",
+        "amount_cop": 0,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Jhon Álvaro Cardona",
+      "DJ Carlos"
+    ],
+    "activities": [
+      "música en vivo",
+      "boleros",
+      "rumba caribe"
+    ],
+    "contact": "315 212 5733",
+    "confidence": "high",
+    "doubts": [],
+    "id": "noche-de-boleros-con-jhon-alvaro-cardona-5-dic",
+    "account": "restaurantecasadecitas",
+    "media": [
+      {
+        "post_id": "18123221969516818",
+        "permalink": "https://www.instagram.com/p/Dgc0-x4uc6j/",
+        "media_type": "IMAGE",
+        "published": "2026-12-02T15:01:03+0000",
+        "flyer": "flyers/18123221969516818-0.webp",
+        "caption": "Este sábado tendremos noche de boleros y algo más con Jhon Álvaro Cardona ✨🍷\nLes esperamos.",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
     "title": "Salsa en Vinilo",
     "event_type": "social",
     "is_recurring": false,
@@ -28384,6 +28368,16 @@
     "id": "running-party-de-los-morochos-6-dic",
     "account": "soywiwioficial",
     "media": [
+      {
+        "post_id": "18095423426215397",
+        "permalink": "https://www.instagram.com/reel/DgdkOvNxaW1/",
+        "media_type": "VIDEO",
+        "published": "2026-12-02T21:54:54+0000",
+        "flyer": "flyers/18095423426215397-0.webp",
+        "caption": "Running party de los Morochos próximo domingo 6 de diciembre 🍫🖤🏃\n\nDomingo 6 diciembre\nBULEVAR ROOFTOP\n📍Carrera 13 # 82 - 37\n⏰HORA: 9 AM",
+        "preview": "previews/18095423426215397-0.mp4",
+        "slides": null
+      },
       {
         "post_id": "18390945805235566",
         "permalink": "https://www.instagram.com/reel/DgXycGLxDtr/",
@@ -28642,6 +28636,16 @@
     "id": "velitas-holiday-7-dic",
     "account": "elratonsalsaclub",
     "media": [
+      {
+        "post_id": "17934632049423879",
+        "permalink": "https://www.instagram.com/p/Dgdss9LS9ye/",
+        "media_type": "IMAGE",
+        "published": "2026-12-02T23:10:49+0000",
+        "flyer": "flyers/17934632049423879-0.webp",
+        "caption": "🪘🔥 ¡Que se sienta el sabor en Velitas! Este 7 de diciembre El Ratón Salsa Club se enciende con DJ Gerard & La Ratón Band, mezcla de Salsa Mix y Salsa en Vivo para mover los pies sin parar. Una noche, tres experiencias y el mejor plan decembrino 🔥🪘",
+        "preview": null,
+        "slides": null
+      },
       {
         "post_id": "18051092273824340",
         "permalink": "https://www.instagram.com/p/DgYA8fDSA2Q/",
@@ -30224,9 +30228,9 @@
         "condition": "hasta el 10 de diciembre"
       },
       {
-        "label": "Taquilla",
+        "label": "Taquilla por persona",
         "amount_cop": 60000,
-        "condition": "por persona"
+        "condition": null
       }
     ],
     "artists": [
@@ -30250,6 +30254,16 @@
         "flyer": "flyers/17915963133515649-0.webp",
         "caption": "¡Cerramos el 2026 con una noche llena de ritmo, elegancia y celebración! ✨🥂🖤\n\nPrepárate para vivir una noche inolvidable junto a toda la familia STUDIO LATIN DANCE. 💃🕺\n\nUna celebración para brindar por los logros, los aprendizajes, las experiencias y, sobre todo, por la pasión que nos une: ¡EL BAILE! 🔥\n\n🎉 CLAUSURA 2026\n📅 Viernes 18 de diciembre\n🕖 Hora: 7:00 p. m.\n📍 Centro de Eventos y Convenciones Las Américas – Salón Bolívar, piso 1.\n🎟️ ¡PRECIOS DE PREVENTA HASTA EL 10 DE DICIEMBRE!\n❤️ Pareja: $80.000\n🖤 Individual: $45.000\n🎫 En taquilla: $60.000 por persona.\n📲 Reserva tu lugar:\n317 447 9689 – 302 720 3206\n\n¡No te quedes por fuera de esta gran celebración! Nos espera una noche para bailar, compartir y crear recuerdos inolvidables. 🥂✨\nSTUDIO LATIN DANCE – ¡Donde la pasión por el baile nos une! ❤",
         "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "17924165160244741",
+        "permalink": "https://www.instagram.com/reel/DgczW7-tpkj/",
+        "media_type": "VIDEO",
+        "published": "2026-12-02T14:49:39+0000",
+        "flyer": "flyers/17924165160244741-0.webp",
+        "caption": "¡SEGUIMOS EN PREVENTA! 🔥\n\nNuestras ladies de STUDIO LATIN DANCE SEDE NORTE te invitan a ver su show en este gran evento💃🕺\n\nUna celebración para brindar por los logros, los aprendizajes, las experiencias y, sobre todo, por la pasión que nos une: ¡EL BAILE! 🔥\n\n🎉 CLAUSURA 2026\n📅 Viernes 18 de diciembre\n🕖 Hora: 7:00 p. m.\n📍 Centro de Eventos y Convenciones Las Américas – Salón Bolívar, piso 1.\n🎟️ ¡PRECIOS DE PREVENTA HASTA EL 10 DE DICIEMBRE!\n❤️ Pareja: $80.000\n🖤 Individual: $45.000\n🎫 En taquilla: $60.000 por persona.\n📲 Reserva tu lugar:\n317 447 9689 – 302 720 3206\n\n¡No te quedes por fuera de esta gran celebración! Nos espera una noche para bailar, compartir y crear recuerdos inolvidables. 🥂✨\nSTUDIO LATIN DANCE – ¡Donde la pasión por el baile nos une! ❤",
+        "preview": "previews/17924165160244741-0.mp4",
         "slides": null
       },
       {
@@ -30513,6 +30527,16 @@
     "id": "bachatamania-social-edicion-navidena-19-dic",
     "account": "bachatamania_bogota",
     "media": [
+      {
+        "post_id": "18132099742645236",
+        "permalink": "https://www.instagram.com/p/DgTdwschqF9/",
+        "media_type": "IMAGE",
+        "published": "2026-12-02T14:30:04+0000",
+        "flyer": "flyers/18132099742645236-0.webp",
+        "caption": "🎧 DJ Jonn Stiven\n\nUn gran cierre de año merece una selección musical a la altura. DJ Jonn Stiven toma el control de la cabina en el último Bachatamanía del 2026 para que no te sientes ni un solo minuto 💥\n\nClásicos, sensual, moderna y esos temazos que te hacen buscar pareja de inmediato… todo listo para despedir el año bailando hasta el final 🎄🕺💃\n\n🗓️ 19 de diciembre\n🕗 Desde las 8:00 PM (Iniciamos con clase de Duane y Aleja)\n📍 Distrito Social – Cra 29 #68-18\n🎅 Vestimenta navideña\n🎟️ Preventa: $30.000 | Puerta: $35.000\n\n👉 Compra tu preventa ya en: appdanza.com",
+        "preview": null,
+        "slides": null
+      },
       {
         "post_id": "17927974521443799",
         "permalink": "https://www.instagram.com/p/DgTdWjAhszd/",
@@ -30847,7 +30871,8 @@
     "is_recurring": false,
     "styles": [
       "salsa",
-      "son"
+      "son",
+      "otro"
     ],
     "organizer": "Casa de Citas",
     "venue": "Casa de Citas",
@@ -30861,26 +30886,25 @@
     "end_time": null,
     "prices": [
       {
-        "label": "Menú Adultos",
+        "label": "Menú adultos",
         "amount_cop": 240000,
         "condition": null
       },
       {
-        "label": "Menú Infantil",
+        "label": "Menú infantil",
         "amount_cop": 150000,
         "condition": null
       }
     ],
     "artists": [],
     "activities": [
-      "música en vivo",
-      "cena de navidad"
+      "cena de navidad",
+      "música en vivo"
     ],
     "contact": "315 212 5733",
-    "confidence": "medium",
+    "confidence": "high",
     "doubts": [
-      "fecha exacta inferida del hashtag #nochebuena",
-      "no especifica hora de inicio"
+      "sin hora de inicio"
     ],
     "id": "cena-de-navidad-en-casa-de-citas-24-dic",
     "account": "restaurantecasadecitas",
@@ -30891,7 +30915,7 @@
         "media_type": "CAROUSEL_ALBUM",
         "published": "2026-12-02T01:17:38+0000",
         "flyer": "flyers/17911434207670464-0.webp",
-        "caption": "Cena de Navidad en Casa de citas ✨🍷🎄\n- Cóctel de bienvenida \n- Entrada, plato especial, bebida y postre\n- Menú infantil \nMúsica en Vivo 💃🏽🎶🪇\n¡Te esperamos!\n.\n#Cena #Bogota #lacandelaria #navidad #nochebuena",
+        "caption": "Cena de Navidad en Casa de citas ✨🍷🎄\n24 DE DICIEMBRE \n- Cóctel de bienvenida \n- Entrada, plato especial, bebida y postre\n- Menú infantil \nMúsica en Vivo 💃🏽🎶🪇\n¡Te esperamos!\n.\n#Cena #Bogota #lacandelaria #navidad #nochebuena",
         "preview": null,
         "slides": 2
       }
@@ -31002,6 +31026,68 @@
         "caption": "En diciembre todos los días parecen viernes 🎄💃 Aprovecha nuestra programación en vivo para celebrar tus fiestas de empresa y despedidas de año 🪇\n\nTodos los jueves y sábados: orquestas en vivo 🎺\nAbiertos desde los martes con la rumba de nuestros djs 💿 \n⭐️ ¡Abrimos 24 y 31 de diciembre con fiesta y cena! \n\n➡️ Reservas: DM / 3176608742 / galeriacafelibro.com.co\n\n#Diciembre #GaleriaCafeLibro #Navidad #Fiesta #Salsa",
         "preview": null,
         "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Cena de Año Nuevo en Casa de Citas",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Casa de Citas",
+    "venue": "Casa de Citas",
+    "address": "Cra 3 #12B - 35",
+    "area": "La Candelaria",
+    "date": "2026-12-31",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": null,
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Menú adultos",
+        "amount_cop": 260000,
+        "condition": null
+      },
+      {
+        "label": "Menú infantil",
+        "amount_cop": 150000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Edy Martínez Sexteto",
+      "Tico Arnedo"
+    ],
+    "activities": [
+      "cena",
+      "música en vivo",
+      "12 uvas",
+      "brindis de media noche",
+      "DJ con rumba sabrosa",
+      "cóctel de bienvenida"
+    ],
+    "contact": "315 212 5733",
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio"
+    ],
+    "id": "cena-de-ano-nuevo-en-casa-de-citas-31-dic",
+    "account": "restaurantecasadecitas",
+    "media": [
+      {
+        "post_id": "18116456408229037",
+        "permalink": "https://www.instagram.com/p/DgdNYYLoePV/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-02T18:34:12+0000",
+        "flyer": "flyers/18116456408229037-0.webp",
+        "caption": "Año nuevo en Casa de citas con la música de Edy Martínez en vivo 🔥🎶🎹\n31 DE DICIEMBRE \n- Cóctel de bienvenida \n- Entrada, plato especial, bebida y postre \n- Menú infantil \n- 12 Uvas \n- Brindis se media noche \n- EDY MARTÍNEZ en vivo con TICO ARNEDO como invitado especial \n- DJ con rumba sabrosa\nLes esperamos para despedir el año con muy buena música y una deliciosa cena 🍷✨\n.\n#cena #centro #bogota #anonuevo #musicaenvivo",
+        "preview": null,
+        "slides": 2
       }
     ],
     "bar": true

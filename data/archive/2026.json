@@ -2232,5 +2232,193 @@
       }
     ],
     "bar": false
+  },
+  {
+    "title": "Fiesta Temática Diablitos",
+    "event_type": "social",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Bogotá Dance Club",
+    "venue": "Bogotá Dance Club",
+    "address": "Calle 25F # 36-15",
+    "area": null,
+    "date": "2026-10-03",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "15:00",
+    "end_time": "22:00",
+    "prices": [
+      {
+        "label": "Preventa",
+        "amount_cop": 25000,
+        "condition": "limitada"
+      },
+      {
+        "label": "Puerta",
+        "amount_cop": 30000,
+        "condition": null
+      }
+    ],
+    "artists": [],
+    "activities": [
+      "clase de pre fiesta de salsa"
+    ],
+    "contact": "@bogotadanceclub",
+    "confidence": "high",
+    "doubts": [
+      "sin precio",
+      "sin hora de inicio"
+    ],
+    "id": "fiesta-tematica-diablitos-3-oct",
+    "account": "bogotadanceclub",
+    "media": [
+      {
+        "post_id": "18395033200164841",
+        "permalink": "https://www.instagram.com/reel/DeAvmXbuFUM/",
+        "media_type": "VIDEO",
+        "published": "2026-10-03T00:16:01+0000",
+        "flyer": "archive/flyers/18395033200164841-0.webp",
+        "caption": "Solter@s en Bogotá l@s estamos buscando 👀\n\nEste sábado tenemos nuestra primero fiesta temática de octubre 😈 y se vienen muchas más 🔥\n\n📢 Comunidad bailadora de 18 a 45 años ✨\n🗓️ 03 de octubre | 🕒 3PM a 10PM\n📍 Calle 25F # 36-15 – Bogotá Dance Club\n\n🤓 Clase de pre fiesta de salsa (para romper el hielo 🧊)\n\n💵 Preventa: $25.000 *(limitada)\n💰 Puerta: $30.000\n(Incluye cachitos + clase + 1 bebida)\n\n#baile #bogota #planesenbogotá #salsa",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18111747185145430",
+        "permalink": "https://www.instagram.com/reel/Dd-OGMwuNhm/",
+        "media_type": "VIDEO",
+        "published": "2026-10-02T00:44:13+0000",
+        "flyer": "archive/flyers/18111747185145430-0.webp",
+        "caption": "Este sábado tenemos TARDEO DE DIABLITXS 😈 y literalmente nadie se va a quedar sin bailar 😂\n\nVamos a tener clase de salsa, concursos para solteros y dinámicas rompehielo 🔥\n\nSi quieres más información comenta este video 👇🏻\n\n#planesenbogotá #baile #halloween #salsa #bogota",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18027619853910745",
+        "permalink": "https://www.instagram.com/reel/Dd5IoFbuXYc/",
+        "media_type": "VIDEO",
+        "published": "2026-09-30T01:20:34+0000",
+        "flyer": "archive/flyers/18027619853910745-0.webp",
+        "caption": "🔥 Este sábado arrancamos octubre como se debe: llega nuestra primera fiesta temática del mes… DIABLITOS 😈\n\n📢 Comunidad bailadora de 18 a 45 años ✨\n🗓️ 03 de octubre | 🕒 3PM a 10PM\n📍 Calle 25F # 36-15 – Bogotá Dance Club\n\n🤓 Clase de pre fiesta de salsa (para romper el hielo 🧊)\n\n💵 Preventa: $25.000 *(limitada)\n💰 Puerta: $30.000\n(Incluye cachitos + clase + 1 bebida)\n\n😈 Octubre se viene temático y empezamos por lo alto…prepárate para conocer gente nueva, bailar sin parar y azotar baldosa toda la noche 🔥\n\n#baile #planesenbogotá #bachata #salsa",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Salsa Freestyle con Renato Palacios",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "salsa en línea",
+      "afro"
+    ],
+    "organizer": "Madyum",
+    "venue": "Escuela del Mambo",
+    "address": null,
+    "area": "Madelena",
+    "date": "2026-10-03",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "18:00",
+    "end_time": "19:30",
+    "prices": [],
+    "artists": [
+      "Renato Palacios",
+      "renafro_"
+    ],
+    "activities": [
+      "clase de salsa fusión",
+      "improvisación",
+      "clase multinivel"
+    ],
+    "contact": "@madyumdance",
+    "confidence": "high",
+    "doubts": [
+      "No se especifica el precio de la clase",
+      "No se proporciona la dirección exacta, solo se menciona Madelena y Escuela del Mambo"
+    ],
+    "id": "salsa-freestyle-con-renato-palacios-3-oct",
+    "account": "madyumdance",
+    "media": [
+      {
+        "post_id": "18485647252129232",
+        "permalink": "https://www.instagram.com/reel/Dd6xLDsOBbj/",
+        "media_type": "VIDEO",
+        "published": "2026-09-30T16:35:05+0000",
+        "flyer": "archive/flyers/18485647252129232.webp",
+        "caption": "🪘 SALSA FREESTYLE 🎹\n\nLlega a nuestra Escuela del Mambo una poderosa tarde de Salsa fusión con elementos de Afro, Rumba e improvisación a cargo de uno de los mejores y actual campeón en Perú, el maestro renafro_ , quien nos estará acompañando este sábado a las 6:00 pm. Una clase de mucho estudio, elementos, conceptos y aplicación para nuestra salsa y baile en general. Te esperamos ✍🏻🔥🔥😍\n\nHora: 6:00 pm\nNivel: MULTINIVEL\n\n#salsa #salsafusion #madelena #dancing #rumba",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Social Espacio Seguro",
+    "event_type": "social",
+    "is_recurring": false,
+    "styles": [
+      "bachata",
+      "salsa caleña"
+    ],
+    "organizer": "Zafra Dance Company",
+    "venue": "Zafra Dance Company",
+    "address": "Carrera 27A # 52 - 31",
+    "area": "Galerías",
+    "date": "2026-10-03",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "20:00",
+    "end_time": "01:00",
+    "prices": [
+      {
+        "label": "Puerta",
+        "amount_cop": 30000,
+        "condition": null
+      },
+      {
+        "label": "Pre-venta",
+        "amount_cop": 25000,
+        "condition": null
+      },
+      {
+        "label": "Zafristas Pre-venta",
+        "amount_cop": 20000,
+        "condition": "zafristas"
+      }
+    ],
+    "artists": [
+      "Daniel Tello",
+      "Gio y Dany"
+    ],
+    "activities": [
+      "clase de salsa caleña para social",
+      "social dance",
+      "actividades de integración"
+    ],
+    "contact": "3164952960",
+    "confidence": "high",
+    "doubts": [],
+    "id": "social-espacio-seguro-3-oct",
+    "account": "zafradance",
+    "media": [
+      {
+        "post_id": "18386541976234092",
+        "permalink": "https://www.instagram.com/p/Dd7ZDvZlo7o/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-09-30T22:19:17+0000",
+        "flyer": "archive/flyers/18386541976234092.webp",
+        "caption": "Ven y baila con nosotros este sábado 3 de octubre. \n\nClase de salsa estilo caleño con el mejor \ndanitello22 🕺🏽\n\nDance partners giomonroy01 dani14_0101 \nActividades de integración\n barretoalexarte lumartineeeez\n\nSalsa y bachata 💯 \n\n#clasesdesalsaenbogota #aprendesalsa",
+        "preview": null,
+        "slides": 4
+      }
+    ],
+    "bar": false
   }
 ]
