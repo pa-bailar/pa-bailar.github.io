@@ -26330,8 +26330,8 @@
     "styles": [
       "son"
     ],
-    "organizer": "@restaurantequemaquequema",
-    "venue": "Quema que Quema",
+    "organizer": "Quema Que Quema",
+    "venue": "Quema Que Quema",
     "address": null,
     "area": null,
     "date": "2026-12-03",
@@ -26343,10 +26343,9 @@
     "prices": [],
     "artists": [],
     "activities": [
-      "música en vivo",
-      "son cubano"
+      "música en vivo"
     ],
-    "contact": "@restaurantequemaquequema",
+    "contact": "@quemaquequema",
     "confidence": "high",
     "doubts": [
       "sin hora de inicio",
@@ -26452,6 +26451,16 @@
     "id": "nick-salas-orquesta-3-dic",
     "account": "galeriacafelibro",
     "media": [
+      {
+        "post_id": "18431840143148325",
+        "permalink": "https://www.instagram.com/p/Dgfp5WUx-1k/",
+        "media_type": "IMAGE",
+        "published": "2026-12-03T17:24:05+0000",
+        "flyer": "flyers/18431840143148325-0.webp",
+        "caption": "Juernes de celebración 🥳  Porque es diciembre, porque empieza el finde, porque es el día oficial para celebrar tu cumpleaños en Galería Café Libro ¡Nos vemos desde las 5pm con Hora Feliz, música y ambiente! 💃🎺\n\nEn vivo: una de las mejores bandas de la capital ns.orquesta 🔥",
+        "preview": null,
+        "slides": null
+      },
       {
         "post_id": "17915411367576988",
         "permalink": "https://www.instagram.com/p/DgdlGitDE5V/",
@@ -26946,9 +26955,9 @@
     "end_time": "03:00",
     "prices": [
       {
-        "label": "Primerxs 30 Reales",
+        "label": "Primeras 30",
         "amount_cop": 10000,
-        "condition": null
+        "condition": "primeras 30 entradas"
       },
       {
         "label": "Preventa",
@@ -26986,7 +26995,7 @@
   },
   {
     "title": "Salsa vs Dembow",
-    "event_type": "social",
+    "event_type": "party",
     "is_recurring": false,
     "styles": [
       "salsa",
@@ -27006,21 +27015,21 @@
       {
         "label": "Preventa Individual",
         "amount_cop": 25000,
-        "condition": "incluye cóctel"
+        "condition": null
       },
       {
         "label": "Preventa Pareja",
         "amount_cop": 40000,
-        "condition": "incluye cóctel"
+        "condition": null
       }
     ],
     "artists": [
-      "DJ Lulo Dallas",
-      "Juancho Salsita"
+      "Juancho Salsita",
+      "DJ Lulo Dallas"
     ],
     "activities": [
       "clase de baile",
-      "fiesta de salsa y dembow"
+      "fiesta"
     ],
     "contact": "@parchexbogota",
     "confidence": "high",
@@ -27199,7 +27208,7 @@
     "bar": true
   },
   {
-    "title": "Fiesta de Blanco",
+    "title": "La Noche de Blanco",
     "event_type": "party",
     "is_recurring": false,
     "styles": [
@@ -27223,17 +27232,12 @@
       }
     ],
     "artists": [
-      "San Los de la T",
-      "DJ Wilo",
-      "JMilo",
-      "Joel",
-      "Chilo",
-      "DJ Jeisson"
+      "Los de la T"
     ],
     "activities": [
-      "recogida de regalos"
+      "música en vivo"
     ],
-    "contact": "WhatsApp 313 2891788",
+    "contact": "WhatsApp 3132891788",
     "confidence": "high",
     "doubts": [
       "sin hora de inicio",
@@ -27345,7 +27349,7 @@
     "prices": [
       {
         "label": "Cover",
-        "amount_cop": 25000,
+        "amount_cop": 20000,
         "condition": null
       }
     ],
@@ -27383,57 +27387,6 @@
         "caption": "En diciembre todos los días parecen viernes 🎄💃 Aprovecha nuestra programación en vivo para celebrar tus fiestas de empresa y despedidas de año 🪇\n\nTodos los jueves y sábados: orquestas en vivo 🎺\nAbiertos desde los martes con la rumba de nuestros djs 💿 \n⭐️ ¡Abrimos 24 y 31 de diciembre con fiesta y cena! \n\n➡️ Reservas: DM / 3176608742 / galeriacafelibro.com.co\n\n#Diciembre #GaleriaCafeLibro #Navidad #Fiesta #Salsa",
         "preview": null,
         "slides": null
-      }
-    ],
-    "bar": true
-  },
-  {
-    "title": "Rumba en vivo con La Coco Latina",
-    "event_type": "concert",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "Galería Café Libro",
-    "venue": "Galería Café Libro Palermo",
-    "address": "Transversal 15B # 46-38",
-    "area": "Palermo",
-    "date": "2026-12-05",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "sábado",
-    "start_time": null,
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Cover",
-        "amount_cop": 20000,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "La Coco Latina"
-    ],
-    "activities": [
-      "música en vivo"
-    ],
-    "contact": "WhatsApp 3176608742",
-    "confidence": "high",
-    "doubts": [
-      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
-    ],
-    "id": "rumba-en-vivo-con-la-coco-latina-5-dic",
-    "account": "galeriacafelibro",
-    "media": [
-      {
-        "post_id": "17915411367576988",
-        "permalink": "https://www.instagram.com/p/DgdlGitDE5V/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-12-02T22:01:29+0000",
-        "flyer": "flyers/17915411367576988-8.webp",
-        "caption": "Se metió diciembre 🌟🎄 Y en esta casa lo celebramos todos los días. Salsa sabrosa toda la semana con nuestros djs de la casa y con las mejores orquestas de la capital 🎺\n\nEn vivo: orquestalaformulasalsa ns.orquesta lacocolatina ✨\n\n¡Nos vemos para festejar! ⭐️💃\n\n#galeriacafelibro #diciembre #salsa #bogotá",
-        "preview": null,
-        "slides": 9
       }
     ],
     "bar": true
@@ -27484,6 +27437,100 @@
     "bar": true
   },
   {
+    "title": "Banda en vivo",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "@quemaquequema",
+    "venue": "Quema Que Quema",
+    "address": null,
+    "area": null,
+    "date": "2026-12-05",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [],
+    "activities": [
+      "música en vivo",
+      "baile"
+    ],
+    "contact": "@quemaquequema",
+    "confidence": "low",
+    "doubts": [
+      "El día de la semana (viernes) no coincide con el número de fecha en el calendario 2026 (5 de diciembre)"
+    ],
+    "id": "banda-en-vivo-5-dic",
+    "account": "quemaquequema",
+    "media": [
+      {
+        "post_id": "18006097722008535",
+        "permalink": "https://www.instagram.com/p/DggShYuGp_O/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-03T23:16:51+0000",
+        "flyer": "flyers/18006097722008535-0.webp",
+        "caption": "Celebramos Diciembre 💃 Bailando\n\nAquí la Música en Vivo no se escucha, se siente 🎶 Sabor en el plato, sabor en la pista 🎺\n\nVen con tus ganas de bailar 🕺 Banda en Vivo Viernes 05 y Sábado 06 Diciembre 🔥\n\nTu solo Muévete 💃 Nosotros encendemos la pista 🎹\n\n#salsa #salsasocial #rodolfoaicardi #cantaresdenavidad #restaurantequemaquequema",
+        "preview": null,
+        "slides": 3
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Orquesta La Fórmula ¡Aires de Navidad!",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Galería Café Libro",
+    "venue": "Galería Café Libro - Sede Parque 93",
+    "address": "Cra 11A # 93-42",
+    "area": "Parque 93",
+    "date": "2026-12-05",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": null,
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 25000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Orquesta La Fórmula"
+    ],
+    "activities": [
+      "música en vivo",
+      "rumba"
+    ],
+    "contact": "3176608742",
+    "confidence": "high",
+    "doubts": [],
+    "id": "rumba-en-vivo-con-la-coco-latina-5-dic",
+    "account": "galeriacafelibro",
+    "media": [
+      {
+        "post_id": "17915411367576988",
+        "permalink": "https://www.instagram.com/p/DgdlGitDE5V/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-02T22:01:29+0000",
+        "flyer": "flyers/17915411367576988-6.webp",
+        "caption": "Se metió diciembre 🌟🎄 Y en esta casa lo celebramos todos los días. Salsa sabrosa toda la semana con nuestros djs de la casa y con las mejores orquestas de la capital 🎺\n\nEn vivo: orquestalaformulasalsa ns.orquesta lacocolatina ✨\n\n¡Nos vemos para festejar! ⭐️💃\n\n#galeriacafelibro #diciembre #salsa #bogotá",
+        "preview": null,
+        "slides": 9
+      }
+    ],
+    "bar": true
+  },
+  {
     "title": "Salsa desde cero",
     "event_type": "workshop",
     "is_recurring": false,
@@ -27523,7 +27570,7 @@
     "end_time": null,
     "prices": [
       {
-        "label": "Valor",
+        "label": "General",
         "amount_cop": 165000,
         "condition": null
       }
@@ -27694,7 +27741,7 @@
     ],
     "artists": [],
     "activities": [
-      "clase de baile para romper el hielo",
+      "clase de baile",
       "dinámicas para conocerse",
       "fiesta"
     ],
@@ -28345,6 +28392,50 @@
     "bar": false
   },
   {
+    "title": "Banda en vivo",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "@quemaquequema",
+    "venue": "Quema Que Quema",
+    "address": null,
+    "area": null,
+    "date": "2026-12-06",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [],
+    "activities": [
+      "música en vivo",
+      "baile"
+    ],
+    "contact": "@quemaquequema",
+    "confidence": "low",
+    "doubts": [
+      "El día de la semana (sábado) no coincide con el número de fecha en el calendario 2026 (6 de diciembre)"
+    ],
+    "id": "banda-en-vivo-6-dic",
+    "account": "quemaquequema",
+    "media": [
+      {
+        "post_id": "18006097722008535",
+        "permalink": "https://www.instagram.com/p/DggShYuGp_O/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-03T23:16:51+0000",
+        "flyer": "flyers/18006097722008535-0.webp",
+        "caption": "Celebramos Diciembre 💃 Bailando\n\nAquí la Música en Vivo no se escucha, se siente 🎶 Sabor en el plato, sabor en la pista 🎺\n\nVen con tus ganas de bailar 🕺 Banda en Vivo Viernes 05 y Sábado 06 Diciembre 🔥\n\nTu solo Muévete 💃 Nosotros encendemos la pista 🎹\n\n#salsa #salsasocial #rodolfoaicardi #cantaresdenavidad #restaurantequemaquequema",
+        "preview": null,
+        "slides": 3
+      }
+    ],
+    "bar": true
+  },
+  {
     "title": "Running Party de Los Morochos",
     "event_type": "party",
     "is_recurring": false,
@@ -28783,7 +28874,7 @@
     "end_date": null,
     "sessions": null,
     "weekday": "jueves",
-    "start_time": null,
+    "start_time": "17:00",
     "end_time": null,
     "prices": [],
     "artists": [
@@ -28802,6 +28893,16 @@
     "id": "nick-salas-orquesta-10-dic",
     "account": "galeriacafelibro",
     "media": [
+      {
+        "post_id": "18431840143148325",
+        "permalink": "https://www.instagram.com/p/Dgfp5WUx-1k/",
+        "media_type": "IMAGE",
+        "published": "2026-12-03T17:24:05+0000",
+        "flyer": "flyers/18431840143148325-0.webp",
+        "caption": "Juernes de celebración 🥳  Porque es diciembre, porque empieza el finde, porque es el día oficial para celebrar tu cumpleaños en Galería Café Libro ¡Nos vemos desde las 5pm con Hora Feliz, música y ambiente! 💃🎺\n\nEn vivo: una de las mejores bandas de la capital ns.orquesta 🔥",
+        "preview": null,
+        "slides": null
+      },
       {
         "post_id": "17915411367576988",
         "permalink": "https://www.instagram.com/p/DgdlGitDE5V/",
