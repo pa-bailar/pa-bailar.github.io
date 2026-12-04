@@ -68,234 +68,6 @@
     "bar": false
   },
   {
-    "title": "International Experience",
-    "event_type": "workshop",
-    "is_recurring": false,
-    "styles": [],
-    "organizer": "Esfera Latina",
-    "venue": "Esfera Latina",
-    "address": null,
-    "area": null,
-    "date": "2026-10-04",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "domingo",
-    "start_time": null,
-    "end_time": null,
-    "prices": [],
-    "artists": [
-      "Alex",
-      "Isa"
-    ],
-    "activities": [
-      "clase internacional"
-    ],
-    "contact": "3135802345",
-    "confidence": "high",
-    "doubts": [
-      "Estilo de baile no especificado"
-    ],
-    "id": "international-experience-4-oct",
-    "account": "esferalatinaoficial",
-    "media": [
-      {
-        "post_id": "18112581790860968",
-        "permalink": "https://www.instagram.com/p/DdwoUWYDUwb/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-09-26T18:00:04+0000",
-        "flyer": "flyers/18112581790860968-1.webp",
-        "caption": "🔥 OCTUBRE SE VIVE EN ESFERA LATINA 🔥\n\nUn mes para aprender, entrenar, disfrutar y, sobre todo… BAILAR. 💃🕺\n\nEscríbenos para más información y reservas\n\n📱3135802345",
-        "preview": null,
-        "slides": 2
-      }
-    ],
-    "bar": false
-  },
-  {
-    "title": "Intensivo Ritmos Cubanos",
-    "event_type": "workshop",
-    "is_recurring": false,
-    "styles": [
-      "salsa cubana",
-      "afro",
-      "otro"
-    ],
-    "organizer": "@ebi_dancecompany",
-    "venue": null,
-    "address": "Cra 16 #52-46 2do piso",
-    "area": null,
-    "date": "2026-10-04",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "domingo",
-    "start_time": "09:00",
-    "end_time": "12:00",
-    "prices": [
-      {
-        "label": "Individual",
-        "amount_cop": 90000,
-        "condition": null
-      },
-      {
-        "label": "Dos personas",
-        "amount_cop": 150000,
-        "condition": null
-      },
-      {
-        "label": "Clase suelta",
-        "amount_cop": 35000,
-        "condition": null
-      }
-    ],
-    "artists": [],
-    "activities": [
-      "guaguancó",
-      "afro",
-      "reparto",
-      "fusión",
-      "actividad pro-fondos"
-    ],
-    "contact": null,
-    "confidence": "low",
-    "doubts": [
-      "El año 2026-10-04 cae en domingo pero la fecha indicada explícitamente en el flyer dice 04 octubre, hay contradicción en el día de la semana."
-    ],
-    "id": "intensivo-ritmos-cubanos-4-oct",
-    "account": "ebi_dancecompany",
-    "media": [
-      {
-        "post_id": "18148786210526643",
-        "permalink": "https://www.instagram.com/p/DdP9VreNuUy/",
-        "media_type": "IMAGE",
-        "published": "2026-09-14T01:29:46+0000",
-        "flyer": "flyers/18148786210526643-0.webp",
-        "caption": "Los invitamos a una mañana para bailar, aprender, experimentar y seguir creciendo juntos.\nUn encuentro pensado para quienes quieren acercarse a estos ritmos por primera vez, pero también para quienes ya bailan y quieren llevar su movimiento un poco más allá.\n💃🏽🕺🏽 Todo lo recaudado será destinado a nuestro proceso de competencia nacional.\nAsí que cada persona que participe no solo se lleva una experiencia de aprendizaje: también estará aportando directamente a un sueño que estamos construyendo como equipo.\n 💗🩵\n\n#guaguancó #afrocuban #reparto #culturacubana #bailarines",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": false
-  },
-  {
-    "title": "Coca-Cola Bailable: La Fiesta Salsera de las Familias Bogotanas",
-    "event_type": "social",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "GermanBaila",
-    "venue": "El Goce Pagano",
-    "address": "Diagonal 20A #0-82",
-    "area": "La Candelaria",
-    "date": "2026-10-04",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "domingo",
-    "start_time": "14:00",
-    "end_time": "22:00",
-    "prices": [
-      {
-        "label": "Cover",
-        "amount_cop": 15000,
-        "condition": "incluye una bebida"
-      }
-    ],
-    "artists": [],
-    "activities": [
-      "clase de salsa",
-      "fiesta familiar",
-      "rumba salsera"
-    ],
-    "contact": "WhatsApp 3168710646",
-    "confidence": "high",
-    "doubts": [
-      "sin precio"
-    ],
-    "id": "coca-cola-bailable-la-fiesta-salsera-de-las-4-oct",
-    "account": "germanbaila",
-    "media": [
-      {
-        "post_id": "18101304254322591",
-        "permalink": "https://www.instagram.com/p/Dd2eyrEOa-o/",
-        "media_type": "IMAGE",
-        "published": "2026-09-29T00:33:13+0000",
-        "flyer": "flyers/18101304254322591-0.webp",
-        "caption": "Octubre es mes de los niños y que genial poder salir a celebrar y bailar con ellos en una fiesta salsera para toda la familia. 🕺💃\n🗓️ Domingo 4 de octubre en elgocepagano desde las 2PM \n🕺 Clase de baile 3PM\n🪩 Fiesta para toda la familia hasta las 10PM\n🎟️ Cover $15mil incluye una bebida\n☎️ Reserva la mesa para tu grupo 316 871 0646\n📍 Diagonal 20A #0-82 Bogotá.",
-        "preview": null,
-        "slides": null
-      },
-      {
-        "post_id": "18475329490119740",
-        "permalink": "https://www.instagram.com/reel/Dd9YFqbTlLm/",
-        "media_type": "VIDEO",
-        "published": "2026-10-01T16:51:41+0000",
-        "flyer": "flyers/18475329490119740-0.webp",
-        "caption": "Nos vemos este domingo en elgocepagano con germanbaila para vivir la mejor tarde de baile en familia. ☎️ Reserva tu lugar AFORO LIMITADO \n📍 Diagonal 20A #0-82 frente la U. de los Andes\nBogotá \n🗓️ Domingo 4 de Octubre desde la 2PM",
-        "preview": "previews/18475329490119740-0.mp4",
-        "slides": null
-      },
-      {
-        "post_id": "18115313872982288",
-        "permalink": "https://www.instagram.com/reel/Dd5N5wWO-n3/",
-        "media_type": "VIDEO",
-        "published": "2026-09-30T02:06:05+0000",
-        "flyer": "flyers/18115313872982288-0.webp",
-        "caption": "¿Cuántos apoyarían a los niños de su familia para que la tradición de bailar salsa en familia continúe en nuestra ciudad? 🥳\n💬 Etiqueta a ese familiar con quién quieres venir y separa tu mesa para la próxima coca-cola bailable",
-        "preview": "previews/18115313872982288-0.mp4",
-        "slides": null
-      }
-    ],
-    "bar": false
-  },
-  {
-    "title": "Clase de salsa caleña",
-    "event_type": "workshop",
-    "is_recurring": false,
-    "styles": [
-      "salsa caleña"
-    ],
-    "organizer": "teffa_mg",
-    "venue": "Almacol",
-    "address": "Calle 52 #17-07",
-    "area": null,
-    "date": "2026-10-04",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "domingo",
-    "start_time": "16:00",
-    "end_time": null,
-    "prices": [
-      {
-        "label": "General",
-        "amount_cop": 40000,
-        "condition": null
-      }
-    ],
-    "artists": [],
-    "activities": [
-      "clase de salsa caleña",
-      "sorteo de boletas"
-    ],
-    "contact": "WhatsApp 3041127724",
-    "confidence": "high",
-    "doubts": [],
-    "id": "clase-de-salsa-calena-4-oct",
-    "account": "teffa_mg",
-    "media": [
-      {
-        "post_id": "18118088512937767",
-        "permalink": "https://www.instagram.com/reel/DdRarGwuTwn/",
-        "media_type": "VIDEO",
-        "published": "2026-09-14T15:11:14+0000",
-        "flyer": "flyers/18118088512937767-0.webp",
-        "caption": "SALSA PARA BAILADORES! \n\nClase de salsa caleña + sorteo de boletas para el 'Primer Festival Salsero' 🔥 \n\n🗓️ 04 OCT - 04:00PM \n📍 Almacol - Calle 52 #17-07 \n💵 $40.000",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": false
-  },
-  {
     "title": "Homenaje a Héctor Lavoe y Marc Anthony",
     "event_type": "concert",
     "is_recurring": false,
@@ -27752,6 +27524,16 @@
     "account": "bogotadanceclub",
     "media": [
       {
+        "post_id": "17890743456625224",
+        "permalink": "https://www.instagram.com/reel/DggetOIgj4T/",
+        "media_type": "VIDEO",
+        "published": "2026-12-04T01:05:05+0000",
+        "flyer": "flyers/17890743456625224-0.webp",
+        "caption": "🕯️ Si usted todavía no tiene quién le prenda la velita esta Navidad… ¡tranquilo, que en Bogotá Dance Club puede encontrar a esa persona! 👀💃🏻\n\n🔥 VELITAS PARTY (Tinder Bailable)\n\n📢 Comunidad bailadora de 18 a 45 años\n🗓️ Sábado 5 de diciembre\n🕒 De 3 PM a 10 PM\n📍 Calle 25F #36-15 – Bogotá Dance Club\n\n🎟️ Preventa: $25.000\n💰 Taquilla: $30.000\n\n✨ Tu entrada incluye:\n💃🏻 Clase de baile para romper el hielo\n❤️ Dinámicas para conocerse\n🍹 1 bebida\n🕯️ 1 velita\n🎉 ¡Y toda la fiesta!\n\n👀 Este 5 de diciembre no solo vamos a prender velitas… ¡también puede que se encienda una que otra conexión! 🔥\n\n¡Nos vemos en la pista! 🪩\n\n#solteros #planesenbogotá #bailar #bogota",
+        "preview": "previews/17890743456625224-0.mp4",
+        "slides": null
+      },
+      {
         "post_id": "17998886597841457",
         "permalink": "https://www.instagram.com/reel/DgYytfOOHlu/",
         "media_type": "VIDEO",
@@ -28171,14 +27953,57 @@
     "bar": false
   },
   {
+    "title": "Diciembre suena en vinilo",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Van Der",
+    "venue": "Van Der",
+    "address": "Cra 16 #35-08",
+    "area": null,
+    "date": "2026-12-05",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "20:00",
+    "end_time": null,
+    "prices": [],
+    "artists": [
+      "El Norrys"
+    ],
+    "activities": [
+      "dj set"
+    ],
+    "contact": "301 162 0492",
+    "confidence": "high",
+    "doubts": [],
+    "id": "diciembre-suena-en-vinilo-5-dic",
+    "account": "casavander_",
+    "media": [
+      {
+        "post_id": "18278785192305723",
+        "permalink": "https://www.instagram.com/p/Dgge4t6hbu2/",
+        "media_type": "IMAGE",
+        "published": "2026-12-04T01:07:25+0000",
+        "flyer": "flyers/18278785192305723-0.webp",
+        "caption": "Diciembre suena en vinilo, sus Polas huelen a fruta madura y huelen a barrica. Que diciembre los agarre bailando, cantando y con buena birra en mano. \n\nEmpezó el Imperial Weekend y este sábado se siente el acetato con salsa y parrandon navideño. \n\nCaiga con o sin reserva que aquí siempre caben 100. \nQue empiecen las fiestas.\nEn las tornas #elnorrys",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
     "title": "Noche de Boleros con Jhon Álvaro Cardona",
-    "event_type": "concert",
+    "event_type": "party",
     "is_recurring": false,
     "styles": [
       "otro"
     ],
-    "organizer": "Casa de Citas",
-    "venue": "Casa de Citas",
+    "organizer": "Casa de Citas Restaurante y Centro Cultural",
+    "venue": "Casa de Citas Restaurante y Centro Cultural",
     "address": "Cra 3 #12B - 35",
     "area": "La Candelaria",
     "date": "2026-12-05",
@@ -28189,7 +28014,7 @@
     "end_time": null,
     "prices": [
       {
-        "label": "No Cover",
+        "label": "No cover",
         "amount_cop": 0,
         "condition": null
       }
@@ -28199,9 +28024,7 @@
       "DJ Carlos"
     ],
     "activities": [
-      "música en vivo",
-      "boleros",
-      "rumba caribe"
+      "música en vivo"
     ],
     "contact": "315 212 5733",
     "confidence": "high",
@@ -28443,7 +28266,7 @@
       "salsa",
       "otro"
     ],
-    "organizer": "Los Morochos",
+    "organizer": "@soywiwioficial",
     "venue": "Bulevar Salsa Rooftop",
     "address": "Carrera 13 # 82 - 37",
     "area": null,
@@ -28702,13 +28525,13 @@
     "bar": true
   },
   {
-    "title": "VELITAS HOLIDAY",
+    "title": "Velitas Holiday",
     "event_type": "concert",
     "is_recurring": false,
     "styles": [
       "salsa"
     ],
-    "organizer": "Afternoon",
+    "organizer": "El Ratón Salsa Club",
     "venue": "El Ratón Salsa Club",
     "address": "Cra. 14A #82-14",
     "area": null,
@@ -28726,10 +28549,9 @@
       "Ratón band"
     ],
     "activities": [
-      "salsa en vivo",
-      "fiesta"
+      "salsa en vivo"
     ],
-    "contact": "WhatsApp 3128447099",
+    "contact": "WhatsApp 312 844 7099",
     "confidence": "high",
     "doubts": [
       "sin precio"
@@ -30350,17 +30172,17 @@
     "end_time": null,
     "prices": [
       {
-        "label": "Pareja Preventa",
+        "label": "Preventa Pareja",
         "amount_cop": 80000,
         "condition": "hasta el 10 de diciembre"
       },
       {
-        "label": "Individual Preventa",
+        "label": "Preventa Individual",
         "amount_cop": 45000,
         "condition": "hasta el 10 de diciembre"
       },
       {
-        "label": "Taquilla por persona",
+        "label": "Taquilla",
         "amount_cop": 60000,
         "condition": null
       }
@@ -30386,6 +30208,16 @@
         "flyer": "flyers/17915963133515649-0.webp",
         "caption": "¡Cerramos el 2026 con una noche llena de ritmo, elegancia y celebración! ✨🥂🖤\n\nPrepárate para vivir una noche inolvidable junto a toda la familia STUDIO LATIN DANCE. 💃🕺\n\nUna celebración para brindar por los logros, los aprendizajes, las experiencias y, sobre todo, por la pasión que nos une: ¡EL BAILE! 🔥\n\n🎉 CLAUSURA 2026\n📅 Viernes 18 de diciembre\n🕖 Hora: 7:00 p. m.\n📍 Centro de Eventos y Convenciones Las Américas – Salón Bolívar, piso 1.\n🎟️ ¡PRECIOS DE PREVENTA HASTA EL 10 DE DICIEMBRE!\n❤️ Pareja: $80.000\n🖤 Individual: $45.000\n🎫 En taquilla: $60.000 por persona.\n📲 Reserva tu lugar:\n317 447 9689 – 302 720 3206\n\n¡No te quedes por fuera de esta gran celebración! Nos espera una noche para bailar, compartir y crear recuerdos inolvidables. 🥂✨\nSTUDIO LATIN DANCE – ¡Donde la pasión por el baile nos une! ❤",
         "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18184804639432572",
+        "permalink": "https://www.instagram.com/reel/Dgfh6QpBQk2/",
+        "media_type": "VIDEO",
+        "published": "2026-12-03T16:15:29+0000",
+        "flyer": "flyers/18184804639432572-0.webp",
+        "caption": "PROHIBIDO QUEDARSE SENTADO 😎 Esto no es solo shows, también prometemos mucho social! 🔥 Adquiere ya tus entradas 🥳 RECUERDA QUE SEGUIMOS EN PREVENTA ✨\n\n🎉 CLAUSURA 2026\n📅 Viernes 18 de diciembre\n🕖 Hora: 7:00 p. m.\n📍 Centro de Eventos y Convenciones Las Américas – Salón Bolívar, piso 1.\n🎟️ ¡PRECIOS DE PREVENTA HASTA EL 10 DE DICIEMBRE!\n❤️ Pareja: $80.000\n🖤 Individual: $45.000\n🎫 En taquilla: $60.000 por persona.\n📲 Reserva tu lugar:\n317 447 9689 – 302 720 3206\n\n¡No te quedes por fuera de esta gran celebración! Nos espera una noche para bailar, compartir y crear recuerdos inolvidables. 🥂✨\nSTUDIO LATIN DANCE – ¡Donde la pasión por el baile nos une! ❤",
+        "preview": "previews/18184804639432572-0.mp4",
         "slides": null
       },
       {
