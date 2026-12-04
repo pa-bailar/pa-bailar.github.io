@@ -26967,6 +26967,16 @@
     "account": "elgocepagano",
     "media": [
       {
+        "post_id": "17932741734428161",
+        "permalink": "https://www.instagram.com/p/DggcB3cDuCD/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-04T00:39:56+0000",
+        "flyer": "flyers/17932741734428161-1.webp",
+        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
+        "preview": null,
+        "slides": 2
+      },
+      {
         "post_id": "18118446635026496",
         "permalink": "https://www.instagram.com/p/DgatvSAH0J3/",
         "media_type": "CAROUSEL_ALBUM",
@@ -27733,6 +27743,16 @@
         "slides": null
       },
       {
+        "post_id": "18156848407541789",
+        "permalink": "https://www.instagram.com/reel/DggfUHoNRAp/",
+        "media_type": "VIDEO",
+        "published": "2026-12-04T01:40:39+0000",
+        "flyer": "flyers/18156848407541789-0.webp",
+        "caption": "⏳️ CLASE DE SALSA ⏳️\n\nPresentamos nuestro profe oficial de Elysium, nuestro gran aniversario 2026. Te esperamos este 05 de diciembre 🎺\n\n#salsa #clase #escueladebaile #profesor #aniversario",
+        "preview": null,
+        "slides": null
+      },
+      {
         "post_id": "17895251079455555",
         "permalink": "https://www.instagram.com/reel/Dgd17jOsBCl/",
         "media_type": "VIDEO",
@@ -28115,9 +28135,15 @@
     "end_date": null,
     "sessions": null,
     "weekday": "sábado",
-    "start_time": "23:00",
+    "start_time": "22:00",
     "end_time": null,
-    "prices": [],
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 20000,
+        "condition": null
+      }
+    ],
     "artists": [
       "Conclave Orq."
     ],
@@ -28130,6 +28156,16 @@
     "id": "conclave-orq-5-dic",
     "account": "elgocepagano",
     "media": [
+      {
+        "post_id": "17932741734428161",
+        "permalink": "https://www.instagram.com/p/DggcB3cDuCD/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-04T00:39:56+0000",
+        "flyer": "flyers/17932741734428161-0.webp",
+        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
+        "preview": null,
+        "slides": 2
+      },
       {
         "post_id": "18118446635026496",
         "permalink": "https://www.instagram.com/p/DgatvSAH0J3/",
@@ -28374,56 +28410,6 @@
     "bar": false
   },
   {
-    "title": "Los Titanes de la Salsa 2",
-    "event_type": "social",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "Fernando España y Chepe",
-    "venue": "El Goce Pagano",
-    "address": "Diagonal 20 A # 0 - 82",
-    "area": null,
-    "date": "2026-12-06",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "domingo",
-    "start_time": "18:00",
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Cover",
-        "amount_cop": 20000,
-        "condition": "incluye cerveza"
-      }
-    ],
-    "artists": [
-      "Fernando España",
-      "Chepe"
-    ],
-    "activities": [
-      "rumba"
-    ],
-    "contact": "@fernandoespanadj",
-    "confidence": "high",
-    "doubts": [],
-    "id": "los-titanes-de-la-salsa-2-6-dic",
-    "account": "fernandoespanadj",
-    "media": [
-      {
-        "post_id": "18131632532512446",
-        "permalink": "https://www.instagram.com/reel/DgY9JrNTMdJ/",
-        "media_type": "VIDEO",
-        "published": "2026-12-01T02:55:30+0000",
-        "flyer": "flyers/18131632532512446-0.webp",
-        "caption": "Este domingo 6 de diciembre, 6 de la tarde, Chepe y Fernando España les esperamos en El Goce Pagano.",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": false
-  },
-  {
     "title": "Fiesta Cumbiera",
     "event_type": "concert",
     "is_recurring": false,
@@ -28482,6 +28468,54 @@
     "bar": false
   },
   {
+    "title": "Los Titanes de la Salsa 2",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": null,
+    "venue": "El Goce Pagano",
+    "address": "Diagonal 20 A # 0 - 82",
+    "area": null,
+    "date": "2026-12-06",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "domingo",
+    "start_time": "18:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 20000,
+        "condition": "incluye cerveza"
+      }
+    ],
+    "artists": [
+      "Fernando España",
+      "Chepe"
+    ],
+    "activities": [],
+    "contact": "@fernandoespanadj",
+    "confidence": "high",
+    "doubts": [],
+    "id": "los-titanes-de-la-salsa-2-6-dic",
+    "account": "fernandoespanadj",
+    "media": [
+      {
+        "post_id": "18131632532512446",
+        "permalink": "https://www.instagram.com/reel/DgY9JrNTMdJ/",
+        "media_type": "VIDEO",
+        "published": "2026-12-01T02:55:30+0000",
+        "flyer": "flyers/18131632532512446-0.webp",
+        "caption": "Este domingo 6 de diciembre, 6 de la tarde, Chepe y Fernando España les esperamos en El Goce Pagano.",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
     "title": "Titanes de la salsa",
     "event_type": "concert",
     "is_recurring": false,
@@ -28511,6 +28545,16 @@
     "id": "titanes-de-la-salsa-6-dic",
     "account": "elgocepagano",
     "media": [
+      {
+        "post_id": "17932741734428161",
+        "permalink": "https://www.instagram.com/p/DggcB3cDuCD/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-04T00:39:56+0000",
+        "flyer": "flyers/17932741734428161-1.webp",
+        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
+        "preview": null,
+        "slides": 2
+      },
       {
         "post_id": "18118446635026496",
         "permalink": "https://www.instagram.com/p/DgatvSAH0J3/",
@@ -28770,19 +28814,11 @@
         "condition": null
       }
     ],
-    "artists": [
-      "Artistas invitados",
-      "DJ invitados"
-    ],
-    "activities": [
-      "fiesta de fin de año",
-      "artistas y dj invitados"
-    ],
+    "artists": [],
+    "activities": [],
     "contact": "3505158564",
     "confidence": "high",
-    "doubts": [
-      "estilos de baile no especificados"
-    ],
+    "doubts": [],
     "id": "fiesta-de-fin-de-ano-11-dic",
     "account": "ritmosacademiadebaile",
     "media": [
@@ -28829,6 +28865,16 @@
     "id": "bongolaye-salsa-band-11-dic",
     "account": "elgocepagano",
     "media": [
+      {
+        "post_id": "17932741734428161",
+        "permalink": "https://www.instagram.com/p/DggcB3cDuCD/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-04T00:39:56+0000",
+        "flyer": "flyers/17932741734428161-1.webp",
+        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
+        "preview": null,
+        "slides": 2
+      },
       {
         "post_id": "18118446635026496",
         "permalink": "https://www.instagram.com/p/DgatvSAH0J3/",
@@ -28982,63 +29028,6 @@
       }
     ],
     "bar": true
-  },
-  {
-    "title": "Retro Night: The Last Dance 2026",
-    "event_type": "social",
-    "is_recurring": false,
-    "styles": [
-      "salsa",
-      "bachata"
-    ],
-    "organizer": "Soondanz Company",
-    "venue": "Santa Helenita",
-    "address": "Calle 72 #78-40",
-    "area": "Santa Helenita",
-    "date": "2026-12-12",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "sábado",
-    "start_time": null,
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Individual",
-        "amount_cop": 35000,
-        "condition": "incluye bebida"
-      },
-      {
-        "label": "Pareja",
-        "amount_cop": 50000,
-        "condition": null
-      }
-    ],
-    "artists": [],
-    "activities": [
-      "social",
-      "dress code: vino tinto / negro"
-    ],
-    "contact": "WhatsApp 313 485 6660",
-    "confidence": "high",
-    "doubts": [
-      "precio para alumnos no especificado",
-      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
-    ],
-    "id": "retro-night-the-last-dance-2026-12-dic",
-    "account": "soondanz_company",
-    "media": [
-      {
-        "post_id": "18120724018823725",
-        "permalink": "https://www.instagram.com/reel/Dgdf7UjvYZk/",
-        "media_type": "VIDEO",
-        "published": "2026-12-02T21:20:32+0000",
-        "flyer": "flyers/18120724018823725-0.webp",
-        "caption": "🔥 ¡CERRAMOS EL AÑO BAILANDO! 💃🕺. \n\nUna noche para compartir, bailar y despedir el año con toda la energí. agradeciendo a todos los que nos apoyaron y estuvieron con nosotros este año . ❤️‍🔥\n\nTendremos 3 talleres especiales:\n\n 💃 7:00 PM | SALSA EN PAREJAS\nInstructor: Andony B.\n\n🔥 8:20 PM | BACHATA STYLE\nInstructor: Jeison B.\n\n🕺 9:20 PM | BACHATA SOCIAL\nInstructor: Cristian P.\n\n-------------SOCIAL LUEGO----------\n\n📍 Lugar: Salta Helenita\nCalle 72 #78-40\n\n🎟️ ENTRADAS\n\nIndividual: $35.000+bebida \nPareja: $50.000.\n\n 🎓 ¡ATENCIÓN ALUMNOS DE LA ACADEMIA!\nTenemos un precio especial para nuestros alumnos. ❤\n\n🍷 DRESS CODE: Vino tinto / Negro.\n\n📲 Reservas e información: 313 485 6660\n\n¿Con quién vas a vivir THE LAST DANCE? 🔥\n\n#RetroNight #TheLastDance2026 #FiestaDeFinDeAño #Salsa Bachata DanceParty",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": false
   },
   {
     "title": "Masterclass Navideña",
@@ -29243,21 +29232,21 @@
     "styles": [
       "salsa"
     ],
-    "organizer": "Soondanz Company",
+    "organizer": "@soondanz_company",
     "venue": "Santa Helenita",
     "address": "Calle 72 #78-40",
-    "area": "Santa Helenita",
+    "area": null,
     "date": "2026-12-12",
     "end_date": null,
     "sessions": null,
     "weekday": "sábado",
     "start_time": "19:00",
-    "end_time": "20:20",
+    "end_time": null,
     "prices": [
       {
         "label": "Individual",
         "amount_cop": 35000,
-        "condition": "incluye bebida"
+        "condition": null
       },
       {
         "label": "Pareja",
@@ -29269,15 +29258,66 @@
       "Andony B."
     ],
     "activities": [
-      "clase de salsa en parejas"
+      "taller de salsa en parejas"
     ],
-    "contact": "WhatsApp 313 485 6660",
+    "contact": "WhatsApp 3134856660",
     "confidence": "high",
-    "doubts": [
-      "precio para alumnos no especificado",
-      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
-    ],
+    "doubts": [],
     "id": "taller-de-salsa-en-parejas-retro-night-12-dic",
+    "account": "soondanz_company",
+    "media": [
+      {
+        "post_id": "18120724018823725",
+        "permalink": "https://www.instagram.com/reel/Dgdf7UjvYZk/",
+        "media_type": "VIDEO",
+        "published": "2026-12-02T21:20:32+0000",
+        "flyer": "flyers/18120724018823725-0.webp",
+        "caption": "🔥 ¡CERRAMOS EL AÑO BAILANDO! 💃🕺. \n\nUna noche para compartir, bailar y despedir el año con toda la energí. agradeciendo a todos los que nos apoyaron y estuvieron con nosotros este año . ❤️‍🔥\n\nTendremos 3 talleres especiales:\n\n 💃 7:00 PM | SALSA EN PAREJAS\nInstructor: Andony B.\n\n🔥 8:20 PM | BACHATA STYLE\nInstructor: Jeison B.\n\n🕺 9:20 PM | BACHATA SOCIAL\nInstructor: Cristian P.\n\n-------------SOCIAL LUEGO----------\n\n📍 Lugar: Salta Helenita\nCalle 72 #78-40\n\n🎟️ ENTRADAS\n\nIndividual: $35.000+bebida \nPareja: $50.000.\n\n 🎓 ¡ATENCIÓN ALUMNOS DE LA ACADEMIA!\nTenemos un precio especial para nuestros alumnos. ❤\n\n🍷 DRESS CODE: Vino tinto / Negro.\n\n📲 Reservas e información: 313 485 6660\n\n¿Con quién vas a vivir THE LAST DANCE? 🔥\n\n#RetroNight #TheLastDance2026 #FiestaDeFinDeAño #Salsa Bachata DanceParty",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Retro Night: The Last Dance 2026",
+    "event_type": "social",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "bachata"
+    ],
+    "organizer": "@soondanz_company",
+    "venue": "Santa Helenita",
+    "address": "Calle 72 #78-40",
+    "area": null,
+    "date": "2026-12-12",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "19:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Individual",
+        "amount_cop": 35000,
+        "condition": null
+      },
+      {
+        "label": "Pareja",
+        "amount_cop": 50000,
+        "condition": null
+      }
+    ],
+    "artists": [],
+    "activities": [
+      "social",
+      "fiesta de fin de año"
+    ],
+    "contact": "WhatsApp 3134856660",
+    "confidence": "high",
+    "doubts": [],
+    "id": "retro-night-the-last-dance-2026-12-dic",
     "account": "soondanz_company",
     "media": [
       {
@@ -29351,55 +29391,6 @@
     "bar": false
   },
   {
-    "title": "La Pambelé - Monte Adentro (Cerro Arriba)",
-    "event_type": "concert",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "Planetario de Bogotá",
-    "venue": "Planetario de Bogotá",
-    "address": null,
-    "area": null,
-    "date": "2026-12-12",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "sábado",
-    "start_time": "20:00",
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Preventa",
-        "amount_cop": 45000,
-        "condition": "+ servicio TuBoleta"
-      }
-    ],
-    "artists": [
-      "La Pambelé"
-    ],
-    "activities": [
-      "concierto de salsa"
-    ],
-    "contact": "@planetariobog",
-    "confidence": "high",
-    "doubts": [],
-    "id": "la-pambele-monte-adentro-cerro-arriba-12-dic",
-    "account": "lanenamagdalena",
-    "media": [
-      {
-        "post_id": "18165194128513384",
-        "permalink": "https://www.instagram.com/reel/Dga-lm4vBnc/",
-        "media_type": "VIDEO",
-        "published": "2026-12-01T21:50:50+0000",
-        "flyer": "flyers/18165194128513384-0.webp",
-        "caption": "Qué maravilla la forma en que la vida me hace llegar a conexiones rarísimas pero tan satisfactorias como esta entre la salsa, Bogotá, y sus estrellas: “Monte Adentro” o más bien “Cerro Arriba” de lapambele el próximo 12 de diciembre en planetariobog 🔥⭐️🫰🏼\n\n¡Salsa como pocas veces! ¿caen?\n\nPD: La camiseta top top top vía la nueva merch de elmarchante 🖤\n\n#Salsa #Bogotá #Música",
-        "preview": "previews/18165194128513384-0.mp4",
-        "slides": null
-      }
-    ],
-    "bar": false
-  },
-  {
     "title": "Ajisocios",
     "event_type": "concert",
     "is_recurring": false,
@@ -29441,6 +29432,16 @@
     "account": "elgocepagano",
     "media": [
       {
+        "post_id": "17932741734428161",
+        "permalink": "https://www.instagram.com/p/DggcB3cDuCD/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-04T00:39:56+0000",
+        "flyer": "flyers/17932741734428161-1.webp",
+        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
+        "preview": null,
+        "slides": 2
+      },
+      {
         "post_id": "18118446635026496",
         "permalink": "https://www.instagram.com/p/DgatvSAH0J3/",
         "media_type": "CAROUSEL_ALBUM",
@@ -29464,27 +29465,76 @@
     "bar": true
   },
   {
+    "title": "La Pambelé - Monte Adentro (Cerro Arriba)",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Planetario de Bogotá",
+    "venue": "Planetario de Bogotá",
+    "address": null,
+    "area": null,
+    "date": "2026-12-12",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "20:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Preventa",
+        "amount_cop": 45000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "La Pambelé"
+    ],
+    "activities": [
+      "concierto"
+    ],
+    "contact": "@planetariobog",
+    "confidence": "high",
+    "doubts": [],
+    "id": "la-pambele-monte-adentro-cerro-arriba-12-dic",
+    "account": "lanenamagdalena",
+    "media": [
+      {
+        "post_id": "18165194128513384",
+        "permalink": "https://www.instagram.com/reel/Dga-lm4vBnc/",
+        "media_type": "VIDEO",
+        "published": "2026-12-01T21:50:50+0000",
+        "flyer": "flyers/18165194128513384-0.webp",
+        "caption": "Qué maravilla la forma en que la vida me hace llegar a conexiones rarísimas pero tan satisfactorias como esta entre la salsa, Bogotá, y sus estrellas: “Monte Adentro” o más bien “Cerro Arriba” de lapambele el próximo 12 de diciembre en planetariobog 🔥⭐️🫰🏼\n\n¡Salsa como pocas veces! ¿caen?\n\nPD: La camiseta top top top vía la nueva merch de elmarchante 🖤\n\n#Salsa #Bogotá #Música",
+        "preview": "previews/18165194128513384-0.mp4",
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
     "title": "Taller de Bachata Style - Retro Night",
     "event_type": "workshop",
     "is_recurring": false,
     "styles": [
       "bachata"
     ],
-    "organizer": "Soondanz Company",
+    "organizer": "@soondanz_company",
     "venue": "Santa Helenita",
     "address": "Calle 72 #78-40",
-    "area": "Santa Helenita",
+    "area": null,
     "date": "2026-12-12",
     "end_date": null,
     "sessions": null,
     "weekday": "sábado",
     "start_time": "20:20",
-    "end_time": "21:20",
+    "end_time": null,
     "prices": [
       {
         "label": "Individual",
         "amount_cop": 35000,
-        "condition": "incluye bebida"
+        "condition": null
       },
       {
         "label": "Pareja",
@@ -29496,14 +29546,11 @@
       "Jeison B."
     ],
     "activities": [
-      "clase de bachata style"
+      "taller de bachata style"
     ],
-    "contact": "WhatsApp 313 485 6660",
+    "contact": "WhatsApp 3134856660",
     "confidence": "high",
-    "doubts": [
-      "precio para alumnos no especificado",
-      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
-    ],
+    "doubts": [],
     "id": "taller-de-bachata-style-retro-night-12-dic",
     "account": "soondanz_company",
     "media": [
@@ -29527,10 +29574,10 @@
     "styles": [
       "bachata"
     ],
-    "organizer": "Soondanz Company",
+    "organizer": "@soondanz_company",
     "venue": "Santa Helenita",
     "address": "Calle 72 #78-40",
-    "area": "Santa Helenita",
+    "area": null,
     "date": "2026-12-12",
     "end_date": null,
     "sessions": null,
@@ -29541,7 +29588,7 @@
       {
         "label": "Individual",
         "amount_cop": 35000,
-        "condition": "incluye bebida"
+        "condition": null
       },
       {
         "label": "Pareja",
@@ -29553,14 +29600,11 @@
       "Cristian P."
     ],
     "activities": [
-      "clase de bachata social"
+      "taller de bachata social"
     ],
-    "contact": "WhatsApp 313 485 6660",
+    "contact": "WhatsApp 3134856660",
     "confidence": "high",
-    "doubts": [
-      "precio para alumnos no especificado",
-      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
-    ],
+    "doubts": [],
     "id": "taller-de-bachata-social-retro-night-12-dic",
     "account": "soondanz_company",
     "media": [
@@ -29634,9 +29678,9 @@
     "styles": [
       "salsa caleña"
     ],
-    "organizer": "Daniel Tello y Jenssy González",
+    "organizer": null,
     "venue": "Zafra Dance Company",
-    "address": "Cr 27A # 52-31 / 2° Piso",
+    "address": "Cr 27A # 52-31, 2° Piso",
     "area": null,
     "date": "2026-12-13",
     "end_date": null,
@@ -29657,13 +29701,13 @@
       }
     ],
     "artists": [
-      "Jenssy Gonzales",
+      "Jenssy González",
       "Daniel Tello"
     ],
     "activities": [
-      "taller de salsa caleña",
-      "pasos libres",
-      "pareja"
+      "taller básico pasos libres",
+      "taller intermedio pasos libres y pareja",
+      "taller avanzado pasos libres y pareja"
     ],
     "contact": "WhatsApp 3142057414",
     "confidence": "high",
@@ -30304,6 +30348,16 @@
     "account": "elgocepagano",
     "media": [
       {
+        "post_id": "17932741734428161",
+        "permalink": "https://www.instagram.com/p/DggcB3cDuCD/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-04T00:39:56+0000",
+        "flyer": "flyers/17932741734428161-1.webp",
+        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
+        "preview": null,
+        "slides": 2
+      },
+      {
         "post_id": "18118446635026496",
         "permalink": "https://www.instagram.com/p/DgatvSAH0J3/",
         "media_type": "CAROUSEL_ALBUM",
@@ -30608,6 +30662,16 @@
     "account": "elgocepagano",
     "media": [
       {
+        "post_id": "17932741734428161",
+        "permalink": "https://www.instagram.com/p/DggcB3cDuCD/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-04T00:39:56+0000",
+        "flyer": "flyers/17932741734428161-1.webp",
+        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
+        "preview": null,
+        "slides": 2
+      },
+      {
         "post_id": "18118446635026496",
         "permalink": "https://www.instagram.com/p/DgatvSAH0J3/",
         "media_type": "CAROUSEL_ALBUM",
@@ -30749,6 +30813,16 @@
     "id": "rumba-pagana-23-dic",
     "account": "elgocepagano",
     "media": [
+      {
+        "post_id": "17932741734428161",
+        "permalink": "https://www.instagram.com/p/DggcB3cDuCD/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-04T00:39:56+0000",
+        "flyer": "flyers/17932741734428161-1.webp",
+        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
+        "preview": null,
+        "slides": 2
+      },
       {
         "post_id": "18118446635026496",
         "permalink": "https://www.instagram.com/p/DgatvSAH0J3/",
@@ -30914,6 +30988,16 @@
     "id": "mero-christmas-30-dic",
     "account": "elgocepagano",
     "media": [
+      {
+        "post_id": "17932741734428161",
+        "permalink": "https://www.instagram.com/p/DggcB3cDuCD/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-04T00:39:56+0000",
+        "flyer": "flyers/17932741734428161-1.webp",
+        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
+        "preview": null,
+        "slides": 2
+      },
       {
         "post_id": "18118446635026496",
         "permalink": "https://www.instagram.com/p/DgatvSAH0J3/",
