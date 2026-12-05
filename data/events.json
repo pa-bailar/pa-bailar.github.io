@@ -27313,6 +27313,51 @@
     "bar": true
   },
   {
+    "title": "Sábado de Revolu",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "La Diez Luxury",
+    "venue": "La Diez Luxury",
+    "address": "Carrera 60 # 12 - 92",
+    "area": null,
+    "date": "2026-12-05",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [
+      "DJ Ronald"
+    ],
+    "activities": [],
+    "contact": "WhatsApp 314 481 0382",
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio",
+      "sin precio",
+      "estilos deducidos del texto o de la cuenta, no leídos en el post"
+    ],
+    "id": "sabado-de-revolu-5-dic",
+    "account": "ladiezluxury_outlet",
+    "media": [
+      {
+        "post_id": "18359520430217569",
+        "permalink": "https://www.instagram.com/reel/DgiWT4ws0lq/",
+        "media_type": "VIDEO",
+        "published": "2026-12-04T18:28:52+0000",
+        "flyer": "flyers/18359520430217569-0.webp",
+        "caption": "Prográmate hoy y mañana en ladiezluxury_outlet // Te esperamos",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
     "title": "Salsa desde cero",
     "event_type": "workshop",
     "is_recurring": false,
@@ -30150,9 +30195,9 @@
     "end_time": null,
     "prices": [
       {
-        "label": "Free cover",
+        "label": "Free cover en lista",
         "amount_cop": 0,
-        "condition": "hasta las 11 PM con registro previo"
+        "condition": "hasta las 11:00 p. m."
       }
     ],
     "artists": [
@@ -30182,6 +30227,16 @@
         "caption": "LA FIESTA DE LOS HOGARES COLOMBIANOS . 🔥🇨🇴\n\nla33orquesta la icónica banda de salsa de la capital, llega al escenario de La Pámpara para una noche donde la música y la esencia salsera se encuentran en un solo lugar. \n\nFREE COVER hasta las 11:00 PM.\nAdquiere tu entrada VIP a través de AllTickets y prepárate para vivir una noche a otro nivel.\n\nLa 33 en vivo. La Pámpara",
         "preview": "previews/18157463131534535-0.mp4",
         "slides": 3
+      },
+      {
+        "post_id": "18356034637251813",
+        "permalink": "https://www.instagram.com/reel/Dgi0mQABuLF/",
+        "media_type": "VIDEO",
+        "published": "2026-12-04T22:55:32+0000",
+        "flyer": "flyers/18356034637251813-0.webp",
+        "caption": "¡BOGOTÁ, PREPÁRATE PARA LA 33 EN VIVO ! 💃🔥\n\nEste 18 de diciembre llega a La Pámpara una noche para cantar, bailar y vivir la salsa como se debe, con todo el sabor de la33orquesta , interpretando esos clásicos que nunca pasan de moda.\n\nY para ponerle el toque salsero a la noche, tendremos a lacomplii , la DJ salsera encargada de mantener la Pampara encendida. 🎧\n\n¡Una noche para celebrar los Hogares Colombianos como se merece!\n\n🎟️ Free cover registrándote en lista hasta las 11:00 p. m. o compra tus entradas en AllTickets.\n\n📍 lapampara_bar \n📅 18 de diciembre",
+        "preview": "previews/18356034637251813-0.mp4",
+        "slides": null
       },
       {
         "post_id": "18101826281451192",
@@ -30905,7 +30960,7 @@
   },
   {
     "title": "Cena de Navidad en Casa de Citas",
-    "event_type": "concert",
+    "event_type": "party",
     "is_recurring": false,
     "styles": [
       "salsa",
@@ -30924,19 +30979,19 @@
     "end_time": null,
     "prices": [
       {
-        "label": "Menú adultos",
+        "label": "Menú Adultos",
         "amount_cop": 240000,
         "condition": null
       },
       {
-        "label": "Menú infantil",
+        "label": "Menú Infantil",
         "amount_cop": 150000,
         "condition": null
       }
     ],
     "artists": [],
     "activities": [
-      "cena de navidad",
+      "cena navideña",
       "música en vivo"
     ],
     "contact": "315 212 5733",
@@ -31112,12 +31167,9 @@
       "Tico Arnedo"
     ],
     "activities": [
-      "cena",
       "música en vivo",
-      "12 uvas",
-      "brindis de media noche",
-      "DJ con rumba sabrosa",
-      "cóctel de bienvenida"
+      "cena de año nuevo",
+      "brindis de medianoche"
     ],
     "contact": "315 212 5733",
     "confidence": "high",
