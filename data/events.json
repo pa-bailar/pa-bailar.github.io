@@ -26318,7 +26318,7 @@
     "end_time": null,
     "prices": [
       {
-        "label": "Aportes desde",
+        "label": "Aporte desde",
         "amount_cop": 5000,
         "condition": null
       }
@@ -26593,6 +26593,16 @@
     "account": "casaquiebracanto",
     "media": [
       {
+        "post_id": "18119168324139701",
+        "permalink": "https://www.instagram.com/p/Dgh5rsjMrXq/",
+        "media_type": "IMAGE",
+        "published": "2026-12-04T14:18:20+0000",
+        "flyer": "flyers/18119168324139701-0.webp",
+        "caption": "lamambanegralatin viene a tumbar la casa con todos los poderes y un alicate , la vamos a gozar !",
+        "preview": null,
+        "slides": null
+      },
+      {
         "post_id": "18064065887549594",
         "permalink": "https://www.instagram.com/p/DgX7eYQxK8F/",
         "media_type": "IMAGE",
@@ -26678,7 +26688,9 @@
     ],
     "contact": "@fogal_arte",
     "confidence": "high",
-    "doubts": [],
+    "doubts": [
+      "hora de inicio exacta no especificada en el texto"
+    ],
     "id": "fiesta-cumbiera-4-dic",
     "account": "fogal_arte",
     "media": [
@@ -26699,6 +26711,16 @@
         "published": "2026-11-18T02:28:35+0000",
         "flyer": "flyers/17960161020295308-0.webp",
         "caption": "Llegó diciembre con su cumbia y sabrosura. En este Jam se juntan las expresiones tradicionales con las sonoridades electrónicas del río, acompañadas de muestras escénicas por parte de: anfibia_danza & maga.sarmiento29 alrededor del agua y la memoria. Y la música en vivo de latinoamericaruge elwi_cho ~ \n\nLlega sin prejuicios y déjate llevar por el ritmo de la Cumbia 🔥",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18145477102627009",
+        "permalink": "https://www.instagram.com/reel/DgiQuAPR9iP/",
+        "media_type": "VIDEO",
+        "published": "2026-12-04T17:45:37+0000",
+        "flyer": "flyers/18145477102627009-0.webp",
+        "caption": "Hoy hoy hoy!!! 🔥 en la_telamarilla7 a la 4 pm empezamos nuestra franja de talleres y laboratorios 🫀\n\n“Me da una rabia marica!” Es un juego y una exploración desde la indignación, lo reprimido y lo explosivo. Desde el tacto, la vibración y las pautas creativas despertarás a tu monstruo dormido. Por julianadetalparacual & maga.sarmiento29 \n\nPara cerrar la jornada con “La Fiesta Cumbiera” con la música en vivo de astropico.music elwi_cho dracuila mariaalealejandra nicoledominguez_s cris_musik & los performances de maju_aerea_ maga.sarmiento29 & anfibia_danza march.rgz 🔥\n\nTe esperamos!!!",
         "preview": null,
         "slides": null
       }
@@ -27559,11 +27581,6 @@
         "label": "Preventa",
         "amount_cop": 25000,
         "condition": null
-      },
-      {
-        "label": "Taquilla",
-        "amount_cop": 30000,
-        "condition": null
       }
     ],
     "artists": [],
@@ -27574,10 +27591,23 @@
     ],
     "contact": "@bogotadanceclub",
     "confidence": "high",
-    "doubts": [],
+    "doubts": [
+      "Fecha exacta asignada por coincidencia con evento conocido",
+      "Hora de inicio no mencionada en la publicación"
+    ],
     "id": "velitas-party-tinder-bailable-5-dic",
     "account": "bogotadanceclub",
     "media": [
+      {
+        "post_id": "18182893573449019",
+        "permalink": "https://www.instagram.com/reel/Dgi6ymKhWFI/",
+        "media_type": "VIDEO",
+        "published": "2026-12-04T23:50:57+0000",
+        "flyer": "flyers/18182893573449019-0.webp",
+        "caption": "Para cada problema hay una solución 😂\n\nSi usted no quiere pasar este diciembre sólo anímese a venir a nuestro último Tinder Bailable del año 👀🔥\nEdición: Velitas Party 🕯️\n\nVamos a tener clase de baile, dinámicas rompehielo y mucha rumba 🔥\n\nTu entrada en pre venta cuesta solo $25.000 pesos 🎟️\n\nComenta la palabra VELITA y te enviamos toda la info 👇🏻\n\n#planesenbogotá #baile #solteros #solterosbogotá #tinder",
+        "preview": "previews/18182893573449019-0.mp4",
+        "slides": null
+      },
       {
         "post_id": "17890743456625224",
         "permalink": "https://www.instagram.com/reel/DggetOIgj4T/",
@@ -28374,16 +28404,6 @@
     "account": "soywiwioficial",
     "media": [
       {
-        "post_id": "18095423426215397",
-        "permalink": "https://www.instagram.com/reel/DgdkOvNxaW1/",
-        "media_type": "VIDEO",
-        "published": "2026-12-02T21:54:54+0000",
-        "flyer": "flyers/18095423426215397-0.webp",
-        "caption": "Running party de los Morochos próximo domingo 6 de diciembre 🍫🖤🏃\n\nDomingo 6 diciembre\nBULEVAR ROOFTOP\n📍Carrera 13 # 82 - 37\n⏰HORA: 9 AM",
-        "preview": "previews/18095423426215397-0.mp4",
-        "slides": null
-      },
-      {
         "post_id": "18390945805235566",
         "permalink": "https://www.instagram.com/reel/DgXycGLxDtr/",
         "media_type": "VIDEO",
@@ -28417,7 +28437,7 @@
       {
         "label": "Cover",
         "amount_cop": 20000,
-        "condition": "incluye clase y bebida"
+        "condition": "incluye clase de baile y bebida"
       }
     ],
     "artists": [],
@@ -28439,6 +28459,16 @@
         "flyer": "flyers/18211570249371697-0.webp",
         "caption": "🐻‍❄️ Vuelve la Coca-cola Bailable de germanbaila en elgocepagano 🥤 Recibamos Navidad bailando Salsa en familia. 📆 Este domingo 6 de diciembre desde las 2PM con clase de baile, fiesta y lo más importante un ambiente familiar para celebrar nuestro amor por el baile. 🎄 \n🎟️ Cover $20mil (Desde los 3 años)\n🕺🥤 Incluye clase y bebida\n📍 Diagonal 20A #0-83 Bogotá",
         "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "17875305144643377",
+        "permalink": "https://www.instagram.com/reel/DgapGgjhKuV/",
+        "media_type": "VIDEO",
+        "published": "2026-12-01T18:39:47+0000",
+        "flyer": "flyers/17875305144643377-0.webp",
+        "caption": "💃🏻 ¿Y si este domingo nos vamos de fiesta en familia?\n\n¡Las Coca-Colas bailables están de vuelta! 🕺🏻\n\nGermán Baila y El Goce Pagano se juntan para crear el punto de encuentro de las familias cool y bailadoras de Bogotá.\n\n🎶 Buena música y mucho baile.\n👨‍👩‍👧‍👦 Juegos y actividades para toda la familia.\n💃🏻 Clase de baile para grandes y chicos.\n❤️ Una oportunidad para compartir con tus hijos y conocer otras familias bailadoras.\n\n📅 El primer domingo de cada mes. (6 de Diciembre próximo encuentro)\n🎟️ Cover $20K incluye clase de baile y bebida 🥤\n📍 Diagonal 20A #0-83 El Goce Pagano – Bogotá.\n\n¿Con quién te irías de fiesta?\n.\n\n#CocaColaBailable #GermánBaila #ElGocePagano #PlanesEnFamilia PlanesBogotá",
+        "preview": "previews/17875305144643377-0.mp4",
         "slides": null
       },
       {
@@ -31422,6 +31452,26 @@
         "flyer": "flyers/18064275404674703-0.webp",
         "caption": "🚨 BACHATA SOCIAL CONGRESS 2027 🚨\n\nWE ARE BACK! 🔥🇨🇴\n\nUna nueva edición está en camino y queremos que seas parte de esta historia.\n\n🌎 Artistas internacionales\n\n🎶 Workshops & Social Dancing\n\n🏆 Bachata Jam Session\n\n❤️ Una comunidad, una pasión.\n\nCOMING SOON… 🔜\n\n👇 ¿Desde qué país nos acompañarías?\n\n#BachataSocialCongress #BSC2027 #BachataJamSession #BachataColombia",
         "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18054663665821647",
+        "permalink": "https://www.instagram.com/reel/DgkroHHRnKM/",
+        "media_type": "VIDEO",
+        "published": "2026-12-05T16:15:25+0000",
+        "flyer": "flyers/18054663665821647-0.webp",
+        "caption": "🇳🇴🔥 ¡DESDE NORUEGA, LA BACHATA INFLUENCE LLEGA A COLOMBIA! 🇨🇴\n\nPor segunda vez, el talento noruego estará presente en el BACHATA SOCIAL CONGRESS 2027. 💎\n\n¡Con ustedes, nuestros artistas internacionales confirmados… MARIE & RIKI! 🔥\n\nUna pareja que se destaca por su técnicA y conexión, representantes de la Bachata Influence, quienes han dedicado gran parte de su trayectoria a fortalecer sus conocimientos a través de diferentes estudios, formaciones y certificaciones, demostrando su compromiso con la enseñanza y el crecimiento constante. ❤️‍🔥\n\nEstamos muy felices de contar nuevamente con ellos en este maravilloso evento y de brindarles la oportunidad de aprender, explorar y disfrutar de su particular estilo y metodología de enseñanza. \n\n💬 ¿Quién está listo para volver a disfrutar de esta increíble pareja y aprender mucho más sobre la Bachata Influence? 👀🔥\n\n💜 BACHATA SOCIAL CONGRESS 2027\n\n#BachataSocialCongress #BSC2027 #BachataInfluence #BachataSocialStyle #BachataNorway BachataColombia",
+        "preview": "previews/18054663665821647-0.mp4",
+        "slides": null
+      },
+      {
+        "post_id": "17976295722193723",
+        "permalink": "https://www.instagram.com/reel/DgiLFcsRsu8/",
+        "media_type": "VIDEO",
+        "published": "2026-12-04T16:52:53+0000",
+        "flyer": "flyers/17976295722193723-0.webp",
+        "caption": "🇨🇴🇻🇪🔥 ¡DESDE BOGOTÁ, TALENTO, FLUIDEZ Y CONEXIÓN EN LA PISTA!\n\nEl talento que reúne a Colombia y Venezuela llega al BACHATA SOCIAL CONGRESS 2027. 💎\n\n¡Con ustedes, nuestros artistas confirmados… LUIS & CAMILA! 🔥\n\nActualmente, una de las parejas de profesores más destacadas de Bogotá, quienes se caracterizan por la fluidez de sus movimientos, su conexión y su manera de interpretar la bachata, transmitiendo su pasión por el baile a través de cada movimiento. ❤️‍🔥\n\nPrepárense para aprender de la mano de dos grandes exponentes de la bachata en nuestra ciudad, explorar nuevas formas de movimiento y llevar su baile social a otro nivel. 🙌\n\n🇨🇴 ¡BOGOTÁ EN LA CASA!\n⭐️ LUIS & CAMILA 🇨🇴🇻🇪\n\n💬 ¿Quién está listo para disfrutar de todo el talento y la fluidez de esta increíble pareja? 👀🔥\n\n💜 BACHATA SOCIAL CONGRESS 2027\n\n#BachataSocialCongress #BSC2027 #BachataSocialStyle #BachataColombia #BachataVenezuela",
+        "preview": "previews/17976295722193723-0.mp4",
         "slides": null
       },
       {
