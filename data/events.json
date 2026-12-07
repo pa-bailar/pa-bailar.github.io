@@ -68,77 +68,6 @@
     "bar": false
   },
   {
-    "title": "Homenaje a Héctor Lavoe y Marc Anthony",
-    "event_type": "concert",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "Bilongo",
-    "venue": "Bilongo",
-    "address": null,
-    "area": null,
-    "date": "2026-10-07",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "miércoles",
-    "start_time": null,
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Cover",
-        "amount_cop": 25000,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "Héctor Lavoe",
-      "Marc Anthony"
-    ],
-    "activities": [
-      "homenaje a Héctor Lavoe y Marc Anthony",
-      "música en vivo"
-    ],
-    "contact": "@bilongocolombia",
-    "confidence": "medium",
-    "doubts": [],
-    "id": "homenaje-a-hector-lavoe-y-marc-anthony-7-oct",
-    "account": "bilongocolombia",
-    "media": [
-      {
-        "post_id": "18115020491079924",
-        "permalink": "https://www.instagram.com/p/DeMu3cKB85M/",
-        "media_type": "IMAGE",
-        "published": "2026-10-07T15:59:40+0000",
-        "flyer": "flyers/18115020491079924-0.webp",
-        "caption": "👀 Que converse bueno, que sepa qué quiere y que no le dé miedo sacar a bailar. 😏\n\nCaé HOY MIÉRCOLES a nuestros tributo a Hector Lavoe y Marc Anthony. 💃🏽\n\nCover 25k\nReservas por DM 📩\n\n#SalsaBogotá #SalsaEnBogotá #SalsaEnVivo #Bilongo",
-        "preview": null,
-        "slides": null
-      },
-      {
-        "post_id": "17869041087658066",
-        "permalink": "https://www.instagram.com/p/DeH3qgDFRMN/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-10-05T18:37:36+0000",
-        "flyer": "flyers/17869041087658066-0.webp",
-        "caption": "Acá uno viene a escuchar salsa y termina cantando como si le pagaran. 😂\n\nCaé este miércoles a nuestro homenaje a Héctor Lavoe y Marc Anthony. 💃🏽🎺\n\nCover 25k\nReservas por DM 📩\n\n#LatinSessions #SalsaBogotá #SalsaEnVivo #Bilongo",
-        "preview": null,
-        "slides": 3
-      },
-      {
-        "post_id": "18017006084939293",
-        "permalink": "https://www.instagram.com/reel/DeKad7nhdGw/",
-        "media_type": "VIDEO",
-        "published": "2026-10-06T18:21:34+0000",
-        "flyer": "flyers/18017006084939293-0.webp",
-        "caption": "Por fortuna acá tenemos salsa pa’ rato y razones de sobra pa’ cantarla.\n\nCaé miércoles, jueves o sábado a Bilongo: Hector Lavoe y Marc Anthony / Feria de Cali / Latin Sessions. ❤️‍🔥🎶\n\nCover 25k\nReservas por DM 📩\n\n#SalsaBogotá #SalsaEnVivo #SalsaColombiana #Bilongo",
-        "preview": "previews/18017006084939293-0.mp4",
-        "slides": null
-      }
-    ],
-    "bar": true
-  },
-  {
     "title": "Taller Expandiendo el Movimiento",
     "event_type": "workshop",
     "is_recurring": false,
@@ -234,72 +163,6 @@
       }
     ],
     "bar": false
-  },
-  {
-    "title": "NOCHE DE SALSA Y BACHATA EN A SEIS MANOS",
-    "event_type": "party",
-    "is_recurring": false,
-    "styles": [
-      "salsa",
-      "bachata"
-    ],
-    "organizer": "A Seis Manos",
-    "venue": "A Seis Manos",
-    "address": "Calle 22 # 8-60",
-    "area": "Bogotá Centro",
-    "date": "2026-10-07",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "miércoles",
-    "start_time": "19:00",
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Persona",
-        "amount_cop": 25000,
-        "condition": "$5.000 consumibles"
-      },
-      {
-        "label": "Pareja",
-        "amount_cop": 30000,
-        "condition": "sin consumible"
-      }
-    ],
-    "artists": [
-      "esteban_1024"
-    ],
-    "activities": [
-      "Clase de Salsa + Bachata",
-      "rumba"
-    ],
-    "contact": "WhatsApp 313 3682909",
-    "confidence": "high",
-    "doubts": [],
-    "id": "noche-de-salsa-y-bachata-en-a-seis-manos-7-oct",
-    "account": "aseismanos",
-    "media": [
-      {
-        "post_id": "18355286809170393",
-        "permalink": "https://www.instagram.com/p/DeGMPHglRjs/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-10-05T02:58:53+0000",
-        "flyer": "flyers/18355286809170393-2.webp",
-        "caption": "Pégate a esta semana en A seis manos y pásalo bomba 💣\n📍 A seis manos • Calle 22 # 8 - 60\nBogotá • Centro \n\n😅 Martes 6 Octubre. 6:00 P.M.\nMicrófono abierto de Stand Up comedy\nComediantes anónimos\n\n🎤Host: soylopezyque \n\n🎟️Entrada Libre \n\n💃 Miércoles 07 octubre • 7:00 P.M.\nClases de Salsa & Bachata\n40 min de cada ritmo con el mejor profe esteban_1024\n\n🎟️Persona $25.000 ($5.000 consumibles)\n👫Pareja $30.000 (sin consumible)\n\n😂Jueves 08 de septiembre. Desde Argentina 🇦🇷Revuelto de Humor\n7:00 P.M.\n$25.000 ($5.000 consumibles) x persona.\n$30.000 pareja. ($10.000 consumibles)\n\n🎸Viernes 9 de Octubre • Desde México • Dimitri y las brujas dimitriylasbrujas_fcmx \n\n🎤 Sábado Karaoke Retro • 7:00 P.M.\nEntrada libre. \nÉxitos de todos los tiempos \nAnfitriona laleonangelik \n\n✂️sábado 10 de octubre. Taller de KINUSAIGA\nEl arte de crear sin agujas. 3pm a 6pm.\n\nReserva ya! Con el.market.creativo",
-        "preview": null,
-        "slides": 7
-      },
-      {
-        "post_id": "18106951804945310",
-        "permalink": "https://www.instagram.com/p/DeCd_jSRHIt/",
-        "media_type": "IMAGE",
-        "published": "2026-10-03T16:17:08+0000",
-        "flyer": "flyers/18106951804945310-0.webp",
-        "caption": "💃🔥 ¡MIÉRCOLES 07 de octubre • 7:00 P.M.\nNOCHE DE SALSA Y BACHATA EN A SEIS MANOS! \n\n¿Mitad de semana? ¡Perfecta excusa para bailar! Con el mejor profe esteban_1024\n\nVen a aprender, practicar y disfrutar una noche llena de salsa, bachata, buena música y mucho sabor. No importa si estás empezando o ya tienes tus pasos: aquí vienes a bailar, soltar el cuerpo y pasarla bueno. \n\n📅 Miércoles 7 de octubre\n⏰ 7:00 p. m.\n💃 Clase de Salsa + Bachata\n\n🎟️$25.000 por persona ($5.000 consumibles)\n👫 Promo pareja: $30.000 (Sin consumibles)\n🍹 Happy hour para participantes toda la noche \n📞Reservas 313 3682909\n\nY después de la clase… ¡que siga la rumba! 🎶🍸\n\n📍 A Seis Manos \nCalle 22 # 8-60 • Bogotá Centro\n\nVen solo, con tu parche o con tu pareja. Aquí siempre hay con quién bailar. 💃🕺",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": true
   },
   {
     "title": "Feria de Cali",
@@ -28559,7 +28422,7 @@
     "styles": [
       "salsa"
     ],
-    "organizer": null,
+    "organizer": "@fernandoespanadj",
     "venue": "El Goce Pagano",
     "address": "Diagonal 20 A # 0 - 82",
     "area": null,
@@ -28587,6 +28450,16 @@
     "id": "los-titanes-de-la-salsa-2-6-dic",
     "account": "fernandoespanadj",
     "media": [
+      {
+        "post_id": "18130431562682283",
+        "permalink": "https://www.instagram.com/reel/DgnL2U_HoEK/",
+        "media_type": "VIDEO",
+        "published": "2026-12-06T15:33:17+0000",
+        "flyer": "flyers/18130431562682283-0.webp",
+        "caption": "Chepe y Fernando España les esperamos está noche en El Goce Pagano. Esa \"salsa\" que no se escucha en ningún otro evento. Distinto y diferente va nuestro son. Bienvenidas y bienvenidos.",
+        "preview": null,
+        "slides": null
+      },
       {
         "post_id": "18131632532512446",
         "permalink": "https://www.instagram.com/reel/DgY9JrNTMdJ/",
@@ -30244,18 +30117,26 @@
     "organizer": "Galería Café Libro",
     "venue": "Galería Café Libro",
     "address": null,
-    "area": null,
+    "area": "Parque 93",
     "date": "2026-12-17",
     "end_date": null,
     "sessions": null,
     "weekday": "jueves",
     "start_time": null,
     "end_time": null,
-    "prices": [],
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 25000,
+        "condition": null
+      }
+    ],
     "artists": [
       "El Clan del Solar"
     ],
-    "activities": [],
+    "activities": [
+      "música en vivo"
+    ],
     "contact": "3176608742",
     "confidence": "high",
     "doubts": [
@@ -30272,6 +30153,72 @@
         "published": "2026-11-30T15:25:42+0000",
         "flyer": "flyers/17983957275137634-0.webp",
         "caption": "En diciembre todos los días parecen viernes 🎄💃 Aprovecha nuestra programación en vivo para celebrar tus fiestas de empresa y despedidas de año 🪇\n\nTodos los jueves y sábados: orquestas en vivo 🎺\nAbiertos desde los martes con la rumba de nuestros djs 💿 \n⭐️ ¡Abrimos 24 y 31 de diciembre con fiesta y cena! \n\n➡️ Reservas: DM / 3176608742 / galeriacafelibro.com.co\n\n#Diciembre #GaleriaCafeLibro #Navidad #Fiesta #Salsa",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18003280440029417",
+        "permalink": "https://www.instagram.com/reel/DgoBssNMaOa/",
+        "media_type": "VIDEO",
+        "published": "2026-12-06T23:24:53+0000",
+        "flyer": "flyers/18003280440029417-0.webp",
+        "caption": "🔥 ¡LA FERIA DE CALI SE TOMA GALERÍA CAFÉ LIBRO!\n\nEl Clan del Solar presenta el Volumen 2 de esta gran celebración: una noche de mucho sabor con un encuentro musical con el repertorio de dos grandes de nuestra salsa: Niche vs. Guayacán. 🎺💃\n\nEste jueves 17 de diciembre ven a vivir la feria en Bogotá, a cantar, bailar y disfrutar de esos clásicos de la salsa colombiana que nunca pasan de moda.\n\n📍 Galería Café Libro – Parque 93\n🎟️ Cover: $25.000\n\n📲 Info y reservas:\n317 660 8742\n601 285 1794\n\n¡Arma tu parche que la Feria de Cali se vive en Galería Café Libro! ❤️‍🔥",
+        "preview": "previews/18003280440029417-0.mp4",
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Empanada Bailable Vol. 3",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "swing"
+    ],
+    "organizer": "La Mecánica",
+    "venue": "La Mecánica",
+    "address": "Cra. 25 #63F-21",
+    "area": null,
+    "date": "2026-12-17",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": "20:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Preventa",
+        "amount_cop": 30000,
+        "condition": null
+      },
+      {
+        "label": "Taquilla",
+        "amount_cop": 40000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Orquesta Tentaciones",
+      "Prende el Fogón"
+    ],
+    "activities": [
+      "música en vivo"
+    ],
+    "contact": "+57 3502970515",
+    "confidence": "high",
+    "doubts": [],
+    "id": "empanada-bailable-vol-3-17-dic",
+    "account": "lamecanica_original",
+    "media": [
+      {
+        "post_id": "17948567337089993",
+        "permalink": "https://www.instagram.com/p/DgoPZ88JMq0/",
+        "media_type": "IMAGE",
+        "published": "2026-12-07T01:27:15+0000",
+        "flyer": "flyers/17948567337089993-0.webp",
+        "caption": "🥟EMPANADA BAILABLE VOL. 3\n\n¡Puro chucu chucu pa’ celebrar la Navidad!\n\nEste jueves 17 de diciembre vuelve la Empanada Bailable a La Mecánica. Una noche de nostalgia tropical, clásicos decembrinos, empanaditas y mucha gozadera.\n\n✸ En vivo, la Orquesta Tentaciones con toda la nostalgia tropical que nos pone a bailar y cantar a grito herido.\n\n✸ En las tornas, Prende el Fogón con pura salsa, calentura y swing, todo lo que te ponga a mover la tibia y el peroné.\n\n¡Que diciembre nos agarre bailando! 💃🏻\n\n📅 Jueves 17 de diciembre\n📍 La Mecánica - Cra. 25 #63F-21\n\n🎟️ Preventa — 30K\n🎟️ Taquilla — 40K\n\nPreventas al ‪+57 3502970515‬\n🗣️ Se metioooooooooo!\n\nFlyer por: santia6o6",
         "preview": null,
         "slides": null
       }
@@ -30297,9 +30244,9 @@
     "end_time": null,
     "prices": [
       {
-        "label": "Free cover en lista",
+        "label": "Free Cover en lista",
         "amount_cop": 0,
-        "condition": "hasta las 11:00 p. m."
+        "condition": "hasta las 11 PM"
       }
     ],
     "artists": [
@@ -30320,6 +30267,16 @@
     "id": "la-fiesta-de-los-hogares-colombianos-la-33-en-vivo-18-dic",
     "account": "salsabravadancehallpicante",
     "media": [
+      {
+        "post_id": "18222953068348650",
+        "permalink": "https://www.instagram.com/p/DgoAdKIiBvr/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-06T23:12:55+0000",
+        "flyer": "flyers/18222953068348650-1.webp",
+        "caption": "❤️‍🔥 UN IDILIO SERÍA TÚ, LA 33 Y UNA NOCHE PARA RECORDAR.🪊\n\nEste 18 de diciembre le damos la bienvenida a la Navidad como se debe: cantando, bailando y azotando baldosa con la33orquesta EN VIVO en La Pámpara. 🎺\n\n📍 lapampara_bar \n📅 18 de diciembre\n\n🎟️ FREE COVER HASTA LAS 11 PM\nRegístrate en el link de nuestra BIO o historias.\n\n¿Quieres asegurar tu entrada? Compra tu VIP en AllTickets.\n\n¡Nos vemos para vivir el mejor idilio salsero de diciembre! ❤️",
+        "preview": "previews/18222953068348650-1.mp4",
+        "slides": 4
+      },
       {
         "post_id": "18157463131534535",
         "permalink": "https://www.instagram.com/p/DgD8Sm1iF2Q/",
