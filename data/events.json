@@ -29108,6 +29108,62 @@
     "bar": false
   },
   {
+    "title": "Tardeo Latino - Merengue Party",
+    "event_type": "social",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "bachata",
+      "merengue",
+      "urbano"
+    ],
+    "organizer": "Bogotá Dance Club",
+    "venue": "Bogotá Dance Club",
+    "address": "Calle 25F #36-15",
+    "area": null,
+    "date": "2026-12-12",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "15:00",
+    "end_time": "22:00",
+    "prices": [
+      {
+        "label": "1ra Etapa / Preventa",
+        "amount_cop": 25000,
+        "condition": null
+      },
+      {
+        "label": "Taquilla",
+        "amount_cop": 30000,
+        "condition": null
+      }
+    ],
+    "artists": [],
+    "activities": [
+      "clase de baile",
+      "fiesta"
+    ],
+    "contact": "WhatsApp 3114964964",
+    "confidence": "high",
+    "doubts": [],
+    "id": "tardeo-latino-merengue-party-12-dic",
+    "account": "bogotadanceclub",
+    "media": [
+      {
+        "post_id": "18655334461050444",
+        "permalink": "https://www.instagram.com/p/DgqzV4Zjtqu/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-08T01:16:02+0000",
+        "flyer": "flyers/18655334461050444-0.webp",
+        "caption": "🔥 ¡Este fin de semana en Bogotá Dance Club tenemos dos parches imperdibles! 💃🏻🕺🏻\n\n🍹 SÁBADO 12 DE DICIEMBRE | MERENGUE PARTY 🎶🔥\n📢 Comunidad bailadora 20 a 45 años \n\n¡Prepara tus mejores pasos porque este sábado se baila merengue hasta que el cuerpo aguante! 💃🏻❤️\n\n🕒 De 3:00 p.m. a 10:00 p.m.\n🎟️ Preventa: $25.000 | Taquilla: $30.000\n🍺 Incluye clase de baile prefiesta, una bebida y fiesta.\n\n🎺 ¡Una tarde para disfrutar, cantar y bailar al ritmo de los mejores clásicos del merengue!\n\n🎷 DOMINGO 13 DE DICIEMBRE | DOMINGO SÚPER BAILABLE\n📢 Comunidad bailadora +45 años\n\n¡Vuelve nuestra clásica viejoteca! Y esta vez nos acompaña la orquesta favorita de la casa: ¡GERBAND! 🔥🎤\n\n🕒 De 3:00 p.m. a 10:00 p.m.\n🎟️ Cover: $30.000 (consumible de $10.000)\n🪑 Mesas compartidas por orden de llegada.\n\n📍 Calle 25F #36-15 | Bogotá Dance Club.\n\n🔥 ¡Dos días, dos parches y una sola misión: bailar sin parar! ¿Con cuál nos vemos este fin de semana? 👀💃🏻\n\n#planesenbogotá #quehacerenbogotá #viejoteca #bailar",
+        "preview": null,
+        "slides": 2
+      }
+    ],
+    "bar": false
+  },
+  {
     "title": "Baila Que Baila",
     "event_type": "social",
     "is_recurring": false,
@@ -29141,6 +29197,16 @@
     "id": "baila-que-baila-12-dic",
     "account": "academiadebailepasolatino",
     "media": [
+      {
+        "post_id": "17997938021849257",
+        "permalink": "https://www.instagram.com/reel/DgqfyktvRN3/",
+        "media_type": "VIDEO",
+        "published": "2026-12-07T22:39:51+0000",
+        "flyer": "flyers/17997938021849257-0.webp",
+        "caption": "🔥 3 RAZONES PARA NO FALTAR A “BAILA QUE BAILA”\n\nNo será una noche cualquiera. Será una experiencia que se vive, se siente y se recuerda.\n\n1. UN ELENCO QUE LO DA TODO.\nEstudiantes y bailarines de nuestra Academia y Compañía Paso Latino compartiendo un mismo escenario, demostrando que detrás de cada presentación hay talento, disciplina y pasión.\n\n2. LA MAGIA ENTRE EL ARTISTA Y EL ESPECTADOR.\nVen a sentir esa conexión única que solo sucede cuando se encienden las luces, comienza la música y el escenario cobra vida.\n\n3. UNA NOCHE PARA VIVIRLA AL MÁXIMO.\nOrquesta en vivo REAL CHARANGA, shows estelares, DJs profesionales y mucha rumba. ¡La fiesta está garantizada!\n\n🔥 CLAUSURA PASO LATINO 2026 – BAILA QUE BAILA\n\n📅 12 de diciembre\n📍 Pachanga y Pochola – Calle 73 #14-53\n🕖 7:00 p. m.\n\n🎺 Orquesta en vivo: REAL CHARANGA\n💃 Shows y muestras de baile\n🎧 DJs profesionales\n🎁 ¡Muchas sorpresas!\n\n🚨 ¡RESERVA TU LUGAR DESDE YA!\nNo esperes al último momento. Escríbenos por mensaje directo (DM) o al WhatsApp (3112725216) para reservar y asegurar tu cupo.\n\n¡Los esperamos para bailar, celebrar y cerrar el año por todo lo alto! 🔥\n\n#bailaquebaila #pasolatinoforce #salsa",
+        "preview": "previews/17997938021849257-0.mp4",
+        "slides": null
+      },
       {
         "post_id": "17961389727267580",
         "permalink": "https://www.instagram.com/reel/DgOdAUVq-qq/",
@@ -29692,6 +29758,53 @@
     "bar": false
   },
   {
+    "title": "Muestra: Un año más con el Alma",
+    "event_type": "show",
+    "is_recurring": false,
+    "styles": [
+      "tango"
+    ],
+    "organizer": "Alma de Tango",
+    "venue": null,
+    "address": "Calle 44 # 18A-46",
+    "area": null,
+    "date": "2026-12-13",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "domingo",
+    "start_time": "11:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Entrada",
+        "amount_cop": 10000,
+        "condition": null
+      }
+    ],
+    "artists": [],
+    "activities": [
+      "muestra"
+    ],
+    "contact": null,
+    "confidence": "high",
+    "doubts": [],
+    "id": "muestra-un-ano-mas-con-el-alma-13-dic",
+    "account": "academiaalmadetangoe",
+    "media": [
+      {
+        "post_id": "18137968132794831",
+        "permalink": "https://www.instagram.com/p/Dgqs50vqLOx/",
+        "media_type": "IMAGE",
+        "published": "2026-12-08T00:19:52+0000",
+        "flyer": "flyers/18137968132794831-0.webp",
+        "caption": "❤️ ¡UN AÑO MÁS CON EL ALMA! ❤️\n\nHay historias que se cuentan con palabras, pero hay otras que se expresan con el cuerpo, se sienten con el corazón y se viven a través del arte.\n\nEn Alma de Tango queremos celebrar contigo un año más de sueños, aprendizajes, encuentros, escenarios y momentos inolvidables.\n\n✨ Ven a compartir con nosotros esta celebración llena de arte, música y emoción.\n\n📅 Domingo 13 de diciembre\n🕙 11:00 a. m.\n🎟️ Entrada: $10.000\n\nPorque más que una academia, somos una familia que sigue bailando, soñando y creciendo.\n\n¡Te esperamos para celebrar un año más con el Alma! ❤️\n\nAlma de Tango – El arte nos une.",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
     "title": "Intensivo de Salsa Caleña",
     "event_type": "workshop",
     "is_recurring": false,
@@ -29744,6 +29857,58 @@
         "caption": "¡POR FIN SE DIO ESTE JUNTЕ! 😮‍💨🔥\n\nBogotá, prepárate para vivir una jornada con mucho sabor, técnica y esencia caleña.\n\nPor primera vez, Daniel Tello y Jenssy González unen su experiencia y conocimiento en un mismo espacio de formación para compartir lo que los mueve: la Salsa Caleña.\n\nDos exponentes, dos estilos y una misma pasión por nuestra manera de bailar. Una oportunidad única para aprender, explorar y llevar tu baile a otro nivel, de la mano de dos artistas que viven y representan el sabor de Cali en la capital y el mundo. \n\n📅 13 DE DICIEMBRE\n📍 Zafra Dance Company – Bogotá\n🔥 INTENSIVO DE SALSA CALEÑA\n\nTres espacios de formación:\n🕑 2:00 p. m. – Taller básico: pasos libres.\n🕒 3:00 p. m. – Taller intermedio: pasos libres + pareja.\n🕟 4:30 p. m. – Taller avanzado: pasos libres + pareja.\n\nINVERSIÓN:\n• 1 taller: $45.000 COP\n• 2 talleres: $70.000 COP\n\n📲 Reservas: 314 205 7414 / 324 373 0413\n\nEsta vez no hay que viajar a Cali para encontrarse con su sabor. ¡El 13 de diciembre, Cali se baila en Bogotá!\n\n¡Nos vemos en la pista! ❤️‍🔥\n\n#SalsaCaleña #Bogotá #Salsa #Colombia",
         "preview": null,
         "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Domingo Súper Bailable",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "merengue",
+      "otro"
+    ],
+    "organizer": "Bogotá Dance Club",
+    "venue": "Bogotá Dance Club",
+    "address": "Calle 25F #36-15",
+    "area": null,
+    "date": "2026-12-13",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "domingo",
+    "start_time": "15:00",
+    "end_time": "22:00",
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 30000,
+        "condition": "consumible de $10.000"
+      }
+    ],
+    "artists": [
+      "Ger Band Latin Group"
+    ],
+    "activities": [
+      "música en vivo",
+      "viejoteca"
+    ],
+    "contact": "WhatsApp 3114964964",
+    "confidence": "high",
+    "doubts": [],
+    "id": "domingo-super-bailable-13-dic",
+    "account": "bogotadanceclub",
+    "media": [
+      {
+        "post_id": "18655334461050444",
+        "permalink": "https://www.instagram.com/p/DgqzV4Zjtqu/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-08T01:16:02+0000",
+        "flyer": "flyers/18655334461050444-1.webp",
+        "caption": "🔥 ¡Este fin de semana en Bogotá Dance Club tenemos dos parches imperdibles! 💃🏻🕺🏻\n\n🍹 SÁBADO 12 DE DICIEMBRE | MERENGUE PARTY 🎶🔥\n📢 Comunidad bailadora 20 a 45 años \n\n¡Prepara tus mejores pasos porque este sábado se baila merengue hasta que el cuerpo aguante! 💃🏻❤️\n\n🕒 De 3:00 p.m. a 10:00 p.m.\n🎟️ Preventa: $25.000 | Taquilla: $30.000\n🍺 Incluye clase de baile prefiesta, una bebida y fiesta.\n\n🎺 ¡Una tarde para disfrutar, cantar y bailar al ritmo de los mejores clásicos del merengue!\n\n🎷 DOMINGO 13 DE DICIEMBRE | DOMINGO SÚPER BAILABLE\n📢 Comunidad bailadora +45 años\n\n¡Vuelve nuestra clásica viejoteca! Y esta vez nos acompaña la orquesta favorita de la casa: ¡GERBAND! 🔥🎤\n\n🕒 De 3:00 p.m. a 10:00 p.m.\n🎟️ Cover: $30.000 (consumible de $10.000)\n🪑 Mesas compartidas por orden de llegada.\n\n📍 Calle 25F #36-15 | Bogotá Dance Club.\n\n🔥 ¡Dos días, dos parches y una sola misión: bailar sin parar! ¿Con cuál nos vemos este fin de semana? 👀💃🏻\n\n#planesenbogotá #quehacerenbogotá #viejoteca #bailar",
+        "preview": null,
+        "slides": 2
       }
     ],
     "bar": false
@@ -31270,6 +31435,1412 @@
       }
     ],
     "bar": true
+  },
+  {
+    "title": "Taller de Heels - Carolina Bonilla",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "heels"
+    ],
+    "organizer": "Bureo Dance Studio",
+    "venue": "Bureo Dance Studio Sede 127",
+    "address": null,
+    "area": null,
+    "date": "2027-01-12",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "martes",
+    "start_time": "17:00",
+    "end_time": "18:30",
+    "prices": [
+      {
+        "label": "Preventa Members",
+        "amount_cop": 50000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Preventa Externos",
+        "amount_cop": 55000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Segunda Etapa Members",
+        "amount_cop": 55000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Segunda Etapa Externos",
+        "amount_cop": 60000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Precio Full Members",
+        "amount_cop": 60000,
+        "condition": "desde el 6 de enero"
+      },
+      {
+        "label": "Precio Full Externos",
+        "amount_cop": 65000,
+        "condition": "desde el 6 de enero"
+      }
+    ],
+    "artists": [
+      "Carolina Bonilla"
+    ],
+    "activities": [
+      "clase de heels"
+    ],
+    "contact": "WhatsApp 3117800388",
+    "confidence": "high",
+    "doubts": [],
+    "id": "taller-de-heels-carolina-bonilla-12-ene",
+    "account": "bureodancestudio",
+    "media": [
+      {
+        "post_id": "18196956478401540",
+        "permalink": "https://www.instagram.com/p/DgqmPr-iJz2/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-07T23:21:36+0000",
+        "flyer": "flyers/18196956478401540-1.webp",
+        "caption": "🔥 WORKSHOP DE APERTURA 2027 🔥\nInicia tu año bailando en nuestra Sede 127 ✨\n\n📅 Del martes 12 al domingo 17 de enero\n⏱️ Clases de 1 h 30 min con 13 profes invitados\n\n🗓️ HORARIO\n\nMARTES 12\n5:00 p. m. · Heels con Carolina Bonilla\n6:30 p. m. · Coreografía con Nai\n8:00 p. m. · Jazz Contemporáneo con Camilo Pardo\n\nMIÉRCOLES 13\n5:00 p. m. · Jazz Funk con Camilo Pardo\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Laura Casas\n\nJUEVES 14\n5:00 p. m. · Reggaetón con Carlos Santos\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Alejo Rivera\n\nVIERNES 15\n5:00 p. m. · Jazz Contempo con José Rincón\n6:30 p. m. · Reggaetón con Carlos Santos\n8:00 p. m. · Coreografía con Mafe Martínez\n\nSÁBADO 16\n2:00 p. m. · Commercial Dance con Kmo\n3:30 p. m. · Coreografía con Mafe Martínez\n5:00 p. m. · Reggaetón con Lala Correa\n6:30 p. m. · Stage Performance con Carl\n\nDOMINGO 17\n2:00 p. m. · Reggaetón con Carl\n3:30 p. m. · Coreografía con Lala Correa\n5:00 p. m. · Street Jazz con Blado\n\n💸 PREVENTA, del 7 al 31 de diciembre (members / externos)\n• Clase individual: $50.000 / $55.000\n• Paquete por día: $130.000 / $140.000\n• Paquete semana (19 clases): $275.000 / $300.000\n\n⚡ Entre más pronto compres, menos pagas: desde el 1 de enero suben los precios. Desliza hasta el final para ver todas las etapas 👉\n\n📲 Reserva tu cupo por WhatsApp al 311 780 0388 o escríbenos por DM. ¡Los cupos son limitados!\n\n📍 Bureo Dance Studio · Sede 127, Bogotá",
+        "preview": null,
+        "slides": 8
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Taller de Coreografía - Nai",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "urbano"
+    ],
+    "organizer": "Bureo Dance Studio",
+    "venue": "Bureo Dance Studio Sede 127",
+    "address": null,
+    "area": null,
+    "date": "2027-01-12",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "martes",
+    "start_time": "18:30",
+    "end_time": "20:00",
+    "prices": [
+      {
+        "label": "Preventa Members",
+        "amount_cop": 50000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Preventa Externos",
+        "amount_cop": 55000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Segunda Etapa Members",
+        "amount_cop": 55000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Segunda Etapa Externos",
+        "amount_cop": 60000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Precio Full Members",
+        "amount_cop": 60000,
+        "condition": "desde el 6 de enero"
+      },
+      {
+        "label": "Precio Full Externos",
+        "amount_cop": 65000,
+        "condition": "desde el 6 de enero"
+      }
+    ],
+    "artists": [
+      "Nai"
+    ],
+    "activities": [
+      "clase de coreografía"
+    ],
+    "contact": "WhatsApp 3117800388",
+    "confidence": "high",
+    "doubts": [],
+    "id": "taller-de-coreografia-nai-12-ene",
+    "account": "bureodancestudio",
+    "media": [
+      {
+        "post_id": "18196956478401540",
+        "permalink": "https://www.instagram.com/p/DgqmPr-iJz2/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-07T23:21:36+0000",
+        "flyer": "flyers/18196956478401540-1.webp",
+        "caption": "🔥 WORKSHOP DE APERTURA 2027 🔥\nInicia tu año bailando en nuestra Sede 127 ✨\n\n📅 Del martes 12 al domingo 17 de enero\n⏱️ Clases de 1 h 30 min con 13 profes invitados\n\n🗓️ HORARIO\n\nMARTES 12\n5:00 p. m. · Heels con Carolina Bonilla\n6:30 p. m. · Coreografía con Nai\n8:00 p. m. · Jazz Contemporáneo con Camilo Pardo\n\nMIÉRCOLES 13\n5:00 p. m. · Jazz Funk con Camilo Pardo\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Laura Casas\n\nJUEVES 14\n5:00 p. m. · Reggaetón con Carlos Santos\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Alejo Rivera\n\nVIERNES 15\n5:00 p. m. · Jazz Contempo con José Rincón\n6:30 p. m. · Reggaetón con Carlos Santos\n8:00 p. m. · Coreografía con Mafe Martínez\n\nSÁBADO 16\n2:00 p. m. · Commercial Dance con Kmo\n3:30 p. m. · Coreografía con Mafe Martínez\n5:00 p. m. · Reggaetón con Lala Correa\n6:30 p. m. · Stage Performance con Carl\n\nDOMINGO 17\n2:00 p. m. · Reggaetón con Carl\n3:30 p. m. · Coreografía con Lala Correa\n5:00 p. m. · Street Jazz con Blado\n\n💸 PREVENTA, del 7 al 31 de diciembre (members / externos)\n• Clase individual: $50.000 / $55.000\n• Paquete por día: $130.000 / $140.000\n• Paquete semana (19 clases): $275.000 / $300.000\n\n⚡ Entre más pronto compres, menos pagas: desde el 1 de enero suben los precios. Desliza hasta el final para ver todas las etapas 👉\n\n📲 Reserva tu cupo por WhatsApp al 311 780 0388 o escríbenos por DM. ¡Los cupos son limitados!\n\n📍 Bureo Dance Studio · Sede 127, Bogotá",
+        "preview": null,
+        "slides": 8
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Taller de Jazz Contemporáneo - Camilo Pardo",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "otro"
+    ],
+    "organizer": "Bureo Dance Studio",
+    "venue": "Bureo Dance Studio Sede 127",
+    "address": null,
+    "area": null,
+    "date": "2027-01-12",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "martes",
+    "start_time": "20:00",
+    "end_time": "21:30",
+    "prices": [
+      {
+        "label": "Preventa Members",
+        "amount_cop": 50000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Preventa Externos",
+        "amount_cop": 55000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Segunda Etapa Members",
+        "amount_cop": 55000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Segunda Etapa Externos",
+        "amount_cop": 60000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Precio Full Members",
+        "amount_cop": 60000,
+        "condition": "desde el 6 de enero"
+      },
+      {
+        "label": "Precio Full Externos",
+        "amount_cop": 65000,
+        "condition": "desde el 6 de enero"
+      }
+    ],
+    "artists": [
+      "Camilo Pardo"
+    ],
+    "activities": [
+      "clase de jazz contemporáneo"
+    ],
+    "contact": "WhatsApp 3117800388",
+    "confidence": "high",
+    "doubts": [],
+    "id": "taller-de-jazz-contemporaneo-camilo-pardo-12-ene",
+    "account": "bureodancestudio",
+    "media": [
+      {
+        "post_id": "18196956478401540",
+        "permalink": "https://www.instagram.com/p/DgqmPr-iJz2/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-07T23:21:36+0000",
+        "flyer": "flyers/18196956478401540-1.webp",
+        "caption": "🔥 WORKSHOP DE APERTURA 2027 🔥\nInicia tu año bailando en nuestra Sede 127 ✨\n\n📅 Del martes 12 al domingo 17 de enero\n⏱️ Clases de 1 h 30 min con 13 profes invitados\n\n🗓️ HORARIO\n\nMARTES 12\n5:00 p. m. · Heels con Carolina Bonilla\n6:30 p. m. · Coreografía con Nai\n8:00 p. m. · Jazz Contemporáneo con Camilo Pardo\n\nMIÉRCOLES 13\n5:00 p. m. · Jazz Funk con Camilo Pardo\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Laura Casas\n\nJUEVES 14\n5:00 p. m. · Reggaetón con Carlos Santos\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Alejo Rivera\n\nVIERNES 15\n5:00 p. m. · Jazz Contempo con José Rincón\n6:30 p. m. · Reggaetón con Carlos Santos\n8:00 p. m. · Coreografía con Mafe Martínez\n\nSÁBADO 16\n2:00 p. m. · Commercial Dance con Kmo\n3:30 p. m. · Coreografía con Mafe Martínez\n5:00 p. m. · Reggaetón con Lala Correa\n6:30 p. m. · Stage Performance con Carl\n\nDOMINGO 17\n2:00 p. m. · Reggaetón con Carl\n3:30 p. m. · Coreografía con Lala Correa\n5:00 p. m. · Street Jazz con Blado\n\n💸 PREVENTA, del 7 al 31 de diciembre (members / externos)\n• Clase individual: $50.000 / $55.000\n• Paquete por día: $130.000 / $140.000\n• Paquete semana (19 clases): $275.000 / $300.000\n\n⚡ Entre más pronto compres, menos pagas: desde el 1 de enero suben los precios. Desliza hasta el final para ver todas las etapas 👉\n\n📲 Reserva tu cupo por WhatsApp al 311 780 0388 o escríbenos por DM. ¡Los cupos son limitados!\n\n📍 Bureo Dance Studio · Sede 127, Bogotá",
+        "preview": null,
+        "slides": 8
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Taller de Jazz Funk - Camilo Pardo",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "otro"
+    ],
+    "organizer": "Bureo Dance Studio",
+    "venue": "Bureo Dance Studio Sede 127",
+    "address": null,
+    "area": null,
+    "date": "2027-01-13",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "miércoles",
+    "start_time": "17:00",
+    "end_time": "18:30",
+    "prices": [
+      {
+        "label": "Preventa Members",
+        "amount_cop": 50000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Preventa Externos",
+        "amount_cop": 55000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Segunda Etapa Members",
+        "amount_cop": 55000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Segunda Etapa Externos",
+        "amount_cop": 60000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Precio Full Members",
+        "amount_cop": 60000,
+        "condition": "desde el 6 de enero"
+      },
+      {
+        "label": "Precio Full Externos",
+        "amount_cop": 65000,
+        "condition": "desde el 6 de enero"
+      }
+    ],
+    "artists": [
+      "Camilo Pardo"
+    ],
+    "activities": [
+      "clase de jazz funk"
+    ],
+    "contact": "WhatsApp 3117800388",
+    "confidence": "high",
+    "doubts": [],
+    "id": "taller-de-jazz-funk-camilo-pardo-13-ene",
+    "account": "bureodancestudio",
+    "media": [
+      {
+        "post_id": "18196956478401540",
+        "permalink": "https://www.instagram.com/p/DgqmPr-iJz2/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-07T23:21:36+0000",
+        "flyer": "flyers/18196956478401540-2.webp",
+        "caption": "🔥 WORKSHOP DE APERTURA 2027 🔥\nInicia tu año bailando en nuestra Sede 127 ✨\n\n📅 Del martes 12 al domingo 17 de enero\n⏱️ Clases de 1 h 30 min con 13 profes invitados\n\n🗓️ HORARIO\n\nMARTES 12\n5:00 p. m. · Heels con Carolina Bonilla\n6:30 p. m. · Coreografía con Nai\n8:00 p. m. · Jazz Contemporáneo con Camilo Pardo\n\nMIÉRCOLES 13\n5:00 p. m. · Jazz Funk con Camilo Pardo\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Laura Casas\n\nJUEVES 14\n5:00 p. m. · Reggaetón con Carlos Santos\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Alejo Rivera\n\nVIERNES 15\n5:00 p. m. · Jazz Contempo con José Rincón\n6:30 p. m. · Reggaetón con Carlos Santos\n8:00 p. m. · Coreografía con Mafe Martínez\n\nSÁBADO 16\n2:00 p. m. · Commercial Dance con Kmo\n3:30 p. m. · Coreografía con Mafe Martínez\n5:00 p. m. · Reggaetón con Lala Correa\n6:30 p. m. · Stage Performance con Carl\n\nDOMINGO 17\n2:00 p. m. · Reggaetón con Carl\n3:30 p. m. · Coreografía con Lala Correa\n5:00 p. m. · Street Jazz con Blado\n\n💸 PREVENTA, del 7 al 31 de diciembre (members / externos)\n• Clase individual: $50.000 / $55.000\n• Paquete por día: $130.000 / $140.000\n• Paquete semana (19 clases): $275.000 / $300.000\n\n⚡ Entre más pronto compres, menos pagas: desde el 1 de enero suben los precios. Desliza hasta el final para ver todas las etapas 👉\n\n📲 Reserva tu cupo por WhatsApp al 311 780 0388 o escríbenos por DM. ¡Los cupos son limitados!\n\n📍 Bureo Dance Studio · Sede 127, Bogotá",
+        "preview": null,
+        "slides": 8
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Taller de Delosrios Movement - De los Ríos",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "otro"
+    ],
+    "organizer": "Bureo Dance Studio",
+    "venue": "Bureo Dance Studio Sede 127",
+    "address": null,
+    "area": null,
+    "date": "2027-01-13",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "miércoles",
+    "start_time": "18:30",
+    "end_time": "20:00",
+    "prices": [
+      {
+        "label": "Preventa Members",
+        "amount_cop": 50000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Preventa Externos",
+        "amount_cop": 55000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Segunda Etapa Members",
+        "amount_cop": 55000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Segunda Etapa Externos",
+        "amount_cop": 60000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Precio Full Members",
+        "amount_cop": 60000,
+        "condition": "desde el 6 de enero"
+      },
+      {
+        "label": "Precio Full Externos",
+        "amount_cop": 65000,
+        "condition": "desde el 6 de enero"
+      }
+    ],
+    "artists": [
+      "De los Ríos"
+    ],
+    "activities": [
+      "clase de danza"
+    ],
+    "contact": "WhatsApp 3117800388",
+    "confidence": "high",
+    "doubts": [],
+    "id": "taller-de-delosrios-movement-de-los-rios-13-ene",
+    "account": "bureodancestudio",
+    "media": [
+      {
+        "post_id": "18196956478401540",
+        "permalink": "https://www.instagram.com/p/DgqmPr-iJz2/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-07T23:21:36+0000",
+        "flyer": "flyers/18196956478401540-2.webp",
+        "caption": "🔥 WORKSHOP DE APERTURA 2027 🔥\nInicia tu año bailando en nuestra Sede 127 ✨\n\n📅 Del martes 12 al domingo 17 de enero\n⏱️ Clases de 1 h 30 min con 13 profes invitados\n\n🗓️ HORARIO\n\nMARTES 12\n5:00 p. m. · Heels con Carolina Bonilla\n6:30 p. m. · Coreografía con Nai\n8:00 p. m. · Jazz Contemporáneo con Camilo Pardo\n\nMIÉRCOLES 13\n5:00 p. m. · Jazz Funk con Camilo Pardo\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Laura Casas\n\nJUEVES 14\n5:00 p. m. · Reggaetón con Carlos Santos\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Alejo Rivera\n\nVIERNES 15\n5:00 p. m. · Jazz Contempo con José Rincón\n6:30 p. m. · Reggaetón con Carlos Santos\n8:00 p. m. · Coreografía con Mafe Martínez\n\nSÁBADO 16\n2:00 p. m. · Commercial Dance con Kmo\n3:30 p. m. · Coreografía con Mafe Martínez\n5:00 p. m. · Reggaetón con Lala Correa\n6:30 p. m. · Stage Performance con Carl\n\nDOMINGO 17\n2:00 p. m. · Reggaetón con Carl\n3:30 p. m. · Coreografía con Lala Correa\n5:00 p. m. · Street Jazz con Blado\n\n💸 PREVENTA, del 7 al 31 de diciembre (members / externos)\n• Clase individual: $50.000 / $55.000\n• Paquete por día: $130.000 / $140.000\n• Paquete semana (19 clases): $275.000 / $300.000\n\n⚡ Entre más pronto compres, menos pagas: desde el 1 de enero suben los precios. Desliza hasta el final para ver todas las etapas 👉\n\n📲 Reserva tu cupo por WhatsApp al 311 780 0388 o escríbenos por DM. ¡Los cupos son limitados!\n\n📍 Bureo Dance Studio · Sede 127, Bogotá",
+        "preview": null,
+        "slides": 8
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Taller de Coreografía - Laura Casas",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "otro"
+    ],
+    "organizer": "Bureo Dance Studio",
+    "venue": "Bureo Dance Studio Sede 127",
+    "address": null,
+    "area": null,
+    "date": "2027-01-13",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "miércoles",
+    "start_time": "20:00",
+    "end_time": "21:30",
+    "prices": [
+      {
+        "label": "Preventa Members",
+        "amount_cop": 50000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Preventa Externos",
+        "amount_cop": 55000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Segunda Etapa Members",
+        "amount_cop": 55000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Segunda Etapa Externos",
+        "amount_cop": 60000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Precio Full Members",
+        "amount_cop": 60000,
+        "condition": "desde el 6 de enero"
+      },
+      {
+        "label": "Precio Full Externos",
+        "amount_cop": 65000,
+        "condition": "desde el 6 de enero"
+      }
+    ],
+    "artists": [
+      "Laura Casas"
+    ],
+    "activities": [
+      "clase de coreografía"
+    ],
+    "contact": "WhatsApp 3117800388",
+    "confidence": "high",
+    "doubts": [],
+    "id": "taller-de-coreografia-laura-casas-13-ene",
+    "account": "bureodancestudio",
+    "media": [
+      {
+        "post_id": "18196956478401540",
+        "permalink": "https://www.instagram.com/p/DgqmPr-iJz2/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-07T23:21:36+0000",
+        "flyer": "flyers/18196956478401540-2.webp",
+        "caption": "🔥 WORKSHOP DE APERTURA 2027 🔥\nInicia tu año bailando en nuestra Sede 127 ✨\n\n📅 Del martes 12 al domingo 17 de enero\n⏱️ Clases de 1 h 30 min con 13 profes invitados\n\n🗓️ HORARIO\n\nMARTES 12\n5:00 p. m. · Heels con Carolina Bonilla\n6:30 p. m. · Coreografía con Nai\n8:00 p. m. · Jazz Contemporáneo con Camilo Pardo\n\nMIÉRCOLES 13\n5:00 p. m. · Jazz Funk con Camilo Pardo\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Laura Casas\n\nJUEVES 14\n5:00 p. m. · Reggaetón con Carlos Santos\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Alejo Rivera\n\nVIERNES 15\n5:00 p. m. · Jazz Contempo con José Rincón\n6:30 p. m. · Reggaetón con Carlos Santos\n8:00 p. m. · Coreografía con Mafe Martínez\n\nSÁBADO 16\n2:00 p. m. · Commercial Dance con Kmo\n3:30 p. m. · Coreografía con Mafe Martínez\n5:00 p. m. · Reggaetón con Lala Correa\n6:30 p. m. · Stage Performance con Carl\n\nDOMINGO 17\n2:00 p. m. · Reggaetón con Carl\n3:30 p. m. · Coreografía con Lala Correa\n5:00 p. m. · Street Jazz con Blado\n\n💸 PREVENTA, del 7 al 31 de diciembre (members / externos)\n• Clase individual: $50.000 / $55.000\n• Paquete por día: $130.000 / $140.000\n• Paquete semana (19 clases): $275.000 / $300.000\n\n⚡ Entre más pronto compres, menos pagas: desde el 1 de enero suben los precios. Desliza hasta el final para ver todas las etapas 👉\n\n📲 Reserva tu cupo por WhatsApp al 311 780 0388 o escríbenos por DM. ¡Los cupos son limitados!\n\n📍 Bureo Dance Studio · Sede 127, Bogotá",
+        "preview": null,
+        "slides": 8
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Taller de Reggaetón - Carlos Santos",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "urbano"
+    ],
+    "organizer": "Bureo Dance Studio",
+    "venue": "Bureo Dance Studio Sede 127",
+    "address": null,
+    "area": null,
+    "date": "2027-01-14",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": "17:00",
+    "end_time": "18:30",
+    "prices": [
+      {
+        "label": "Preventa Members",
+        "amount_cop": 50000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Preventa Externos",
+        "amount_cop": 55000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Segunda Etapa Members",
+        "amount_cop": 55000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Segunda Etapa Externos",
+        "amount_cop": 60000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Precio Full Members",
+        "amount_cop": 60000,
+        "condition": "desde el 6 de enero"
+      },
+      {
+        "label": "Precio Full Externos",
+        "amount_cop": 65000,
+        "condition": "desde el 6 de enero"
+      }
+    ],
+    "artists": [
+      "Carlos Santos"
+    ],
+    "activities": [
+      "clase de reggaetón"
+    ],
+    "contact": "WhatsApp 3117800388",
+    "confidence": "high",
+    "doubts": [],
+    "id": "taller-de-reggaeton-carlos-santos-14-ene",
+    "account": "bureodancestudio",
+    "media": [
+      {
+        "post_id": "18196956478401540",
+        "permalink": "https://www.instagram.com/p/DgqmPr-iJz2/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-07T23:21:36+0000",
+        "flyer": "flyers/18196956478401540-3.webp",
+        "caption": "🔥 WORKSHOP DE APERTURA 2027 🔥\nInicia tu año bailando en nuestra Sede 127 ✨\n\n📅 Del martes 12 al domingo 17 de enero\n⏱️ Clases de 1 h 30 min con 13 profes invitados\n\n🗓️ HORARIO\n\nMARTES 12\n5:00 p. m. · Heels con Carolina Bonilla\n6:30 p. m. · Coreografía con Nai\n8:00 p. m. · Jazz Contemporáneo con Camilo Pardo\n\nMIÉRCOLES 13\n5:00 p. m. · Jazz Funk con Camilo Pardo\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Laura Casas\n\nJUEVES 14\n5:00 p. m. · Reggaetón con Carlos Santos\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Alejo Rivera\n\nVIERNES 15\n5:00 p. m. · Jazz Contempo con José Rincón\n6:30 p. m. · Reggaetón con Carlos Santos\n8:00 p. m. · Coreografía con Mafe Martínez\n\nSÁBADO 16\n2:00 p. m. · Commercial Dance con Kmo\n3:30 p. m. · Coreografía con Mafe Martínez\n5:00 p. m. · Reggaetón con Lala Correa\n6:30 p. m. · Stage Performance con Carl\n\nDOMINGO 17\n2:00 p. m. · Reggaetón con Carl\n3:30 p. m. · Coreografía con Lala Correa\n5:00 p. m. · Street Jazz con Blado\n\n💸 PREVENTA, del 7 al 31 de diciembre (members / externos)\n• Clase individual: $50.000 / $55.000\n• Paquete por día: $130.000 / $140.000\n• Paquete semana (19 clases): $275.000 / $300.000\n\n⚡ Entre más pronto compres, menos pagas: desde el 1 de enero suben los precios. Desliza hasta el final para ver todas las etapas 👉\n\n📲 Reserva tu cupo por WhatsApp al 311 780 0388 o escríbenos por DM. ¡Los cupos son limitados!\n\n📍 Bureo Dance Studio · Sede 127, Bogotá",
+        "preview": null,
+        "slides": 8
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Taller de Delosrios Movement - De los Ríos",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "otro"
+    ],
+    "organizer": "Bureo Dance Studio",
+    "venue": "Bureo Dance Studio Sede 127",
+    "address": null,
+    "area": null,
+    "date": "2027-01-14",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": "18:30",
+    "end_time": "20:00",
+    "prices": [
+      {
+        "label": "Preventa Members",
+        "amount_cop": 50000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Preventa Externos",
+        "amount_cop": 55000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Segunda Etapa Members",
+        "amount_cop": 55000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Segunda Etapa Externos",
+        "amount_cop": 60000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Precio Full Members",
+        "amount_cop": 60000,
+        "condition": "desde el 6 de enero"
+      },
+      {
+        "label": "Precio Full Externos",
+        "amount_cop": 65000,
+        "condition": "desde el 6 de enero"
+      }
+    ],
+    "artists": [
+      "De los Ríos"
+    ],
+    "activities": [
+      "clase de danza"
+    ],
+    "contact": "WhatsApp 3117800388",
+    "confidence": "high",
+    "doubts": [],
+    "id": "taller-de-delosrios-movement-de-los-rios-14-ene",
+    "account": "bureodancestudio",
+    "media": [
+      {
+        "post_id": "18196956478401540",
+        "permalink": "https://www.instagram.com/p/DgqmPr-iJz2/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-07T23:21:36+0000",
+        "flyer": "flyers/18196956478401540-3.webp",
+        "caption": "🔥 WORKSHOP DE APERTURA 2027 🔥\nInicia tu año bailando en nuestra Sede 127 ✨\n\n📅 Del martes 12 al domingo 17 de enero\n⏱️ Clases de 1 h 30 min con 13 profes invitados\n\n🗓️ HORARIO\n\nMARTES 12\n5:00 p. m. · Heels con Carolina Bonilla\n6:30 p. m. · Coreografía con Nai\n8:00 p. m. · Jazz Contemporáneo con Camilo Pardo\n\nMIÉRCOLES 13\n5:00 p. m. · Jazz Funk con Camilo Pardo\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Laura Casas\n\nJUEVES 14\n5:00 p. m. · Reggaetón con Carlos Santos\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Alejo Rivera\n\nVIERNES 15\n5:00 p. m. · Jazz Contempo con José Rincón\n6:30 p. m. · Reggaetón con Carlos Santos\n8:00 p. m. · Coreografía con Mafe Martínez\n\nSÁBADO 16\n2:00 p. m. · Commercial Dance con Kmo\n3:30 p. m. · Coreografía con Mafe Martínez\n5:00 p. m. · Reggaetón con Lala Correa\n6:30 p. m. · Stage Performance con Carl\n\nDOMINGO 17\n2:00 p. m. · Reggaetón con Carl\n3:30 p. m. · Coreografía con Lala Correa\n5:00 p. m. · Street Jazz con Blado\n\n💸 PREVENTA, del 7 al 31 de diciembre (members / externos)\n• Clase individual: $50.000 / $55.000\n• Paquete por día: $130.000 / $140.000\n• Paquete semana (19 clases): $275.000 / $300.000\n\n⚡ Entre más pronto compres, menos pagas: desde el 1 de enero suben los precios. Desliza hasta el final para ver todas las etapas 👉\n\n📲 Reserva tu cupo por WhatsApp al 311 780 0388 o escríbenos por DM. ¡Los cupos son limitados!\n\n📍 Bureo Dance Studio · Sede 127, Bogotá",
+        "preview": null,
+        "slides": 8
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Taller de Coreografía - Alejo Rivera",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "otro"
+    ],
+    "organizer": "Bureo Dance Studio",
+    "venue": "Bureo Dance Studio Sede 127",
+    "address": null,
+    "area": null,
+    "date": "2027-01-14",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": "20:00",
+    "end_time": "21:30",
+    "prices": [
+      {
+        "label": "Preventa Members",
+        "amount_cop": 50000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Preventa Externos",
+        "amount_cop": 55000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Segunda Etapa Members",
+        "amount_cop": 55000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Segunda Etapa Externos",
+        "amount_cop": 60000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Precio Full Members",
+        "amount_cop": 60000,
+        "condition": "desde el 6 de enero"
+      },
+      {
+        "label": "Precio Full Externos",
+        "amount_cop": 65000,
+        "condition": "desde el 6 de enero"
+      }
+    ],
+    "artists": [
+      "Alejo Rivera"
+    ],
+    "activities": [
+      "clase de coreografía"
+    ],
+    "contact": "WhatsApp 3117800388",
+    "confidence": "high",
+    "doubts": [],
+    "id": "taller-de-coreografia-alejo-rivera-14-ene",
+    "account": "bureodancestudio",
+    "media": [
+      {
+        "post_id": "18196956478401540",
+        "permalink": "https://www.instagram.com/p/DgqmPr-iJz2/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-07T23:21:36+0000",
+        "flyer": "flyers/18196956478401540-3.webp",
+        "caption": "🔥 WORKSHOP DE APERTURA 2027 🔥\nInicia tu año bailando en nuestra Sede 127 ✨\n\n📅 Del martes 12 al domingo 17 de enero\n⏱️ Clases de 1 h 30 min con 13 profes invitados\n\n🗓️ HORARIO\n\nMARTES 12\n5:00 p. m. · Heels con Carolina Bonilla\n6:30 p. m. · Coreografía con Nai\n8:00 p. m. · Jazz Contemporáneo con Camilo Pardo\n\nMIÉRCOLES 13\n5:00 p. m. · Jazz Funk con Camilo Pardo\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Laura Casas\n\nJUEVES 14\n5:00 p. m. · Reggaetón con Carlos Santos\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Alejo Rivera\n\nVIERNES 15\n5:00 p. m. · Jazz Contempo con José Rincón\n6:30 p. m. · Reggaetón con Carlos Santos\n8:00 p. m. · Coreografía con Mafe Martínez\n\nSÁBADO 16\n2:00 p. m. · Commercial Dance con Kmo\n3:30 p. m. · Coreografía con Mafe Martínez\n5:00 p. m. · Reggaetón con Lala Correa\n6:30 p. m. · Stage Performance con Carl\n\nDOMINGO 17\n2:00 p. m. · Reggaetón con Carl\n3:30 p. m. · Coreografía con Lala Correa\n5:00 p. m. · Street Jazz con Blado\n\n💸 PREVENTA, del 7 al 31 de diciembre (members / externos)\n• Clase individual: $50.000 / $55.000\n• Paquete por día: $130.000 / $140.000\n• Paquete semana (19 clases): $275.000 / $300.000\n\n⚡ Entre más pronto compres, menos pagas: desde el 1 de enero suben los precios. Desliza hasta el final para ver todas las etapas 👉\n\n📲 Reserva tu cupo por WhatsApp al 311 780 0388 o escríbenos por DM. ¡Los cupos son limitados!\n\n📍 Bureo Dance Studio · Sede 127, Bogotá",
+        "preview": null,
+        "slides": 8
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Taller de Jazz Contempo - José Rincón",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "otro"
+    ],
+    "organizer": "Bureo Dance Studio",
+    "venue": "Bureo Dance Studio Sede 127",
+    "address": null,
+    "area": null,
+    "date": "2027-01-15",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": "17:00",
+    "end_time": "18:30",
+    "prices": [
+      {
+        "label": "Preventa Members",
+        "amount_cop": 50000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Preventa Externos",
+        "amount_cop": 55000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Segunda Etapa Members",
+        "amount_cop": 55000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Segunda Etapa Externos",
+        "amount_cop": 60000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Precio Full Members",
+        "amount_cop": 60000,
+        "condition": "desde el 6 de enero"
+      },
+      {
+        "label": "Precio Full Externos",
+        "amount_cop": 65000,
+        "condition": "desde el 6 de enero"
+      }
+    ],
+    "artists": [
+      "José Rincón"
+    ],
+    "activities": [
+      "clase de jazz contemporáneo"
+    ],
+    "contact": "WhatsApp 3117800388",
+    "confidence": "high",
+    "doubts": [],
+    "id": "taller-de-jazz-contempo-jose-rincon-15-ene",
+    "account": "bureodancestudio",
+    "media": [
+      {
+        "post_id": "18196956478401540",
+        "permalink": "https://www.instagram.com/p/DgqmPr-iJz2/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-07T23:21:36+0000",
+        "flyer": "flyers/18196956478401540-4.webp",
+        "caption": "🔥 WORKSHOP DE APERTURA 2027 🔥\nInicia tu año bailando en nuestra Sede 127 ✨\n\n📅 Del martes 12 al domingo 17 de enero\n⏱️ Clases de 1 h 30 min con 13 profes invitados\n\n🗓️ HORARIO\n\nMARTES 12\n5:00 p. m. · Heels con Carolina Bonilla\n6:30 p. m. · Coreografía con Nai\n8:00 p. m. · Jazz Contemporáneo con Camilo Pardo\n\nMIÉRCOLES 13\n5:00 p. m. · Jazz Funk con Camilo Pardo\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Laura Casas\n\nJUEVES 14\n5:00 p. m. · Reggaetón con Carlos Santos\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Alejo Rivera\n\nVIERNES 15\n5:00 p. m. · Jazz Contempo con José Rincón\n6:30 p. m. · Reggaetón con Carlos Santos\n8:00 p. m. · Coreografía con Mafe Martínez\n\nSÁBADO 16\n2:00 p. m. · Commercial Dance con Kmo\n3:30 p. m. · Coreografía con Mafe Martínez\n5:00 p. m. · Reggaetón con Lala Correa\n6:30 p. m. · Stage Performance con Carl\n\nDOMINGO 17\n2:00 p. m. · Reggaetón con Carl\n3:30 p. m. · Coreografía con Lala Correa\n5:00 p. m. · Street Jazz con Blado\n\n💸 PREVENTA, del 7 al 31 de diciembre (members / externos)\n• Clase individual: $50.000 / $55.000\n• Paquete por día: $130.000 / $140.000\n• Paquete semana (19 clases): $275.000 / $300.000\n\n⚡ Entre más pronto compres, menos pagas: desde el 1 de enero suben los precios. Desliza hasta el final para ver todas las etapas 👉\n\n📲 Reserva tu cupo por WhatsApp al 311 780 0388 o escríbenos por DM. ¡Los cupos son limitados!\n\n📍 Bureo Dance Studio · Sede 127, Bogotá",
+        "preview": null,
+        "slides": 8
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Taller de Reggaetón - Carlos Santos",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "urbano"
+    ],
+    "organizer": "Bureo Dance Studio",
+    "venue": "Bureo Dance Studio Sede 127",
+    "address": null,
+    "area": null,
+    "date": "2027-01-15",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": "18:30",
+    "end_time": "20:00",
+    "prices": [
+      {
+        "label": "Preventa Members",
+        "amount_cop": 50000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Preventa Externos",
+        "amount_cop": 55000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Segunda Etapa Members",
+        "amount_cop": 55000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Segunda Etapa Externos",
+        "amount_cop": 60000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Precio Full Members",
+        "amount_cop": 60000,
+        "condition": "desde el 6 de enero"
+      },
+      {
+        "label": "Precio Full Externos",
+        "amount_cop": 65000,
+        "condition": "desde el 6 de enero"
+      }
+    ],
+    "artists": [
+      "Carlos Santos"
+    ],
+    "activities": [
+      "clase de reggaetón"
+    ],
+    "contact": "WhatsApp 3117800388",
+    "confidence": "high",
+    "doubts": [],
+    "id": "taller-de-reggaeton-carlos-santos-15-ene",
+    "account": "bureodancestudio",
+    "media": [
+      {
+        "post_id": "18196956478401540",
+        "permalink": "https://www.instagram.com/p/DgqmPr-iJz2/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-07T23:21:36+0000",
+        "flyer": "flyers/18196956478401540-4.webp",
+        "caption": "🔥 WORKSHOP DE APERTURA 2027 🔥\nInicia tu año bailando en nuestra Sede 127 ✨\n\n📅 Del martes 12 al domingo 17 de enero\n⏱️ Clases de 1 h 30 min con 13 profes invitados\n\n🗓️ HORARIO\n\nMARTES 12\n5:00 p. m. · Heels con Carolina Bonilla\n6:30 p. m. · Coreografía con Nai\n8:00 p. m. · Jazz Contemporáneo con Camilo Pardo\n\nMIÉRCOLES 13\n5:00 p. m. · Jazz Funk con Camilo Pardo\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Laura Casas\n\nJUEVES 14\n5:00 p. m. · Reggaetón con Carlos Santos\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Alejo Rivera\n\nVIERNES 15\n5:00 p. m. · Jazz Contempo con José Rincón\n6:30 p. m. · Reggaetón con Carlos Santos\n8:00 p. m. · Coreografía con Mafe Martínez\n\nSÁBADO 16\n2:00 p. m. · Commercial Dance con Kmo\n3:30 p. m. · Coreografía con Mafe Martínez\n5:00 p. m. · Reggaetón con Lala Correa\n6:30 p. m. · Stage Performance con Carl\n\nDOMINGO 17\n2:00 p. m. · Reggaetón con Carl\n3:30 p. m. · Coreografía con Lala Correa\n5:00 p. m. · Street Jazz con Blado\n\n💸 PREVENTA, del 7 al 31 de diciembre (members / externos)\n• Clase individual: $50.000 / $55.000\n• Paquete por día: $130.000 / $140.000\n• Paquete semana (19 clases): $275.000 / $300.000\n\n⚡ Entre más pronto compres, menos pagas: desde el 1 de enero suben los precios. Desliza hasta el final para ver todas las etapas 👉\n\n📲 Reserva tu cupo por WhatsApp al 311 780 0388 o escríbenos por DM. ¡Los cupos son limitados!\n\n📍 Bureo Dance Studio · Sede 127, Bogotá",
+        "preview": null,
+        "slides": 8
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Taller de Coreografía - Mafe Martínez",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "otro"
+    ],
+    "organizer": "Bureo Dance Studio",
+    "venue": "Bureo Dance Studio Sede 127",
+    "address": null,
+    "area": null,
+    "date": "2027-01-15",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": "20:00",
+    "end_time": "21:30",
+    "prices": [
+      {
+        "label": "Preventa Members",
+        "amount_cop": 50000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Preventa Externos",
+        "amount_cop": 55000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Segunda Etapa Members",
+        "amount_cop": 55000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Segunda Etapa Externos",
+        "amount_cop": 60000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Precio Full Members",
+        "amount_cop": 60000,
+        "condition": "desde el 6 de enero"
+      },
+      {
+        "label": "Precio Full Externos",
+        "amount_cop": 65000,
+        "condition": "desde el 6 de enero"
+      }
+    ],
+    "artists": [
+      "Mafe Martínez"
+    ],
+    "activities": [
+      "clase de coreografía"
+    ],
+    "contact": "WhatsApp 3117800388",
+    "confidence": "high",
+    "doubts": [],
+    "id": "taller-de-coreografia-mafe-martinez-15-ene",
+    "account": "bureodancestudio",
+    "media": [
+      {
+        "post_id": "18196956478401540",
+        "permalink": "https://www.instagram.com/p/DgqmPr-iJz2/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-07T23:21:36+0000",
+        "flyer": "flyers/18196956478401540-4.webp",
+        "caption": "🔥 WORKSHOP DE APERTURA 2027 🔥\nInicia tu año bailando en nuestra Sede 127 ✨\n\n📅 Del martes 12 al domingo 17 de enero\n⏱️ Clases de 1 h 30 min con 13 profes invitados\n\n🗓️ HORARIO\n\nMARTES 12\n5:00 p. m. · Heels con Carolina Bonilla\n6:30 p. m. · Coreografía con Nai\n8:00 p. m. · Jazz Contemporáneo con Camilo Pardo\n\nMIÉRCOLES 13\n5:00 p. m. · Jazz Funk con Camilo Pardo\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Laura Casas\n\nJUEVES 14\n5:00 p. m. · Reggaetón con Carlos Santos\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Alejo Rivera\n\nVIERNES 15\n5:00 p. m. · Jazz Contempo con José Rincón\n6:30 p. m. · Reggaetón con Carlos Santos\n8:00 p. m. · Coreografía con Mafe Martínez\n\nSÁBADO 16\n2:00 p. m. · Commercial Dance con Kmo\n3:30 p. m. · Coreografía con Mafe Martínez\n5:00 p. m. · Reggaetón con Lala Correa\n6:30 p. m. · Stage Performance con Carl\n\nDOMINGO 17\n2:00 p. m. · Reggaetón con Carl\n3:30 p. m. · Coreografía con Lala Correa\n5:00 p. m. · Street Jazz con Blado\n\n💸 PREVENTA, del 7 al 31 de diciembre (members / externos)\n• Clase individual: $50.000 / $55.000\n• Paquete por día: $130.000 / $140.000\n• Paquete semana (19 clases): $275.000 / $300.000\n\n⚡ Entre más pronto compres, menos pagas: desde el 1 de enero suben los precios. Desliza hasta el final para ver todas las etapas 👉\n\n📲 Reserva tu cupo por WhatsApp al 311 780 0388 o escríbenos por DM. ¡Los cupos son limitados!\n\n📍 Bureo Dance Studio · Sede 127, Bogotá",
+        "preview": null,
+        "slides": 8
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Taller de Commercial Dance - Kmo",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "urbano"
+    ],
+    "organizer": "Bureo Dance Studio",
+    "venue": "Bureo Dance Studio Sede 127",
+    "address": null,
+    "area": null,
+    "date": "2027-01-16",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "14:00",
+    "end_time": "15:30",
+    "prices": [
+      {
+        "label": "Preventa Members",
+        "amount_cop": 50000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Preventa Externos",
+        "amount_cop": 55000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Segunda Etapa Members",
+        "amount_cop": 55000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Segunda Etapa Externos",
+        "amount_cop": 60000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Precio Full Members",
+        "amount_cop": 60000,
+        "condition": "desde el 6 de enero"
+      },
+      {
+        "label": "Precio Full Externos",
+        "amount_cop": 65000,
+        "condition": "desde el 6 de enero"
+      }
+    ],
+    "artists": [
+      "Kmo"
+    ],
+    "activities": [
+      "clase de commercial dance"
+    ],
+    "contact": "WhatsApp 3117800388",
+    "confidence": "high",
+    "doubts": [],
+    "id": "taller-de-commercial-dance-kmo-16-ene",
+    "account": "bureodancestudio",
+    "media": [
+      {
+        "post_id": "18196956478401540",
+        "permalink": "https://www.instagram.com/p/DgqmPr-iJz2/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-07T23:21:36+0000",
+        "flyer": "flyers/18196956478401540-5.webp",
+        "caption": "🔥 WORKSHOP DE APERTURA 2027 🔥\nInicia tu año bailando en nuestra Sede 127 ✨\n\n📅 Del martes 12 al domingo 17 de enero\n⏱️ Clases de 1 h 30 min con 13 profes invitados\n\n🗓️ HORARIO\n\nMARTES 12\n5:00 p. m. · Heels con Carolina Bonilla\n6:30 p. m. · Coreografía con Nai\n8:00 p. m. · Jazz Contemporáneo con Camilo Pardo\n\nMIÉRCOLES 13\n5:00 p. m. · Jazz Funk con Camilo Pardo\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Laura Casas\n\nJUEVES 14\n5:00 p. m. · Reggaetón con Carlos Santos\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Alejo Rivera\n\nVIERNES 15\n5:00 p. m. · Jazz Contempo con José Rincón\n6:30 p. m. · Reggaetón con Carlos Santos\n8:00 p. m. · Coreografía con Mafe Martínez\n\nSÁBADO 16\n2:00 p. m. · Commercial Dance con Kmo\n3:30 p. m. · Coreografía con Mafe Martínez\n5:00 p. m. · Reggaetón con Lala Correa\n6:30 p. m. · Stage Performance con Carl\n\nDOMINGO 17\n2:00 p. m. · Reggaetón con Carl\n3:30 p. m. · Coreografía con Lala Correa\n5:00 p. m. · Street Jazz con Blado\n\n💸 PREVENTA, del 7 al 31 de diciembre (members / externos)\n• Clase individual: $50.000 / $55.000\n• Paquete por día: $130.000 / $140.000\n• Paquete semana (19 clases): $275.000 / $300.000\n\n⚡ Entre más pronto compres, menos pagas: desde el 1 de enero suben los precios. Desliza hasta el final para ver todas las etapas 👉\n\n📲 Reserva tu cupo por WhatsApp al 311 780 0388 o escríbenos por DM. ¡Los cupos son limitados!\n\n📍 Bureo Dance Studio · Sede 127, Bogotá",
+        "preview": null,
+        "slides": 8
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Taller de Coreografía - Mafe Martínez",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "otro"
+    ],
+    "organizer": "Bureo Dance Studio",
+    "venue": "Bureo Dance Studio Sede 127",
+    "address": null,
+    "area": null,
+    "date": "2027-01-16",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "15:30",
+    "end_time": "17:00",
+    "prices": [
+      {
+        "label": "Preventa Members",
+        "amount_cop": 50000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Preventa Externos",
+        "amount_cop": 55000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Segunda Etapa Members",
+        "amount_cop": 55000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Segunda Etapa Externos",
+        "amount_cop": 60000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Precio Full Members",
+        "amount_cop": 60000,
+        "condition": "desde el 6 de enero"
+      },
+      {
+        "label": "Precio Full Externos",
+        "amount_cop": 65000,
+        "condition": "desde el 6 de enero"
+      }
+    ],
+    "artists": [
+      "Mafe Martínez"
+    ],
+    "activities": [
+      "clase de coreografía"
+    ],
+    "contact": "WhatsApp 3117800388",
+    "confidence": "high",
+    "doubts": [],
+    "id": "taller-de-coreografia-mafe-martinez-16-ene",
+    "account": "bureodancestudio",
+    "media": [
+      {
+        "post_id": "18196956478401540",
+        "permalink": "https://www.instagram.com/p/DgqmPr-iJz2/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-07T23:21:36+0000",
+        "flyer": "flyers/18196956478401540-5.webp",
+        "caption": "🔥 WORKSHOP DE APERTURA 2027 🔥\nInicia tu año bailando en nuestra Sede 127 ✨\n\n📅 Del martes 12 al domingo 17 de enero\n⏱️ Clases de 1 h 30 min con 13 profes invitados\n\n🗓️ HORARIO\n\nMARTES 12\n5:00 p. m. · Heels con Carolina Bonilla\n6:30 p. m. · Coreografía con Nai\n8:00 p. m. · Jazz Contemporáneo con Camilo Pardo\n\nMIÉRCOLES 13\n5:00 p. m. · Jazz Funk con Camilo Pardo\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Laura Casas\n\nJUEVES 14\n5:00 p. m. · Reggaetón con Carlos Santos\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Alejo Rivera\n\nVIERNES 15\n5:00 p. m. · Jazz Contempo con José Rincón\n6:30 p. m. · Reggaetón con Carlos Santos\n8:00 p. m. · Coreografía con Mafe Martínez\n\nSÁBADO 16\n2:00 p. m. · Commercial Dance con Kmo\n3:30 p. m. · Coreografía con Mafe Martínez\n5:00 p. m. · Reggaetón con Lala Correa\n6:30 p. m. · Stage Performance con Carl\n\nDOMINGO 17\n2:00 p. m. · Reggaetón con Carl\n3:30 p. m. · Coreografía con Lala Correa\n5:00 p. m. · Street Jazz con Blado\n\n💸 PREVENTA, del 7 al 31 de diciembre (members / externos)\n• Clase individual: $50.000 / $55.000\n• Paquete por día: $130.000 / $140.000\n• Paquete semana (19 clases): $275.000 / $300.000\n\n⚡ Entre más pronto compres, menos pagas: desde el 1 de enero suben los precios. Desliza hasta el final para ver todas las etapas 👉\n\n📲 Reserva tu cupo por WhatsApp al 311 780 0388 o escríbenos por DM. ¡Los cupos son limitados!\n\n📍 Bureo Dance Studio · Sede 127, Bogotá",
+        "preview": null,
+        "slides": 8
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Taller de Reggaetón - Lala Correa",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "urbano"
+    ],
+    "organizer": "Bureo Dance Studio",
+    "venue": "Bureo Dance Studio Sede 127",
+    "address": null,
+    "area": null,
+    "date": "2027-01-16",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "17:00",
+    "end_time": "18:30",
+    "prices": [
+      {
+        "label": "Preventa Members",
+        "amount_cop": 50000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Preventa Externos",
+        "amount_cop": 55000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Segunda Etapa Members",
+        "amount_cop": 55000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Segunda Etapa Externos",
+        "amount_cop": 60000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Precio Full Members",
+        "amount_cop": 60000,
+        "condition": "desde el 6 de enero"
+      },
+      {
+        "label": "Precio Full Externos",
+        "amount_cop": 65000,
+        "condition": "desde el 6 de enero"
+      }
+    ],
+    "artists": [
+      "Lala Correa"
+    ],
+    "activities": [
+      "clase de reggaetón"
+    ],
+    "contact": "WhatsApp 3117800388",
+    "confidence": "high",
+    "doubts": [],
+    "id": "taller-de-reggaeton-lala-correa-16-ene",
+    "account": "bureodancestudio",
+    "media": [
+      {
+        "post_id": "18196956478401540",
+        "permalink": "https://www.instagram.com/p/DgqmPr-iJz2/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-07T23:21:36+0000",
+        "flyer": "flyers/18196956478401540-5.webp",
+        "caption": "🔥 WORKSHOP DE APERTURA 2027 🔥\nInicia tu año bailando en nuestra Sede 127 ✨\n\n📅 Del martes 12 al domingo 17 de enero\n⏱️ Clases de 1 h 30 min con 13 profes invitados\n\n🗓️ HORARIO\n\nMARTES 12\n5:00 p. m. · Heels con Carolina Bonilla\n6:30 p. m. · Coreografía con Nai\n8:00 p. m. · Jazz Contemporáneo con Camilo Pardo\n\nMIÉRCOLES 13\n5:00 p. m. · Jazz Funk con Camilo Pardo\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Laura Casas\n\nJUEVES 14\n5:00 p. m. · Reggaetón con Carlos Santos\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Alejo Rivera\n\nVIERNES 15\n5:00 p. m. · Jazz Contempo con José Rincón\n6:30 p. m. · Reggaetón con Carlos Santos\n8:00 p. m. · Coreografía con Mafe Martínez\n\nSÁBADO 16\n2:00 p. m. · Commercial Dance con Kmo\n3:30 p. m. · Coreografía con Mafe Martínez\n5:00 p. m. · Reggaetón con Lala Correa\n6:30 p. m. · Stage Performance con Carl\n\nDOMINGO 17\n2:00 p. m. · Reggaetón con Carl\n3:30 p. m. · Coreografía con Lala Correa\n5:00 p. m. · Street Jazz con Blado\n\n💸 PREVENTA, del 7 al 31 de diciembre (members / externos)\n• Clase individual: $50.000 / $55.000\n• Paquete por día: $130.000 / $140.000\n• Paquete semana (19 clases): $275.000 / $300.000\n\n⚡ Entre más pronto compres, menos pagas: desde el 1 de enero suben los precios. Desliza hasta el final para ver todas las etapas 👉\n\n📲 Reserva tu cupo por WhatsApp al 311 780 0388 o escríbenos por DM. ¡Los cupos son limitados!\n\n📍 Bureo Dance Studio · Sede 127, Bogotá",
+        "preview": null,
+        "slides": 8
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Taller de Stage Performance - Carl",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "otro"
+    ],
+    "organizer": "Bureo Dance Studio",
+    "venue": "Bureo Dance Studio Sede 127",
+    "address": null,
+    "area": null,
+    "date": "2027-01-16",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "18:30",
+    "end_time": "20:00",
+    "prices": [
+      {
+        "label": "Preventa Members",
+        "amount_cop": 50000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Preventa Externos",
+        "amount_cop": 55000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Segunda Etapa Members",
+        "amount_cop": 55000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Segunda Etapa Externos",
+        "amount_cop": 60000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Precio Full Members",
+        "amount_cop": 60000,
+        "condition": "desde el 6 de enero"
+      },
+      {
+        "label": "Precio Full Externos",
+        "amount_cop": 65000,
+        "condition": "desde el 6 de enero"
+      }
+    ],
+    "artists": [
+      "Carl"
+    ],
+    "activities": [
+      "clase de stage performance"
+    ],
+    "contact": "WhatsApp 3117800388",
+    "confidence": "high",
+    "doubts": [],
+    "id": "taller-de-stage-performance-carl-16-ene",
+    "account": "bureodancestudio",
+    "media": [
+      {
+        "post_id": "18196956478401540",
+        "permalink": "https://www.instagram.com/p/DgqmPr-iJz2/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-07T23:21:36+0000",
+        "flyer": "flyers/18196956478401540-5.webp",
+        "caption": "🔥 WORKSHOP DE APERTURA 2027 🔥\nInicia tu año bailando en nuestra Sede 127 ✨\n\n📅 Del martes 12 al domingo 17 de enero\n⏱️ Clases de 1 h 30 min con 13 profes invitados\n\n🗓️ HORARIO\n\nMARTES 12\n5:00 p. m. · Heels con Carolina Bonilla\n6:30 p. m. · Coreografía con Nai\n8:00 p. m. · Jazz Contemporáneo con Camilo Pardo\n\nMIÉRCOLES 13\n5:00 p. m. · Jazz Funk con Camilo Pardo\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Laura Casas\n\nJUEVES 14\n5:00 p. m. · Reggaetón con Carlos Santos\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Alejo Rivera\n\nVIERNES 15\n5:00 p. m. · Jazz Contempo con José Rincón\n6:30 p. m. · Reggaetón con Carlos Santos\n8:00 p. m. · Coreografía con Mafe Martínez\n\nSÁBADO 16\n2:00 p. m. · Commercial Dance con Kmo\n3:30 p. m. · Coreografía con Mafe Martínez\n5:00 p. m. · Reggaetón con Lala Correa\n6:30 p. m. · Stage Performance con Carl\n\nDOMINGO 17\n2:00 p. m. · Reggaetón con Carl\n3:30 p. m. · Coreografía con Lala Correa\n5:00 p. m. · Street Jazz con Blado\n\n💸 PREVENTA, del 7 al 31 de diciembre (members / externos)\n• Clase individual: $50.000 / $55.000\n• Paquete por día: $130.000 / $140.000\n• Paquete semana (19 clases): $275.000 / $300.000\n\n⚡ Entre más pronto compres, menos pagas: desde el 1 de enero suben los precios. Desliza hasta el final para ver todas las etapas 👉\n\n📲 Reserva tu cupo por WhatsApp al 311 780 0388 o escríbenos por DM. ¡Los cupos son limitados!\n\n📍 Bureo Dance Studio · Sede 127, Bogotá",
+        "preview": null,
+        "slides": 8
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Taller de Reggaetón - Carl",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "urbano"
+    ],
+    "organizer": "Bureo Dance Studio",
+    "venue": "Bureo Dance Studio Sede 127",
+    "address": null,
+    "area": null,
+    "date": "2027-01-17",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "domingo",
+    "start_time": "14:00",
+    "end_time": "15:30",
+    "prices": [
+      {
+        "label": "Preventa Members",
+        "amount_cop": 50000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Preventa Externos",
+        "amount_cop": 55000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Segunda Etapa Members",
+        "amount_cop": 55000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Segunda Etapa Externos",
+        "amount_cop": 60000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Precio Full Members",
+        "amount_cop": 60000,
+        "condition": "desde el 6 de enero"
+      },
+      {
+        "label": "Precio Full Externos",
+        "amount_cop": 65000,
+        "condition": "desde el 6 de enero"
+      }
+    ],
+    "artists": [
+      "Carl"
+    ],
+    "activities": [
+      "clase de reggaetón"
+    ],
+    "contact": "WhatsApp 3117800388",
+    "confidence": "high",
+    "doubts": [],
+    "id": "taller-de-reggaeton-carl-17-ene",
+    "account": "bureodancestudio",
+    "media": [
+      {
+        "post_id": "18196956478401540",
+        "permalink": "https://www.instagram.com/p/DgqmPr-iJz2/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-07T23:21:36+0000",
+        "flyer": "flyers/18196956478401540-6.webp",
+        "caption": "🔥 WORKSHOP DE APERTURA 2027 🔥\nInicia tu año bailando en nuestra Sede 127 ✨\n\n📅 Del martes 12 al domingo 17 de enero\n⏱️ Clases de 1 h 30 min con 13 profes invitados\n\n🗓️ HORARIO\n\nMARTES 12\n5:00 p. m. · Heels con Carolina Bonilla\n6:30 p. m. · Coreografía con Nai\n8:00 p. m. · Jazz Contemporáneo con Camilo Pardo\n\nMIÉRCOLES 13\n5:00 p. m. · Jazz Funk con Camilo Pardo\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Laura Casas\n\nJUEVES 14\n5:00 p. m. · Reggaetón con Carlos Santos\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Alejo Rivera\n\nVIERNES 15\n5:00 p. m. · Jazz Contempo con José Rincón\n6:30 p. m. · Reggaetón con Carlos Santos\n8:00 p. m. · Coreografía con Mafe Martínez\n\nSÁBADO 16\n2:00 p. m. · Commercial Dance con Kmo\n3:30 p. m. · Coreografía con Mafe Martínez\n5:00 p. m. · Reggaetón con Lala Correa\n6:30 p. m. · Stage Performance con Carl\n\nDOMINGO 17\n2:00 p. m. · Reggaetón con Carl\n3:30 p. m. · Coreografía con Lala Correa\n5:00 p. m. · Street Jazz con Blado\n\n💸 PREVENTA, del 7 al 31 de diciembre (members / externos)\n• Clase individual: $50.000 / $55.000\n• Paquete por día: $130.000 / $140.000\n• Paquete semana (19 clases): $275.000 / $300.000\n\n⚡ Entre más pronto compres, menos pagas: desde el 1 de enero suben los precios. Desliza hasta el final para ver todas las etapas 👉\n\n📲 Reserva tu cupo por WhatsApp al 311 780 0388 o escríbenos por DM. ¡Los cupos son limitados!\n\n📍 Bureo Dance Studio · Sede 127, Bogotá",
+        "preview": null,
+        "slides": 8
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Taller de Coreografía - Lala Correa",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "otro"
+    ],
+    "organizer": "Bureo Dance Studio",
+    "venue": "Bureo Dance Studio Sede 127",
+    "address": null,
+    "area": null,
+    "date": "2027-01-17",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "domingo",
+    "start_time": "15:30",
+    "end_time": "17:00",
+    "prices": [
+      {
+        "label": "Preventa Members",
+        "amount_cop": 50000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Preventa Externos",
+        "amount_cop": 55000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Segunda Etapa Members",
+        "amount_cop": 55000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Segunda Etapa Externos",
+        "amount_cop": 60000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Precio Full Members",
+        "amount_cop": 60000,
+        "condition": "desde el 6 de enero"
+      },
+      {
+        "label": "Precio Full Externos",
+        "amount_cop": 65000,
+        "condition": "desde el 6 de enero"
+      }
+    ],
+    "artists": [
+      "Lala Correa"
+    ],
+    "activities": [
+      "clase de coreografía"
+    ],
+    "contact": "WhatsApp 3117800388",
+    "confidence": "high",
+    "doubts": [],
+    "id": "taller-de-coreografia-lala-correa-17-ene",
+    "account": "bureodancestudio",
+    "media": [
+      {
+        "post_id": "18196956478401540",
+        "permalink": "https://www.instagram.com/p/DgqmPr-iJz2/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-07T23:21:36+0000",
+        "flyer": "flyers/18196956478401540-6.webp",
+        "caption": "🔥 WORKSHOP DE APERTURA 2027 🔥\nInicia tu año bailando en nuestra Sede 127 ✨\n\n📅 Del martes 12 al domingo 17 de enero\n⏱️ Clases de 1 h 30 min con 13 profes invitados\n\n🗓️ HORARIO\n\nMARTES 12\n5:00 p. m. · Heels con Carolina Bonilla\n6:30 p. m. · Coreografía con Nai\n8:00 p. m. · Jazz Contemporáneo con Camilo Pardo\n\nMIÉRCOLES 13\n5:00 p. m. · Jazz Funk con Camilo Pardo\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Laura Casas\n\nJUEVES 14\n5:00 p. m. · Reggaetón con Carlos Santos\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Alejo Rivera\n\nVIERNES 15\n5:00 p. m. · Jazz Contempo con José Rincón\n6:30 p. m. · Reggaetón con Carlos Santos\n8:00 p. m. · Coreografía con Mafe Martínez\n\nSÁBADO 16\n2:00 p. m. · Commercial Dance con Kmo\n3:30 p. m. · Coreografía con Mafe Martínez\n5:00 p. m. · Reggaetón con Lala Correa\n6:30 p. m. · Stage Performance con Carl\n\nDOMINGO 17\n2:00 p. m. · Reggaetón con Carl\n3:30 p. m. · Coreografía con Lala Correa\n5:00 p. m. · Street Jazz con Blado\n\n💸 PREVENTA, del 7 al 31 de diciembre (members / externos)\n• Clase individual: $50.000 / $55.000\n• Paquete por día: $130.000 / $140.000\n• Paquete semana (19 clases): $275.000 / $300.000\n\n⚡ Entre más pronto compres, menos pagas: desde el 1 de enero suben los precios. Desliza hasta el final para ver todas las etapas 👉\n\n📲 Reserva tu cupo por WhatsApp al 311 780 0388 o escríbenos por DM. ¡Los cupos son limitados!\n\n📍 Bureo Dance Studio · Sede 127, Bogotá",
+        "preview": null,
+        "slides": 8
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Taller de Street Jazz - Blado",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "otro"
+    ],
+    "organizer": "Bureo Dance Studio",
+    "venue": "Bureo Dance Studio Sede 127",
+    "address": null,
+    "area": null,
+    "date": "2027-01-17",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "domingo",
+    "start_time": "17:00",
+    "end_time": "18:30",
+    "prices": [
+      {
+        "label": "Preventa Members",
+        "amount_cop": 50000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Preventa Externos",
+        "amount_cop": 55000,
+        "condition": "hasta el 31 de diciembre"
+      },
+      {
+        "label": "Segunda Etapa Members",
+        "amount_cop": 55000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Segunda Etapa Externos",
+        "amount_cop": 60000,
+        "condition": "del 1 al 5 de enero"
+      },
+      {
+        "label": "Precio Full Members",
+        "amount_cop": 60000,
+        "condition": "desde el 6 de enero"
+      },
+      {
+        "label": "Precio Full Externos",
+        "amount_cop": 65000,
+        "condition": "desde el 6 de enero"
+      }
+    ],
+    "artists": [
+      "Blado"
+    ],
+    "activities": [
+      "clase de street jazz"
+    ],
+    "contact": "WhatsApp 3117800388",
+    "confidence": "high",
+    "doubts": [],
+    "id": "taller-de-street-jazz-blado-17-ene",
+    "account": "bureodancestudio",
+    "media": [
+      {
+        "post_id": "18196956478401540",
+        "permalink": "https://www.instagram.com/p/DgqmPr-iJz2/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-07T23:21:36+0000",
+        "flyer": "flyers/18196956478401540-6.webp",
+        "caption": "🔥 WORKSHOP DE APERTURA 2027 🔥\nInicia tu año bailando en nuestra Sede 127 ✨\n\n📅 Del martes 12 al domingo 17 de enero\n⏱️ Clases de 1 h 30 min con 13 profes invitados\n\n🗓️ HORARIO\n\nMARTES 12\n5:00 p. m. · Heels con Carolina Bonilla\n6:30 p. m. · Coreografía con Nai\n8:00 p. m. · Jazz Contemporáneo con Camilo Pardo\n\nMIÉRCOLES 13\n5:00 p. m. · Jazz Funk con Camilo Pardo\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Laura Casas\n\nJUEVES 14\n5:00 p. m. · Reggaetón con Carlos Santos\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Alejo Rivera\n\nVIERNES 15\n5:00 p. m. · Jazz Contempo con José Rincón\n6:30 p. m. · Reggaetón con Carlos Santos\n8:00 p. m. · Coreografía con Mafe Martínez\n\nSÁBADO 16\n2:00 p. m. · Commercial Dance con Kmo\n3:30 p. m. · Coreografía con Mafe Martínez\n5:00 p. m. · Reggaetón con Lala Correa\n6:30 p. m. · Stage Performance con Carl\n\nDOMINGO 17\n2:00 p. m. · Reggaetón con Carl\n3:30 p. m. · Coreografía con Lala Correa\n5:00 p. m. · Street Jazz con Blado\n\n💸 PREVENTA, del 7 al 31 de diciembre (members / externos)\n• Clase individual: $50.000 / $55.000\n• Paquete por día: $130.000 / $140.000\n• Paquete semana (19 clases): $275.000 / $300.000\n\n⚡ Entre más pronto compres, menos pagas: desde el 1 de enero suben los precios. Desliza hasta el final para ver todas las etapas 👉\n\n📲 Reserva tu cupo por WhatsApp al 311 780 0388 o escríbenos por DM. ¡Los cupos son limitados!\n\n📍 Bureo Dance Studio · Sede 127, Bogotá",
+        "preview": null,
+        "slides": 8
+      }
+    ],
+    "bar": false
   },
   {
     "title": "Reyes de la Salsa 2027",
