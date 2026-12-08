@@ -2721,6 +2721,49 @@
     "bar": true
   },
   {
+    "title": "Taller Expandiendo el Movimiento",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "otro"
+    ],
+    "organizer": "La Casona de la Danza",
+    "venue": "La Casona de la Danza",
+    "address": "Cra 1 No. 17-01",
+    "area": null,
+    "date": "2026-10-07",
+    "end_date": "2026-10-08",
+    "sessions": null,
+    "weekday": "miércoles",
+    "start_time": "10:00",
+    "end_time": "12:00",
+    "prices": [],
+    "artists": [],
+    "activities": [
+      "taller"
+    ],
+    "contact": "www.danzaenlaciudad.gov.co",
+    "confidence": "high",
+    "doubts": [
+      "sin precio explícito"
+    ],
+    "id": "taller-expandiendo-el-movimiento-7-oct",
+    "account": "danzaenlaciudad",
+    "media": [
+      {
+        "post_id": "18380887969228934",
+        "permalink": "https://www.instagram.com/p/Dd92TeoCUUO/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-01T21:13:19+0000",
+        "flyer": "archive/flyers/18380887969228934-1.webp",
+        "caption": "Octubre trae nuevas formas de moverse, sentir y crear. ✨\r\n\r\nEn La Casona de la Danza, el cuerpo es la puerta de entrada a experiencias que invitan a explorar el movimiento, despertar la imaginación y encontrarse con otras personas a través de la danza. 💫\r\n\r\nEste mes, déjese sorprender por una programación pensada para experimentar, aprender y disfrutar el movimiento desde diferentes perspectivas. Talleres, encuentros y experiencias donde cada paso puede convertirse en una nueva manera de expresarse. 🌿\r\n\r\nHaga una pausa, escuche su cuerpo y anímese a descubrir todo lo que puede pasar cuando el movimiento toma el espacio. 💃🕺\r\n\r\n📍 Deslice y explore la programación de octubre.\r\n\r\n#CasonaDeLaDanza #BogotáMiCiudadMiCasa",
+        "preview": null,
+        "slides": 19
+      }
+    ],
+    "bar": false
+  },
+  {
     "title": "NOCHE DE SALSA Y BACHATA EN A SEIS MANOS",
     "event_type": "party",
     "is_recurring": false,
@@ -2780,6 +2823,257 @@
         "published": "2026-10-03T16:17:08+0000",
         "flyer": "archive/flyers/18106951804945310-0.webp",
         "caption": "💃🔥 ¡MIÉRCOLES 07 de octubre • 7:00 P.M.\nNOCHE DE SALSA Y BACHATA EN A SEIS MANOS! \n\n¿Mitad de semana? ¡Perfecta excusa para bailar! Con el mejor profe esteban_1024\n\nVen a aprender, practicar y disfrutar una noche llena de salsa, bachata, buena música y mucho sabor. No importa si estás empezando o ya tienes tus pasos: aquí vienes a bailar, soltar el cuerpo y pasarla bueno. \n\n📅 Miércoles 7 de octubre\n⏰ 7:00 p. m.\n💃 Clase de Salsa + Bachata\n\n🎟️$25.000 por persona ($5.000 consumibles)\n👫 Promo pareja: $30.000 (Sin consumibles)\n🍹 Happy hour para participantes toda la noche \n📞Reservas 313 3682909\n\nY después de la clase… ¡que siga la rumba! 🎶🍸\n\n📍 A Seis Manos \nCalle 22 # 8-60 • Bogotá Centro\n\nVen solo, con tu parche o con tu pareja. Aquí siempre hay con quién bailar. 💃🕺",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Feria de Cali",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Bilongo",
+    "venue": "Bilongo",
+    "address": null,
+    "area": null,
+    "date": "2026-10-08",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": null,
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 25000,
+        "condition": null
+      }
+    ],
+    "artists": [],
+    "activities": [
+      "fiesta temática"
+    ],
+    "contact": "@bilongocolombia",
+    "confidence": "high",
+    "doubts": [
+      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+    ],
+    "id": "feria-de-cali-8-oct",
+    "account": "bilongocolombia",
+    "media": [
+      {
+        "post_id": "18017006084939293",
+        "permalink": "https://www.instagram.com/reel/DeKad7nhdGw/",
+        "media_type": "VIDEO",
+        "published": "2026-10-06T18:21:34+0000",
+        "flyer": "archive/flyers/18017006084939293-0.webp",
+        "caption": "Por fortuna acá tenemos salsa pa’ rato y razones de sobra pa’ cantarla.\n\nCaé miércoles, jueves o sábado a Bilongo: Hector Lavoe y Marc Anthony / Feria de Cali / Latin Sessions. ❤️‍🔥🎶\n\nCover 25k\nReservas por DM 📩\n\n#SalsaBogotá #SalsaEnVivo #SalsaColombiana #Bilongo",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Taller Bogotá cultura más consciente: cuerpo, naturaleza y cultura",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "otro"
+    ],
+    "organizer": "La Casona de la Danza",
+    "venue": "La Casona de la Danza",
+    "address": "Cra 1 No. 17-01",
+    "area": null,
+    "date": "2026-10-08",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": "10:00",
+    "end_time": "13:00",
+    "prices": [],
+    "artists": [],
+    "activities": [
+      "taller"
+    ],
+    "contact": "www.danzaenlaciudad.gov.co",
+    "confidence": "high",
+    "doubts": [
+      "sin precio explícito"
+    ],
+    "id": "taller-bogota-cultura-mas-consciente-cuerpo-8-oct",
+    "account": "danzaenlaciudad",
+    "media": [
+      {
+        "post_id": "18380887969228934",
+        "permalink": "https://www.instagram.com/p/Dd92TeoCUUO/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-01T21:13:19+0000",
+        "flyer": "archive/flyers/18380887969228934-3.webp",
+        "caption": "Octubre trae nuevas formas de moverse, sentir y crear. ✨\r\n\r\nEn La Casona de la Danza, el cuerpo es la puerta de entrada a experiencias que invitan a explorar el movimiento, despertar la imaginación y encontrarse con otras personas a través de la danza. 💫\r\n\r\nEste mes, déjese sorprender por una programación pensada para experimentar, aprender y disfrutar el movimiento desde diferentes perspectivas. Talleres, encuentros y experiencias donde cada paso puede convertirse en una nueva manera de expresarse. 🌿\r\n\r\nHaga una pausa, escuche su cuerpo y anímese a descubrir todo lo que puede pasar cuando el movimiento toma el espacio. 💃🕺\r\n\r\n📍 Deslice y explore la programación de octubre.\r\n\r\n#CasonaDeLaDanza #BogotáMiCiudadMiCasa",
+        "preview": null,
+        "slides": 19
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Jueves de Son Gozón con Orlando y su Sonora",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "son"
+    ],
+    "organizer": "Salsa Camará",
+    "venue": "Salsa Camará",
+    "address": "Carrera 11 #70A - 22",
+    "area": null,
+    "date": "2026-10-08",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": "16:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Aporte cultural",
+        "amount_cop": 15000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Orlando y su Sonora"
+    ],
+    "activities": [
+      "música en vivo"
+    ],
+    "contact": "WhatsApp 313 830 8844",
+    "confidence": "high",
+    "doubts": [],
+    "id": "jueves-de-son-gozon-con-orlando-y-su-sonora-8-oct",
+    "account": "salsacamaraoficial",
+    "media": [
+      {
+        "post_id": "17905517667577063",
+        "permalink": "https://www.instagram.com/p/DeIPgexlXFO/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-05T22:05:57+0000",
+        "flyer": "archive/flyers/17905517667577063-0.webp",
+        "caption": "Conoce nuestro repertorio salsero de este fin de semana\n\n📆 Jueves 08 de Octubre\n🎺 Orlando y su sonora\n🎟️ Aporte cultural: 15K\n\n📆 Sábado 10 de Octubre\n🎺 Zafra Son\n🎟️ Aporte cultural: 20K\n\n⏳ Desde las 4 PM\n📍 Carrera 11 #70A-22\n📲 Reserva por WhatsApp: 313 830 8844",
+        "preview": null,
+        "slides": 4
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Jueves de Salsa con Los Ángeles de Charlie",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Galería Café Libro",
+    "venue": "Galería Café Libro - Parque 93",
+    "address": "Cra. 11A # 93-42",
+    "area": "Parque 93",
+    "date": "2026-10-08",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": "18:30",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 20000,
+        "condition": null
+      },
+      {
+        "label": "Cover cumpleañeros",
+        "amount_cop": 0,
+        "condition": "para ti + 1 acompañante el jueves de tu cumpleaños"
+      }
+    ],
+    "artists": [
+      "Los Ángeles de Charlie"
+    ],
+    "activities": [
+      "música en vivo",
+      "concierto de salsa"
+    ],
+    "contact": "3176608742",
+    "confidence": "high",
+    "doubts": [],
+    "id": "jueves-de-salsa-con-los-angeles-de-charlie-8-oct",
+    "account": "galeriacafelibro",
+    "media": [
+      {
+        "post_id": "17868206442661328",
+        "permalink": "https://www.instagram.com/p/DePH01sDDQL/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-08T14:13:30+0000",
+        "flyer": "archive/flyers/17868206442661328-0.webp",
+        "caption": "Ya es juernes 💥💃 El plancito es celebrar con salsa en vivo y si cumples años te duplicamos la gozadera ➡️🎉\n\nAbrimos desde 5pm con Happy Hour 🍹\n💃 Clase de salsa 6.30 pm y remate con rumba en vivo con Los Ángeles de Charlie",
+        "preview": null,
+        "slides": 2
+      },
+      {
+        "post_id": "18110935439161762",
+        "permalink": "https://www.instagram.com/p/DeKZq_oDJ4_/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-06T18:13:15+0000",
+        "flyer": "archive/flyers/18110935439161762-5.webp",
+        "caption": "🌟 Una nueva semana para bailarnos la vida a ritmo de SALSA 🔥💥 Y viene larga y contundente con salsa, Caribe, orquestas en vivo, regalitos para celebrar tu cumpleaños 🎂 y clásicos del repertorio de martes a domingo 😮‍💨\n\nEsta semana en vivo: lacharanganewyork la orquesta insignia de la salsa bogotana ✨; Los Ángeles de Charlie de garciabone01 🎺 ; orquestasoncapital con su noche brava 🌶️; ns.orquesta con lo mejor de la salsa + la música Caribe 🌴 \n\n💿 En el tornamesa suenan los discos de nuestra colección en manos de los djs estrella: johanancines elgordocastillo y Eduardo Moya\n\n¡Nos vemos en todas las sedes de Galeria Café Libro!",
+        "preview": null,
+        "slides": 13
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Latin Jazz: Grandes Clásicos de Ayer y Hoy con Alejandro Castro",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "otro",
+      "salsa"
+    ],
+    "organizer": "Tributo Salsa y Jazz",
+    "venue": "Tributo Salsa y Jazz",
+    "address": "Av. Boyacá #64c 97",
+    "area": "Zona 6",
+    "date": "2026-10-08",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": "20:00",
+    "end_time": null,
+    "prices": [],
+    "artists": [
+      "Alejandro Castro"
+    ],
+    "activities": [
+      "música en vivo"
+    ],
+    "contact": "WhatsApp 310 5714824",
+    "confidence": "high",
+    "doubts": [],
+    "id": "latin-jazz-grandes-clasicos-de-ayer-y-hoy-con-8-oct",
+    "account": "tributo.salsayjazz",
+    "media": [
+      {
+        "post_id": "18134469379672915",
+        "permalink": "https://www.instagram.com/p/DeKf0BQlNCh/",
+        "media_type": "IMAGE",
+        "published": "2026-10-06T19:06:54+0000",
+        "flyer": "archive/flyers/18134469379672915-0.webp",
+        "caption": "¡LLEGÓ EL JUEVES PARA VIVIR LOS GRANDES CLÁSICOS DEL LATIN JAZZ! 🪈🎶 Porque el fin de semana se empieza a gozar desde hoy, te esperamos en tu casa: ¡Tributo Salsa y Jazz! Este jueves 08 de octubre prepárate para un viaje musical único a través de los grandes clásicos de ayer y hoy. Ven a disfrutar de un buen trago con tus amigos, contágiate de la mejor atmósfera y alístate para dejarte llevar por el virtuosismo y la elegancia del solista Alejandro Castro en vivo. ¡Puro sabor para el alma melómana! 🥂🎷🔥 📍 Lugar: Av. Boyacá #64c 97 (Zona 6) ⏰ Apertura: 6:00 PM | Música en vivo: 8:00 PM 📲 Reservas: 310 5714824 ¡Asegura tu mesa antes de que se llene! RESERVA, arma tu parche melómano y nos vemos para disfrutar de la buena música. 👇✨https://wa.me/573105714824",
         "preview": null,
         "slides": null
       }

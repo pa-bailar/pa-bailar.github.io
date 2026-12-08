@@ -68,49 +68,6 @@
     "bar": false
   },
   {
-    "title": "Taller Expandiendo el Movimiento",
-    "event_type": "workshop",
-    "is_recurring": false,
-    "styles": [
-      "otro"
-    ],
-    "organizer": "La Casona de la Danza",
-    "venue": "La Casona de la Danza",
-    "address": "Cra 1 No. 17-01",
-    "area": null,
-    "date": "2026-10-07",
-    "end_date": "2026-10-08",
-    "sessions": null,
-    "weekday": "miércoles",
-    "start_time": "10:00",
-    "end_time": "12:00",
-    "prices": [],
-    "artists": [],
-    "activities": [
-      "taller"
-    ],
-    "contact": "www.danzaenlaciudad.gov.co",
-    "confidence": "high",
-    "doubts": [
-      "sin precio explícito"
-    ],
-    "id": "taller-expandiendo-el-movimiento-7-oct",
-    "account": "danzaenlaciudad",
-    "media": [
-      {
-        "post_id": "18380887969228934",
-        "permalink": "https://www.instagram.com/p/Dd92TeoCUUO/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-10-01T21:13:19+0000",
-        "flyer": "flyers/18380887969228934-1.webp",
-        "caption": "Octubre trae nuevas formas de moverse, sentir y crear. ✨\r\n\r\nEn La Casona de la Danza, el cuerpo es la puerta de entrada a experiencias que invitan a explorar el movimiento, despertar la imaginación y encontrarse con otras personas a través de la danza. 💫\r\n\r\nEste mes, déjese sorprender por una programación pensada para experimentar, aprender y disfrutar el movimiento desde diferentes perspectivas. Talleres, encuentros y experiencias donde cada paso puede convertirse en una nueva manera de expresarse. 🌿\r\n\r\nHaga una pausa, escuche su cuerpo y anímese a descubrir todo lo que puede pasar cuando el movimiento toma el espacio. 💃🕺\r\n\r\n📍 Deslice y explore la programación de octubre.\r\n\r\n#CasonaDeLaDanza #BogotáMiCiudadMiCasa",
-        "preview": null,
-        "slides": 19
-      }
-    ],
-    "bar": false
-  },
-  {
     "title": "Taller Habitar (nos), un recorrido de conexión de adentro hacia afuera",
     "event_type": "workshop",
     "is_recurring": false,
@@ -163,257 +120,6 @@
       }
     ],
     "bar": false
-  },
-  {
-    "title": "Feria de Cali",
-    "event_type": "party",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "Bilongo",
-    "venue": "Bilongo",
-    "address": null,
-    "area": null,
-    "date": "2026-10-08",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "jueves",
-    "start_time": null,
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Cover",
-        "amount_cop": 25000,
-        "condition": null
-      }
-    ],
-    "artists": [],
-    "activities": [
-      "fiesta temática"
-    ],
-    "contact": "@bilongocolombia",
-    "confidence": "high",
-    "doubts": [
-      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
-    ],
-    "id": "feria-de-cali-8-oct",
-    "account": "bilongocolombia",
-    "media": [
-      {
-        "post_id": "18017006084939293",
-        "permalink": "https://www.instagram.com/reel/DeKad7nhdGw/",
-        "media_type": "VIDEO",
-        "published": "2026-10-06T18:21:34+0000",
-        "flyer": "flyers/18017006084939293-0.webp",
-        "caption": "Por fortuna acá tenemos salsa pa’ rato y razones de sobra pa’ cantarla.\n\nCaé miércoles, jueves o sábado a Bilongo: Hector Lavoe y Marc Anthony / Feria de Cali / Latin Sessions. ❤️‍🔥🎶\n\nCover 25k\nReservas por DM 📩\n\n#SalsaBogotá #SalsaEnVivo #SalsaColombiana #Bilongo",
-        "preview": "previews/18017006084939293-0.mp4",
-        "slides": null
-      }
-    ],
-    "bar": true
-  },
-  {
-    "title": "Taller Bogotá cultura más consciente: cuerpo, naturaleza y cultura",
-    "event_type": "workshop",
-    "is_recurring": false,
-    "styles": [
-      "otro"
-    ],
-    "organizer": "La Casona de la Danza",
-    "venue": "La Casona de la Danza",
-    "address": "Cra 1 No. 17-01",
-    "area": null,
-    "date": "2026-10-08",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "jueves",
-    "start_time": "10:00",
-    "end_time": "13:00",
-    "prices": [],
-    "artists": [],
-    "activities": [
-      "taller"
-    ],
-    "contact": "www.danzaenlaciudad.gov.co",
-    "confidence": "high",
-    "doubts": [
-      "sin precio explícito"
-    ],
-    "id": "taller-bogota-cultura-mas-consciente-cuerpo-8-oct",
-    "account": "danzaenlaciudad",
-    "media": [
-      {
-        "post_id": "18380887969228934",
-        "permalink": "https://www.instagram.com/p/Dd92TeoCUUO/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-10-01T21:13:19+0000",
-        "flyer": "flyers/18380887969228934-3.webp",
-        "caption": "Octubre trae nuevas formas de moverse, sentir y crear. ✨\r\n\r\nEn La Casona de la Danza, el cuerpo es la puerta de entrada a experiencias que invitan a explorar el movimiento, despertar la imaginación y encontrarse con otras personas a través de la danza. 💫\r\n\r\nEste mes, déjese sorprender por una programación pensada para experimentar, aprender y disfrutar el movimiento desde diferentes perspectivas. Talleres, encuentros y experiencias donde cada paso puede convertirse en una nueva manera de expresarse. 🌿\r\n\r\nHaga una pausa, escuche su cuerpo y anímese a descubrir todo lo que puede pasar cuando el movimiento toma el espacio. 💃🕺\r\n\r\n📍 Deslice y explore la programación de octubre.\r\n\r\n#CasonaDeLaDanza #BogotáMiCiudadMiCasa",
-        "preview": null,
-        "slides": 19
-      }
-    ],
-    "bar": false
-  },
-  {
-    "title": "Jueves de Son Gozón con Orlando y su Sonora",
-    "event_type": "concert",
-    "is_recurring": false,
-    "styles": [
-      "salsa",
-      "son"
-    ],
-    "organizer": "Salsa Camará",
-    "venue": "Salsa Camará",
-    "address": "Carrera 11 #70A - 22",
-    "area": null,
-    "date": "2026-10-08",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "jueves",
-    "start_time": "16:00",
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Aporte cultural",
-        "amount_cop": 15000,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "Orlando y su Sonora"
-    ],
-    "activities": [
-      "música en vivo"
-    ],
-    "contact": "WhatsApp 313 830 8844",
-    "confidence": "high",
-    "doubts": [],
-    "id": "jueves-de-son-gozon-con-orlando-y-su-sonora-8-oct",
-    "account": "salsacamaraoficial",
-    "media": [
-      {
-        "post_id": "17905517667577063",
-        "permalink": "https://www.instagram.com/p/DeIPgexlXFO/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-10-05T22:05:57+0000",
-        "flyer": "flyers/17905517667577063-0.webp",
-        "caption": "Conoce nuestro repertorio salsero de este fin de semana\n\n📆 Jueves 08 de Octubre\n🎺 Orlando y su sonora\n🎟️ Aporte cultural: 15K\n\n📆 Sábado 10 de Octubre\n🎺 Zafra Son\n🎟️ Aporte cultural: 20K\n\n⏳ Desde las 4 PM\n📍 Carrera 11 #70A-22\n📲 Reserva por WhatsApp: 313 830 8844",
-        "preview": null,
-        "slides": 4
-      }
-    ],
-    "bar": true
-  },
-  {
-    "title": "Jueves de Salsa con Los Ángeles de Charlie",
-    "event_type": "concert",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "Galería Café Libro",
-    "venue": "Galería Café Libro - Parque 93",
-    "address": "Cra. 11A # 93-42",
-    "area": "Parque 93",
-    "date": "2026-10-08",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "jueves",
-    "start_time": "18:30",
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Cover",
-        "amount_cop": 20000,
-        "condition": null
-      },
-      {
-        "label": "Cover cumpleañeros",
-        "amount_cop": 0,
-        "condition": "para ti + 1 acompañante el jueves de tu cumpleaños"
-      }
-    ],
-    "artists": [
-      "Los Ángeles de Charlie"
-    ],
-    "activities": [
-      "música en vivo",
-      "concierto de salsa"
-    ],
-    "contact": "3176608742",
-    "confidence": "high",
-    "doubts": [],
-    "id": "jueves-de-salsa-con-los-angeles-de-charlie-8-oct",
-    "account": "galeriacafelibro",
-    "media": [
-      {
-        "post_id": "17868206442661328",
-        "permalink": "https://www.instagram.com/p/DePH01sDDQL/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-10-08T14:13:30+0000",
-        "flyer": "flyers/17868206442661328-0.webp",
-        "caption": "Ya es juernes 💥💃 El plancito es celebrar con salsa en vivo y si cumples años te duplicamos la gozadera ➡️🎉\n\nAbrimos desde 5pm con Happy Hour 🍹\n💃 Clase de salsa 6.30 pm y remate con rumba en vivo con Los Ángeles de Charlie",
-        "preview": null,
-        "slides": 2
-      },
-      {
-        "post_id": "18110935439161762",
-        "permalink": "https://www.instagram.com/p/DeKZq_oDJ4_/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-10-06T18:13:15+0000",
-        "flyer": "flyers/18110935439161762-5.webp",
-        "caption": "🌟 Una nueva semana para bailarnos la vida a ritmo de SALSA 🔥💥 Y viene larga y contundente con salsa, Caribe, orquestas en vivo, regalitos para celebrar tu cumpleaños 🎂 y clásicos del repertorio de martes a domingo 😮‍💨\n\nEsta semana en vivo: lacharanganewyork la orquesta insignia de la salsa bogotana ✨; Los Ángeles de Charlie de garciabone01 🎺 ; orquestasoncapital con su noche brava 🌶️; ns.orquesta con lo mejor de la salsa + la música Caribe 🌴 \n\n💿 En el tornamesa suenan los discos de nuestra colección en manos de los djs estrella: johanancines elgordocastillo y Eduardo Moya\n\n¡Nos vemos en todas las sedes de Galeria Café Libro!",
-        "preview": null,
-        "slides": 13
-      }
-    ],
-    "bar": true
-  },
-  {
-    "title": "Latin Jazz: Grandes Clásicos de Ayer y Hoy con Alejandro Castro",
-    "event_type": "concert",
-    "is_recurring": false,
-    "styles": [
-      "otro",
-      "salsa"
-    ],
-    "organizer": "Tributo Salsa y Jazz",
-    "venue": "Tributo Salsa y Jazz",
-    "address": "Av. Boyacá #64c 97",
-    "area": "Zona 6",
-    "date": "2026-10-08",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "jueves",
-    "start_time": "20:00",
-    "end_time": null,
-    "prices": [],
-    "artists": [
-      "Alejandro Castro"
-    ],
-    "activities": [
-      "música en vivo"
-    ],
-    "contact": "WhatsApp 310 5714824",
-    "confidence": "high",
-    "doubts": [],
-    "id": "latin-jazz-grandes-clasicos-de-ayer-y-hoy-con-8-oct",
-    "account": "tributo.salsayjazz",
-    "media": [
-      {
-        "post_id": "18134469379672915",
-        "permalink": "https://www.instagram.com/p/DeKf0BQlNCh/",
-        "media_type": "IMAGE",
-        "published": "2026-10-06T19:06:54+0000",
-        "flyer": "flyers/18134469379672915-0.webp",
-        "caption": "¡LLEGÓ EL JUEVES PARA VIVIR LOS GRANDES CLÁSICOS DEL LATIN JAZZ! 🪈🎶 Porque el fin de semana se empieza a gozar desde hoy, te esperamos en tu casa: ¡Tributo Salsa y Jazz! Este jueves 08 de octubre prepárate para un viaje musical único a través de los grandes clásicos de ayer y hoy. Ven a disfrutar de un buen trago con tus amigos, contágiate de la mejor atmósfera y alístate para dejarte llevar por el virtuosismo y la elegancia del solista Alejandro Castro en vivo. ¡Puro sabor para el alma melómana! 🥂🎷🔥 📍 Lugar: Av. Boyacá #64c 97 (Zona 6) ⏰ Apertura: 6:00 PM | Música en vivo: 8:00 PM 📲 Reservas: 310 5714824 ¡Asegura tu mesa antes de que se llene! RESERVA, arma tu parche melómano y nos vemos para disfrutar de la buena música. 👇✨https://wa.me/573105714824",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": true
   },
   {
     "title": "Cañamelao",
@@ -28615,7 +28321,9 @@
     "activities": [],
     "contact": "@bilongocolombia",
     "confidence": "high",
-    "doubts": [],
+    "doubts": [
+      "hora de inicio no especificada"
+    ],
     "id": "pegar-un-grito-vagabundo-9-dic",
     "account": "bilongocolombia",
     "media": [
@@ -28627,6 +28335,16 @@
         "flyer": "flyers/18001748325018235-0.webp",
         "caption": "LOS MIÉRCOLES DE DICIEMBRE SE PEGA EL GRITO, VE. 🥃🔥\n\nPa’l que se gozó el año y pa’l que le tocó llorarlo: guaro y canciones pa’ cantarle a todo lo vivido.\n\nCaiga los MIÉRCOLES a “Pegar un grito vagabundo” en Bilongo.\n\nCover 25k\nReservas por DM 📩\n\n#DiciembreSalsero #MúsicaDecembrina #SalsaBogotá #Bilongo",
         "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18084404753757983",
+        "permalink": "https://www.instagram.com/reel/DgqgXIQtJys/",
+        "media_type": "VIDEO",
+        "published": "2026-12-07T22:30:43+0000",
+        "flyer": "flyers/18084404753757983-0.webp",
+        "caption": "HOY PRENDEMOS UNA VELITA POR MÁS BAILADITAS. 🕯️💃🏽\n\nPor más salsa, por el parche completo y por todo lo bueno que venga. 👇\n\nVenga a soltar paso este miércoles, jueves y sábado con nuestros especiales decembrinos.\n\nCover 25k\nReservas por DM 📩\n\n#DíaDeVelitas #SalsaEnVivo #SalsaBogotá #Bilongo",
+        "preview": "previews/18084404753757983-0.mp4",
         "slides": null
       }
     ],
@@ -28664,8 +28382,7 @@
     "contact": "@bilongocolombia",
     "confidence": "high",
     "doubts": [
-      "sin hora de inicio",
-      "estilos deducidos del texto o de la cuenta, no leídos en el post"
+      "sin hora de inicio"
     ],
     "id": "14-canonazos-con-pastor-lopez-friends-10-dic",
     "account": "bilongocolombia",
@@ -28679,6 +28396,66 @@
         "caption": "DICIEMBRE SIN ESTOS CAÑONAZOS NO ES DICIEMBRE, MIJO. 👑🎺\n\nEsos clásicos que sonaban en la casa con toda la familia bailando en la sala.\n\nCaiga los JUEVES a los 14 Cañonazos con Pastor López & Friends.\n\nCover 25k\nReservas por DM 📩\n\n#14Cañonazos #PastorLópez #MúsicaDecembrina #Bilongo",
         "preview": null,
         "slides": null
+      },
+      {
+        "post_id": "18084404753757983",
+        "permalink": "https://www.instagram.com/reel/DgqgXIQtJys/",
+        "media_type": "VIDEO",
+        "published": "2026-12-07T22:30:43+0000",
+        "flyer": "flyers/18084404753757983-0.webp",
+        "caption": "HOY PRENDEMOS UNA VELITA POR MÁS BAILADITAS. 🕯️💃🏽\n\nPor más salsa, por el parche completo y por todo lo bueno que venga. 👇\n\nVenga a soltar paso este miércoles, jueves y sábado con nuestros especiales decembrinos.\n\nCover 25k\nReservas por DM 📩\n\n#DíaDeVelitas #SalsaEnVivo #SalsaBogotá #Bilongo",
+        "preview": "previews/18084404753757983-0.mp4",
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Jueves de Son Gozón - Son Pregón",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "son"
+    ],
+    "organizer": "Salsa Camará",
+    "venue": "Salsa Camará",
+    "address": "Carrera 11 #70A-22",
+    "area": null,
+    "date": "2026-12-10",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": "16:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Aporte cultural",
+        "amount_cop": 15000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Son Pregón"
+    ],
+    "activities": [
+      "música en vivo"
+    ],
+    "contact": "WhatsApp 3138308844",
+    "confidence": "high",
+    "doubts": [],
+    "id": "jueves-de-son-gozon-son-pregon-10-dic",
+    "account": "salsacamaraoficial",
+    "media": [
+      {
+        "post_id": "17909783604603901",
+        "permalink": "https://www.instagram.com/p/DgpztfpFTUc/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-07T16:00:28+0000",
+        "flyer": "flyers/17909783604603901-0.webp",
+        "caption": "Conoce nuestro repertorio salsero de este fin de semana\n🎺 Son Pregón\n📆 Jueves 10 de Diciembre\n🎟️ Aporte cultural: 15K\n\nHOMENAJE A ISMAEL RIVERA\n🎺Sonora Extrema\n📆 Sábado 12 de Diciembre\n🎟️ Aporte cultural: 20K\n\n⏳ Desde las 4 PM\n📍 Carrera 11 #70A-22\n📲 Reserva por WhatsApp: 313 830 8844",
+        "preview": null,
+        "slides": 4
       }
     ],
     "bar": true
@@ -28796,6 +28573,57 @@
         "published": "2026-12-05T01:03:53+0000",
         "flyer": "flyers/18654122260005621-0.webp",
         "caption": "✨ ¡BOGOTÁ SE VISTE DE SALSA! ✨\n\nEste viernes 11 de diciembre, Salsa & Son presenta RUMBAKANA, una noche especial de música en vivo, ritmo y sabor, para disfrutar de lo mejor de la salsa y el son en un ambiente lleno de energía.\n\n🎶 Música en vivo\n💃 Salsa, son y buena rumba.\n🔥 Una experiencia para cantar, bailar y disfrutar de principio a fin.\n\n🎟️ Cover: $20.000\n\n📅 Viernes 11 de diciembre\n📍 Zona 83 – Cra. 14 #82-87, Bogotá\n\n📲 Reservas: 322 728 3910\n\n¡Prepárate para vivir una noche inolvidable al ritmo de la buena música!\n\nSALSA & SON | LIVE MUSIC\nDonde la música se vive y la rumba se disfruta. 🥂",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18040821071896279",
+        "permalink": "https://www.instagram.com/reel/DgqkZkfyrDW/",
+        "media_type": "VIDEO",
+        "published": "2026-12-07T23:05:56+0000",
+        "flyer": "flyers/18040821071896279-0.webp",
+        "caption": "🔥 ¡LA SALSA SE PRENDE ESTE 11 DE DICIEMBRE! 💃🕺\n\n¿Eres amante de la buena salsa? 🎶 Disfruta de RUMBAKABA EN VIVO y prepárate para una noche llena de sabor y mucha rumba.\n\n📍 ¡Te esperamos en SALSA Y SON!\n\n🔥 ¡La cita es con la buena salsa!",
+        "preview": "previews/18040821071896279-0.mp4",
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Orquesta en Vivo",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Casa Van Der",
+    "venue": "Casa Van Der",
+    "address": null,
+    "area": null,
+    "date": "2026-12-11",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [],
+    "activities": [
+      "orquesta en vivo"
+    ],
+    "contact": "@casavander_",
+    "confidence": "high",
+    "doubts": [],
+    "id": "orquesta-en-vivo-11-dic",
+    "account": "casavander_",
+    "media": [
+      {
+        "post_id": "17978581677168373",
+        "permalink": "https://www.instagram.com/reel/Dgqc5j8BgR4/",
+        "media_type": "VIDEO",
+        "published": "2026-12-07T22:01:54+0000",
+        "flyer": "flyers/17978581677168373-0.webp",
+        "caption": "Se siente diciembre y no lo decimos nosotros, lo dicen Uds. \n\nQue te encuentres con el amigo antes de cerrar el año, que te reconcilies con la compañera del trabajo, que te abraces con la familia y que este fin de semana tengas el motivo para invitarlos a este plan. \n\nOrquesta en vivo, cántalo, báilalo y disfruta! \nSiempre a la fija. \nCasa Van Der, la esquina más salsera y parchada de Bogotá.",
         "preview": null,
         "slides": null
       }
@@ -28978,7 +28806,9 @@
     ],
     "contact": "@bilongocolombia",
     "confidence": "high",
-    "doubts": [],
+    "doubts": [
+      "hora de inicio no especificada"
+    ],
     "id": "latin-sessions-con-el-trio-bilonguero-12-dic",
     "account": "bilongocolombia",
     "media": [
@@ -28990,6 +28820,16 @@
         "flyer": "flyers/18102450026393911-0.webp",
         "caption": "EL AÑO SE DESPIDE BAILANDO, NO SENTADO, VE. 💃🏽🔥\n\nJuntemos el parche completo una vez más, que el 2026 no se va sin su última bailadita.\n\nCaiga los SÁBADOS a Latin Sessions.\n\nCover 25k\nReservas por DM 📩\n\n#LatinSessions #SalsaEnVivo #CaliEnBogotá #Bilongo",
         "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18084404753757983",
+        "permalink": "https://www.instagram.com/reel/DgqgXIQtJys/",
+        "media_type": "VIDEO",
+        "published": "2026-12-07T22:30:43+0000",
+        "flyer": "flyers/18084404753757983-0.webp",
+        "caption": "HOY PRENDEMOS UNA VELITA POR MÁS BAILADITAS. 🕯️💃🏽\n\nPor más salsa, por el parche completo y por todo lo bueno que venga. 👇\n\nVenga a soltar paso este miércoles, jueves y sábado con nuestros especiales decembrinos.\n\nCover 25k\nReservas por DM 📩\n\n#DíaDeVelitas #SalsaEnVivo #SalsaBogotá #Bilongo",
+        "preview": "previews/18084404753757983-0.mp4",
         "slides": null
       }
     ],
@@ -29056,8 +28896,8 @@
     "date": "2026-12-12",
     "end_date": null,
     "sessions": null,
-    "weekday": "sábado",
-    "start_time": "10:00",
+    "weekday": "viernes",
+    "start_time": "09:00",
     "end_time": "14:00",
     "prices": [
       {
@@ -29071,7 +28911,12 @@
         "condition": "2 regalos de Navidad"
       }
     ],
-    "artists": [],
+    "artists": [
+      "Nicolás Carreño",
+      "Alex y Isa",
+      "Danny Salsita",
+      "Jorge Núñez"
+    ],
     "activities": [
       "masterclass",
       "clases de baile"
@@ -29085,6 +28930,16 @@
     "account": "dannysalsita.lafabrica",
     "media": [
       {
+        "post_id": "18032052200698262",
+        "permalink": "https://www.instagram.com/p/DgqkWZoCj-o/",
+        "media_type": "IMAGE",
+        "published": "2026-12-07T23:08:40+0000",
+        "flyer": "flyers/18032052200698262-0.webp",
+        "caption": "🔥 ¡BAILARINES DE BOGOTÁ, LLEGÓ EL MOMENTO DE BAILAR POR UNA HERMOSA CAUSA! 🎄❤️\n\nLos invitamos a ser parte de nuestra MASTERCLASS NAVIDEÑA, una experiencia muy especial donde el valor de las clases es un regalo. 🎁\n\n✨ 4 clases\n🔥 4 maestros diferentes\n❤️ 1 sola causa: ¡llevar sonrisas a muchos niños esta Navidad!\n\n🕙 Los esperamos a partir de las 10:00 A.M.\n\n📍 Calle 19 Sur #18-50\n\n¡Ven a bailar, aprender y regalar sonrisas! Porque esta Navidad bailamos para cambiar vidas. ❤️🙏",
+        "preview": null,
+        "slides": null
+      },
+      {
         "post_id": "17880984243573843",
         "permalink": "https://www.instagram.com/p/DgYkJ8NhNQ0/",
         "media_type": "IMAGE",
@@ -29092,6 +28947,16 @@
         "flyer": "flyers/17880984243573843-0.webp",
         "caption": "🎁❤️ ¡BAILAMOS PARA CAMBIAR NAVIDADES Y REGALAR SONRISAS!\n\nBailarines de Bogotá, hoy queremos unir nuestro talento por una causa hermosa: hacer que muchos niños vivan una Navidad diferente. 🎄\n\n¡Esperamos contar con su apoyo! Porque cuando bailamos con el corazón, podemos cambiar vidas. ❤️",
         "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "17916557817474979",
+        "permalink": "https://www.instagram.com/reel/DgqmVKKiSNJ/",
+        "media_type": "VIDEO",
+        "published": "2026-12-07T23:24:21+0000",
+        "flyer": "flyers/17916557817474979-0.webp",
+        "caption": "❤️🎁 ¡EL AÑO PASADO LOGRAMOS REGALAR SONRISAS… Y ESTE AÑO VAMOS POR MUCHAS MÁS!\n\nEsto fue un poquito de lo que vivimos en nuestra primera edición. Momentos, sonrisas y corazones llenos de alegría que nos demostraron que juntos podemos hacer cosas maravillosas.\n\n¡Hoy queremos volverlo realidad! 🙏❤️\n\nLlega nuestra SEGUNDA EDICIÓN, y el reto es aún más grande: llevar más regalos, llegar a más niños y regalar muchas más sonrisas.\n\n🎄 ¡LOS ESPERAMOS ESTE 12 DE DICIEMBRE A LAS 9:00 A.M. en nuestra MASTERCLASS NAVIDEÑA.\n\nCuatro maestros, cuatro estilos y una sola causa: ¡reunir muchos regalos para llevar felicidad a los niños de diferentes barrios de Bogotá!\n\n🔥 ¡Vamos a hacer historia nuevamente, pero esta vez con muchos más regalos!\n\n¿Nos acompañas a hacerlo posible?\n\nPorque esta Navidad no solo vamos a bailar… ¡vamos a cambiar vidas! ❤️🎁🙏",
+        "preview": "previews/17916557817474979-0.mp4",
         "slides": null
       },
       {
@@ -29162,6 +29027,56 @@
       }
     ],
     "bar": false
+  },
+  {
+    "title": "Homenaje a Ismael Rivera - Sonora Extrema",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Salsa Camará",
+    "venue": "Salsa Camará",
+    "address": "Carrera 11 #70A-22",
+    "area": null,
+    "date": "2026-12-12",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "16:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Aporte cultural",
+        "amount_cop": 20000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Sonora Extrema"
+    ],
+    "activities": [
+      "homenaje",
+      "música en vivo"
+    ],
+    "contact": "WhatsApp 3138308844",
+    "confidence": "high",
+    "doubts": [],
+    "id": "homenaje-a-ismael-rivera-sonora-extrema-12-dic",
+    "account": "salsacamaraoficial",
+    "media": [
+      {
+        "post_id": "17909783604603901",
+        "permalink": "https://www.instagram.com/p/DgpztfpFTUc/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-07T16:00:28+0000",
+        "flyer": "flyers/17909783604603901-2.webp",
+        "caption": "Conoce nuestro repertorio salsero de este fin de semana\n🎺 Son Pregón\n📆 Jueves 10 de Diciembre\n🎟️ Aporte cultural: 15K\n\nHOMENAJE A ISMAEL RIVERA\n🎺Sonora Extrema\n📆 Sábado 12 de Diciembre\n🎟️ Aporte cultural: 20K\n\n⏳ Desde las 4 PM\n📍 Carrera 11 #70A-22\n📲 Reserva por WhatsApp: 313 830 8844",
+        "preview": null,
+        "slides": 4
+      }
+    ],
+    "bar": true
   },
   {
     "title": "Baila Que Baila",
@@ -29414,6 +29329,56 @@
         "flyer": "flyers/18120724018823725-0.webp",
         "caption": "🔥 ¡CERRAMOS EL AÑO BAILANDO! 💃🕺. \n\nUna noche para compartir, bailar y despedir el año con toda la energí. agradeciendo a todos los que nos apoyaron y estuvieron con nosotros este año . ❤️‍🔥\n\nTendremos 3 talleres especiales:\n\n 💃 7:00 PM | SALSA EN PAREJAS\nInstructor: Andony B.\n\n🔥 8:20 PM | BACHATA STYLE\nInstructor: Jeison B.\n\n🕺 9:20 PM | BACHATA SOCIAL\nInstructor: Cristian P.\n\n-------------SOCIAL LUEGO----------\n\n📍 Lugar: Salta Helenita\nCalle 72 #78-40\n\n🎟️ ENTRADAS\n\nIndividual: $35.000+bebida \nPareja: $50.000.\n\n 🎓 ¡ATENCIÓN ALUMNOS DE LA ACADEMIA!\nTenemos un precio especial para nuestros alumnos. ❤\n\n🍷 DRESS CODE: Vino tinto / Negro.\n\n📲 Reservas e información: 313 485 6660\n\n¿Con quién vas a vivir THE LAST DANCE? 🔥\n\n#RetroNight #TheLastDance2026 #FiestaDeFinDeAño #Salsa Bachata DanceParty",
         "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Chiva Clandisfrutera para cerrar el año",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [],
+    "organizer": "Clandisfrute",
+    "venue": "Carulla Galerías",
+    "address": "Pto Encuentro Carulla Galerías",
+    "area": "Galerías",
+    "date": "2026-12-12",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "19:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Preventa",
+        "amount_cop": 60000,
+        "condition": null
+      },
+      {
+        "label": "Preventa",
+        "amount_cop": 100000,
+        "condition": null
+      }
+    ],
+    "artists": [],
+    "activities": [
+      "chiva rumbera"
+    ],
+    "contact": "WhatsApp 3108519066",
+    "confidence": "high",
+    "doubts": [],
+    "id": "chiva-clandisfrutera-para-cerrar-el-ano-12-dic",
+    "account": "clandisfrute",
+    "media": [
+      {
+        "post_id": "17921646138551598",
+        "permalink": "https://www.instagram.com/reel/DgpzPyQJrk3/",
+        "media_type": "VIDEO",
+        "published": "2026-12-07T16:00:38+0000",
+        "flyer": "flyers/17921646138551598-0.webp",
+        "caption": "¡ SOR PRE SO TA ! 👄\n\nCompañeros, el cierre del primer año de Clandisfrute no podía ser cualquier cosa 😼. Vamos a vivir una chiva rumbera con LA PLAYLIST CLANDISFRUTERA🔥\n\nSi has asistido, tú ya nos conoces! Sabes que esta experiencia viene con dinámicas y sorpresas varias\n\nPOR SER EL GRAN CIERRE, LOS CUPOS ESTÁN LIMITADOS🧩🔥 nos fuimosss!",
+        "preview": "previews/17921646138551598-0.mp4",
         "slides": null
       }
     ],
@@ -29811,7 +29776,7 @@
     "styles": [
       "salsa caleña"
     ],
-    "organizer": null,
+    "organizer": "@danitello22",
     "venue": "Zafra Dance Company",
     "address": "Cr 27A # 52-31, 2° Piso",
     "area": null,
@@ -29844,7 +29809,10 @@
     ],
     "contact": "WhatsApp 3142057414",
     "confidence": "high",
-    "doubts": [],
+    "doubts": [
+      "sin precio",
+      "sin horario exacto"
+    ],
     "id": "intensivo-de-salsa-calena-13-dic",
     "account": "danitello22",
     "media": [
@@ -29856,6 +29824,16 @@
         "flyer": "flyers/18093526547273735-0.webp",
         "caption": "¡POR FIN SE DIO ESTE JUNTЕ! 😮‍💨🔥\n\nBogotá, prepárate para vivir una jornada con mucho sabor, técnica y esencia caleña.\n\nPor primera vez, Daniel Tello y Jenssy González unen su experiencia y conocimiento en un mismo espacio de formación para compartir lo que los mueve: la Salsa Caleña.\n\nDos exponentes, dos estilos y una misma pasión por nuestra manera de bailar. Una oportunidad única para aprender, explorar y llevar tu baile a otro nivel, de la mano de dos artistas que viven y representan el sabor de Cali en la capital y el mundo. \n\n📅 13 DE DICIEMBRE\n📍 Zafra Dance Company – Bogotá\n🔥 INTENSIVO DE SALSA CALEÑA\n\nTres espacios de formación:\n🕑 2:00 p. m. – Taller básico: pasos libres.\n🕒 3:00 p. m. – Taller intermedio: pasos libres + pareja.\n🕟 4:30 p. m. – Taller avanzado: pasos libres + pareja.\n\nINVERSIÓN:\n• 1 taller: $45.000 COP\n• 2 talleres: $70.000 COP\n\n📲 Reservas: 314 205 7414 / 324 373 0413\n\nEsta vez no hay que viajar a Cali para encontrarse con su sabor. ¡El 13 de diciembre, Cali se baila en Bogotá!\n\n¡Nos vemos en la pista! ❤️‍🔥\n\n#SalsaCaleña #Bogotá #Salsa #Colombia",
         "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18118924298174452",
+        "permalink": "https://www.instagram.com/reel/DgqRGJdAov3/",
+        "media_type": "VIDEO",
+        "published": "2026-12-07T20:24:32+0000",
+        "flyer": "flyers/18118924298174452-0.webp",
+        "caption": "Ahora vengo pachangueando 🎉🎺🥁 con mi jen.ssy \nnuestro taller especial para el equipo de ritmosacademiadebaile 💚🖤🔥 gracias por la invitación mi Jenssy. 💃🕺🏽\nGracias a este combo hermoso por la energía y el talento así como al master luismidance por la oportunidad \n.\n.\nBailar siempre con todo el corazón \n.\nNos vemos el 13 de Diciembre en nuestro INTENSIVO DE Salsa Caleña 🔥❤️‍🔥 separa tu cupo 📲📲\n.\n#salsacaleña #bogotá #Colombia",
+        "preview": "previews/18118924298174452-0.mp4",
         "slides": null
       }
     ],
@@ -30409,9 +30387,9 @@
     "end_time": null,
     "prices": [
       {
-        "label": "Free Cover en lista",
+        "label": "Registro",
         "amount_cop": 0,
-        "condition": "hasta las 11 PM"
+        "condition": "hasta las 11:00 p. m."
       }
     ],
     "artists": [
@@ -30432,6 +30410,16 @@
     "id": "la-fiesta-de-los-hogares-colombianos-la-33-en-vivo-18-dic",
     "account": "salsabravadancehallpicante",
     "media": [
+      {
+        "post_id": "18119250743041475",
+        "permalink": "https://www.instagram.com/p/DgqlM_jCIeI/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-07T23:12:30+0000",
+        "flyer": "flyers/18119250743041475-1.webp",
+        "caption": "❤️‍🔥 Bogotá, prepárate para bailar hasta que duelan los pies.\n\nLa Navidad se recibe como se debe: con salsa en vivo, grandes clásicos y todo el sabor de LA 33 poniendo a cantar y azotar baldosa en La Pámpara.\n\n📍 18 de diciembre | La Pámpara\n🎺 LA 33 EN VIVO\n\n🎟️ Regístrate en el link de nuestra BIO o historias y entra GRATIS hasta las 11:00 p. m.\n\nTambién puedes asegurar tu entrada VIP en AllTickets.\n\n¡Nos vemos para recibir la Navidad🎄🔥",
+        "preview": "previews/18119250743041475-1.mp4",
+        "slides": 2
+      },
       {
         "post_id": "18222953068348650",
         "permalink": "https://www.instagram.com/p/DgoAdKIiBvr/",
@@ -31154,12 +31142,12 @@
     "end_time": null,
     "prices": [
       {
-        "label": "Fiesta con orquesta",
+        "label": "Cover para la fiesta",
         "amount_cop": 40000,
         "condition": null
       },
       {
-        "label": "Cena",
+        "label": "Menú de Navidad (opcional)",
         "amount_cop": 220000,
         "condition": null
       }
@@ -31179,6 +31167,16 @@
     "id": "fiesta-de-navidad-con-punto-bare-24-dic",
     "account": "galeriacafelibro",
     "media": [
+      {
+        "post_id": "17929673118200194",
+        "permalink": "https://www.instagram.com/p/Dgqqt72I9lO/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-08T00:00:01+0000",
+        "flyer": "flyers/17929673118200194-0.webp",
+        "caption": "¡La Navidad se celebra con salsa y sabor caribeño! 🎄❤️\n\nComo ya es tradición hace 4 décacas, en Galería Café Libro celebramos con nuestra Fiesta Navideña, con salsa en vivo a cargo de la Orquesta PUNTO BARE para ponerle música, sabor y mucha gozadera a la nochebuena 🎄 \n\nArma el parche, reúne a los tuyos y ven a celebrar con nosotros. ¡Que no falte la salsa ni el espíritu navideño! 🎶\n\n📍 Sede Parque 93 – Cra. 11A #93-42\n🎟️ Cover: $40.000\n🍽️ Menú navideño opcional: $220.000\n\n📲 Info y reservas: 317 660 8742 – 601 285 1794\n\n¡El 2027 nos espera y lo vamos a recibir bailando! 🥂🎉\n\nEste 31 de diciembre la cita es en Galería Café Libro para despedir el año como se debe: con mucha salsa, música del Caribe, sorpresas y gozadera en vivo con la Orquesta PUNTO BARE. 💃🏽🔥\n\nAsí que ve preparando la pinta, llama a tu parche y ven a darle la bienvenida al nuevo año con nosotros.\n\n📍 Sede Parque 93 – Cra. 11A #93-42\n🎟️ Cover para la fiesta: $40.000\n🍽️ Menú de Navidad opcional: $220.000\n\n📲 Info y reservas: 317 660 8742 – 601 285 1794",
+        "preview": null,
+        "slides": 2
+      },
       {
         "post_id": "18488647564114902",
         "permalink": "https://www.instagram.com/p/DgYsBtZI_TE/",
@@ -31329,12 +31327,12 @@
     "end_time": null,
     "prices": [
       {
-        "label": "Fiesta con orquesta",
+        "label": "Cover para la fiesta",
         "amount_cop": 40000,
         "condition": null
       },
       {
-        "label": "Cena",
+        "label": "Menú de Navidad (opcional)",
         "amount_cop": 220000,
         "condition": null
       }
@@ -31354,6 +31352,16 @@
     "id": "fiesta-de-fin-de-ano-con-punto-bare-31-dic",
     "account": "galeriacafelibro",
     "media": [
+      {
+        "post_id": "17929673118200194",
+        "permalink": "https://www.instagram.com/p/Dgqqt72I9lO/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-08T00:00:01+0000",
+        "flyer": "flyers/17929673118200194-1.webp",
+        "caption": "¡La Navidad se celebra con salsa y sabor caribeño! 🎄❤️\n\nComo ya es tradición hace 4 décacas, en Galería Café Libro celebramos con nuestra Fiesta Navideña, con salsa en vivo a cargo de la Orquesta PUNTO BARE para ponerle música, sabor y mucha gozadera a la nochebuena 🎄 \n\nArma el parche, reúne a los tuyos y ven a celebrar con nosotros. ¡Que no falte la salsa ni el espíritu navideño! 🎶\n\n📍 Sede Parque 93 – Cra. 11A #93-42\n🎟️ Cover: $40.000\n🍽️ Menú navideño opcional: $220.000\n\n📲 Info y reservas: 317 660 8742 – 601 285 1794\n\n¡El 2027 nos espera y lo vamos a recibir bailando! 🥂🎉\n\nEste 31 de diciembre la cita es en Galería Café Libro para despedir el año como se debe: con mucha salsa, música del Caribe, sorpresas y gozadera en vivo con la Orquesta PUNTO BARE. 💃🏽🔥\n\nAsí que ve preparando la pinta, llama a tu parche y ven a darle la bienvenida al nuevo año con nosotros.\n\n📍 Sede Parque 93 – Cra. 11A #93-42\n🎟️ Cover para la fiesta: $40.000\n🍽️ Menú de Navidad opcional: $220.000\n\n📲 Info y reservas: 317 660 8742 – 601 285 1794",
+        "preview": null,
+        "slides": 2
+      },
       {
         "post_id": "18488647564114902",
         "permalink": "https://www.instagram.com/p/DgYsBtZI_TE/",
