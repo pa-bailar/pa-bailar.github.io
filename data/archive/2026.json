@@ -2764,6 +2764,60 @@
     "bar": false
   },
   {
+    "title": "Taller Habitar (nos), un recorrido de conexión de adentro hacia afuera",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "otro"
+    ],
+    "organizer": "La Casona de la Danza",
+    "venue": "La Casona de la Danza",
+    "address": "Cra 1 No. 17-01",
+    "area": null,
+    "date": "2026-10-07",
+    "end_date": "2026-10-09",
+    "sessions": [
+      {
+        "date": "2026-10-07",
+        "start_time": "10:00",
+        "end_time": "12:00"
+      },
+      {
+        "date": "2026-10-09",
+        "start_time": "10:00",
+        "end_time": "12:00"
+      }
+    ],
+    "weekday": "miércoles",
+    "start_time": "10:00",
+    "end_time": "12:00",
+    "prices": [],
+    "artists": [],
+    "activities": [
+      "taller"
+    ],
+    "contact": "www.danzaenlaciudad.gov.co",
+    "confidence": "high",
+    "doubts": [
+      "sin precio explícito"
+    ],
+    "id": "taller-habitar-nos-un-recorrido-de-conexion-de-7-oct",
+    "account": "danzaenlaciudad",
+    "media": [
+      {
+        "post_id": "18380887969228934",
+        "permalink": "https://www.instagram.com/p/Dd92TeoCUUO/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-01T21:13:19+0000",
+        "flyer": "archive/flyers/18380887969228934-2.webp",
+        "caption": "Octubre trae nuevas formas de moverse, sentir y crear. ✨\r\n\r\nEn La Casona de la Danza, el cuerpo es la puerta de entrada a experiencias que invitan a explorar el movimiento, despertar la imaginación y encontrarse con otras personas a través de la danza. 💫\r\n\r\nEste mes, déjese sorprender por una programación pensada para experimentar, aprender y disfrutar el movimiento desde diferentes perspectivas. Talleres, encuentros y experiencias donde cada paso puede convertirse en una nueva manera de expresarse. 🌿\r\n\r\nHaga una pausa, escuche su cuerpo y anímese a descubrir todo lo que puede pasar cuando el movimiento toma el espacio. 💃🕺\r\n\r\n📍 Deslice y explore la programación de octubre.\r\n\r\n#CasonaDeLaDanza #BogotáMiCiudadMiCasa",
+        "preview": null,
+        "slides": 19
+      }
+    ],
+    "bar": false
+  },
+  {
     "title": "NOCHE DE SALSA Y BACHATA EN A SEIS MANOS",
     "event_type": "party",
     "is_recurring": false,
@@ -3074,6 +3128,580 @@
         "published": "2026-10-06T19:06:54+0000",
         "flyer": "archive/flyers/18134469379672915-0.webp",
         "caption": "¡LLEGÓ EL JUEVES PARA VIVIR LOS GRANDES CLÁSICOS DEL LATIN JAZZ! 🪈🎶 Porque el fin de semana se empieza a gozar desde hoy, te esperamos en tu casa: ¡Tributo Salsa y Jazz! Este jueves 08 de octubre prepárate para un viaje musical único a través de los grandes clásicos de ayer y hoy. Ven a disfrutar de un buen trago con tus amigos, contágiate de la mejor atmósfera y alístate para dejarte llevar por el virtuosismo y la elegancia del solista Alejandro Castro en vivo. ¡Puro sabor para el alma melómana! 🥂🎷🔥 📍 Lugar: Av. Boyacá #64c 97 (Zona 6) ⏰ Apertura: 6:00 PM | Música en vivo: 8:00 PM 📲 Reservas: 310 5714824 ¡Asegura tu mesa antes de que se llene! RESERVA, arma tu parche melómano y nos vemos para disfrutar de la buena música. 👇✨https://wa.me/573105714824",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Issac Delgado y su Orquesta en Pachanga & Pochola",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa cubana"
+    ],
+    "organizer": "Chulo Conciertos",
+    "venue": "Pachanga & Pochola",
+    "address": "Calle 73 # 14-53",
+    "area": "Chapinero",
+    "date": "2026-10-09",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [
+      "Issac Delgado"
+    ],
+    "activities": [
+      "concierto"
+    ],
+    "contact": "WhatsApp 3132891788",
+    "confidence": "high",
+    "doubts": [
+      "sin precio",
+      "sin hora de inicio"
+    ],
+    "id": "issac-delgado-y-su-orquesta-en-pachanga-pochola-9-oct",
+    "account": "pachanga_y_pochola",
+    "media": [
+      {
+        "post_id": "18102704594023451",
+        "permalink": "https://www.instagram.com/reel/DeQe5ZhRTtA/",
+        "media_type": "VIDEO",
+        "published": "2026-10-09T02:55:19+0000",
+        "flyer": "archive/flyers/18102704594023451-0.webp",
+        "caption": "Ya el maestro está aquí!!! issacdelgadoofficial \n#salsa #pachanga",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18415582924085513",
+        "permalink": "https://www.instagram.com/reel/DeNhvsYxgMx/",
+        "media_type": "VIDEO",
+        "published": "2026-10-07T23:24:45+0000",
+        "flyer": "archive/flyers/18415582924085513-0.webp",
+        "caption": "En Pachanga & Pochola seguimos creando 🔥conexiones que hacen vibrar la pista. Y esta vez, nos unimos con la Academia ritmosacademiadebaile para celebrar una nueva alianza que llega con muchísimo sabor. 🕺🏾🔥\n\nY qué mejor manera de estrenarla que en una noche histórica con issacdelgadoofficial . 🎶🔥🇨🇺 #pachanga #pachangaypochola  #lasalsavuelveabrillar",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18125251684893474",
+        "permalink": "https://www.instagram.com/reel/DeHhXC1xF8F/",
+        "media_type": "VIDEO",
+        "published": "2026-10-05T15:24:06+0000",
+        "flyer": "archive/flyers/18125251684893474-0.webp",
+        "caption": "El maestro issacdelgadoofficial tiene un mensaje para ti… ¿Ya lo viste? Este 9 de octubre la salsa se vive en Pachanga & Pochola. 🔥🔥🔥🕺🏾 #lasalsavuelveabrillar  #pachanga",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Cañamelao",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "El Goce Pagano",
+    "venue": "El Goce Pagano",
+    "address": "Diagonal 20A N. 0-82",
+    "area": null,
+    "date": "2026-10-09",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [
+      "Cañamelao"
+    ],
+    "activities": [
+      "concierto salsero"
+    ],
+    "contact": "WhatsApp 3168710646",
+    "confidence": "high",
+    "doubts": [
+      "sin hora",
+      "sin precio"
+    ],
+    "id": "salsoteca-dc-canamelao-9-oct",
+    "account": "elgocepagano",
+    "media": [
+      {
+        "post_id": "17873536227593859",
+        "permalink": "https://www.instagram.com/p/Dd7mV70jn6J/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-01T00:15:22+0000",
+        "flyer": "archive/flyers/17873536227593859-1.webp",
+        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
+        "preview": null,
+        "slides": 2
+      },
+      {
+        "post_id": "18079187786372305",
+        "permalink": "https://www.instagram.com/reel/Dd7pwCYOCNs/",
+        "media_type": "VIDEO",
+        "published": "2026-10-01T00:45:26+0000",
+        "flyer": "archive/flyers/18079187786372305-0.webp",
+        "caption": "Un mes con eventos inolvidables!",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Zafra Orquesta en Casa Quiebra-Canto",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Casa Quiebra-Canto",
+    "venue": "Casa Quiebra-Canto",
+    "address": null,
+    "area": null,
+    "date": "2026-10-09",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [
+      "Zafra Orquesta"
+    ],
+    "activities": [
+      "concierto de salsa"
+    ],
+    "contact": "@casaquiebracanto",
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio",
+      "sin precio"
+    ],
+    "id": "zafra-orquesta-en-casa-quiebra-canto-9-oct",
+    "account": "casaquiebracanto",
+    "media": [
+      {
+        "post_id": "18129257524809157",
+        "permalink": "https://www.instagram.com/p/DeMZyrHxkkY/",
+        "media_type": "IMAGE",
+        "published": "2026-10-07T12:52:50+0000",
+        "flyer": "archive/flyers/18129257524809157-0.webp",
+        "caption": "Salsa es lo que vine para el bailador y el que no también",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "La Salsa Party",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Meeting House",
+    "venue": "Meeting House",
+    "address": "Calle 32 #6B-43 Piso 3",
+    "area": "Centro Internacional",
+    "date": "2026-10-09",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": "16:00",
+    "end_time": "03:00",
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 15000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "SalSound",
+      "J Balles"
+    ],
+    "activities": [
+      "salsa en vivo",
+      "homenaje a la Sonora Ponceña",
+      "DJ crossover"
+    ],
+    "contact": "WhatsApp 3152859570",
+    "confidence": "high",
+    "doubts": [],
+    "id": "la-salsa-party-9-oct",
+    "account": "meetinghousebogota",
+    "media": [
+      {
+        "post_id": "18212692111363912",
+        "permalink": "https://www.instagram.com/p/DeP-zOlD3nE/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-08T22:13:53+0000",
+        "flyer": "archive/flyers/18212692111363912-2.webp",
+        "caption": "🔥🎉 ¡ESTA SEMANA SE PRENDE MEETING HOUSE! 🍻🎶\n\n🌎🎤 JUEVES: Intercambio de idiomas + Karaoke. ¡Reserva con 4 amigos o más y participa por una BOTELLA DE AMARILLO GRATIS! 🍾\n\n💃🎺 VIERNES: ¡Estrenamos nuestra nueva orquesta de la casa, SalSound con un HOMENAJE A LA SONORA PONCEÑA. Salsa en vivo + DJ crossover para bailar toda la noche. 🔥\n\n🎸🎉 SÁBADO: ¡Concierto en vivo + fiesta hasta la madrugada!\n\n🏃‍♂️☀️ DOMINGO: Runners, asadito, clase de baile y mucha fiesta para cerrar la semana con toda.\n\n🍕🍹 ¡Buena música, comida deliciosa, cocteles y el mejor ambiente!\n\n📍 Meeting House – Centro Internacional, Bogotá\n📲 Reservas: 315 285 9570\n\n🔥 ¡Arma tu parche y nos vemos en Meeting!",
+        "preview": null,
+        "slides": 6
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Música en vivo con Grupo Pa los Santos",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Galería Café Libro",
+    "venue": "Galería Café Libro - Parque 93",
+    "address": "Cra. 11A # 93-42",
+    "area": "Parque 93",
+    "date": "2026-10-09",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": "17:00",
+    "end_time": "20:00",
+    "prices": [
+      {
+        "label": "Entrada libre",
+        "amount_cop": 0,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Grupo Pa los Santos"
+    ],
+    "activities": [
+      "música en vivo"
+    ],
+    "contact": "3176608742",
+    "confidence": "high",
+    "doubts": [],
+    "id": "musica-en-vivo-con-grupo-pa-los-santos-9-oct",
+    "account": "galeriacafelibro",
+    "media": [
+      {
+        "post_id": "18110935439161762",
+        "permalink": "https://www.instagram.com/p/DeKZq_oDJ4_/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-06T18:13:15+0000",
+        "flyer": "archive/flyers/18110935439161762-0.webp",
+        "caption": "🌟 Una nueva semana para bailarnos la vida a ritmo de SALSA 🔥💥 Y viene larga y contundente con salsa, Caribe, orquestas en vivo, regalitos para celebrar tu cumpleaños 🎂 y clásicos del repertorio de martes a domingo 😮‍💨\n\nEsta semana en vivo: lacharanganewyork la orquesta insignia de la salsa bogotana ✨; Los Ángeles de Charlie de garciabone01 🎺 ; orquestasoncapital con su noche brava 🌶️; ns.orquesta con lo mejor de la salsa + la música Caribe 🌴 \n\n💿 En el tornamesa suenan los discos de nuestra colección en manos de los djs estrella: johanancines elgordocastillo y Eduardo Moya\n\n¡Nos vemos en todas las sedes de Galeria Café Libro!",
+        "preview": null,
+        "slides": 13
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Calor que Enamora con Kndela Orquesta",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Tributo Salsa y Jazz",
+    "venue": "Tributo Salsa y Jazz",
+    "address": "Av. Boyacá #64c 97",
+    "area": "Zona 6",
+    "date": "2026-10-09",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": "18:00",
+    "end_time": null,
+    "prices": [],
+    "artists": [
+      "Kndela Orquesta"
+    ],
+    "activities": [
+      "orquesta en vivo"
+    ],
+    "contact": "WhatsApp 3105714824",
+    "confidence": "high",
+    "doubts": [
+      "no se especifica el valor del cover o entrada"
+    ],
+    "id": "calor-que-enamora-con-kndela-orquesta-9-oct",
+    "account": "tributo.salsayjazz",
+    "media": [
+      {
+        "post_id": "18340245544274860",
+        "permalink": "https://www.instagram.com/p/DeMXoXkHMip/",
+        "media_type": "IMAGE",
+        "published": "2026-10-07T12:33:54+0000",
+        "flyer": "archive/flyers/18340245544274860-0.webp",
+        "caption": "¡LLEGÓ EL VIERNES Y SE SIENTE ESE CALOR QUE ENAMORA! 💃🕺🔥 Porque el fin de semana arranca como se debe, te esperamos en tu casa: ¡Tributo Salsa y Jazz! Este viernes 09 de octubre prepárate para una noche llena de sabrosura, ritmo y buena clave. Ven a disfrutar de un buen trago con tus amigos, alístate para azotar baldosa y déjate encender por el talento y la energía de Kndela Orquesta en vivo. \n\n¡Pura candela para calentar la pista! 🥂🎺🔥 \n📍 Lugar: Av. Boyacá #64c 97 (Zona 6) ⏰ Apertura: 6:00 PM | Orquesta en vivo: 10:00 PM \n📲 Reservas: 310 5714824 \n\n¡Asegura tu mesa antes de que se llene! RESERVA, arma tu parche salsero y nos vemos en la pista para gozar. 👇✨https://wa.me/573105714824",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Párchese La Salsa - Salsa Pa' Entucar",
+    "event_type": "social",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Parche Bogotá",
+    "venue": "Viajero Bogotá",
+    "address": "Cra. 3 #20-35",
+    "area": null,
+    "date": "2026-10-09",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": "19:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Preventa individual",
+        "amount_cop": 25000,
+        "condition": "incluye coctel"
+      },
+      {
+        "label": "Preventa pareja",
+        "amount_cop": 40000,
+        "condition": "incluye coctel"
+      },
+      {
+        "label": "Taquilla individual",
+        "amount_cop": 30000,
+        "condition": null
+      },
+      {
+        "label": "Taquilla pareja",
+        "amount_cop": 50000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "DJ German Ortiz",
+      "Juancho Salsita"
+    ],
+    "activities": [
+      "torneo de beer pong",
+      "clase de salsa",
+      "fiesta"
+    ],
+    "contact": "@parchexbogota",
+    "confidence": "high",
+    "doubts": [],
+    "id": "parchese-la-salsa-salsa-pa-entucar-9-oct",
+    "account": "parchexbogota",
+    "media": [
+      {
+        "post_id": "18106363337210678",
+        "permalink": "https://www.instagram.com/p/DeKPqqXhLTg/",
+        "media_type": "IMAGE",
+        "published": "2026-10-06T16:52:31+0000",
+        "flyer": "archive/flyers/18106363337210678-0.webp",
+        "caption": "Quién dice que la salsa no entuca 😏❣️\n\nUna noche pa’ soltar la pena, aprender unos pasos y conocer gente nuevas personas. \n\nArrancamos desde las 7:00 PM. con un torneo de beer pong para calentar, luego la clase y por último un cierre pa celebrar. 🍾 \n\nCupos limitados y bebida de bienvenida incluida. 🍹\n\nPreventa: $25K individual / $40K pareja\nTaquilla: $30K individual / $50K pareja\n📍Viajero Bogotá - Cra 3 #20-35\n\nReserva tu cupo por DM a parchexbogota 💬",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Viernes de Romantiqueo Al 100",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "La Diez Luxury",
+    "venue": "La Diez Luxury",
+    "address": "Carrera 60 # 12-92",
+    "area": null,
+    "date": "2026-10-09",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": "19:00",
+    "end_time": null,
+    "prices": [],
+    "artists": [
+      "DJ Román"
+    ],
+    "activities": [],
+    "contact": "WhatsApp 314 481 0382",
+    "confidence": "high",
+    "doubts": [
+      "cover o precio de entrada no especificado"
+    ],
+    "id": "viernes-de-romantiqueo-al-100-9-oct",
+    "account": "ladiezluxury_outlet",
+    "media": [
+      {
+        "post_id": "18153749230546651",
+        "permalink": "https://www.instagram.com/reel/DePxOHYMt7o/",
+        "media_type": "VIDEO",
+        "published": "2026-10-08T20:15:45+0000",
+        "flyer": "archive/flyers/18153749230546651-0.webp",
+        "caption": "Este viernes se vale bailar pegadito, cantar con sentimiento y dedicar esa canción 👀❤️‍🔥\n\n¡Llegó el Romantiqueo al 100 a La Diez Luxury! Ven con tu pareja, tu parche o ese crush que ya merece una invitación 😉🎶\n\n🎧 En vivo, DJ Román\n🥃 Happy Hour de 7 a 10 p. m.: botellas de aguardiente a $100.000\n\n📅 Viernes 9 de octubre\n📍 Carrera 60 #12-92\n📲 Reservas: 314 481 0382 – 311 592 8222\n\nEtiqueta a quien te debe una noche de baile ❤️👇\n\n#LaDiezLuxury #RomantiqueoAl100 #salsaromantica #salsaenbogotá",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "BachaFriday",
+    "event_type": "social",
+    "is_recurring": false,
+    "styles": [
+      "bachata"
+    ],
+    "organizer": "Original Step",
+    "venue": "Original Step",
+    "address": "Cra. 27a #52-31",
+    "area": null,
+    "date": "2026-10-09",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": "20:00",
+    "end_time": "00:00",
+    "prices": [
+      {
+        "label": "Solo social",
+        "amount_cop": 10000,
+        "condition": "solo por este viernes 9 de octubre"
+      }
+    ],
+    "artists": [
+      "Isa y Jonn",
+      "DJ Jonn Stiven"
+    ],
+    "activities": [
+      "clase de bachata",
+      "social"
+    ],
+    "contact": "@originalstepdance",
+    "confidence": "high",
+    "doubts": [],
+    "id": "bachafriday-9-oct",
+    "account": "originalstepdance",
+    "media": [
+      {
+        "post_id": "17959491945252082",
+        "permalink": "https://www.instagram.com/p/DePJ9f-iNpd/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-08T14:32:10+0000",
+        "flyer": "archive/flyers/17959491945252082-0.webp",
+        "caption": "🔥 ISA & JONN 🔥\n\nUna mezcla muy urbana y muy elegante esta pareja que nos acompaña el fin de semana con su estilo, donde han representado de manera nacional e internacional su baile y nos estarán acompañando en las clases del fin de semana.\n\n🚨 SOCIAL ALERT 🚨\nAdemás, tendremos social el viernes a las 9:20pm hasta las 12am con DJ JONN STIVEN que nos acompañará con la música 🎧\n\n¿Solo quieres asistir al social? \n💸 10.000 SOLO POR ESTE VIERNES 9 OCT\n\n📍Cra. 27a #52 -31, Bogotá, Colombia\n\n#bachata #bachatasocial#style #originalstep socialdancing",
+        "preview": null,
+        "slides": 5
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Cumbia vs. Salsa",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "otro"
+    ],
+    "organizer": "Casa Van Der",
+    "venue": "Casa Van Der",
+    "address": "Cra 16 #35-08",
+    "area": "Teusaquillo",
+    "date": "2026-10-09",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": "20:30",
+    "end_time": null,
+    "prices": [],
+    "artists": [
+      "La Citrika Band"
+    ],
+    "activities": [
+      "orquesta en vivo",
+      "baile"
+    ],
+    "contact": "3011620492",
+    "confidence": "high",
+    "doubts": [
+      "sin información de precio de entrada"
+    ],
+    "id": "cumbia-vs-salsa-9-oct",
+    "account": "casavander_",
+    "media": [
+      {
+        "post_id": "18091170308199633",
+        "permalink": "https://www.instagram.com/p/DeLN0dTsw2O/",
+        "media_type": "IMAGE",
+        "published": "2026-10-07T02:11:30+0000",
+        "flyer": "archive/flyers/18091170308199633-0.webp",
+        "caption": "EL VERDADERO VERSUS. \nEste viernes Orquesta de Salsa en vivo con lacitrikaband este 9 de Octubre con una orquesta que pone a bailar a todo el salón. \n\nSi Ud es de los amantes de las buenas escenas y de la buena música este viernes es el suyo. \n\nCaiga a bailar, a gozar y a cantar. \nOrquesta en vivo. \nReservas en el link de la bio.",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Noche de Boleros con Jhon Álvaro Cardona",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "otro"
+    ],
+    "organizer": "Casa de Citas Restaurante y Centro Cultural",
+    "venue": "Casa de Citas",
+    "address": "Cra 3 #12B - 35",
+    "area": "La Candelaria",
+    "date": "2026-10-09",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": "20:30",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "No Cover",
+        "amount_cop": 0,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Jhon Álvaro Cardona",
+      "DJ Carlos"
+    ],
+    "activities": [
+      "música en vivo",
+      "boleros",
+      "fiesta"
+    ],
+    "contact": "315 212 5733",
+    "confidence": "high",
+    "doubts": [],
+    "id": "noche-de-boleros-con-jhon-alvaro-cardona-9-oct",
+    "account": "restaurantecasadecitas",
+    "media": [
+      {
+        "post_id": "18056050244572672",
+        "permalink": "https://www.instagram.com/p/DeLDkFDvCNG/",
+        "media_type": "IMAGE",
+        "published": "2026-10-07T00:19:21+0000",
+        "flyer": "archive/flyers/18056050244572672-0.webp",
+        "caption": "NOCHE DE BOLEROS ✨🍷\n🎤🎼 Jhon Álvaro Cardona en vivo.\n🗓️ Viernes 9 de Octubre.\n🎚️💃🏽 DJ Carlos - Rumba Caribe\n🎟️ NO COVER\n.\n#Musicaenvivo #rumba #restaurante #lacandelaria #bogota",
         "preview": null,
         "slides": null
       }
