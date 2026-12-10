@@ -3707,5 +3707,790 @@
       }
     ],
     "bar": true
+  },
+  {
+    "title": "Azul Trabuco en Casa Quiebra-Canto",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Casa Quiebra-Canto",
+    "venue": "Casa Quiebra-Canto",
+    "address": null,
+    "area": null,
+    "date": "2026-10-10",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [
+      "Azul Trabuco"
+    ],
+    "activities": [
+      "concierto de salsa"
+    ],
+    "contact": "@casaquiebracanto",
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio",
+      "sin precio"
+    ],
+    "id": "azul-trabuco-en-casa-quiebra-canto-10-oct",
+    "account": "casaquiebracanto",
+    "media": [
+      {
+        "post_id": "18129257524809157",
+        "permalink": "https://www.instagram.com/p/DeMZyrHxkkY/",
+        "media_type": "IMAGE",
+        "published": "2026-10-07T12:52:50+0000",
+        "flyer": "archive/flyers/18129257524809157-0.webp",
+        "caption": "Salsa es lo que vine para el bailador y el que no también",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Charanga New York en vivo",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Galería Café Libro",
+    "venue": "Galería Café Libro - Parque 93",
+    "address": "Cra. 11A # 93-42",
+    "area": "Parque 93",
+    "date": "2026-10-10",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": null,
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 25000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Charanga New York"
+    ],
+    "activities": [
+      "música en vivo",
+      "concierto de salsa"
+    ],
+    "contact": "3176608742",
+    "confidence": "high",
+    "doubts": [],
+    "id": "charanga-new-york-en-vivo-10-oct",
+    "account": "galeriacafelibro",
+    "media": [
+      {
+        "post_id": "18110935439161762",
+        "permalink": "https://www.instagram.com/p/DeKZq_oDJ4_/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-06T18:13:15+0000",
+        "flyer": "archive/flyers/18110935439161762-7.webp",
+        "caption": "🌟 Una nueva semana para bailarnos la vida a ritmo de SALSA 🔥💥 Y viene larga y contundente con salsa, Caribe, orquestas en vivo, regalitos para celebrar tu cumpleaños 🎂 y clásicos del repertorio de martes a domingo 😮‍💨\n\nEsta semana en vivo: lacharanganewyork la orquesta insignia de la salsa bogotana ✨; Los Ángeles de Charlie de garciabone01 🎺 ; orquestasoncapital con su noche brava 🌶️; ns.orquesta con lo mejor de la salsa + la música Caribe 🌴 \n\n💿 En el tornamesa suenan los discos de nuestra colección en manos de los djs estrella: johanancines elgordocastillo y Eduardo Moya\n\n¡Nos vemos en todas las sedes de Galeria Café Libro!",
+        "preview": null,
+        "slides": 13
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Noche brava con Son Capital",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Galería Café Libro",
+    "venue": "Galería Café Libro - Palermo",
+    "address": "Transv. 15B # 46-38",
+    "area": "Palermo",
+    "date": "2026-10-10",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [
+      "Son Capital"
+    ],
+    "activities": [
+      "música en vivo"
+    ],
+    "contact": "3176608742",
+    "confidence": "high",
+    "doubts": [
+      "sin precio especificado"
+    ],
+    "id": "noche-brava-con-son-capital-10-oct",
+    "account": "galeriacafelibro",
+    "media": [
+      {
+        "post_id": "18110935439161762",
+        "permalink": "https://www.instagram.com/p/DeKZq_oDJ4_/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-06T18:13:15+0000",
+        "flyer": "archive/flyers/18110935439161762-1.webp",
+        "caption": "🌟 Una nueva semana para bailarnos la vida a ritmo de SALSA 🔥💥 Y viene larga y contundente con salsa, Caribe, orquestas en vivo, regalitos para celebrar tu cumpleaños 🎂 y clásicos del repertorio de martes a domingo 😮‍💨\n\nEsta semana en vivo: lacharanganewyork la orquesta insignia de la salsa bogotana ✨; Los Ángeles de Charlie de garciabone01 🎺 ; orquestasoncapital con su noche brava 🌶️; ns.orquesta con lo mejor de la salsa + la música Caribe 🌴 \n\n💿 En el tornamesa suenan los discos de nuestra colección en manos de los djs estrella: johanancines elgordocastillo y Eduardo Moya\n\n¡Nos vemos en todas las sedes de Galeria Café Libro!",
+        "preview": null,
+        "slides": 13
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Tardeo Latino - Edición: Ángeles",
+    "event_type": "social",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Bogotá Dance Club",
+    "venue": "Bogotá Dance Club",
+    "address": "Calle 25F # 36-15",
+    "area": null,
+    "date": "2026-10-10",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "15:00",
+    "end_time": "22:00",
+    "prices": [
+      {
+        "label": "Diana",
+        "amount_cop": 0,
+        "condition": "Si te llamas Diana"
+      }
+    ],
+    "artists": [
+      "Tumbaqué Orquesta"
+    ],
+    "activities": [
+      "clase de baile pre fiesta"
+    ],
+    "contact": "@bogotadanceclub",
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio",
+      "sin precio",
+      "sin ubicación exacta"
+    ],
+    "id": "tardeo-latino-edicion-angeles-10-oct",
+    "account": "bogotadanceclub",
+    "media": [
+      {
+        "post_id": "18049951595603676",
+        "permalink": "https://www.instagram.com/p/DeNh4_OOiCm/",
+        "media_type": "IMAGE",
+        "published": "2026-10-07T23:56:40+0000",
+        "flyer": "archive/flyers/18049951595603676-0.webp",
+        "caption": "😇 Este sábado los angelitos también salen de fiesta… y vienen con ganas de conocer gente nueva 🪽🔥\n\nMúsica en vivo, baile y muchas sorpresas durante la noche 😏\n\nNuestra segunda fiesta temática de octubre llega para que vengas con tu parche, o llegues solo y termines haciendo nuevos amigos en la pista 👀 \n\n📢 Comunidad bailadora de 18 a 45 años ✨\n🗓️ Sábado 10 de octubre | 🕒 3PM a 10PM\n📍 Calle 25F # 36-15 – Bogotá Dance Club\n\n🤓 Clase de baile pre fiesta (para romper el hielo 🧊)\n\n💸 1ra etapa: $25.000 \n💵 2da etapa: $30.000\n💰 Taquilla: ???\n(Incluye aureola + clase + 1 bebida)\n\n🪽 Ponte tu aureola, trae tu mejor actitud y prepárate para bailar, conocer gente y vivir una fiesta diferente. Este sábado, nos vemos en la pista 😏💃🏻",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "17889055434617265",
+        "permalink": "https://www.instagram.com/reel/DeSjxVcuHl-/",
+        "media_type": "VIDEO",
+        "published": "2026-10-09T22:19:23+0000",
+        "flyer": "archive/flyers/17889055434617265-0.webp",
+        "caption": "Si te llamas DIANA tienes entrada gratis este sábado 10 de octubre a nuestro Tardeo Latino edición: Ángeles 😇 \n\nVamos a tener:\n🔸 Música en vivo\n🔸 Clase de baile\n🔸 Dinámicas para conocernos\n🔸 Concursos para parches de amigos \n\nPero más que todo, mucho baile 😏🔥\n\nSi quieres más información comenta este video 👇🏻\n\n#planesenbogotá #baile #bogota #bachata #salsa",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "17896621326673240",
+        "permalink": "https://www.instagram.com/reel/DeQQhhduwqe/",
+        "media_type": "VIDEO",
+        "published": "2026-10-09T00:52:06+0000",
+        "flyer": "archive/flyers/17896621326673240-0.webp",
+        "caption": "Este sábado 10 de octubre tenemos nuestra segunda fiesta temática, esta vez: Ángeles 😇 \n\nVamos a tener música en vivo, clase de baile y concursos 🔥\n\nSi quieres más información comenta esta video 👇🏻\n\n#baile #bogota #planesenbogotá #salsa #bachata",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18118799581975237",
+        "permalink": "https://www.instagram.com/reel/DeLJkAfOXKz/",
+        "media_type": "VIDEO",
+        "published": "2026-10-07T01:16:35+0000",
+        "flyer": "archive/flyers/18118799581975237-0.webp",
+        "caption": "😇 Este sábado atrévete a conocer gente nueva en nuestra segunda fiesta temática de octubre: ANGELITOS 🪽\nUna noche para venir con tu parche o llegar solo y salir con amigos  nuevos 🔥\n\n📢 Comunidad bailadora de 18 a 45 años ✨\n🗓️ 10 de octubre | 🕒 3PM a 10PM\n📍 Calle 25F # 36-15 – Bogotá Dance Club\n\n🤓 Clase de baile pre fiesta (para romper el hielo 🧊)\n\n💵 Preventa: $25.000 *(limitada)\n💰 Puerta: $30.000\n(Incluye aureola + clase + 1 bebida)\n\nPrepárate para una noche de baile, gente nueva y mucha fiesta 💃🏻 Si no tenías plan, este sábado ya sabes dónde caer 😏\n\n#baile #planesenbogotá #bogota #salsa",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Sábado de Orquesta y Sabor con Zafra",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "son"
+    ],
+    "organizer": "Salsa Camará",
+    "venue": "Salsa Camará",
+    "address": "Carrera 11 #70A - 22",
+    "area": null,
+    "date": "2026-10-10",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "16:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Aporte cultural",
+        "amount_cop": 20000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Zafra Son"
+    ],
+    "activities": [
+      "música en vivo"
+    ],
+    "contact": "WhatsApp 313 830 8844",
+    "confidence": "high",
+    "doubts": [],
+    "id": "sabado-de-orquesta-y-sabor-con-zafra-10-oct",
+    "account": "salsacamaraoficial",
+    "media": [
+      {
+        "post_id": "17905517667577063",
+        "permalink": "https://www.instagram.com/p/DeIPgexlXFO/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-05T22:05:57+0000",
+        "flyer": "archive/flyers/17905517667577063-2.webp",
+        "caption": "Conoce nuestro repertorio salsero de este fin de semana\n\n📆 Jueves 08 de Octubre\n🎺 Orlando y su sonora\n🎟️ Aporte cultural: 15K\n\n📆 Sábado 10 de Octubre\n🎺 Zafra Son\n🎟️ Aporte cultural: 20K\n\n⏳ Desde las 4 PM\n📍 Carrera 11 #70A-22\n📲 Reserva por WhatsApp: 313 830 8844",
+        "preview": null,
+        "slides": 4
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "El Tardeo con Banda en Vivo",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "El Ratón Salsa Club",
+    "venue": "El Ratón Salsa Club",
+    "address": "Cra. 14A # 82-14 3er piso",
+    "area": null,
+    "date": "2026-10-10",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "17:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "De 5:00 a 8:00 p. m.",
+        "amount_cop": 0,
+        "condition": null
+      }
+    ],
+    "artists": [],
+    "activities": [
+      "tardeo",
+      "salsa en vivo"
+    ],
+    "contact": "@elratonsalsaclub",
+    "confidence": "medium",
+    "doubts": [
+      "no se especifica el nombre de la banda",
+      "no se especifica el precio del cover después de las 8:00 p. m."
+    ],
+    "id": "el-tardeo-con-banda-en-vivo-10-oct",
+    "account": "elratonsalsaclub",
+    "media": [
+      {
+        "post_id": "17969785191171311",
+        "permalink": "https://www.instagram.com/reel/DeMl-vPxxRH/",
+        "media_type": "VIDEO",
+        "published": "2026-10-07T14:40:30+0000",
+        "flyer": "archive/flyers/17969785191171311-0.webp",
+        "caption": "Este sábado vuelve el tardeo. Y viene con ganas de quedarse. 🌇🎶🎺\n\nDe 5:00 a 8:00 p. m. → no cover.\nY a las 10:00 p. m., la banda sale a escena.\n\nSaber dónde empezar el sábado marca toda la diferencia. \n📍Cra. 14A # 82-14 3er piso🐭\n\nReserva en el link de la bio.\n\n#elratonsalsaclub #tardeobogota #salsa  #salsaenvivo #bogotá",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Salsoteca DC - Acere",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "El Goce Pagano",
+    "venue": "El Goce Pagano",
+    "address": "Diagonal 20A N.0-82",
+    "area": null,
+    "date": "2026-10-10",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "17:30",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 20000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Acere"
+    ],
+    "activities": [
+      "concierto salsero"
+    ],
+    "contact": "WhatsApp 3168710646",
+    "confidence": "high",
+    "doubts": [
+      "sin precio"
+    ],
+    "id": "salsoteca-dc-acere-10-oct",
+    "account": "elgocepagano",
+    "media": [
+      {
+        "post_id": "17999747108813618",
+        "permalink": "https://www.instagram.com/p/DeMxlbjDlRB/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-07T16:20:41+0000",
+        "flyer": "archive/flyers/17999747108813618-0.webp",
+        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
+        "preview": null,
+        "slides": 2
+      },
+      {
+        "post_id": "17873536227593859",
+        "permalink": "https://www.instagram.com/p/Dd7mV70jn6J/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-01T00:15:22+0000",
+        "flyer": "archive/flyers/17873536227593859-1.webp",
+        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
+        "preview": null,
+        "slides": 2
+      },
+      {
+        "post_id": "18079187786372305",
+        "permalink": "https://www.instagram.com/reel/Dd7pwCYOCNs/",
+        "media_type": "VIDEO",
+        "published": "2026-10-01T00:45:26+0000",
+        "flyer": "archive/flyers/18079187786372305-0.webp",
+        "caption": "Un mes con eventos inolvidables!",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Bachata Lady Style con Isabella Urrego",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "bachata"
+    ],
+    "organizer": "Original Step",
+    "venue": "Zafra Dance",
+    "address": "Cra. 27A #52-31",
+    "area": null,
+    "date": "2026-10-10",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "18:00",
+    "end_time": "19:30",
+    "prices": [
+      {
+        "label": "2x1",
+        "amount_cop": 40000,
+        "condition": "paga una entran dos"
+      }
+    ],
+    "artists": [
+      "Isabella Urrego"
+    ],
+    "activities": [
+      "clase especial de bachata lady style"
+    ],
+    "contact": "+57 3212499241",
+    "confidence": "high",
+    "doubts": [],
+    "id": "bachata-lady-style-con-isabella-urrego-10-oct",
+    "account": "originalstepdance",
+    "media": [
+      {
+        "post_id": "18197166832343989",
+        "permalink": "https://www.instagram.com/p/DePPabZiNjx/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-08T15:19:49+0000",
+        "flyer": "archive/flyers/18197166832343989-0.webp",
+        "caption": "👠✨ LADY STYLE CON ISA URREGO ✨👠\n\nEste sábado a las 6:00 p. m. tendremos a la hermosa Isa Urrego acompañándonos en una clase especial de Lady Style en Zafra Dance 📍💃🏻\n\nY aprovecha nuestra promo 🔥\n2x1 por solo $40.000 🤩\n\nEtiqueta a esa persona con la que quieres asistir 👯‍♀️💜 y vengan a disfrutar juntas de una clase llena de estilo, técnica y mucha actitud. ❤️‍🔥\n\n#ladystylebogota #ladystylebachata #bachateras #originalstepdance",
+        "preview": null,
+        "slides": 2
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Flamenco Gran Taller",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "otro"
+    ],
+    "organizer": "Madyum",
+    "venue": "Madyum",
+    "address": null,
+    "area": "Madelena",
+    "date": "2026-10-10",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "18:00",
+    "end_time": "19:30",
+    "prices": [],
+    "artists": [
+      "Adriana Montes"
+    ],
+    "activities": [
+      "taller de flamenco"
+    ],
+    "contact": "@madyumdance",
+    "confidence": "medium",
+    "doubts": [
+      "sin precio"
+    ],
+    "id": "flamenco-gran-taller-10-oct",
+    "account": "madyumdance",
+    "media": [
+      {
+        "post_id": "18033111722852845",
+        "permalink": "https://www.instagram.com/reel/DeLPyUkNrua/",
+        "media_type": "VIDEO",
+        "published": "2026-10-07T02:10:05+0000",
+        "flyer": "archive/flyers/18033111722852845-0.webp",
+        "caption": "🇪🇸 FLAMENCO 🇪🇸\n\nY llega nuestro espectacular taller de escándalo al ritmo español del taconeo, el braceo, la conexión y el sentimiento a cargo de la gran maestra adri_famo\n\nNo importa si nunca has tomado una clase de Flamenco en tu vida, eres principiante o ya tienes idea de este espectacular ritmo. El taller se compondrá de fundamentos, bases, conceptos, pilares y por su puesto una exquisita coreografia. Los esperamos ❤️✍️✔️\n\nNivel: MULTINIVEL (apto para todo el público)\nHora: 6:00 pm\n\n#flamenco #aprendeabailar #escueladebaile #madelena #dancers",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Noche con Sabor",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Tributo Salsa y Jazz",
+    "venue": "Tributo Salsa y Jazz",
+    "address": "Av. Boyacá #64c 97",
+    "area": "Zona 6",
+    "date": "2026-10-10",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "18:00",
+    "end_time": null,
+    "prices": [],
+    "artists": [
+      "Tributo Orquesta"
+    ],
+    "activities": [
+      "orquesta en vivo",
+      "rumba"
+    ],
+    "contact": "WhatsApp 3105714824",
+    "confidence": "high",
+    "doubts": [
+      "no se especifican precios de entrada"
+    ],
+    "id": "noche-con-sabor-10-oct",
+    "account": "tributo.salsayjazz",
+    "media": [
+      {
+        "post_id": "18116534044809233",
+        "permalink": "https://www.instagram.com/p/DeKiyuQlBbO/",
+        "media_type": "IMAGE",
+        "published": "2026-10-06T19:32:57+0000",
+        "flyer": "archive/flyers/18116534044809233-0.webp",
+        "caption": "¡LLEGÓ EL SÁBADO PARA VIVIR UNA VERDADERA NOCHE CON SABOR! 💃🕺🔥 Porque el fin de semana se goza como se debe, te esperamos en tu casa: ¡Tributo Salsa y Jazz! Este sábado 10 de octubre prepárate para una rumba cargada de buena clave, golpe y la mejor energía. Ven a disfrutar de un buen trago con tus amigos, alístate para azotar baldosa y déjate llevar por el talento y la potencia de Tributo Orquesta en vivo. ¡Puro sabor para encender la noche! 🥂🎺🔥 📍 Lugar: Av. Boyacá #64c 97 (Zona 6) ⏰ Apertura: 6:00 PM | Orquesta en vivo: 10:00 PM 📲 Reservas: 310 5714824 ¡Asegura tu mesa antes de que se llene! RESERVA, arma tu parche salsero y nos vemos en la pista para gozar. 👇✨https://wa.me/573105714824",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Sin Salsa No Hay Paraíso",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "La Diez Luxury",
+    "venue": "La Diez Luxury",
+    "address": "Carrera 60 #12-92",
+    "area": null,
+    "date": "2026-10-10",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "19:00",
+    "end_time": null,
+    "prices": [],
+    "artists": [
+      "DJ Rolman",
+      "DJ Vanegas"
+    ],
+    "activities": [],
+    "contact": "WhatsApp 314 481 0382",
+    "confidence": "high",
+    "doubts": [],
+    "id": "sin-salsa-no-hay-paraiso-10-oct",
+    "account": "ladiezluxury_outlet",
+    "media": [
+      {
+        "post_id": "17911913073472931",
+        "permalink": "https://www.instagram.com/reel/DeP4vYKMDt1/",
+        "media_type": "VIDEO",
+        "published": "2026-10-08T21:21:27+0000",
+        "flyer": "archive/flyers/17911913073472931-0.webp",
+        "caption": "¡Sin salsa no hay paraíso… y sin ustedes tampoco! 🔥💃🕺\n\nEste sábado 10 de octubre el parche es en La Diez Luxury. Ven a sacar tus mejores pasos y a cantar esos temas que no te dejan quedarte sentado 🎶🙌\n\n🎧 En vivo: DJ Rolman y DJ Vanegas\n🥃 Happy Hour de 7 a 10 p. m.: botellas de aguardiente a $100.000\n\n📍 Carrera 60 #12-92\n📲 Reservas: 314 481 0382 – 311 592 8222\n\nEtiqueta a ese amigo que escucha salsa y de una se antoja de salir 👀👇\n\n#LaDiezLuxury #SinSalsaNoHayParaíso #SalsaEnBogotá #ParcheSalsero",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Primer Aniversario LuDance - Fiesta Crossover",
+    "event_type": "social",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "bachata",
+      "otro"
+    ],
+    "organizer": "LuDance Estudio",
+    "venue": "LuDance Estudio",
+    "address": "Calle 3 #25-09",
+    "area": "Santa Isabel",
+    "date": "2026-10-10",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "20:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Preventa",
+        "amount_cop": 25000,
+        "condition": "hasta el 3 de octubre"
+      },
+      {
+        "label": "Cover",
+        "amount_cop": 30000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Karen Malagón",
+      "Valentina Acosta",
+      "Ricardo LuDance"
+    ],
+    "activities": [
+      "puesta en escena Amore",
+      "fiesta crossover",
+      "celebración de aniversario"
+    ],
+    "contact": "3018847358",
+    "confidence": "high",
+    "doubts": [],
+    "id": "primer-aniversario-ludance-fiesta-crossover-10-oct",
+    "account": "ludancestudios",
+    "media": [
+      {
+        "post_id": "18154168786450664",
+        "permalink": "https://www.instagram.com/p/Dc9U9WYhVGP/",
+        "media_type": "IMAGE",
+        "published": "2026-09-06T19:50:35+0000",
+        "flyer": "archive/flyers/18154168786450664-0.webp",
+        "caption": "🌹¡CELEBRAMOS NUESTRO PRIMER  ANIVERSARIO! 🌹\n\n AMORE ❤️‍🔥\n¿Cómo se arranca para siempre un amor del corazón? 🎶\n\nCoreógrafa salsa : karenmalagon.dance\nCoreógrafa bachata: valentina.acostaa_\n\nDirige: ricardoludance\nFotografia: wpenuelac\n\nEn esta puesta en escena, Nuestras chicas dan vida a esos sentimientos y emociones que nunca dejan de bailar en nuestros corazones, ya que hay amores que nunca terminan, solo se transforman.\n\nEste 10 de octubre queremos celebrar contigo nuestro primer año de LuDance. \n\nPrepárate para una noche especial llena de baile, música, energía y mucho amor por la danza. 💃🕺\n\n📅 10 DE OCTUBRE\n🕗 8:00 PM\n\n🎟️ COVER: $30.000\n🔥 PREVENTA hasta el 3 de octubre: $25.000\n\n📍 LuDance Estudio\nCalle 3 #25-09, Santa Isabel\n📲 301 884 7358\n\nVen a celebrar con nosotros este capítulo tan especial. 🥂🌹\n\nLuDance — donde la danza se convierte en historia.",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Social Pal Parche",
+    "event_type": "social",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "bachata",
+      "urbano",
+      "dancehall"
+    ],
+    "organizer": "Jaleo",
+    "venue": "Algarete",
+    "address": "CRA 14A # 83 - 77",
+    "area": "Zona Rosa",
+    "date": "2026-10-10",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "20:15",
+    "end_time": "05:00",
+    "prices": [
+      {
+        "label": "Fieles",
+        "amount_cop": 20000,
+        "condition": "solo cupos"
+      },
+      {
+        "label": "Preventa",
+        "amount_cop": 30000,
+        "condition": null
+      },
+      {
+        "label": "Puerta",
+        "amount_cop": 40000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Camilo Barretto",
+      "Frank De La Torre",
+      "Giova Breakill",
+      "DJ Feyder"
+    ],
+    "activities": [
+      "taller de dancehall y reggaeton",
+      "taller de salsa y bachata",
+      "batallas de urbano open style dúos 2 vs 2"
+    ],
+    "contact": "@jaleocompetencia_",
+    "confidence": "high",
+    "doubts": [
+      "Hora de inicio exacta no especificada"
+    ],
+    "id": "social-pal-parche-10-oct",
+    "account": "jaleocompetencia_",
+    "media": [
+      {
+        "post_id": "18191767138399833",
+        "permalink": "https://www.instagram.com/p/DeQveOtiow-/",
+        "media_type": "IMAGE",
+        "published": "2026-10-09T16:25:06+0000",
+        "flyer": "archive/flyers/18191767138399833-0.webp",
+        "caption": "🔥𝐂𝐑𝐎𝐍𝐎𝐆𝐑𝐀𝐌𝐀 𝐒𝐀𝐁𝐀𝐃𝐎 𝐒𝐎𝐂𝐈𝐀𝐋 𝐏𝐀’𝐋 𝐏𝐀𝐑𝐂𝐇𝐄🔥\n\nAquí tendremos nuestra programación \n\nTalleres \nShowcase \nSocial salsa y bachata\nHasta el amanecer 🌅 \n\nLos esperamos !!\nAún tenemos entradas en taquilla y preventa 🔥🔥🔥🔥\n-\n-\n-\n#salsa #fiesta #clasesdebaile #la85",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18106987091241198",
+        "permalink": "https://www.instagram.com/p/DeIlV9MliV8/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-06T01:16:45+0000",
+        "flyer": "archive/flyers/18106987091241198-0.webp",
+        "caption": "🔥Clases incluidas con el cover !!!!! 🎫💃\n\nSi quieres aprender unos pasos nuevos para romper en la pista \n\nTenemos estas espectaculares clases para todos \n\n😈Calentamos con los prohibidos del #dancehall y #reggaeton con esta gran maestra soulming_ \n\nY para comenzar este social, quien mejor que nuestra mega campeona mundial ⭐️ judygarzon_  royalty.dancecrew con salsa y #bachata\n\nRecuerden que estamos en segunda etapa \n30k individual \nPuerta 🚪 40k individual \n\nNos vemos este sábado algarete.oficial \n\n#findesemana #clasesdebaile",
+        "preview": null,
+        "slides": 2
+      },
+      {
+        "post_id": "17981434907897551",
+        "permalink": "https://www.instagram.com/p/Ddm0adCCstp/",
+        "media_type": "IMAGE",
+        "published": "2026-09-22T22:46:07+0000",
+        "flyer": "archive/flyers/17981434907897551-0.webp",
+        "caption": "EL PARCHE DONDE EL BAILE SE VIVE\n\nEste 10 de octubre nos vemos en Jaleo Social Pal’Parche.\n\nTaller de dancehall y reggaeton - 8:40 pm\n\ntaller de  salsa y bachata - 9:20 pm\n\nCon la mejor música 🎧 \nSalsa • Bachata • Urbano\n\nBatallas de Urbano open style dúos  2 🆚 2 con premiación en efectivo 🤑🤑\nEl público es jurado👩‍⚖️👨‍⚖️ !! Así que dalo todo en la pista !\n\nSet de dj’s camilo_barretto frank.de.latorre 🥁\n\ngiovabreakill djfeyder 🍑\n\n📍 algarete.oficial - Zona T, Bogotá\n\nHasta las 5:00 a.m.\nFieles 20K | Preventa 30K | Taquilla 40K\n\n“Salsa Bachata y Urbano muestra mezcla”\n\nLas preventas son limitadas y el aforo también. \n\nNo esperes a ver las historias de otros... \n\nArma tu dupla, invita a tu parche y asegura tu entrada. ¡Nos\nvemos en la pista!\n-\n-\n-\n#eventosbogota #fiesta #socialdancing #rumba",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Callejón Marediaguamusic e Invitadas Especiales",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "son"
+    ],
+    "organizer": "El Callejón, mecato & salsa",
+    "venue": "El Callejón, mecato & salsa",
+    "address": "Cll 12 #3-84",
+    "area": "La Candelaria",
+    "date": "2026-10-10",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "21:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Preventa",
+        "amount_cop": 15000,
+        "condition": null
+      },
+      {
+        "label": "Taquilla",
+        "amount_cop": 20000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Marediagua",
+      "Carito Percu",
+      "Amparo Arrebato"
+    ],
+    "activities": [
+      "concierto",
+      "dj set"
+    ],
+    "contact": "3006924505",
+    "confidence": "high",
+    "doubts": [],
+    "id": "callejon-marediaguamusic-e-invitadas-especiales-10-oct",
+    "account": "callejonsalsa",
+    "media": [
+      {
+        "post_id": "18135744943634406",
+        "permalink": "https://www.instagram.com/p/DeIwWiYRoQM/",
+        "media_type": "IMAGE",
+        "published": "2026-10-06T02:53:00+0000",
+        "flyer": "archive/flyers/18135744943634406-0.webp",
+        "caption": "​Pura candela y mucho sabor este sábado en El Callejón! 🔥💃🏽\n\nDesde Medellín llega marediaguamusic junto a músicas increíbles como carito.percu y amparo_arrebato para una noche de salsa, son cubano y latin jazz que te pondrán a azotar baldosa! 🎺✨ También presentará canciones de su nuevo disco en cocción: Selva Ancestral.\n \n​🎧 9:00 PM - Calentamos con el DJ Set de Amparo Arrebato.\n🎤 10:00 PM - Concierto en vivo! \n\n​📍 El Callejón, mecato & salsa - Cll 12 #3-84, La Candelaria.\n🎟️ Preventa: $15K | Taquilla: $20K\n📲 Info y reservas: 300 6924505 \n\n​Les esperamos para cantar y gozar 🍻💃🏻",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
   }
 ]
