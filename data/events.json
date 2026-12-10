@@ -30594,6 +30594,51 @@
     "bar": false
   },
   {
+    "title": "Último Social del Año",
+    "event_type": "social",
+    "is_recurring": false,
+    "styles": [],
+    "organizer": "Bembé Academia de Baile",
+    "venue": "Bembé Academia de Baile",
+    "address": "Calle 53 # 25 - 35",
+    "area": null,
+    "date": "2026-12-19",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "21:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Entrada",
+        "amount_cop": 25000,
+        "condition": null
+      }
+    ],
+    "artists": [],
+    "activities": [
+      "shows"
+    ],
+    "contact": "WhatsApp 3222202197",
+    "confidence": "high",
+    "doubts": [],
+    "id": "ultimo-social-del-ano-19-dic",
+    "account": "bembeacademiadebaile",
+    "media": [
+      {
+        "post_id": "story-0d821eac12d26a31",
+        "permalink": "https://www.instagram.com/bembeacademiadebaile/",
+        "media_type": "STORY",
+        "published": "2026-12-10T20:18:36+0000",
+        "flyer": "flyers/story-0d821eac12d26a31-0.webp",
+        "caption": null,
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
     "title": "Gaiteros de San Jacinto IV generación",
     "event_type": "concert",
     "is_recurring": false,
