@@ -68,717 +68,6 @@
     "bar": false
   },
   {
-    "title": "Cumpleaños de DJ Rolman",
-    "event_type": "party",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "La Diez Luxury",
-    "venue": "La Diez Luxury",
-    "address": "Carrera 60 # 12 - 92",
-    "area": null,
-    "date": "2026-10-09",
-    "end_date": "2026-10-11",
-    "sessions": null,
-    "weekday": "viernes",
-    "start_time": null,
-    "end_time": null,
-    "prices": [],
-    "artists": [
-      "DJ Rolman"
-    ],
-    "activities": [
-      "celebración de cumpleaños",
-      "baile"
-    ],
-    "contact": "WhatsApp 314 481 0382",
-    "confidence": "medium",
-    "doubts": [
-      "sin precios especificados",
-      "sin horarios específicos"
-    ],
-    "id": "cumpleanos-de-dj-rolman-9-oct",
-    "account": "ladiezluxury_outlet",
-    "media": [
-      {
-        "post_id": "17925599538423102",
-        "permalink": "https://www.instagram.com/reel/DeQcFhOMEs0/",
-        "media_type": "VIDEO",
-        "published": "2026-10-09T02:33:28+0000",
-        "flyer": "flyers/17925599538423102-0.webp",
-        "caption": "¡El cumple es de DJ Rolman, pero el plan es de todos! 🥳🎧🔥\n\nEste fin de semana celebramos en La Diez Luxury, y el domingo nos juntamos para ponerle baile al cumpleaños. 💃🏽🕺🏽\n\nVen con tu combo y acompáñanos a celebrar como se debe. ¡Que el cumpleañero sienta todo el cariño de esta familia! 🎂❤️\n\n👇 Déjale tu felicitación a DJ Rolman en los comentarios.\n\n#ladiezluxury #CumpleañosDJRolman #salsaenbogotá",
-        "preview": "previews/17925599538423102-0.mp4",
-        "slides": null
-      }
-    ],
-    "bar": true
-  },
-  {
-    "title": "Jazz Through Time - Capítulo 1: Back to the Roots",
-    "event_type": "workshop",
-    "is_recurring": false,
-    "styles": [
-      "swing",
-      "afro",
-      "otro"
-    ],
-    "organizer": null,
-    "venue": null,
-    "address": null,
-    "area": "Bogotá",
-    "date": "2026-10-11",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "domingo",
-    "start_time": null,
-    "end_time": null,
-    "prices": [
-      {
-        "label": "One Chapter",
-        "amount_cop": 260000,
-        "condition": "Main set 16-27 sept"
-      },
-      {
-        "label": "Two Chapters",
-        "amount_cop": 450000,
-        "condition": "Main set 16-27 sept"
-      },
-      {
-        "label": "One Chapter",
-        "amount_cop": 330000,
-        "condition": "Last call 28 sept - 11 oct"
-      },
-      {
-        "label": "Two Chapters",
-        "amount_cop": 601000,
-        "condition": "Last call 28 sept - 11 oct"
-      }
-    ],
-    "artists": [],
-    "activities": [
-      "training de jazz dance",
-      "charleston",
-      "lindy hop",
-      "swing",
-      "improvisation"
-    ],
-    "contact": "@zaimora24",
-    "confidence": "high",
-    "doubts": [
-      "No especifica la hora exacta del evento",
-      "No especifica la dirección exacta del lugar",
-      "dura más de una semana: revisar fechas"
-    ],
-    "id": "jazz-through-time-capitulo-1-back-to-the-roots-11-oct",
-    "account": "zaimora24",
-    "media": [
-      {
-        "post_id": "17954021634253041",
-        "permalink": "https://www.instagram.com/p/DdUlBUfHXRj/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-09-15T20:33:26+0000",
-        "flyer": "flyers/17954021634253041-2.webp",
-        "caption": "¿Cuánto de Jazz Dance conoces realmente?\n\nJAZZ THROUGH TIME es un training presencial para recorrer su historia y evolución a través del cuerpo.\n\n4 capítulos.\n4 momentos.\nUna historia que probablemente es mucho más grande de lo que imaginabas.\n\nROOTS · THEATRICAL · THE TECHNIQUE · THE INDUSTRY\n\nPuedes elegir un capítulo o comenzar el journey con dos.\n\n📍 Bogotá\n📅 ROOTS · 11 OCT — 01 NOV 2026\n👥 Cupo máximo: 25 personas\n\nINSCRIPCIONES ABIERTAS.\n\nAre you ready to go deeper? 🎷\n\n#bogota #arte #danza #history",
-        "preview": null,
-        "slides": 11
-      }
-    ],
-    "bar": false
-  },
-  {
-    "title": "El Golazo de Bulevar",
-    "event_type": "party",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "Bulevar Rooftop",
-    "venue": "Bulevar Rooftop",
-    "address": "Calle 13 # 82 - 37",
-    "area": null,
-    "date": "2026-10-11",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "domingo",
-    "start_time": null,
-    "end_time": null,
-    "prices": [],
-    "artists": [],
-    "activities": [
-      "ingresar todas las bebidas que quieras una única vez pagando el cover"
-    ],
-    "contact": null,
-    "confidence": "high",
-    "doubts": [
-      "sin precio de cover"
-    ],
-    "id": "el-golazo-de-bulevar-11-oct",
-    "account": "bulevarsalsarooftop",
-    "media": [
-      {
-        "post_id": "18130057825689666",
-        "permalink": "https://www.instagram.com/reel/DeGD0PpR8Di/",
-        "media_type": "VIDEO",
-        "published": "2026-10-05T01:48:35+0000",
-        "flyer": "flyers/18130057825689666-0.webp",
-        "caption": "El Golazo de Bulevar 🥳🥃❤️‍🔥\nPagas el cover y puedes ingresar todas las bebidas que quieras una única vez 🥃🥳\n\nDomingo 11 Octubre\nBULEVAR ROOFTOP\n📍 Calle 13 # 82 - 37",
-        "preview": "previews/18130057825689666-0.mp4",
-        "slides": null
-      }
-    ],
-    "bar": true
-  },
-  {
-    "title": "Salsa y Caribe con Nick Salas (NS Orquesta)",
-    "event_type": "concert",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "Galería Café Libro",
-    "venue": "Galería Café Libro - Parque 93",
-    "address": "Cra. 11A # 93-42",
-    "area": "Parque 93",
-    "date": "2026-10-11",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "domingo",
-    "start_time": null,
-    "end_time": null,
-    "prices": [],
-    "artists": [
-      "Nick Salas",
-      "NS Orquesta"
-    ],
-    "activities": [
-      "música en vivo"
-    ],
-    "contact": "3176608742",
-    "confidence": "high",
-    "doubts": [
-      "sin precio especificado"
-    ],
-    "id": "salsa-y-caribe-con-nick-salas-ns-orquesta-11-oct",
-    "account": "galeriacafelibro",
-    "media": [
-      {
-        "post_id": "18110935439161762",
-        "permalink": "https://www.instagram.com/p/DeKZq_oDJ4_/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-10-06T18:13:15+0000",
-        "flyer": "flyers/18110935439161762-0.webp",
-        "caption": "🌟 Una nueva semana para bailarnos la vida a ritmo de SALSA 🔥💥 Y viene larga y contundente con salsa, Caribe, orquestas en vivo, regalitos para celebrar tu cumpleaños 🎂 y clásicos del repertorio de martes a domingo 😮‍💨\n\nEsta semana en vivo: lacharanganewyork la orquesta insignia de la salsa bogotana ✨; Los Ángeles de Charlie de garciabone01 🎺 ; orquestasoncapital con su noche brava 🌶️; ns.orquesta con lo mejor de la salsa + la música Caribe 🌴 \n\n💿 En el tornamesa suenan los discos de nuestra colección en manos de los djs estrella: johanancines elgordocastillo y Eduardo Moya\n\n¡Nos vemos en todas las sedes de Galeria Café Libro!",
-        "preview": null,
-        "slides": 13
-      }
-    ],
-    "bar": true
-  },
-  {
-    "title": "Domingo de Golazo",
-    "event_type": "party",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "La Diez Luxury",
-    "venue": "La Diez Luxury",
-    "address": "Carrera 60 # 12-92",
-    "area": "Outlet de las Américas",
-    "date": "2026-10-11",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "domingo",
-    "start_time": null,
-    "end_time": null,
-    "prices": [],
-    "artists": [],
-    "activities": [
-      "baile",
-      "ingreso de bebidas"
-    ],
-    "contact": "314 481 0382",
-    "confidence": "high",
-    "doubts": [
-      "no se especifica el valor del cover",
-      "no se especifica la hora de inicio",
-      "no se aclara si la agrupación de la imagen se presenta en vivo"
-    ],
-    "id": "domingo-de-golazo-11-oct",
-    "account": "ladiezluxury_outlet",
-    "media": [
-      {
-        "post_id": "18099500033647620",
-        "permalink": "https://www.instagram.com/reel/DeQD25FM2NC/",
-        "media_type": "VIDEO",
-        "published": "2026-10-08T22:58:55+0000",
-        "flyer": "flyers/18099500033647620-0.webp",
-        "caption": "⚽🔥 ¡Este domingo el golazo lo hacemos en La Diez Luxury!\n\nEste 11 de octubre ven con tu parche a disfrutar de un Domingo de Golazo con buena salsa, baile y tremendo ambiente. 💃🕺🥁\n\n🍻 ¡Tú pones las bebidas! Paga el cover e ingresa tus bebidas para compartir con los tuyos.\n\n¡Etiqueta a quienes se apuntan y armemos el plan! 🙌\n\n📍 Carrera 60 #12-92 · Outlet de las Américas\n📲 Info y reservas: 314 481 0382 – 311 592 8222\n\n#LaDiezLuxury #DomingoDeGolazo #SalsaEnBogotá #OutletDeLasAméricas",
-        "preview": "previews/18099500033647620-0.mp4",
-        "slides": null
-      }
-    ],
-    "bar": true
-  },
-  {
-    "title": "Workshops Pro Fondos",
-    "event_type": "workshop",
-    "is_recurring": false,
-    "styles": [
-      "urbano",
-      "otro"
-    ],
-    "organizer": "@proyectourbandance",
-    "venue": "Proyecto Urban Dance",
-    "address": "Calle 53 #21-14 piso 3",
-    "area": "Galerías",
-    "date": "2026-10-11",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "domingo",
-    "start_time": "15:00",
-    "end_time": "16:00",
-    "prices": [
-      {
-        "label": "1 clase",
-        "amount_cop": 30000,
-        "condition": null
-      },
-      {
-        "label": "2 clases",
-        "amount_cop": 50000,
-        "condition": null
-      },
-      {
-        "label": "3 clases",
-        "amount_cop": 70000,
-        "condition": null
-      },
-      {
-        "label": "Preventa full pass",
-        "amount_cop": 65000,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "María Mutante",
-      "Blado",
-      "Junior"
-    ],
-    "activities": [
-      "Reguetón",
-      "Sabroseo",
-      "Coreografía"
-    ],
-    "contact": "@proyectourbandance",
-    "confidence": "high",
-    "doubts": [],
-    "id": "workshops-pro-fondos-11-oct",
-    "account": "proyectourbandance",
-    "media": [
-      {
-        "post_id": "18134142721660577",
-        "permalink": "https://www.instagram.com/p/Dd6sikREV5M/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-09-30T15:50:16+0000",
-        "flyer": "flyers/18134142721660577-1.webp",
-        "caption": "Los esperamos,\nReservas por DM",
-        "preview": null,
-        "slides": 4
-      },
-      {
-        "post_id": "18010811948986920",
-        "permalink": "https://www.instagram.com/reel/Dd6rjkiROlU/",
-        "media_type": "VIDEO",
-        "published": "2026-09-30T15:44:34+0000",
-        "flyer": "flyers/18010811948986920-0.webp",
-        "caption": "Los invitamos a este plan espectacular, y de paso nos apoyan, se divierten y todos ganamos.",
-        "preview": "previews/18010811948986920-0.mp4",
-        "slides": null
-      }
-    ],
-    "bar": false
-  },
-  {
-    "title": "Workshop Pro Fondos: Sabroseo",
-    "event_type": "workshop",
-    "is_recurring": false,
-    "styles": [
-      "urbano"
-    ],
-    "organizer": "PUD",
-    "venue": "Proyecto Urban Dance",
-    "address": "Calle 53 #21-14 piso 3",
-    "area": "Galerías",
-    "date": "2026-10-11",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "domingo",
-    "start_time": "16:00",
-    "end_time": "17:00",
-    "prices": [
-      {
-        "label": "1 clase",
-        "amount_cop": 30000,
-        "condition": null
-      },
-      {
-        "label": "2 clases",
-        "amount_cop": 50000,
-        "condition": null
-      },
-      {
-        "label": "3 clases",
-        "amount_cop": 70000,
-        "condition": null
-      },
-      {
-        "label": "Preventa full pass",
-        "amount_cop": 65000,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "Blado"
-    ],
-    "activities": [
-      "clase de sabroseo",
-      "workshop pro fondos"
-    ],
-    "contact": "@proyectourbandance",
-    "confidence": "high",
-    "doubts": [],
-    "id": "workshop-pro-fondos-sabroseo-11-oct",
-    "account": "proyectourbandance",
-    "media": [
-      {
-        "post_id": "18134142721660577",
-        "permalink": "https://www.instagram.com/p/Dd6sikREV5M/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-09-30T15:50:16+0000",
-        "flyer": "flyers/18134142721660577-2.webp",
-        "caption": "Los esperamos,\nReservas por DM",
-        "preview": null,
-        "slides": 4
-      },
-      {
-        "post_id": "18010811948986920",
-        "permalink": "https://www.instagram.com/reel/Dd6rjkiROlU/",
-        "media_type": "VIDEO",
-        "published": "2026-09-30T15:44:34+0000",
-        "flyer": "flyers/18010811948986920-0.webp",
-        "caption": "Los invitamos a este plan espectacular, y de paso nos apoyan, se divierten y todos ganamos.",
-        "preview": "previews/18010811948986920-0.mp4",
-        "slides": null
-      }
-    ],
-    "bar": false
-  },
-  {
-    "title": "Zafra Son",
-    "event_type": "concert",
-    "is_recurring": false,
-    "styles": [
-      "son",
-      "salsa"
-    ],
-    "organizer": "Salsa Camará",
-    "venue": "Salsa Camará",
-    "address": "Carrera 11 #70A-22",
-    "area": null,
-    "date": "2026-10-11",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "domingo",
-    "start_time": "16:00",
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Aporte cultural",
-        "amount_cop": 15000,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "Zafra Son"
-    ],
-    "activities": [
-      "concierto",
-      "música en vivo"
-    ],
-    "contact": "WhatsApp 3138308844",
-    "confidence": "high",
-    "doubts": [],
-    "id": "zafra-son-11-oct",
-    "account": "salsacamaraoficial",
-    "media": [
-      {
-        "post_id": "18104064211998438",
-        "permalink": "https://www.instagram.com/p/DeNJNBImlj_/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-10-07T19:47:04+0000",
-        "flyer": "flyers/18104064211998438-0.webp",
-        "caption": "¡El lunes es feriado y el domingo se goza!\n\n📆 Domingo 11 de Octubre\n🎺 Zafra Son\n🎟️ Aporte cultural: 15K\n\n⏳ Desde las 4 PM\n📍 Carrera 11 #70A-22\n📲 Reserva por WhatsApp: 313 830 8844",
-        "preview": null,
-        "slides": 2
-      }
-    ],
-    "bar": true
-  },
-  {
-    "title": "Workshop Pro Fondos: Coreografía",
-    "event_type": "workshop",
-    "is_recurring": false,
-    "styles": [
-      "urbano"
-    ],
-    "organizer": "PUD",
-    "venue": "Proyecto Urban Dance",
-    "address": "Calle 53 #21-14 piso 3",
-    "area": "Galerías",
-    "date": "2026-10-11",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "domingo",
-    "start_time": "17:00",
-    "end_time": "18:00",
-    "prices": [
-      {
-        "label": "1 clase",
-        "amount_cop": 30000,
-        "condition": null
-      },
-      {
-        "label": "2 clases",
-        "amount_cop": 50000,
-        "condition": null
-      },
-      {
-        "label": "3 clases",
-        "amount_cop": 70000,
-        "condition": null
-      },
-      {
-        "label": "Preventa full pass",
-        "amount_cop": 65000,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "Junior"
-    ],
-    "activities": [
-      "clase de coreografía",
-      "workshop pro fondos"
-    ],
-    "contact": "@proyectourbandance",
-    "confidence": "high",
-    "doubts": [],
-    "id": "workshop-pro-fondos-coreografia-11-oct",
-    "account": "proyectourbandance",
-    "media": [
-      {
-        "post_id": "18134142721660577",
-        "permalink": "https://www.instagram.com/p/Dd6sikREV5M/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-09-30T15:50:16+0000",
-        "flyer": "flyers/18134142721660577-3.webp",
-        "caption": "Los esperamos,\nReservas por DM",
-        "preview": null,
-        "slides": 4
-      },
-      {
-        "post_id": "18010811948986920",
-        "permalink": "https://www.instagram.com/reel/Dd6rjkiROlU/",
-        "media_type": "VIDEO",
-        "published": "2026-09-30T15:44:34+0000",
-        "flyer": "flyers/18010811948986920-0.webp",
-        "caption": "Los invitamos a este plan espectacular, y de paso nos apoyan, se divierten y todos ganamos.",
-        "preview": "previews/18010811948986920-0.mp4",
-        "slides": null
-      }
-    ],
-    "bar": false
-  },
-  {
-    "title": "Tardeo ¡Viva Salsa! Social",
-    "event_type": "social",
-    "is_recurring": false,
-    "styles": [
-      "salsa cubana"
-    ],
-    "organizer": "Pachanga y Pochola",
-    "venue": "Pachanga y Pochola",
-    "address": "Calle 73 # 14 / 53",
-    "area": "Chapinero",
-    "date": "2026-10-11",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "domingo",
-    "start_time": "17:00",
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Preventa",
-        "amount_cop": 20000,
-        "condition": null
-      },
-      {
-        "label": "Taquilla",
-        "amount_cop": 30000,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "Fernando España",
-      "Miss Timba"
-    ],
-    "activities": [
-      "duelo de ruedas de casino",
-      "concurso de mejor pareja"
-    ],
-    "contact": "3004506002",
-    "confidence": "high",
-    "doubts": [],
-    "id": "tardeo-viva-salsa-social-11-oct",
-    "account": "fernandoespanadj",
-    "media": [
-      {
-        "post_id": "17919205575244506",
-        "permalink": "https://www.instagram.com/reel/DeRgUbuR-gl/",
-        "media_type": "VIDEO",
-        "published": "2026-10-09T12:26:04+0000",
-        "flyer": "flyers/17919205575244506-0.webp",
-        "caption": "Este domingo 11 de octubre, Vive el Tardeo, vive la salsa en Pachanga y Pochola desde las 5 de la tarde. Miss Timba y Fernando España, invitan. Concurso de Ruedas de Casino, de parejas y venta de libros.",
-        "preview": null,
-        "slides": null
-      },
-      {
-        "post_id": "18126585622797750",
-        "permalink": "https://www.instagram.com/reel/DeO0r1MIZ4a/",
-        "media_type": "VIDEO",
-        "published": "2026-10-08T11:26:22+0000",
-        "flyer": "flyers/18126585622797750-0.webp",
-        "caption": "Este domingo 11 de octubre les esperamos en Pachanga y Pochola, el Tardeo con la salsa distinta y diferente programada por Miss Timba y Fernando España. Agüita para mí gente!",
-        "preview": null,
-        "slides": null
-      },
-      {
-        "post_id": "17905429290568646",
-        "permalink": "https://www.instagram.com/reel/DeMUZyERMsw/",
-        "media_type": "VIDEO",
-        "published": "2026-10-07T12:05:44+0000",
-        "flyer": "flyers/17905429290568646-0.webp",
-        "caption": "Este domingo 11 de Octubre en Pachanga y Pochola, una vez más Miss Timba y Fernando España. Tardeo de Puente y de Salsa Clásica y Contemporánea. Concurso de Ruedas de Casino y mucho amor. Entusiasmo!",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": false
-  },
-  {
-    "title": "Tour de la Salsa — Capítulo 001",
-    "event_type": "social",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "Salsa Culto",
-    "venue": "El Goce Pagano",
-    "address": "Diagonal 20 a # 0 82",
-    "area": "Bogotá",
-    "date": "2026-10-11",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "domingo",
-    "start_time": "19:00",
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Preventa Individual",
-        "amount_cop": 45000,
-        "condition": null
-      },
-      {
-        "label": "Preventa Pareja",
-        "amount_cop": 80000,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "La Guancona",
-      "Hermanos Baez"
-    ],
-    "activities": [
-      "clase de salsa",
-      "Tinder Salsero",
-      "trago de bienvenida",
-      "fiesta"
-    ],
-    "contact": "www.salsaculto.com",
-    "confidence": "high",
-    "doubts": [
-      "sin hora de inicio",
-      "sin precio"
-    ],
-    "id": "tour-de-la-salsa-capitulo-001-11-oct",
-    "account": "salsaculto",
-    "media": [
-      {
-        "post_id": "17873536227593859",
-        "permalink": "https://www.instagram.com/p/Dd7mV70jn6J/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-10-01T00:15:22+0000",
-        "flyer": "flyers/17873536227593859-1.webp",
-        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
-        "preview": null,
-        "slides": 2
-      },
-      {
-        "post_id": "18110615609173199",
-        "permalink": "https://www.instagram.com/p/Dd1WhaNEX8V/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-09-28T14:01:40+0000",
-        "flyer": "flyers/18110615609173199-3.webp",
-        "caption": "¿Cuál es esa canción de salsa que usted escucha y piensa: “algún día tengo que aprender a bailarla como debe ser”? 🔥💃🏻\n\nPues llegó el momento.\n\nDe aquí a diciembre nos vamos de Tour por la Salsa, recorriendo algunos de los lugares más emblemáticos de la escena salsera de Bogotá. 🚌🎶\n\nCada 15 días tendremos un nuevo destino y una experiencia para bailar, aprender, conocer gente y descubrir esos lugares que mantienen viva la salsa en la ciudad.\n\nEn cada parada encontrará:\n\n💃🏻 Clase de salsa\n❤️ Tinder Salsero para conocer gente y, por qué no, encontrar su media naranja\n🎧 DJ / selector invitado\n🥃 Trago de bienvenida\n🔥 Y una pista lista para bailar\n\nLa ruta comienza este 11 de octubre en elgocepagano, uno de esos lugares donde la salsa tiene historia, identidad y mucha pista.\n\nEste es apenas el primer capítulo. Cada 15 días anunciaremos una nueva parada hasta cerrar el año con una celebración salsera por todo lo alto.\n\nTour de la Salsa. Bogotá se baila por capítulos.\n\n📍 El Goce Pagano\n📅 11 de octubre\n📲 Info y reservas: +57 300 257 7024\n\n¿Nos vemos en la pista? 💃🏻🕺🏻\n\n#TourDeLaSalsa #SalsaCulto #SalsaBogotá #SalsaEnBogotá #ElGocePagano",
-        "preview": null,
-        "slides": 4
-      },
-      {
-        "post_id": "17988844131103785",
-        "permalink": "https://www.instagram.com/p/DduO1iSCfaw/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-09-25T19:39:50+0000",
-        "flyer": "flyers/17988844131103785-2.webp",
-        "caption": "🚌 TOUR DE LA SALSA — CAPÍTULO 001\n\nBogotá tiene lugares donde la salsa no solamente se escucha: se vive.\n\nPor eso arrancamos nuestro recorrido en uno de los templos de la salsa en la ciudad: El Goce Pagano. 💃🏽🕺🏽\n\nEste 11 de octubre comienza el Tour de la Salsa, una experiencia que cada 15 días nos llevará a descubrir nuevos lugares, nuevos sonidos y nuevas formas de encontrarnos alrededor de la música que nos une.\n\nPara este primer capítulo:\n\n💃🏽 Clase de salsa\n❤️ Tinder Salsero\n🎧 DJ invitada: laguancona \n🥃 Trago de bienvenida\n🔥 Una noche para bailar, conocer gente y hacer comunidad\n\nUn destino. Una pista. Una comunidad.\n\n📍 elgocepagano \n📅 11 de octubre 7:00pm\n🎟️ Entradas www.salsaculto.com",
-        "preview": null,
-        "slides": 3
-      },
-      {
-        "post_id": "18465297490140535",
-        "permalink": "https://www.instagram.com/reel/Dd9EU4qRuqK/",
-        "media_type": "VIDEO",
-        "published": "2026-10-01T13:57:27+0000",
-        "flyer": "flyers/18465297490140535-0.webp",
-        "caption": "La salsa se aprende bailando, pero también se aprende viviéndola. 💃🏽🕺🏽\n\nPor eso creamos Tour de la Salsa: un recorrido por algunos de los lugares que mantienen viva la cultura salsera de Bogotá.\n\nQueremos que cada parada sea una oportunidad para aprender a bailar, descubrir nuevos lugares, escuchar buena música, conocer gente y conectar con la comunidad salsera.\n\nY todo comienza este 11 de octubre en un lugar que respira salsa:\n\n📍 elgocepagano\n\nPrimer capítulo del Tour:\n💃🏽 Clase de salsa\n❤️ Tinder Salsero\n🎧 DJ invitada: La Guancona\n🥃 Trago de bienvenida\n🔥 Y una pista lista para bailar\n\nEste es apenas el comienzo. Cada 15 días tendremos una nueva parada.\n\nBogotá se baila por capítulos.\n\n¿Se viene con nosotros?\n\n📅 11 de octubre\n📍 El Goce Pagano\n📲 Info y reservas: +57 300 257 7024",
-        "preview": "previews/18465297490140535-0.mp4",
-        "slides": null
-      },
-      {
-        "post_id": "18079187786372305",
-        "permalink": "https://www.instagram.com/reel/Dd7pwCYOCNs/",
-        "media_type": "VIDEO",
-        "published": "2026-10-01T00:45:26+0000",
-        "flyer": "flyers/18079187786372305-0.webp",
-        "caption": "Un mes con eventos inolvidables!",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": false
-  },
-  {
     "title": "Taller Breakin, con Rudolf Laban",
     "event_type": "workshop",
     "is_recurring": false,
@@ -27304,6 +26593,16 @@
         "caption": "En diciembre todos los días parecen viernes 🎄💃 Aprovecha nuestra programación en vivo para celebrar tus fiestas de empresa y despedidas de año 🪇\n\nTodos los jueves y sábados: orquestas en vivo 🎺\nAbiertos desde los martes con la rumba de nuestros djs 💿 \n⭐️ ¡Abrimos 24 y 31 de diciembre con fiesta y cena! \n\n➡️ Reservas: DM / 3176608742 / galeriacafelibro.com.co\n\n#Diciembre #GaleriaCafeLibro #Navidad #Fiesta #Salsa",
         "preview": null,
         "slides": null
+      },
+      {
+        "post_id": "18114935057573361",
+        "permalink": "https://www.instagram.com/reel/DgxskjEM07S/",
+        "media_type": "VIDEO",
+        "published": "2026-12-10T17:32:12+0000",
+        "flyer": "flyers/18114935057573361-0.webp",
+        "caption": "🎶 ¡Los jueves se viven al ritmo de la Orquesta Nick Salas en Galería Café Libro! 💃🏻🕺🏻\n\nVen a disfrutar de la mejor salsa y aprovecha nuestro Happy Hour de 5:00 a 8:00 p. m.🍹 (2x1 en cócteles).\n\n¿Estás de cumpleaños? 🎂 ¡Celebramos contigo! Tienes entrada gratis y un cóctel de cortesía.\n\n¡Nos vemos este jueves para bailar y disfrutar! ❤️",
+        "preview": "previews/18114935057573361-0.mp4",
+        "slides": null
       }
     ],
     "bar": true
@@ -27809,6 +27108,54 @@
         "caption": "Échale salsita 💃 Semana salsera, rumbera y decembrina ✨🎄Todos los poderes juntos para la celebración. ¡Nos vemos de miércoles a sábado en rodas nuestras sedes!\n\nEn vivo esta semana: 🎺 ns.orquesta y lacocolatina \n\n🎧 En los tornamesas: los djs de la casa johanancines elgordocastillo littfack y Eduardo Moya\n\nTres sedes de gozadera 🔥",
         "preview": null,
         "slides": 9
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Simulacro Feria de Cali",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "urbano"
+    ],
+    "organizer": "Salsa al Perreo Bar",
+    "venue": "Salsa al Perreo Bar",
+    "address": "Cra 13 # 82-47",
+    "area": "Zona T",
+    "date": "2026-12-12",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": null,
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Ascendente",
+        "amount_cop": 20000,
+        "condition": null
+      }
+    ],
+    "artists": [],
+    "activities": [],
+    "contact": "322 830 9511",
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio"
+    ],
+    "id": "simulacro-feria-de-cali-12-dic",
+    "account": "salsaalperreo",
+    "media": [
+      {
+        "post_id": "17959703328336611",
+        "permalink": "https://www.instagram.com/reel/DgyStx3OWFQ/",
+        "media_type": "VIDEO",
+        "published": "2026-12-10T23:09:46+0000",
+        "flyer": "flyers/17959703328336611-0.webp",
+        "caption": "Simulacro Feria de Cali 💃🕺\n•50% Salsa\n•50% Perreo\n\n🗓️ Sábado 12 Dic\n\nEspecial Set de perreo caleño🔥🍑\n\nBlanco de bienvenida a los primeros en llegar✨\nEntradas 322 830 9511📲\n\nSalsa al Perreo Bar\nCra 13 # 82-47 Zona T📍",
+        "preview": "previews/17959703328336611-0.mp4",
+        "slides": null
       }
     ],
     "bar": true
@@ -28657,7 +28004,7 @@
     "end_time": null,
     "prices": [
       {
-        "label": "Preventa individual",
+        "label": "Preventa 1 persona",
         "amount_cop": 60000,
         "condition": null
       },
@@ -28677,6 +28024,16 @@
     "id": "chiva-clandisfrutera-para-cerrar-el-ano-12-dic",
     "account": "clandisfrute",
     "media": [
+      {
+        "post_id": "18607277083067707",
+        "permalink": "https://www.instagram.com/reel/DgxwoJlxUy5/",
+        "media_type": "VIDEO",
+        "published": "2026-12-10T18:09:36+0000",
+        "flyer": "flyers/18607277083067707-0.webp",
+        "caption": "ÚLTIMOS CUPOS!!! \n\nEstamos a dos diaaaas😼🕺🔥💃🏻👄\nSi te lo pierdes, no vengas a llorar después😠🤣",
+        "preview": "previews/18607277083067707-0.mp4",
+        "slides": null
+      },
       {
         "post_id": "18107594315374565",
         "permalink": "https://www.instagram.com/reel/Dgska89ppw0/",
