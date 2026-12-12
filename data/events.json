@@ -26854,7 +26854,9 @@
     ],
     "contact": "WhatsApp 3168710646",
     "confidence": "high",
-    "doubts": [],
+    "doubts": [
+      "hora no especificada"
+    ],
     "id": "bongolaye-salsa-band-11-dic",
     "account": "elgocepagano",
     "media": [
@@ -26887,6 +26889,16 @@
         "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
         "preview": null,
         "slides": 2
+      },
+      {
+        "post_id": "18138699562786341",
+        "permalink": "https://www.instagram.com/reel/Dg1cGtGjmiZ/",
+        "media_type": "VIDEO",
+        "published": "2026-12-12T04:24:59+0000",
+        "flyer": "flyers/18138699562786341-0.webp",
+        "caption": "Momentos paganos, con la mejor rumba salsera.\nHoy con bongolaye",
+        "preview": null,
+        "slides": null
       }
     ],
     "bar": true
