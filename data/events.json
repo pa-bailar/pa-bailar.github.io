@@ -27404,6 +27404,56 @@
     "bar": true
   },
   {
+    "title": "Bachakiz Master Class",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "bachata",
+      "kizomba"
+    ],
+    "organizer": "Original Step",
+    "venue": "Original Step",
+    "address": "Cra. 27A #52-31",
+    "area": null,
+    "date": "2026-12-12",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "18:00",
+    "end_time": "19:30",
+    "prices": [
+      {
+        "label": "2x1 para parejas",
+        "amount_cop": 50000,
+        "condition": "paga una entrada y entran dos"
+      }
+    ],
+    "artists": [
+      "José Rodas"
+    ],
+    "activities": [
+      "masterclass de bachakiz"
+    ],
+    "contact": "+57 321 249 9241",
+    "confidence": "high",
+    "doubts": [],
+    "id": "bachakiz-master-class-12-dic",
+    "account": "originalstepdance",
+    "media": [
+      {
+        "post_id": "17968943850221581",
+        "permalink": "https://www.instagram.com/p/Dg1wrErRfUF/",
+        "media_type": "IMAGE",
+        "published": "2026-12-12T13:00:04+0000",
+        "flyer": "flyers/17968943850221581-0.webp",
+        "caption": "🔥 BACHAKIZ MASTER CLASS | JOSÉ RODAS 🔥\n\nDescubre la forma de sentir y bailar la bachata! Una experiencia que fusiona la bachata y la kizomba, explorando la conexión, la musicalidad y la fluidez en pareja. 💙\n\n📅  Sábado 12 de diciembre \n⏰ 6:00 p. m. – 7:30 p. m. \n💰 $50.000 COP \n🎁 ¡PROMOCIÓN 2x1 PARA PAREJAS! Paga una entrada y entran dos.\n\n📍 Original Step – Cra. 27A 52-31, Bogotá. 📲 Reservas: +57 321 249 9241\n\n#OriginalStep #Bachakiz #BachataBogotá #Kizomba #MasterClass",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
     "title": "Baila Que Baila",
     "event_type": "social",
     "is_recurring": false,
@@ -29575,19 +29625,19 @@
     "end_time": null,
     "prices": [
       {
-        "label": "Preventa pareja",
+        "label": "Pareja preventa",
         "amount_cop": 80000,
         "condition": "hasta el 10 de diciembre"
       },
       {
-        "label": "Preventa individual",
+        "label": "Individual preventa",
         "amount_cop": 45000,
         "condition": "hasta el 10 de diciembre"
       },
       {
         "label": "Taquilla",
         "amount_cop": 60000,
-        "condition": null
+        "condition": "por persona"
       }
     ],
     "artists": [
@@ -29611,6 +29661,16 @@
         "flyer": "flyers/17915963133515649-0.webp",
         "caption": "¡Cerramos el 2026 con una noche llena de ritmo, elegancia y celebración! ✨🥂🖤\n\nPrepárate para vivir una noche inolvidable junto a toda la familia STUDIO LATIN DANCE. 💃🕺\n\nUna celebración para brindar por los logros, los aprendizajes, las experiencias y, sobre todo, por la pasión que nos une: ¡EL BAILE! 🔥\n\n🎉 CLAUSURA 2026\n📅 Viernes 18 de diciembre\n🕖 Hora: 7:00 p. m.\n📍 Centro de Eventos y Convenciones Las Américas – Salón Bolívar, piso 1.\n🎟️ ¡PRECIOS DE PREVENTA HASTA EL 10 DE DICIEMBRE!\n❤️ Pareja: $80.000\n🖤 Individual: $45.000\n🎫 En taquilla: $60.000 por persona.\n📲 Reserva tu lugar:\n317 447 9689 – 302 720 3206\n\n¡No te quedes por fuera de esta gran celebración! Nos espera una noche para bailar, compartir y crear recuerdos inolvidables. 🥂✨\nSTUDIO LATIN DANCE – ¡Donde la pasión por el baile nos une! ❤",
         "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18180183898456660",
+        "permalink": "https://www.instagram.com/reel/Dg24DQDBvBK/",
+        "media_type": "VIDEO",
+        "published": "2026-12-12T17:52:26+0000",
+        "flyer": "flyers/18180183898456660-0.webp",
+        "caption": "NOS QUEDAN POCAS ENTRADAS 🔥Aprovecha nuestro último día de preventa ya aparta tu cupo para este gran evento! NO TE LO PUEDES PERDER 😎\n\n🎉 CLAUSURA 2026\n📅 Viernes 18 de diciembre\n🕖 Hora: 7:00 p. m.\n📍 Centro de Eventos y Convenciones Las Américas – Salón Bolívar, piso 1.\n🎟️ ¡PRECIOS DE PREVENTA HASTA EL 10 DE DICIEMBRE!\n❤️ Pareja: $80.000\n🖤 Individual: $45.000\n🎫 En taquilla: $60.000 por persona.\n📲 Reserva tu lugar:\n317 447 9689 – 302 720 3206\n\n¡No te quedes por fuera de esta gran celebración! Nos espera una noche para bailar, compartir y crear recuerdos inolvidables. 🥂✨\nSTUDIO LATIN DANCE – ¡Donde la pasión por el baile nos une! ❤",
+        "preview": "previews/18180183898456660-0.mp4",
         "slides": null
       },
       {
@@ -29922,6 +29982,165 @@
     "bar": true
   },
   {
+    "title": "El último Vacilón del año",
+    "event_type": "social",
+    "is_recurring": false,
+    "styles": [],
+    "organizer": "D'Living Studio",
+    "venue": "d'Living Studio",
+    "address": null,
+    "area": null,
+    "date": "2026-12-19",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "00:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Preventa",
+        "amount_cop": 25000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "@camilo_barretto"
+    ],
+    "activities": [
+      "Gallito d'Living",
+      "shows especiales",
+      "social"
+    ],
+    "contact": "@dlivingstudio",
+    "confidence": "high",
+    "doubts": [
+      "sin hora",
+      "sin lugar especificado",
+      "sin precio"
+    ],
+    "id": "el-ultimo-vacilon-del-ano-19-dic",
+    "account": "dlivingstudio",
+    "media": [
+      {
+        "post_id": "18497527417116401",
+        "permalink": "https://www.instagram.com/p/Dg3CbLlmyJA/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-12T19:18:43+0000",
+        "flyer": "flyers/18497527417116401-0.webp",
+        "caption": "¡Y se completa el parche! 🔥🐓\n\nLes presentamos la segunda tanda de improvisadores que se le miden al Gallito d’Living.\n\nmateopopayancortes \npaulapopayancortes \njepherson_mc \nalejochacon.co \nangie_restrepoo \nvaleequiceno \n\nLa pista está lista, el público será testigo y solo uno se llevará la gloria. 👀🏆\n\n¿Ya tienes tu favorito? Ve eligiendo porque este Gallito promete estar buenísimo.\n\n📅 19 de diciembre\n⏰ 12:00 a. m.\n📍 d’Living Studio\n¡Nos vemos en el gallito! 🐓",
+        "preview": null,
+        "slides": 4
+      },
+      {
+        "post_id": "17879153967593251",
+        "permalink": "https://www.instagram.com/p/DgvuMANHRLy/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-09T23:07:12+0000",
+        "flyer": "flyers/17879153967593251-0.webp",
+        "caption": "🔥 ¡EL GALLITO D’LIVING YA TIENE SUS PRIMEROS PROTAGONISTAS! 🐓\n\nLes presentamos la primera mitad de los competidores que se van a subir a la pista a mostrar de qué están hechos. 👀🔥\n\nmariavasquezdancer \n_sebas.98_ \narmenta.julian29 \n_crisss.lp \nmalagonjuancho_oficial \ndavidruizdancer \n\n¿Quién se llevará el título de Gallito d’Living en esta 2da edición? 🏆\n\n📍 Nos vemos este 19 de diciembre en el último Vacilón del año.\n\n¿Ya tienes tu favorito? 👇🐓",
+        "preview": null,
+        "slides": 4
+      },
+      {
+        "post_id": "18123310072961654",
+        "permalink": "https://www.instagram.com/p/DgVyYDUnStj/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-11-29T21:23:33+0000",
+        "flyer": "flyers/18123310072961654-0.webp",
+        "caption": "¡Se viene el ÚLTIMO VACILÓN DEL AÑO! 🪩🔥\n\nY como todo lo bueno merece un buen cierre, este 19 de diciembre nos volvemos a encontrar para bailar, celebrar y despedir el año como se debe. ❤️\n\nEsta es la programación de nuestra noche de clausura:\n\n🕘 9:00 p. m. — Clase de baile para entrar en ambiente.\n💃 10:30 p. m. — Shows preparados para ustedes.\n🐓 12:00 a. m. — ¡Gallito d’Living! Nuestra competencia de improvisación. 12 competidores imperdibles.\n\nY, por supuesto, antes-después-y durante seguimos bailando, compartiendo y disfrutando hasta que el cuerpo aguante. 🥳\n\nAsí que ve separando la fecha, arma tu parche y ven a cerrar este año con nosotros.\n\n19 DE DICIEMBRE | LA ÚLTIMA Y NOS VAMOS… \n\n¡Nos vemos en el Vacilón! ❤️‍🔥",
+        "preview": null,
+        "slides": 5
+      },
+      {
+        "post_id": "18118235822469472",
+        "permalink": "https://www.instagram.com/p/DgJHADRP_pW/",
+        "media_type": "IMAGE",
+        "published": "2026-11-24T23:16:27+0000",
+        "flyer": "flyers/18118235822469472-0.webp",
+        "caption": "¡EL ÚLTIMO VACILÓN DEL AÑO! ❤️‍🔥🪩\n\nEste 19 de diciembre nos vemos para vivir una noche llena de sabor, buena música y mucha gozadera con:\n\n🐓 ¡Gallito d’Living!\n💃 Shows especiales.\n🪩 Social para bailar hasta que el cuerpo aguante.\n\n📅 19 de diciembre\n🕕 Desde las 6:00 p. m.\n💿 camilo_barretto \n\n¡Vamos a despedir el año como se debe! Reúne a tu parche, prepara los pasos y ven a vivir el último Vacilón del 2026.\n\n¡Nos vemos en la pista! ❤️‍🔥\n\n🖌️ catalina_05c 💞",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18006801929806058",
+        "permalink": "https://www.instagram.com/reel/Dg0t0mUvxie/",
+        "media_type": "VIDEO",
+        "published": "2026-12-11T21:42:14+0000",
+        "flyer": "flyers/18006801929806058-0.webp",
+        "caption": "🐶🎉 ¡TENEMOS FIESTA! 🐶🎉\n\n¡Hasta nuestras perritas saben que este 19 de diciembre tenemos una cita que NO se pueden perder! 🐾🔥\n\nSe viene el último VACILÓN del año y estamos preparando una noche llena de baile, talento, música y muchas sorpresas. 👀✨\n\n¿Qué te espera?\n🕘 9:00 p.m. Clase para calentar motores.\n💃 10:30 p.m. Shows especiales.\n🔥 12:00 a.m. El GALLITO D’LIVING: batallas de improvisación.\n🎁 Premios sorpresa.\n🎧 Grandes DJs y música para bailar hasta que el cuerpo aguante.\nY muchas cositas más que iremos revelando… 👀\n\n🎟️ ¡PREVENTA A SOLO $25.000!\nNo esperes a última hora porque esta fiesta se vive, no se cuenta ❤️‍🔥\n\n📍 Nos vemos este 19 de diciembre en d’Living.",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18444588136180596",
+        "permalink": "https://www.instagram.com/reel/DgxdOZWPtox/",
+        "media_type": "VIDEO",
+        "published": "2026-12-10T15:19:22+0000",
+        "flyer": "flyers/18444588136180596-0.webp",
+        "caption": "Hay cosas que solo pasan aquí…\n-El último vacilón del año (19 de diciembre)\n\n📮Adquiere tu preventa al dm",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "What is Salsa?",
+    "event_type": "show",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Son de Habana",
+    "venue": "Charlot Teatro",
+    "address": "Calle 70a # 9-51",
+    "area": "Chapinero",
+    "date": "2026-12-19",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "18:30",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Solo obra",
+        "amount_cop": 30000,
+        "condition": null
+      },
+      {
+        "label": "Obra + fiesta",
+        "amount_cop": 50000,
+        "condition": null
+      }
+    ],
+    "artists": [],
+    "activities": [
+      "obra",
+      "show",
+      "fiesta"
+    ],
+    "contact": "3176610567",
+    "confidence": "high",
+    "doubts": [
+      "la fiesta posterior es en Sin Visa Bogotá"
+    ],
+    "id": "what-is-salsa-19-dic",
+    "account": "sondehabana",
+    "media": [
+      {
+        "post_id": "18124427425986393",
+        "permalink": "https://www.instagram.com/p/Dg0qRghqYkY/",
+        "media_type": "IMAGE",
+        "published": "2026-12-11T21:09:53+0000",
+        "flyer": "flyers/18124427425986393-0.webp",
+        "caption": "¡Se acerca nuestra gran CLAUSURA de Son de Habana! ❤️💙\n\nQueremos invitarlos a todos a vivir una noche muy especial, llena de música, baile, talento y mucha alegría.\n\nSerá una oportunidad para celebrar todo lo que hemos aprendido y disfrutado durante este año, y para compartir el resultado del esfuerzo, la dedicación y la pasión de quienes se subirán al escenario. \n\n📍 Lugar: Teatro Charlotte\n🎭 Una noche para disfrutar de nuestras presentaciones y celebrar juntos el talento de nuestra familia salsera.\n\nY porque la celebración no termina en el teatro… 🥳 Después nos vamos de rumba a SIN VISA, para seguir bailando y disfrutando como sabemos hacerlo.\n\n ¡Las boletas ya están a la venta en recepción!\n Cupos limitados.\n\n¡No se queden por fuera! Su presencia hará que esta noche sea aún más especial. Porque en Son de Habana no solo aprendemos a bailar, también construimos una comunidad que se acompaña, se celebra y crece unida. ❤️\n\n¡Nos vemos en la pista y en el escenario! 💃🕺",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
     "title": "Bachatamanía Social - Edición Navideña",
     "event_type": "social",
     "is_recurring": false,
@@ -29991,99 +30210,6 @@
         "published": "2026-11-30T14:30:04+0000",
         "flyer": "flyers/18175104076421544-0.webp",
         "caption": "🔥 ¡Último Bachatamanía del 2026! 🔥\n\nCerramos el año con nuestro último social de Bachatamanía, agradeciendo a toda la comunidad por un 2026 lleno de eventos increíbles y noches 100% bachateras 🤩\n\nArrancamos con una clase especial junto a los patrones Duane y Aleja para despedir el año como se debe 🥳🎄\n\nNo dejes pasar la oportunidad de cerrar el 2026 en la pista, bailando con todos los artistas invitados a esta edición navideña 👑✨\n\n🗓️ Fecha: 19 de diciembre\n🕗 Hora: 8:00 PM (Inicio de clase)\n📍 Lugar: Distrito Social – Cra 29 #68-18\n🎅 Dress code: Vestimenta navideña\n🎟️ Preventa: $30.000 | Puerta: $35.000\n\n👉 Reserva tu entrada en: appdanza.com",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": false
-  },
-  {
-    "title": "El último Vacilón del año",
-    "event_type": "social",
-    "is_recurring": false,
-    "styles": [],
-    "organizer": "D'Living Studio",
-    "venue": "d'Living Studio",
-    "address": null,
-    "area": null,
-    "date": "2026-12-19",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "sábado",
-    "start_time": "21:00",
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Preventa",
-        "amount_cop": 25000,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "@camilo_barretto"
-    ],
-    "activities": [
-      "Gallito d'Living",
-      "shows especiales",
-      "social"
-    ],
-    "contact": "@dlivingstudio",
-    "confidence": "high",
-    "doubts": [
-      "sin hora",
-      "sin lugar especificado",
-      "sin precio"
-    ],
-    "id": "el-ultimo-vacilon-del-ano-19-dic",
-    "account": "dlivingstudio",
-    "media": [
-      {
-        "post_id": "17879153967593251",
-        "permalink": "https://www.instagram.com/p/DgvuMANHRLy/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-12-09T23:07:12+0000",
-        "flyer": "flyers/17879153967593251-0.webp",
-        "caption": "🔥 ¡EL GALLITO D’LIVING YA TIENE SUS PRIMEROS PROTAGONISTAS! 🐓\n\nLes presentamos la primera mitad de los competidores que se van a subir a la pista a mostrar de qué están hechos. 👀🔥\n\nmariavasquezdancer \n_sebas.98_ \narmenta.julian29 \n_crisss.lp \nmalagonjuancho_oficial \ndavidruizdancer \n\n¿Quién se llevará el título de Gallito d’Living en esta 2da edición? 🏆\n\n📍 Nos vemos este 19 de diciembre en el último Vacilón del año.\n\n¿Ya tienes tu favorito? 👇🐓",
-        "preview": null,
-        "slides": 4
-      },
-      {
-        "post_id": "18123310072961654",
-        "permalink": "https://www.instagram.com/p/DgVyYDUnStj/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-11-29T21:23:33+0000",
-        "flyer": "flyers/18123310072961654-0.webp",
-        "caption": "¡Se viene el ÚLTIMO VACILÓN DEL AÑO! 🪩🔥\n\nY como todo lo bueno merece un buen cierre, este 19 de diciembre nos volvemos a encontrar para bailar, celebrar y despedir el año como se debe. ❤️\n\nEsta es la programación de nuestra noche de clausura:\n\n🕘 9:00 p. m. — Clase de baile para entrar en ambiente.\n💃 10:30 p. m. — Shows preparados para ustedes.\n🐓 12:00 a. m. — ¡Gallito d’Living! Nuestra competencia de improvisación. 12 competidores imperdibles.\n\nY, por supuesto, antes-después-y durante seguimos bailando, compartiendo y disfrutando hasta que el cuerpo aguante. 🥳\n\nAsí que ve separando la fecha, arma tu parche y ven a cerrar este año con nosotros.\n\n19 DE DICIEMBRE | LA ÚLTIMA Y NOS VAMOS… \n\n¡Nos vemos en el Vacilón! ❤️‍🔥",
-        "preview": null,
-        "slides": 5
-      },
-      {
-        "post_id": "18118235822469472",
-        "permalink": "https://www.instagram.com/p/DgJHADRP_pW/",
-        "media_type": "IMAGE",
-        "published": "2026-11-24T23:16:27+0000",
-        "flyer": "flyers/18118235822469472-0.webp",
-        "caption": "¡EL ÚLTIMO VACILÓN DEL AÑO! ❤️‍🔥🪩\n\nEste 19 de diciembre nos vemos para vivir una noche llena de sabor, buena música y mucha gozadera con:\n\n🐓 ¡Gallito d’Living!\n💃 Shows especiales.\n🪩 Social para bailar hasta que el cuerpo aguante.\n\n📅 19 de diciembre\n🕕 Desde las 6:00 p. m.\n💿 camilo_barretto \n\n¡Vamos a despedir el año como se debe! Reúne a tu parche, prepara los pasos y ven a vivir el último Vacilón del 2026.\n\n¡Nos vemos en la pista! ❤️‍🔥\n\n🖌️ catalina_05c 💞",
-        "preview": null,
-        "slides": null
-      },
-      {
-        "post_id": "18006801929806058",
-        "permalink": "https://www.instagram.com/reel/Dg0t0mUvxie/",
-        "media_type": "VIDEO",
-        "published": "2026-12-11T21:42:14+0000",
-        "flyer": "flyers/18006801929806058-0.webp",
-        "caption": "🐶🎉 ¡TENEMOS FIESTA! 🐶🎉\n\n¡Hasta nuestras perritas saben que este 19 de diciembre tenemos una cita que NO se pueden perder! 🐾🔥\n\nSe viene el último VACILÓN del año y estamos preparando una noche llena de baile, talento, música y muchas sorpresas. 👀✨\n\n¿Qué te espera?\n🕘 9:00 p.m. Clase para calentar motores.\n💃 10:30 p.m. Shows especiales.\n🔥 12:00 a.m. El GALLITO D’LIVING: batallas de improvisación.\n🎁 Premios sorpresa.\n🎧 Grandes DJs y música para bailar hasta que el cuerpo aguante.\nY muchas cositas más que iremos revelando… 👀\n\n🎟️ ¡PREVENTA A SOLO $25.000!\nNo esperes a última hora porque esta fiesta se vive, no se cuenta ❤️‍🔥\n\n📍 Nos vemos este 19 de diciembre en d’Living.",
-        "preview": null,
-        "slides": null
-      },
-      {
-        "post_id": "18444588136180596",
-        "permalink": "https://www.instagram.com/reel/DgxdOZWPtox/",
-        "media_type": "VIDEO",
-        "published": "2026-12-10T15:19:22+0000",
-        "flyer": "flyers/18444588136180596-0.webp",
-        "caption": "Hay cosas que solo pasan aquí…\n-El último vacilón del año (19 de diciembre)\n\n📮Adquiere tu preventa al dm",
         "preview": null,
         "slides": null
       }
@@ -30458,12 +30584,12 @@
     "end_time": null,
     "prices": [
       {
-        "label": "Menú Adultos",
+        "label": "Menú adultos",
         "amount_cop": 240000,
         "condition": null
       },
       {
-        "label": "Menú Infantil",
+        "label": "Menú infantil",
         "amount_cop": 150000,
         "condition": null
       }
@@ -30481,6 +30607,16 @@
     "id": "cena-de-navidad-en-casa-de-citas-24-dic",
     "account": "restaurantecasadecitas",
     "media": [
+      {
+        "post_id": "18140505197496230",
+        "permalink": "https://www.instagram.com/p/Dg3fozhFOn5/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-12T23:33:59+0000",
+        "flyer": "flyers/18140505197496230-0.webp",
+        "caption": "Cena de Navidad en Casa de citas ✨🍷🎄\n24 DE DICIEMBRE \n- Cóctel de bienvenida \n- Entrada, plato especial, bebida y postre\n- Menú infantil \nMúsica en Vivo 💃🏽🎶🪇\n¡Te esperamos!\n.\n#Cena #Bogota #lacandelaria #navidad #nochebuena",
+        "preview": null,
+        "slides": 2
+      },
       {
         "post_id": "17911434207670464",
         "permalink": "https://www.instagram.com/p/DgbWwTPjTp0/",
