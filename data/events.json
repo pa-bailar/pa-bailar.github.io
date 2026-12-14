@@ -30350,6 +30350,59 @@
     "bar": false
   },
   {
+    "title": "LATINHOLIC night",
+    "event_type": "social",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "bachata"
+    ],
+    "organizer": "Latinfusion & Danceholic",
+    "venue": "DANCEHOLIC",
+    "address": "Calle 57 #13-76 segundo piso",
+    "area": null,
+    "date": "2026-12-19",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "21:00",
+    "end_time": "03:00",
+    "prices": [
+      {
+        "label": "Clase+ Bebida",
+        "amount_cop": 30000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Frank de la torre",
+      "Cristian Pantoja"
+    ],
+    "activities": [
+      "clase de salsa",
+      "social",
+      "fiesta temática prenda roja"
+    ],
+    "contact": null,
+    "confidence": "high",
+    "doubts": [],
+    "id": "latinholic-night-19-dic",
+    "account": "fredyospina",
+    "media": [
+      {
+        "post_id": "story-92261b4325ba176a",
+        "permalink": "https://www.instagram.com/fredyospina/",
+        "media_type": "STORY",
+        "published": "2026-12-14T15:09:50+0000",
+        "flyer": "flyers/story-92261b4325ba176a-0.webp",
+        "caption": null,
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
     "title": "Gaiteros de San Jacinto IV generación",
     "event_type": "concert",
     "is_recurring": false,
