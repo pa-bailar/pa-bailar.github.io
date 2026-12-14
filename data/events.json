@@ -30012,6 +30012,52 @@
     "bar": true
   },
   {
+    "title": "Simulacro de Fin de Año La Fiesta",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Casa Vander",
+    "venue": "Casa Vander",
+    "address": null,
+    "area": null,
+    "date": "2026-12-19",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [],
+    "activities": [
+      "orquesta en vivo",
+      "brindis"
+    ],
+    "contact": "WWW.CASAVANDER.COM",
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio",
+      "sin precio detallado",
+      "estilos deducidos del texto o de la cuenta, no leídos en el post"
+    ],
+    "id": "simulacro-de-fin-de-ano-la-fiesta-19-dic",
+    "account": "casavander_",
+    "media": [
+      {
+        "post_id": "18120189779586894",
+        "permalink": "https://www.instagram.com/reel/Dg5rCyazJCi/",
+        "media_type": "VIDEO",
+        "published": "2026-12-13T20:10:07+0000",
+        "flyer": "flyers/18120189779586894-0.webp",
+        "caption": "SIMULACRO DE FIN DE AÑO! \n19 de Diciembre.\n\nEsta no es la fiesta que te toca es la fiesta que tienes con quien quieres, con tus amigos, con tu pareja, con el parche y porque no hasta con la familia! \n\nNatilla, buñuelos, brindis, orquesta en vivo y todo lo que necesites para disfrutar de un simulacro de Fin De Año.\n\nEntradas y reservas en el link de la bio.\nWWW.CASAVANDER.COM",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
     "title": "What is Salsa?",
     "event_type": "show",
     "is_recurring": false,
