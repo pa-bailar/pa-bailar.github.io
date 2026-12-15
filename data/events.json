@@ -30121,7 +30121,7 @@
     "styles": [
       "salsa"
     ],
-    "organizer": "@bulevarsalsabar",
+    "organizer": "Bulevar Salsa Bar",
     "venue": "Bulevar Rooftop",
     "address": "Carrera 13 # 82 - 37",
     "area": null,
@@ -30133,14 +30133,10 @@
     "end_time": "18:00",
     "prices": [],
     "artists": [],
-    "activities": [
-      "tardeo salsero"
-    ],
-    "contact": "312 424 5746",
+    "activities": [],
+    "contact": "3124245746",
     "confidence": "high",
-    "doubts": [
-      "sin precio"
-    ],
+    "doubts": [],
     "id": "tardeo-de-bulevar-19-dic",
     "account": "bulevarsalsabar",
     "media": [
@@ -31236,22 +31232,22 @@
     "end_time": "22:30",
     "prices": [
       {
-        "label": "5 días - Solo",
+        "label": "5 días (solo)",
         "amount_cop": 100000,
         "condition": null
       },
       {
-        "label": "5 días - Pareja",
+        "label": "5 días (pareja)",
         "amount_cop": 180000,
         "condition": null
       },
       {
-        "label": "1 día - Solo",
+        "label": "1 día (solo)",
         "amount_cop": 50000,
         "condition": null
       },
       {
-        "label": "1 día - Pareja",
+        "label": "1 día (pareja)",
         "amount_cop": 90000,
         "condition": null
       }
@@ -31261,14 +31257,9 @@
       "Sebastián Agudelo"
     ],
     "activities": [
-      "clase de salsa",
-      "clase de bachata",
-      "práctica social",
-      "técnica",
-      "estilo",
-      "musicalidad",
-      "leading",
-      "following"
+      "clases de salsa",
+      "clases de bachata",
+      "práctica social"
     ],
     "contact": "appdanza.com",
     "confidence": "high",
