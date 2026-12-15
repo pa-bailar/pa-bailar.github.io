@@ -5203,5 +5203,153 @@
       }
     ],
     "bar": false
+  },
+  {
+    "title": "Mambo Candela",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "son"
+    ],
+    "organizer": "Salsa Camará",
+    "venue": "Salsa Camará",
+    "address": "Carrera 11 #70A-22",
+    "area": null,
+    "date": "2026-10-15",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": "16:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Aporte cultural",
+        "amount_cop": 15000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Mambo Candela"
+    ],
+    "activities": [
+      "concierto"
+    ],
+    "contact": "WhatsApp 313 830 8844",
+    "confidence": "high",
+    "doubts": [],
+    "id": "mambo-candela-15-oct",
+    "account": "salsacamaraoficial",
+    "media": [
+      {
+        "post_id": "18117980431950593",
+        "permalink": "https://www.instagram.com/p/Dec4NgFlXJs/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-13T22:26:26+0000",
+        "flyer": "archive/flyers/18117980431950593-0.webp",
+        "caption": "Conoce nuestro repertorio salsero de este fin de semana\n\n📆 Jueves 15 de Octubre\n🎺 Mambo Candela\n🎟️ Aporte cultural: 15K\n\n📆 Sábado de 17 de Octubre\n🎺 Javier Guaneme Homenaje a Willie Colón\n🎟️ Aporte cultural: 20K\n\n⏳ Desde las 4 PM\n📍 Carrera 11 #70A-22\n📲 Reserva por WhatsApp: 313 830 8844",
+        "preview": null,
+        "slides": 4
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Latin Jazz con Alejandro Castro",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "otro"
+    ],
+    "organizer": "Tributo Salsa y Jazz",
+    "venue": "Tributo Salsa y Jazz",
+    "address": "Av. Boyacá #64c - 97",
+    "area": "Zona 6",
+    "date": "2026-10-15",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": "20:00",
+    "end_time": null,
+    "prices": [],
+    "artists": [
+      "Alejandro Castro"
+    ],
+    "activities": [
+      "música en vivo",
+      "solista"
+    ],
+    "contact": "WhatsApp 310 5714824",
+    "confidence": "high",
+    "doubts": [
+      "sin precio"
+    ],
+    "id": "latin-jazz-con-alejandro-castro-15-oct",
+    "account": "tributo.salsayjazz",
+    "media": [
+      {
+        "post_id": "18069432494501142",
+        "permalink": "https://www.instagram.com/p/Dec1x6FlJS3/",
+        "media_type": "IMAGE",
+        "published": "2026-10-13T22:05:11+0000",
+        "flyer": "archive/flyers/18069432494501142-0.webp",
+        "caption": "¡LLEGÓ EL JUEVES PARA VIVIR LOS CLÁSICOS DEL LATIN JAZZ! 🎷🎶\n Porque el fin de semana se empieza a gozar desde hoy, te esperamos en tu casa: \n¡Tributo Salsa y Jazz! \n\nEste jueves 15 de octubre prepárate para una velada inolvidable recorriendo los clásicos del jazz de ayer y hoy.\n\nVen a disfrutar de un buen trago con tus amigos, contágiate de la mejor atmósfera y alístate para dejarte llevar por el virtuosismo, la elegancia y la magia del solista Alejandro Castro en vivo. \n\n¡Puro sabor para el alma melómana! 🥂🎷🔥 \n📍 Lugar: Av. Boyacá #64c - 97 (Zona 6)\n⏰ Apertura: 6:00 PM | Orquesta en vivo: 8:00 PM \n📲 Reservas: 310 5714 824\n\n¡Asegura tu mesa antes de que se llene! RESERVA, arma tu parche melómano y nos vemos para disfrutar de la buena música. 👇\n\n✨https://wa.me/573105714824",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Remate del concierto de Yellowman",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "dancehall",
+      "urbano"
+    ],
+    "organizer": "Callejón Salsa & Mecato",
+    "venue": "Callejón Salsa & Mecato",
+    "address": "Calle 12D # 3-84",
+    "area": null,
+    "date": "2026-10-15",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": "21:30",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 20000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Claumar",
+      "Vizcaíno"
+    ],
+    "activities": [
+      "fiesta remate",
+      "música en vivo"
+    ],
+    "contact": "@callejonsalsa",
+    "confidence": "high",
+    "doubts": [],
+    "id": "remate-del-concierto-de-yellowman-15-oct",
+    "account": "callejonsalsa",
+    "media": [
+      {
+        "post_id": "18100002356382634",
+        "permalink": "https://www.instagram.com/p/DecOTQPx4Vg/",
+        "media_type": "IMAGE",
+        "published": "2026-10-13T16:20:16+0000",
+        "flyer": "archive/flyers/18100002356382634-0.webp",
+        "caption": "BOGOTÁ, EL REMATE DE YELLOWMAN ES EN CALLEJÓN. 🔥\nMi gente, esto sigue después del concierto. Big tunes al mando CLAUMAR & VIZCAÍNO claumar_31 y negro_sobrenegro poniendo a rodar dancehall, reggae, y DnB con criterio. Selectores pesados, buena música y la familia del Sound System en la pista. Y si los músicos de Yellowman llegan, la fiesta se pone mejor. 🚨\nBogotá va a tener muchas fiestas esa noche, pero esta tiene su propio swing. \n\n📍Callejón Salsa & Mecato - Calle 12D #3-84\n🗓️ 15 de octubre - 9:30 p.m.\n🎟️ 20K\n\nNos vemos en la pista!!!",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
   }
 ]
