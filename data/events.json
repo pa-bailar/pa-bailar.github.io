@@ -29521,6 +29521,52 @@
     "bar": true
   },
   {
+    "title": "Novena Bailable",
+    "event_type": "social",
+    "is_recurring": false,
+    "styles": [
+      "bachata"
+    ],
+    "organizer": "Showstars",
+    "venue": "Academia Showstars",
+    "address": null,
+    "area": null,
+    "date": "2026-12-17",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": "20:00",
+    "end_time": null,
+    "prices": [],
+    "artists": [],
+    "activities": [
+      "novena",
+      "baile",
+      "recolección de regalos"
+    ],
+    "contact": "@showstarscol",
+    "confidence": "high",
+    "doubts": [
+      "sin precio ni estilos especificados",
+      "estilos deducidos del texto o de la cuenta, no leídos en el post"
+    ],
+    "id": "novena-bailable-17-dic",
+    "account": "showstarscol",
+    "media": [
+      {
+        "post_id": "18100171067677135",
+        "permalink": "https://www.instagram.com/p/Dg70phNRwx7/",
+        "media_type": "IMAGE",
+        "published": "2026-12-14T15:55:13+0000",
+        "flyer": "flyers/18100171067677135-0.webp",
+        "caption": "🎄💃🏻 ¡La navidad se vive mejor bailando! 🕺🏻✨\n\nTe invitamos a nuestra Novena Bailable, una noche para compartir, disfrutar de la música y celebrar juntos el espíritu navideño! ❤️\n\nTendremos baile, alegría, mucha diversión y, sobre todo, un espacio para compartir y llevar sonrisas a quiénes más lo necesitan. 🎁\n\n¡Ven con toda la energía y celebremos juntos en la academia Showstars! 🎶\n\n📲 ¡Te esperemos!",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
     "title": "La Fiesta de los Hogares Colombianos - La 33 en vivo",
     "event_type": "concert",
     "is_recurring": false,
@@ -30109,6 +30155,16 @@
         "caption": "¡Se acerca nuestra gran CLAUSURA de Son de Habana! ❤️💙\n\nQueremos invitarlos a todos a vivir una noche muy especial, llena de música, baile, talento y mucha alegría.\n\nSerá una oportunidad para celebrar todo lo que hemos aprendido y disfrutado durante este año, y para compartir el resultado del esfuerzo, la dedicación y la pasión de quienes se subirán al escenario. \n\n📍 Lugar: Teatro Charlotte\n🎭 Una noche para disfrutar de nuestras presentaciones y celebrar juntos el talento de nuestra familia salsera.\n\nY porque la celebración no termina en el teatro… 🥳 Después nos vamos de rumba a SIN VISA, para seguir bailando y disfrutando como sabemos hacerlo.\n\n ¡Las boletas ya están a la venta en recepción!\n Cupos limitados.\n\n¡No se queden por fuera! Su presencia hará que esta noche sea aún más especial. Porque en Son de Habana no solo aprendemos a bailar, también construimos una comunidad que se acompaña, se celebra y crece unida. ❤️\n\n¡Nos vemos en la pista y en el escenario! 💃🕺",
         "preview": null,
         "slides": null
+      },
+      {
+        "post_id": "18122326787107580",
+        "permalink": "https://www.instagram.com/reel/Dg8rYEMKeGX/",
+        "media_type": "VIDEO",
+        "published": "2026-12-14T23:55:36+0000",
+        "flyer": "flyers/18122326787107580-0.webp",
+        "caption": "SI ADIVINAMOS?🤔 \n\nYa lo sabes, este sábado 19 de diciembre, CLAUSURA 🌺🔥 donde podrás disfrutar de los shows de maestros y alumnos de nuestras clases regulares \n\nNo te lo pierdas, reserva ya!!🎫",
+        "preview": null,
+        "slides": null
       }
     ],
     "bar": false
@@ -30211,6 +30267,21 @@
         "label": "Preventa",
         "amount_cop": 25000,
         "condition": null
+      },
+      {
+        "label": "Puerta",
+        "amount_cop": 30000,
+        "condition": null
+      },
+      {
+        "label": "Pareja",
+        "amount_cop": 50000,
+        "condition": null
+      },
+      {
+        "label": "Apuesta x tu gallito",
+        "amount_cop": 10000,
+        "condition": null
       }
     ],
     "artists": [
@@ -30268,6 +30339,16 @@
         "published": "2026-11-24T23:16:27+0000",
         "flyer": "flyers/18118235822469472-0.webp",
         "caption": "¡EL ÚLTIMO VACILÓN DEL AÑO! ❤️‍🔥🪩\n\nEste 19 de diciembre nos vemos para vivir una noche llena de sabor, buena música y mucha gozadera con:\n\n🐓 ¡Gallito d’Living!\n💃 Shows especiales.\n🪩 Social para bailar hasta que el cuerpo aguante.\n\n📅 19 de diciembre\n🕕 Desde las 6:00 p. m.\n💿 camilo_barretto \n\n¡Vamos a despedir el año como se debe! Reúne a tu parche, prepara los pasos y ven a vivir el último Vacilón del 2026.\n\n¡Nos vemos en la pista! ❤️‍🔥\n\n🖌️ catalina_05c 💞",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18148202011718224",
+        "permalink": "https://www.instagram.com/reel/Dg8kzbGvlO6/",
+        "media_type": "VIDEO",
+        "published": "2026-12-14T22:57:05+0000",
+        "flyer": "flyers/18148202011718224-0.webp",
+        "caption": "😭💔 Cuando la vida te da motivos para llorar… pero ninguno para perderte el último Vacilón del año.\n\nLas señales del destino son claras: ¡TIENES QUE VENIR A LA CLAUSURA D’LIVING! 🐓🔥\n\nEste 19 de diciembre tenemos una noche llena de baile, shows, sorpresas y mucho vacilón.\n\nPorque sufrir por amor es opcional, pero perderse esta fiesta NO. 💃🏻🕺🏻\n\nPreventa $25\nEn puerta $30\nApuesta x tu gallito $10\n\n📍 Calle 25 #27B-83, Torre de las Américas.\n¡Te esperamos! ❤️‍🔥",
         "preview": null,
         "slides": null
       },
@@ -32666,6 +32747,16 @@
         "flyer": "flyers/18064275404674703-0.webp",
         "caption": "🚨 BACHATA SOCIAL CONGRESS 2027 🚨\n\nWE ARE BACK! 🔥🇨🇴\n\nUna nueva edición está en camino y queremos que seas parte de esta historia.\n\n🌎 Artistas internacionales\n\n🎶 Workshops & Social Dancing\n\n🏆 Bachata Jam Session\n\n❤️ Una comunidad, una pasión.\n\nCOMING SOON… 🔜\n\n👇 ¿Desde qué país nos acompañarías?\n\n#BachataSocialCongress #BSC2027 #BachataJamSession #BachataColombia",
         "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18394448596228844",
+        "permalink": "https://www.instagram.com/reel/Dg8mQsLT0b7/",
+        "media_type": "VIDEO",
+        "published": "2026-12-14T23:09:34+0000",
+        "flyer": "flyers/18394448596228844-0.webp",
+        "caption": "🇨🇴🇬🇧🔥 ¡EL BACHAZOUK SE TOMA COLOMBIA!\n\n¡Una colaboración internacional llena de flow y estilo llega al BACHATA SOCIAL CONGRESS 2027! 💎\n\n¡Con ustedes, nuestros artistas confirmados… SUSANA & IMAN! 🔥\n\nElla desde Medellín, Colombia, y él desde London, Reino Unido. Dos artistas que unen sus talentos en una increíble colaboración, fusionando la bachata y el zouk con mucha creatividad, conexión, personalidad y flow. 🌎\n\nY lo más emocionante… ¡SERÁ LA PRIMERA VEZ DE IMAN EN LATINOAMÉRICA! 🤩 Estamos muy felices y emocionados de que Colombia y nuestro congreso sean el escenario de su debut en tierras latinoamericanas.\n\n📍 Bogotá, Colombia.\n📅 Del 24 al 28 de junio de 2027.\n\n#BachataSocialCongress #BSC2027 #SusanaAndIman #Bachazouk #Bachata BachataColombia",
+        "preview": "previews/18394448596228844-0.mp4",
         "slides": null
       },
       {
