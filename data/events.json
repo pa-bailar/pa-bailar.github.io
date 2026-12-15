@@ -132,154 +132,6 @@
     "bar": false
   },
   {
-    "title": "Mambo Candela",
-    "event_type": "concert",
-    "is_recurring": false,
-    "styles": [
-      "salsa",
-      "son"
-    ],
-    "organizer": "Salsa Camará",
-    "venue": "Salsa Camará",
-    "address": "Carrera 11 #70A-22",
-    "area": null,
-    "date": "2026-10-15",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "jueves",
-    "start_time": "16:00",
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Aporte cultural",
-        "amount_cop": 15000,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "Mambo Candela"
-    ],
-    "activities": [
-      "concierto"
-    ],
-    "contact": "WhatsApp 313 830 8844",
-    "confidence": "high",
-    "doubts": [],
-    "id": "mambo-candela-15-oct",
-    "account": "salsacamaraoficial",
-    "media": [
-      {
-        "post_id": "18117980431950593",
-        "permalink": "https://www.instagram.com/p/Dec4NgFlXJs/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-10-13T22:26:26+0000",
-        "flyer": "flyers/18117980431950593-0.webp",
-        "caption": "Conoce nuestro repertorio salsero de este fin de semana\n\n📆 Jueves 15 de Octubre\n🎺 Mambo Candela\n🎟️ Aporte cultural: 15K\n\n📆 Sábado de 17 de Octubre\n🎺 Javier Guaneme Homenaje a Willie Colón\n🎟️ Aporte cultural: 20K\n\n⏳ Desde las 4 PM\n📍 Carrera 11 #70A-22\n📲 Reserva por WhatsApp: 313 830 8844",
-        "preview": null,
-        "slides": 4
-      }
-    ],
-    "bar": true
-  },
-  {
-    "title": "Latin Jazz con Alejandro Castro",
-    "event_type": "concert",
-    "is_recurring": false,
-    "styles": [
-      "otro"
-    ],
-    "organizer": "Tributo Salsa y Jazz",
-    "venue": "Tributo Salsa y Jazz",
-    "address": "Av. Boyacá #64c - 97",
-    "area": "Zona 6",
-    "date": "2026-10-15",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "jueves",
-    "start_time": "20:00",
-    "end_time": null,
-    "prices": [],
-    "artists": [
-      "Alejandro Castro"
-    ],
-    "activities": [
-      "música en vivo",
-      "solista"
-    ],
-    "contact": "WhatsApp 310 5714824",
-    "confidence": "high",
-    "doubts": [
-      "sin precio"
-    ],
-    "id": "latin-jazz-con-alejandro-castro-15-oct",
-    "account": "tributo.salsayjazz",
-    "media": [
-      {
-        "post_id": "18069432494501142",
-        "permalink": "https://www.instagram.com/p/Dec1x6FlJS3/",
-        "media_type": "IMAGE",
-        "published": "2026-10-13T22:05:11+0000",
-        "flyer": "flyers/18069432494501142-0.webp",
-        "caption": "¡LLEGÓ EL JUEVES PARA VIVIR LOS CLÁSICOS DEL LATIN JAZZ! 🎷🎶\n Porque el fin de semana se empieza a gozar desde hoy, te esperamos en tu casa: \n¡Tributo Salsa y Jazz! \n\nEste jueves 15 de octubre prepárate para una velada inolvidable recorriendo los clásicos del jazz de ayer y hoy.\n\nVen a disfrutar de un buen trago con tus amigos, contágiate de la mejor atmósfera y alístate para dejarte llevar por el virtuosismo, la elegancia y la magia del solista Alejandro Castro en vivo. \n\n¡Puro sabor para el alma melómana! 🥂🎷🔥 \n📍 Lugar: Av. Boyacá #64c - 97 (Zona 6)\n⏰ Apertura: 6:00 PM | Orquesta en vivo: 8:00 PM \n📲 Reservas: 310 5714 824\n\n¡Asegura tu mesa antes de que se llene! RESERVA, arma tu parche melómano y nos vemos para disfrutar de la buena música. 👇\n\n✨https://wa.me/573105714824",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": true
-  },
-  {
-    "title": "Remate del concierto de Yellowman",
-    "event_type": "party",
-    "is_recurring": false,
-    "styles": [
-      "dancehall",
-      "urbano"
-    ],
-    "organizer": "Callejón Salsa & Mecato",
-    "venue": "Callejón Salsa & Mecato",
-    "address": "Calle 12D # 3-84",
-    "area": null,
-    "date": "2026-10-15",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "jueves",
-    "start_time": "21:30",
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Cover",
-        "amount_cop": 20000,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "Claumar",
-      "Vizcaíno"
-    ],
-    "activities": [
-      "fiesta remate",
-      "música en vivo"
-    ],
-    "contact": "@callejonsalsa",
-    "confidence": "high",
-    "doubts": [],
-    "id": "remate-del-concierto-de-yellowman-15-oct",
-    "account": "callejonsalsa",
-    "media": [
-      {
-        "post_id": "18100002356382634",
-        "permalink": "https://www.instagram.com/p/DecOTQPx4Vg/",
-        "media_type": "IMAGE",
-        "published": "2026-10-13T16:20:16+0000",
-        "flyer": "flyers/18100002356382634-0.webp",
-        "caption": "BOGOTÁ, EL REMATE DE YELLOWMAN ES EN CALLEJÓN. 🔥\nMi gente, esto sigue después del concierto. Big tunes al mando CLAUMAR & VIZCAÍNO claumar_31 y negro_sobrenegro poniendo a rodar dancehall, reggae, y DnB con criterio. Selectores pesados, buena música y la familia del Sound System en la pista. Y si los músicos de Yellowman llegan, la fiesta se pone mejor. 🚨\nBogotá va a tener muchas fiestas esa noche, pero esta tiene su propio swing. \n\n📍Callejón Salsa & Mecato - Calle 12D #3-84\n🗓️ 15 de octubre - 9:30 p.m.\n🎟️ 20K\n\nNos vemos en la pista!!!",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": true
-  },
-  {
     "title": "The Bambas",
     "event_type": "concert",
     "is_recurring": false,
@@ -29214,6 +29066,62 @@
     "bar": false
   },
   {
+    "title": "Clase de Baile Salsa & Bachata Pa' Bailar en Diciembre",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "bachata"
+    ],
+    "organizer": "A Seis Manos",
+    "venue": "A Seis Manos",
+    "address": "Calle 22 # 8-60",
+    "area": null,
+    "date": "2026-12-16",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "miércoles",
+    "start_time": "19:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Entrada",
+        "amount_cop": 25000,
+        "condition": "incluye $5.000 consumibles"
+      },
+      {
+        "label": "Promo parejas",
+        "amount_cop": 30000,
+        "condition": "sin consumibles"
+      }
+    ],
+    "artists": [
+      "esteban_1024"
+    ],
+    "activities": [
+      "clase de salsa",
+      "clase de bachata"
+    ],
+    "contact": "3133682909",
+    "confidence": "high",
+    "doubts": [],
+    "id": "clase-de-baile-salsa-bachata-pa-bailar-en-16-dic",
+    "account": "aseismanos",
+    "media": [
+      {
+        "post_id": "17966554281000268",
+        "permalink": "https://www.instagram.com/p/Dg8RUMGRbEJ/",
+        "media_type": "IMAGE",
+        "published": "2026-12-14T20:05:06+0000",
+        "flyer": "flyers/17966554281000268-0.webp",
+        "caption": "Miércoles 16 de Diciembre. 7:00 P.M.\n🎄💃 ¡DICIEMBRE SE BAILA A SEIS MANOS! 🕺🎅\n\n¡Que suenen la salsa y la bachata, que llegó la época más sabrosa del año!\n\nEste miércoles tenemos una cita para mover el cuerpo, soltar los pasos y contagiarse de toda la alegría decembrina, con el mejor profe esteban_1024\n\nVen a disfrutar de nuestra clase de SALSA & BACHATA, una noche para aprender, bailar, compartir y celebrar diciembre como se debe. ¡No importa si eres principiante o ya tienes sabor en los pies, aquí todos bailamos!\n\n📅 Miércoles 16 de diciembre\n🕖 7:00 p.m.\n📍 A Seis Manos – Calle 22 #8-60\n\n💰 Entrada: $25.000 (incluye $5.000 consumibles).\n👯 Promo parejas: $30.000 (sin consumibles).\n\n📲 Reserva tu cupo: 313 368 2909\n\n¡Saca tus mejores pasos, trae a tu parche y prepárate para una noche llena de ritmo, sabor y espíritu navideño! \n\n¡En diciembre se baila, se goza y se vive en A Seis Manos! ❤️",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
     "title": "Clase de Reggaetón - Didac",
     "event_type": "workshop",
     "is_recurring": false,
@@ -29463,6 +29371,56 @@
       }
     ],
     "bar": false
+  },
+  {
+    "title": "Jueves de Son Gozón con Mambo Candela",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "son"
+    ],
+    "organizer": "Salsa Camará",
+    "venue": "Salsa Camará",
+    "address": "Carrera 11 #70A - 22",
+    "area": null,
+    "date": "2026-12-17",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": "16:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Aporte cultural",
+        "amount_cop": 15000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Mambo Candela"
+    ],
+    "activities": [
+      "música en vivo"
+    ],
+    "contact": "WhatsApp 313 830 8844",
+    "confidence": "high",
+    "doubts": [],
+    "id": "jueves-de-son-gozon-con-mambo-candela-17-dic",
+    "account": "salsacamaraoficial",
+    "media": [
+      {
+        "post_id": "17987268885137476",
+        "permalink": "https://www.instagram.com/p/Dg78LfflcQI/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-14T17:00:03+0000",
+        "flyer": "flyers/17987268885137476-0.webp",
+        "caption": "Conoce nuestro repertorio salsero de este fin de semana navidad salsera, diciembre sabroso.\n🎺 Mambo Candela\n📆 Jueves 17 de Diciembre\n🎟️ Aporte cultural: 15K\n\n🎺 Charanga New York\n📆 Sábado 19 de Diciembre\n🎟️ Aporte cultural: 20K\n\n⏳ Desde las 4 PM\n📍 Carrera 11 #70A-22\n📲 Reserva por WhatsApp: 313 830 8844",
+        "preview": null,
+        "slides": 4
+      }
+    ],
+    "bar": true
   },
   {
     "title": "Empanada Bailable Vol. 3",
@@ -29833,6 +29791,49 @@
     "bar": false
   },
   {
+    "title": "Fuego Salsero",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Van Der",
+    "venue": "Van Der",
+    "address": "Cra 16 #35-08",
+    "area": null,
+    "date": "2026-12-18",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": "20:30",
+    "end_time": null,
+    "prices": [],
+    "artists": [
+      "El Guije y Su Combo"
+    ],
+    "activities": [
+      "orquesta en vivo"
+    ],
+    "contact": "3011620492",
+    "confidence": "high",
+    "doubts": [],
+    "id": "fuego-salsero-18-dic",
+    "account": "casavander_",
+    "media": [
+      {
+        "post_id": "18106737041444670",
+        "permalink": "https://www.instagram.com/p/Dg8p65thSLs/",
+        "media_type": "IMAGE",
+        "published": "2026-12-14T23:42:01+0000",
+        "flyer": "flyers/18106737041444670-0.webp",
+        "caption": "Puro fuego salsero el último viernes del 2026 de muchos en la gran ciudad, arrancan las vacaciones, los permisos, los encuentros. \n\nVen disfruta de la buena parranda salsera, de las mejores canciones de este año cantadas por Uds. \n\nNosotros ponemos el ambiente, la orquesta y los buñuelos. \n\nReservas en el link de la bio. \nParrandon salsero este Viernes 18 de diciembre. \nelguijeysucombo",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
     "title": "Zapato viejo",
     "event_type": "concert",
     "is_recurring": false,
@@ -29934,6 +29935,16 @@
     "id": "los-melodicos-19-dic",
     "account": "galeriacafelibro",
     "media": [
+      {
+        "post_id": "18127242202938097",
+        "permalink": "https://www.instagram.com/p/Dg81J7jowZU/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-15T01:18:13+0000",
+        "flyer": "flyers/18127242202938097-8.webp",
+        "caption": "¡YO QUIERO BAILAR ESTA NOCHE AL RITMO DE LOS MELÓDICOS! 💃🏻❤️\n\nUna orquesta, una historia llena de música y canciones que han puesto a bailar a generaciones enteras. ¿Cuánto sabes de Los Melódicos? 🎶\n\n👉 Desliza y descubre algunos datos curiosos de esta agrupación que hizo historia en la música tropical.\n\nY si tú también quieres cantar y bailar todos sus clásicos, tenemos una cita este 19 de diciembre en Galería Café Libro. ¡Vamos a despedir el año como se debe! 🔥\n\n🎟️ Reservas:\n317 660 8742 | 300 648 0085\\\n601 285 1794\n\n**¡Que no te lo cuenten, ven a bailarlo!** 💃🏻",
+        "preview": null,
+        "slides": 9
+      },
       {
         "post_id": "17983957275137634",
         "permalink": "https://www.instagram.com/p/DgXt1iFMPS-/",
@@ -30099,6 +30110,98 @@
         "caption": "SIMULACRO DE FIN DE AÑO! \n19 de Diciembre.\n\nEsta no es la fiesta que te toca es la fiesta que tienes con quien quieres, con tus amigos, con tu pareja, con el parche y porque no hasta con la familia! \n\nNatilla, buñuelos, brindis, orquesta en vivo y todo lo que necesites para disfrutar de un simulacro de Fin De Año.\n\nEntradas y reservas en el link de la bio.\nWWW.CASAVANDER.COM",
         "preview": null,
         "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Tardeo de Bulevar",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "@bulevarsalsabar",
+    "venue": "Bulevar Rooftop",
+    "address": "Carrera 13 # 82 - 37",
+    "area": null,
+    "date": "2026-12-19",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "13:00",
+    "end_time": "18:00",
+    "prices": [],
+    "artists": [],
+    "activities": [
+      "tardeo salsero"
+    ],
+    "contact": "312 424 5746",
+    "confidence": "high",
+    "doubts": [
+      "sin precio"
+    ],
+    "id": "tardeo-de-bulevar-19-dic",
+    "account": "bulevarsalsabar",
+    "media": [
+      {
+        "post_id": "18004599192104879",
+        "permalink": "https://www.instagram.com/reel/Dg8Gh9YgN1F/",
+        "media_type": "VIDEO",
+        "published": "2026-12-14T18:32:22+0000",
+        "flyer": "flyers/18004599192104879-0.webp",
+        "caption": "Último Tardeo salsero del año 🌇🍹😎\n\nSÁBADO 19 DICIEMBRE\nDesde la 1PM hasta las 6PM\nBULEVAR ROOFTOP\n📍Carrera 13 # 82 - 37",
+        "preview": "previews/18004599192104879-0.mp4",
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Sábado de Orquesta y Sabor con Charanga New York",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Salsa Camará",
+    "venue": "Salsa Camará",
+    "address": "Carrera 11 #70A - 22",
+    "area": null,
+    "date": "2026-12-19",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "16:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Aporte cultural",
+        "amount_cop": 20000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Charanga New York"
+    ],
+    "activities": [
+      "música en vivo"
+    ],
+    "contact": "WhatsApp 313 830 8844",
+    "confidence": "high",
+    "doubts": [],
+    "id": "sabado-de-orquesta-y-sabor-con-charanga-new-york-19-dic",
+    "account": "salsacamaraoficial",
+    "media": [
+      {
+        "post_id": "17987268885137476",
+        "permalink": "https://www.instagram.com/p/Dg78LfflcQI/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-14T17:00:03+0000",
+        "flyer": "flyers/17987268885137476-2.webp",
+        "caption": "Conoce nuestro repertorio salsero de este fin de semana navidad salsera, diciembre sabroso.\n🎺 Mambo Candela\n📆 Jueves 17 de Diciembre\n🎟️ Aporte cultural: 15K\n\n🎺 Charanga New York\n📆 Sábado 19 de Diciembre\n🎟️ Aporte cultural: 20K\n\n⏳ Desde las 4 PM\n📍 Carrera 11 #70A-22\n📲 Reserva por WhatsApp: 313 830 8844",
+        "preview": null,
+        "slides": 4
       }
     ],
     "bar": true
@@ -31110,6 +31213,81 @@
       }
     ],
     "bar": true
+  },
+  {
+    "title": "Semana de Entrenamiento",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "salsa en línea",
+      "salsa caleña",
+      "bachata sensual",
+      "zouk"
+    ],
+    "organizer": "Distrito Social",
+    "venue": "Distrito Social",
+    "address": "Cra 29 #68-18",
+    "area": null,
+    "date": "2027-01-04",
+    "end_date": "2027-01-08",
+    "sessions": null,
+    "weekday": "lunes",
+    "start_time": "18:30",
+    "end_time": "22:30",
+    "prices": [
+      {
+        "label": "5 días - Solo",
+        "amount_cop": 100000,
+        "condition": null
+      },
+      {
+        "label": "5 días - Pareja",
+        "amount_cop": 180000,
+        "condition": null
+      },
+      {
+        "label": "1 día - Solo",
+        "amount_cop": 50000,
+        "condition": null
+      },
+      {
+        "label": "1 día - Pareja",
+        "amount_cop": 90000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Duane Abreu",
+      "Sebastián Agudelo"
+    ],
+    "activities": [
+      "clase de salsa",
+      "clase de bachata",
+      "práctica social",
+      "técnica",
+      "estilo",
+      "musicalidad",
+      "leading",
+      "following"
+    ],
+    "contact": "appdanza.com",
+    "confidence": "high",
+    "doubts": [],
+    "id": "semana-de-entrenamiento-4-ene",
+    "account": "distritosocialbog",
+    "media": [
+      {
+        "post_id": "18121465762819729",
+        "permalink": "https://www.instagram.com/p/Dg7rEmEEQWX/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-14T14:30:00+0000",
+        "flyer": "flyers/18121465762819729-0.webp",
+        "caption": "Semana de Entrenamiento 🔥\n\n​Arrancamos enero de 2027 subiendo el nivel en la pista 🔥💃🕺\n\n​Llega la Semana de Entrenamiento de Bachata y Salsa en Distrito Social, 5 días intensivos enfocados en 100% baile social junto a Duane Abreu y Sebastián Agudelo.\n \n​📌 ¿Qué vamos a trabajar?\n\n🔸 ​Bachata Social, Bachata Sensual y Bachazouk\n🔸 ​Salsa Social, Salsa On1 y Salsa Caleña\n🔸 ​Técnica, estilo, musicalidad, leading y following \n \n​🗓️ Fechas: Del lunes 4 al viernes 8 de enero de 2027\n\n🕒 Horarios diarios:\n \n🔸​ 6:30 PM: Salsa\n🔸​ 7:30 PM: Bachata\n🔸​ 8:30 PM a 10:30 PM: Práctica social\n \n​💸 Inversión:\n\n💶 ​5 días: $100.000 (solo) | $180.000 (pareja)\n💶 ​1 día: $50.000 (solo) | $90.000 (pareja) \n\n​📍 Lugar: Distrito Social — Cra 29 #68-18\n\n🎟️ Reserva tu cupo en: APPDANZA.COM \n\n​¡Desliza para ver todos los detalles y asegura tu lugar desde ya! 👇🔥\n\n#bachata #salsa #colombia #bogota",
+        "preview": null,
+        "slides": 5
+      }
+    ],
+    "bar": false
   },
   {
     "title": "Taller de Heels - Carolina Bonilla",
