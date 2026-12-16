@@ -5351,5 +5351,569 @@
       }
     ],
     "bar": true
+  },
+  {
+    "title": "Clase Especial con Diego & Zaivis",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "bachata sensual"
+    ],
+    "organizer": "Original Step",
+    "venue": null,
+    "address": "Cra. 27a No. 52-31",
+    "area": null,
+    "date": "2026-10-16",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [
+      "Diego",
+      "Zaivis"
+    ],
+    "activities": [
+      "clase especial de bachata"
+    ],
+    "contact": "@originalstepdance",
+    "confidence": "medium",
+    "doubts": [
+      "hora no especificada",
+      "precio no especificado"
+    ],
+    "id": "clase-especial-con-diego-zaivis-16-oct",
+    "account": "originalstepdance",
+    "media": [
+      {
+        "post_id": "18126912164313778",
+        "permalink": "https://www.instagram.com/p/Dej0SzXiHai/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-16T15:06:53+0000",
+        "flyer": "archive/flyers/18126912164313778-0.webp",
+        "caption": "✨ DIEGO & ZAIVIS ✨\n\nEste viernes tendremos una clase especial con dos grandes exponentes de la bachata desde Venezuela: Diego & Zaivis. 🇻🇪🔥\n\nReconocidos por su experiencia en Bachata Sensual y como grandes representantes de la Bachata Pacheco, cuentan además con una amplia trayectoria como formadores de bailarines y artistas. 💃🕺\n\nSu trabajo tiene un fuerte enfoque en el baile social, las batallas y el Jack & Jill, desarrollando herramientas de técnica, conexión, creatividad, musicalidad e improvisación para llevar el baile a otro nivel. 🏆🎶\n\nDurante esta clase estarán compartiendo parte de su metodología, experiencia y visión de la bachata, combinando técnica, interpretación y recursos pensados para desenvolverse con mayor seguridad y versatilidad en pista. 🤩\n\n📍 Cra. 27a No. 52-31, Bogotá, Colombia\n\n#bachata #bachatasensual #bachatapacheco #jackandjill #batallasdebachata improvisacion bachatacolombia bogota clasesdebachata originalstep",
+        "preview": null,
+        "slides": 5
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Descarga Salsera",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Quema",
+    "venue": "Quema",
+    "address": null,
+    "area": null,
+    "date": "2026-10-16",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [],
+    "activities": [
+      "música en vivo",
+      "salsa en vivo"
+    ],
+    "contact": "@quemaquequema",
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio"
+    ],
+    "id": "descarga-salsera-16-oct",
+    "account": "quemaquequema",
+    "media": [
+      {
+        "post_id": "17953164690272530",
+        "permalink": "https://www.instagram.com/p/DeiJjFSmof-/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-15T23:34:08+0000",
+        "flyer": "archive/flyers/17953164690272530-0.webp",
+        "caption": "Descarga Salsera 🎶 porque tenemos Música en Vivo 🎤\n\nRecordando clásicos de Sonora Matancera, Grupo Niche, Tommy Olivencia, Ismael Miranda y Oscar D’Leon 🎶 \n\nNuestra banda de salsa en vivo los espera viernes 16 y sábado 17 de octubre 🏠\n\nNos vemos en Quema 🔥 \n\n#restaurantequemaquequema #gruponiche #sonoramatancera #salsa #oscardleon",
+        "preview": null,
+        "slides": 5
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "The Bambas",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "El Goce Pagano",
+    "venue": "El Goce Pagano",
+    "address": "Diagonal 20A N. 0-82",
+    "area": null,
+    "date": "2026-10-16",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [
+      "The Bambas"
+    ],
+    "activities": [
+      "concierto salsero"
+    ],
+    "contact": "WhatsApp 3168710646",
+    "confidence": "high",
+    "doubts": [
+      "sin hora",
+      "sin precio"
+    ],
+    "id": "salsoteca-dc-the-bambas-16-oct",
+    "account": "elgocepagano",
+    "media": [
+      {
+        "post_id": "17873536227593859",
+        "permalink": "https://www.instagram.com/p/Dd7mV70jn6J/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-01T00:15:22+0000",
+        "flyer": "archive/flyers/17873536227593859-1.webp",
+        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
+        "preview": null,
+        "slides": 2
+      },
+      {
+        "post_id": "18079187786372305",
+        "permalink": "https://www.instagram.com/reel/Dd7pwCYOCNs/",
+        "media_type": "VIDEO",
+        "published": "2026-10-01T00:45:26+0000",
+        "flyer": "archive/flyers/18079187786372305-0.webp",
+        "caption": "Un mes con eventos inolvidables!",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Yambú Orquesta",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Casa Quiebra-Canto",
+    "venue": "Casa Quiebra-Canto",
+    "address": null,
+    "area": null,
+    "date": "2026-10-16",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [
+      "Yambú Orquesta"
+    ],
+    "activities": [
+      "concierto",
+      "música en vivo"
+    ],
+    "contact": null,
+    "confidence": "high",
+    "doubts": [
+      "sin hora",
+      "sin precio"
+    ],
+    "id": "yambu-orquesta-16-oct",
+    "account": "casaquiebracanto",
+    "media": [
+      {
+        "post_id": "18117549506055151",
+        "permalink": "https://www.instagram.com/p/Defs08NxtpX/",
+        "media_type": "IMAGE",
+        "published": "2026-10-15T00:44:44+0000",
+        "flyer": "archive/flyers/18117549506055151-0.webp",
+        "caption": "Vamos a echarle salsita a la vida con dannyrosalescastro  pachitoech  a meterle candela al fin de semana",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "La Salsa Party en Vivo - Homenaje al Gran Combo de Puerto Rico",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Meeting House",
+    "venue": "Meeting House",
+    "address": "Calle 32 #6B-43 Piso 3",
+    "area": "Centro Internacional",
+    "date": "2026-10-16",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": "16:00",
+    "end_time": "03:00",
+    "prices": [
+      {
+        "label": "Preventa",
+        "amount_cop": 10000,
+        "condition": null
+      },
+      {
+        "label": "Preventa",
+        "amount_cop": 15000,
+        "condition": null
+      },
+      {
+        "label": "Cover (desde las 7:00 pm)",
+        "amount_cop": 15000,
+        "condition": null
+      },
+      {
+        "label": "Cover (desde las 7:00 pm)",
+        "amount_cop": 20000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "SalSound",
+      "J Balles",
+      "Bloalize"
+    ],
+    "activities": [
+      "concierto en vivo",
+      "homenaje al Gran Combo de Puerto Rico",
+      "fiesta crossover"
+    ],
+    "contact": "WhatsApp 315-285-9570",
+    "confidence": "high",
+    "doubts": [],
+    "id": "la-salsa-party-en-vivo-homenaje-al-gran-combo-de-16-oct",
+    "account": "meetinghousebogota",
+    "media": [
+      {
+        "post_id": "18133239400672350",
+        "permalink": "https://www.instagram.com/p/DedHR_BFMY9/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-14T00:38:07+0000",
+        "flyer": "archive/flyers/18133239400672350-4.webp",
+        "caption": "🔥 ¡ESTA SEMANA MEETING HOUSE SE PRENDE CON TODA! 🔥\n\n🍕 MIÉRCOLES 14 – PIZZA PARTY\n¡Nuestra primera edición! Emprendimientos, networking, catas de pizza, DJs de electrónica y un sonido brutal para una noche llena de sabor y buena energía. 🍕🎧\n\n🎤 JUEVES 15 – LANGUAGE EXCHANGE + KARAOKE\n🌎 6 PM: Conoce gente de todo el mundo y practica idiomas.\n🎙️ 8 PM: ¡Saca tu artista interior y rompe el escenario con el karaoke!\n\n💃 VIERNES 16 – SALSA PARTY\n🔥 Nuestra orquesta de la casa SalSound llega con un homenaje al legendario Gran Combo de Puerto Rico. Y sin falta DJs de crossover, perreo y fiesta hasta la madrugada🪘🎶\n\n🥩 SÁBADO 17 – ASADO PARTY\n¡Regresa una de nuestras fiestas más sabrosas! 🔥 Parrilla en vivo, Cumbia, mucho Fernet y un ambiente espectacular para bailar, comer y disfrutar con tu parche. 🥃💃\n\n📍 MEETING HOUSE – Centro Internacional, Bogotá\n\n🍻 ¡Cuatro noches, cuatro planes imperdibles! Arma tu parche, reserva y ven a vivir la semana con nosotros.\n\n📲 Reservas: 315 285 9570",
+        "preview": null,
+        "slides": 7
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Muestra Formativa Tributo Dorado",
+    "event_type": "show",
+    "is_recurring": false,
+    "styles": [
+      "otro"
+    ],
+    "organizer": "La Casona de la Danza",
+    "venue": "Museo Nacional de Colombia",
+    "address": "Carrera 7 No. 28-66",
+    "area": null,
+    "date": "2026-10-16",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": "17:00",
+    "end_time": "18:30",
+    "prices": [
+      {
+        "label": "Entrada libre",
+        "amount_cop": 0,
+        "condition": "hasta completar aforo"
+      }
+    ],
+    "artists": [],
+    "activities": [
+      "muestra formativa"
+    ],
+    "contact": "www.danzaenlaciudad.gov.co",
+    "confidence": "high",
+    "doubts": [],
+    "id": "muestra-formativa-tributo-dorado-16-oct",
+    "account": "danzaenlaciudad",
+    "media": [
+      {
+        "post_id": "18380887969228934",
+        "permalink": "https://www.instagram.com/p/Dd92TeoCUUO/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-01T21:13:19+0000",
+        "flyer": "archive/flyers/18380887969228934-5.webp",
+        "caption": "Octubre trae nuevas formas de moverse, sentir y crear. ✨\r\n\r\nEn La Casona de la Danza, el cuerpo es la puerta de entrada a experiencias que invitan a explorar el movimiento, despertar la imaginación y encontrarse con otras personas a través de la danza. 💫\r\n\r\nEste mes, déjese sorprender por una programación pensada para experimentar, aprender y disfrutar el movimiento desde diferentes perspectivas. Talleres, encuentros y experiencias donde cada paso puede convertirse en una nueva manera de expresarse. 🌿\r\n\r\nHaga una pausa, escuche su cuerpo y anímese a descubrir todo lo que puede pasar cuando el movimiento toma el espacio. 💃🕺\r\n\r\n📍 Deslice y explore la programación de octubre.\r\n\r\n#CasonaDeLaDanza #BogotáMiCiudadMiCasa",
+        "preview": null,
+        "slides": 19
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Salsa & Reguetón",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "urbano"
+    ],
+    "organizer": "El Bochinche Café-Bar",
+    "venue": "El Bochinche Café-Bar",
+    "address": "Calle 22 #01-26",
+    "area": null,
+    "date": "2026-10-16",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": "19:30",
+    "end_time": "02:30",
+    "prices": [
+      {
+        "label": "Entrada libre",
+        "amount_cop": 0,
+        "condition": null
+      }
+    ],
+    "artists": [],
+    "activities": [],
+    "contact": null,
+    "confidence": "high",
+    "doubts": [],
+    "id": "salsa-regueton-16-oct",
+    "account": "el_bochinche_cafe_",
+    "media": [
+      {
+        "post_id": "18142212085522552",
+        "permalink": "https://www.instagram.com/p/DefbH04JUCt/",
+        "media_type": "IMAGE",
+        "published": "2026-10-14T22:11:34+0000",
+        "flyer": "archive/flyers/18142212085522552-0.webp",
+        "caption": "Es pura calentura dura la que se viene este viernes con este dúo🔥\n\n🗓️ Viernes 16 de octubre \n🕣 De 7:30 pm a 2:30 am \n💸 Entrada libre\n📍 Calle 22 #01-26",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Los Titanes de la Salsa",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa cubana"
+    ],
+    "organizer": null,
+    "venue": "Hoja al Viento",
+    "address": "Cra 15 Bis # 45 - 08",
+    "area": null,
+    "date": "2026-10-16",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": "20:00",
+    "end_time": "03:00",
+    "prices": [
+      {
+        "label": "Preventa",
+        "amount_cop": 20000,
+        "condition": null
+      },
+      {
+        "label": "Taquilla",
+        "amount_cop": 25000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "DJ Nando",
+      "Chepe",
+      "Fernando España"
+    ],
+    "activities": [
+      "rumba"
+    ],
+    "contact": "3237992727",
+    "confidence": "high",
+    "doubts": [],
+    "id": "los-titanes-de-la-salsa-16-oct",
+    "account": "fernandoespanadj",
+    "media": [
+      {
+        "post_id": "18115066295107837",
+        "permalink": "https://www.instagram.com/reel/Deke_6oi8Dd/",
+        "media_type": "VIDEO",
+        "published": "2026-10-16T21:20:11+0000",
+        "flyer": "archive/flyers/18115066295107837-0.webp",
+        "caption": "Hoy viernes, la rumba salsera distinta y diferente. La otra salsa. Bienvenidas, bienvenidos a Hoja al Viento. Calle 45 con Carrera 17. Los Titanes de la Salsa.",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18131341363682566",
+        "permalink": "https://www.instagram.com/reel/DehC49Au_QN/",
+        "media_type": "VIDEO",
+        "published": "2026-10-15T13:16:46+0000",
+        "flyer": "archive/flyers/18131341363682566-0.webp",
+        "caption": "Mañana Viernes 16, Los Titanes de la Salsa en Hoja al Viento. Gozadera y sabrosura con Nando Dj, en el Viejo Chepe y conmigo. Desde Sonfonía a Son Salomé y Salszburgo. Música cubana y salsita de la otra. Les esperamos.",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Noche de Tributo: Grupo Niche y Hermanos Lebron",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "@casavander_",
+    "venue": "Casa Vander",
+    "address": "Cra 16 #35-08",
+    "area": null,
+    "date": "2026-10-16",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": "20:30",
+    "end_time": null,
+    "prices": [],
+    "artists": [
+      "Grupo Niche",
+      "Hermanos Lebron"
+    ],
+    "activities": [
+      "orquesta en vivo",
+      "tributo"
+    ],
+    "contact": "3011620492",
+    "confidence": "high",
+    "doubts": [
+      "sin precio",
+      "no es claro si se trata de los artistas originales o de una orquesta interpretando su música"
+    ],
+    "id": "noche-de-tributo-grupo-niche-y-hermanos-lebron-16-oct",
+    "account": "casavander_",
+    "media": [
+      {
+        "post_id": "18179626177437481",
+        "permalink": "https://www.instagram.com/p/DecNouUBkOw/",
+        "media_type": "IMAGE",
+        "published": "2026-10-13T17:30:03+0000",
+        "flyer": "archive/flyers/18179626177437481-0.webp",
+        "caption": "LOS HERMANOS LEBRON Y GRUPO NICHE.\nUds lo piden y nosotros cumplimos, ambos una misma noche. \n\nEste viernes 16 de Octubre agéndese con su combo salsero, recuerde cenar acá no se ponga a improvisar, buena Pola y buenos tacos.\n\nVenga y celebre el cumpleaños, el aniversario, el amor, la soltería y la vida. \n\nReservas en el link de la bio.",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Rueda de Gaitas y Tambores En Vivo",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "afro"
+    ],
+    "organizer": null,
+    "venue": "Casa de Citas",
+    "address": "Cra 3 #12B - 35",
+    "area": "La Candelaria",
+    "date": "2026-10-16",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": "21:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "NO COVER",
+        "amount_cop": 0,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "DJ Carlos"
+    ],
+    "activities": [
+      "rumba caribe"
+    ],
+    "contact": "WhatsApp 3152125733",
+    "confidence": "high",
+    "doubts": [],
+    "id": "rueda-de-gaitas-y-tambores-en-vivo-16-oct",
+    "account": "restaurantecasadecitas",
+    "media": [
+      {
+        "post_id": "18018150248951844",
+        "permalink": "https://www.instagram.com/p/DehghctP225/",
+        "media_type": "IMAGE",
+        "published": "2026-10-15T17:35:42+0000",
+        "flyer": "archive/flyers/18018150248951844-0.webp",
+        "caption": "Este viernes: Rueda de Gaitas y Tambores 🇨🇴🔥🪘\nNO COVER\nLes esperamos 🍷✨",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Salsa Night con TimbaKé",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa cubana"
+    ],
+    "organizer": "Tributo Salsa y Jazz",
+    "venue": "Tributo Salsa y Jazz",
+    "address": "Av. Boyacá #64c 97",
+    "area": "Zona 6",
+    "date": "2026-10-16",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": "22:00",
+    "end_time": null,
+    "prices": [],
+    "artists": [
+      "TimbaKé"
+    ],
+    "activities": [
+      "rumba",
+      "orquesta en vivo"
+    ],
+    "contact": "WhatsApp 310 5714824",
+    "confidence": "high",
+    "doubts": [
+      "sin precio"
+    ],
+    "id": "salsa-night-con-timbake-16-oct",
+    "account": "tributo.salsayjazz",
+    "media": [
+      {
+        "post_id": "18113840408017610",
+        "permalink": "https://www.instagram.com/p/DeclB8LlG6z/",
+        "media_type": "IMAGE",
+        "published": "2026-10-13T19:38:50+0000",
+        "flyer": "archive/flyers/18113840408017610-0.webp",
+        "caption": "¡LLEGÓ EL VIERNES Y SE PRENDE LA NOCHE CON UNA VERDADERA SALSA NIGHT! 💃🕺🔥 Porque el fin de semana arranca como se debe, te esperamos en tu casa: \n\n¡Tributo Salsa y Jazz!\n\n Este viernes 16 de octubre prepárate para una rumba inolvidable llena de timba, clave y pura sabrosura. Ven a disfrutar de un buen trago con tus amigos, alístate para azotar baldosa y déjate llevar por el ritmo y la energía en vivo de TimbaKé. \n\n¡Pura candela para encender la pista! 🥂🎺🔥 \n📍 Lugar: Av. Boyacá #64c 97 (Zona 6) \n⏰ Apertura: 6:00 PM | Orquesta en vivo: 10:00 PM \n📲 Reservas: 310 5714824 \n ¡Asegura tu mesa antes de que se llene!\n\n RESERVA, arma tu parche salsero y nos vemos en la pista para gozar. 👇\n✨https://wa.me/573105714824",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
   }
 ]
