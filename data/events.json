@@ -29090,7 +29090,7 @@
         "condition": "incluye $5.000 consumibles"
       },
       {
-        "label": "Promo parejas",
+        "label": "Promo pareja",
         "amount_cop": 30000,
         "condition": "sin consumibles"
       }
@@ -29102,7 +29102,7 @@
       "clase de salsa",
       "clase de bachata"
     ],
-    "contact": "3133682909",
+    "contact": "313 368 2909",
     "confidence": "high",
     "doubts": [],
     "id": "clase-de-baile-salsa-bachata-pa-bailar-en-16-dic",
@@ -29209,6 +29209,59 @@
         "caption": "🎁 REGALA UNA SONRISA EN ESTA NAVIDAD 🎁\n\nEste miércoles 16 de diciembre bailamos por una causa ✨ Junto a la Fundación Semillas Índigo, \"todas nuestras clases en la Sede 127 tendrán un costo de 1 REGALO\" \n\n¿Cómo funciona?\n🎀 1 regalo = 1 clase\n🎀 El regalo debe ser \"NUEVO\" , para niño o niña de \"2 a 15 AÑOS\"\n🎀 Llévalo envuelto y marcado con género y edad\n\nEjemplo: si entras a 2 clases, llevas 2 regalos 💛\n\n📍 Sede 127\n🗓 Miércoles 16 de diciembre\n⏰ Clases desde las 11 AM hasta las 8 PM: Dancehall, Zumba, Coreografía, Jazz Funk, Afro, Contempo, Bachata, Sexy Style, Reggaetón, Salsa y más. Desliza para ver todos los horarios 👉\n\nEsta Navidad, tu baile se convierte en la sonrisa de un niño. ¡Te esperamos! 🤍\n\n📲 Más info por WhatsApp: 311 780 0388",
         "preview": null,
         "slides": 5
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Open Class con Andres Leiton",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [],
+    "organizer": "d'Living Studio",
+    "venue": "d'Living Studio",
+    "address": "Av. Cll 25 #27b-83",
+    "area": null,
+    "date": "2026-12-16",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "miércoles",
+    "start_time": "20:00",
+    "end_time": "22:00",
+    "prices": [
+      {
+        "label": "1 persona",
+        "amount_cop": 50000,
+        "condition": null
+      },
+      {
+        "label": "2 personas",
+        "amount_cop": 40000,
+        "condition": "por persona"
+      }
+    ],
+    "artists": [
+      "Andres Leiton"
+    ],
+    "activities": [
+      "clase de shines individual",
+      "clase de baile social en pareja"
+    ],
+    "contact": "@dlivingstudio",
+    "confidence": "high",
+    "doubts": [],
+    "id": "open-class-con-andres-leiton-16-dic",
+    "account": "dlivingstudio",
+    "media": [
+      {
+        "post_id": "18654785542008734",
+        "permalink": "https://www.instagram.com/p/Dg9EFvKPcR4/",
+        "media_type": "IMAGE",
+        "published": "2026-12-15T03:30:58+0000",
+        "flyer": "flyers/18654785542008734-0.webp",
+        "caption": "🔥 ¡BOGOTÁ, ESTA ES UNA OPORTUNIDAD QUE NO SE REPITE TODOS LOS DÍAS!\n\nEn d’Living Studio el maestro andresleiton1, quien estará por pocos días en la ciudad, y con el que abrimos un espacio de aprendizaje para llevar tu baile a otro nivel. ✨\n\nTendremos dos espacios de formación:\n🔥 Shines individual: 8:00 a 9:00 p.m.\n🔥 Baile social en pareja: 9:00 a 10:00 p.m.\n\n📅 Miércoles 16 de diciembre\n📍 d’Living Studio – Torre de las Américas.\n\nNo dejes pasar la oportunidad de entrenar con él. ¡Aprovecha que estará en la ciudad por muy poco tiempo!\n\n⚡ Cupos limitados. Separa tu espacio y nos vemos en el salón.",
+        "preview": null,
+        "slides": null
       }
     ],
     "bar": false
@@ -29371,6 +29424,52 @@
       }
     ],
     "bar": false
+  },
+  {
+    "title": "Noche de Éxitos Decembrinos",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "otro"
+    ],
+    "organizer": "Quema",
+    "venue": "Quema",
+    "address": null,
+    "area": null,
+    "date": "2026-12-17",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [],
+    "activities": [
+      "música en vivo",
+      "fiesta"
+    ],
+    "contact": "@quemaquequema",
+    "confidence": "high",
+    "doubts": [
+      "hora no especificada",
+      "sin precio de entrada informado"
+    ],
+    "id": "noche-de-exitos-decembrinos-17-dic",
+    "account": "quemaquequema",
+    "media": [
+      {
+        "post_id": "17943764934406726",
+        "permalink": "https://www.instagram.com/p/Dg_MQyimsLF/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-15T23:18:37+0000",
+        "flyer": "flyers/17943764934406726-0.webp",
+        "caption": "Noche de Éxitos Decembrinos 🎄🎶\n\nPorque ya se siente Faltan 5 Pa’ Las 12 🕚 el próximo Jueves 17 de Diciembre 🔥 Música en Vivo\n\nVolvemos a vivir los clásicos de Rodolfo Aicardi, Pastor López, Armando Hernández y El Loco Quintero 🎤\n\nCanta, brinda y baila en Quema 🕺\n\n#restaurantequemaquequema #pastorlopez #rodolfoaicardi #boleros #salsa",
+        "preview": "previews/17943764934406726-0.mp4",
+        "slides": 5
+      }
+    ],
+    "bar": true
   },
   {
     "title": "Jueves de Son Gozón con Mambo Candela",
@@ -29625,6 +29724,50 @@
         "caption": "¡La fiesta de los hogares colombianos llega a La Pámpara! 🇨🇴🔥\n\nEste 18 de Diciembre , Bogotá se prepara para vivir una noche de esas que saben a diciembre, a baile y a salsa de verdad.\n\n la33orquesta en vivo, poniendo a sonar la casa con todo su sabor, y sus clásicos.🪊\n\nUna noche para cantar a grito herido, bailar sin parar y darle la bienvenida a diciembre como se merece.\n\n📍 La Pámpara \nKra 13 # 64-79 \n🎺 La 33 en vivo🔴\n\nFree cover hasta las 11 PM. Registra tu entrada gratis a través del link en nuestra bio o historias.🕚\n\nAdquiere tu entrada VIP en AllTickets.🎫\n\nDiciembre tiene su fiesta. Y es en La Pámpara.🎄",
         "preview": "previews/18101826281451192-0.mp4",
         "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Párchese la Salsa",
+    "event_type": "social",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Parche Bogotá",
+    "venue": "Viajero Bogotá",
+    "address": null,
+    "area": null,
+    "date": "2026-12-18",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [
+      "Mambo Rock"
+    ],
+    "activities": [],
+    "contact": "@parchexbogota",
+    "confidence": "high",
+    "doubts": [
+      "sin hora especificada",
+      "sin precio especificado"
+    ],
+    "id": "parchese-la-salsa-18-dic",
+    "account": "parchexbogota",
+    "media": [
+      {
+        "post_id": "18175113955476199",
+        "permalink": "https://www.instagram.com/p/Dg-odwUFckj/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-15T18:05:48+0000",
+        "flyer": "flyers/18175113955476199-0.webp",
+        "caption": "La última semana fuerte del año viene cargada: 17 planes para todos los gustos, desde un baile con Los Mirlos y una posada mexicana en Paloquemao hasta house en ONO, cine de Studio Ghibli al aire libre en el MAMBO, ferias de moda circular, vinilos, rock en español bajo la cúpula del Planetario y una escapada techno a Tunja.\n\nY ojo con nuestros planes 👇\n🎄 Sáb 19 · Simulacro Navideño a 17 pisos de altura, con piscina y canelazo. Comente SIMULACRO para reservar.\n💃 Vie 18 · Párchese la Salsa: Mambo Rock + Salsa en Viajero Bogotá. Reserve por DM.\n\n📌 Guarde este post, compártalo con su parche y dígannos en los comentarios a cuál van a caer.\n📲 Todos estos planes y más, en la app Parche: link en nuestro perfil.\n\n#Bogotá #PlanesEnBogotá #NavidadEnBogotá #AgendaBogotá ParcheXBogotá QuéHacerEnBogotá",
+        "preview": null,
+        "slides": 19
       }
     ],
     "bar": false
@@ -30115,6 +30258,53 @@
     "bar": true
   },
   {
+    "title": "Perreo Navideño",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "urbano"
+    ],
+    "organizer": "Bogotá Dance Club",
+    "venue": "Bogotá Dance Club",
+    "address": null,
+    "area": null,
+    "date": "2026-12-19",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [],
+    "activities": [
+      "clase de perreo",
+      "concurso con premio en efectivo",
+      "fiesta"
+    ],
+    "contact": "@bogotadanceclub",
+    "confidence": "medium",
+    "doubts": [
+      "fecha deducida a partir de 'este sábado'",
+      "sin hora de inicio",
+      "sin precio especificado"
+    ],
+    "id": "perreo-navideno-19-dic",
+    "account": "bogotadanceclub",
+    "media": [
+      {
+        "post_id": "18062870582802781",
+        "permalink": "https://www.instagram.com/reel/Dg_UtEDu2Pd/",
+        "media_type": "VIDEO",
+        "published": "2026-12-16T00:34:35+0000",
+        "flyer": "flyers/18062870582802781-0.webp",
+        "caption": "🎄 Si usted tambien quiere perrear hasta el piso no se puede perder la fiesta de este sábado en Bogotá Dance Club 😂🔥\n\n🔥 PERREO NAVIDEÑO\n📢 Comunidad bailadora de 18 a 45 años\n\n✨ Tu entrada incluye:\n💃🏻 Clase de perreo para calentar motores\n🍹 1 bebida\n🎉 ¡Y toda la fiesta!\n\n🏆 Además, habrá concurso con premio en efectivo.\n\n👀 Si quieres más info comenta este video 👇🏻\n\n#planesenbogotá #bogota #perreo #baile",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
     "title": "Tardeo de Bulevar",
     "event_type": "party",
     "is_recurring": false,
@@ -30269,6 +30459,58 @@
     "bar": false
   },
   {
+    "title": "Gran Fiesta de Clausura LuDance - Fiesta Crossover Bailable",
+    "event_type": "social",
+    "is_recurring": false,
+    "styles": [],
+    "organizer": "LuDance",
+    "venue": "LuDance",
+    "address": "Calle 3 #25-09",
+    "area": "Santa Isabel",
+    "date": "2026-12-19",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "19:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Alumnos activos",
+        "amount_cop": 10000,
+        "condition": null
+      },
+      {
+        "label": "Entrada general",
+        "amount_cop": 15000,
+        "condition": null
+      }
+    ],
+    "artists": [],
+    "activities": [
+      "shows en vivo",
+      "show de los niños",
+      "show de adultos"
+    ],
+    "contact": "WhatsApp 3114514478",
+    "confidence": "high",
+    "doubts": [],
+    "id": "gran-fiesta-de-clausura-ludance-fiesta-crossover-19-dic",
+    "account": "ludancestudios",
+    "media": [
+      {
+        "post_id": "18120406931099376",
+        "permalink": "https://www.instagram.com/p/Dg7gfE_g2Q3/",
+        "media_type": "IMAGE",
+        "published": "2026-12-14T13:02:56+0000",
+        "flyer": "flyers/18120406931099376-0.webp",
+        "caption": "🎉 ¡GRAN FIESTA DE CLAUSURA LUDANCE! 💃🕺\n\n¡Queremos cerrar este año bailando y celebrando juntos! ❤️\n\nInvitamos a todos nuestros alumnos, familias y amigos a disfrutar de una noche especial de FIESTA CROSSOVER BAILABLE, con música, integración y grandes presentaciones.\n\n🔥 Tendremos shows en vivo de nuestros maestros y una presentación especial de nuestra compañía LADIES.\n\n🌟 PROGRAMACIÓN\n🕖 Apertura de puertas: 7:00 PM\n🧒 Show de los niños: 7:30 PM\n💃 Show de adultos: 11:00 PM\n\n🎟️ VALOR DE ENTRADA\n\n* Alumnos activos: $10.000\n* Entrada general: $15.000\n\n📍 Calle 3 #25-09, Santa Isabel.\n📲 Reservas e información: 311 451 4478.\n\n❤️ ¡Ven a celebrar, apoyar a nuestros bailarines y disfrutar de una noche llena de talento, música y buena energía!\n\n¡LUDANCE CIERRA EL AÑO BAILANDO! 🔥",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
     "title": "Bachatamanía Social - Edición Navideña",
     "event_type": "social",
     "is_recurring": false,
@@ -30307,7 +30549,9 @@
     ],
     "contact": "appdanza.com",
     "confidence": "high",
-    "doubts": [],
+    "doubts": [
+      "sin precio en el post"
+    ],
     "id": "bachatamania-social-edicion-navidena-19-dic",
     "account": "bachatamania_bogota",
     "media": [
@@ -30339,6 +30583,16 @@
         "flyer": "flyers/18175104076421544-0.webp",
         "caption": "🔥 ¡Último Bachatamanía del 2026! 🔥\n\nCerramos el año con nuestro último social de Bachatamanía, agradeciendo a toda la comunidad por un 2026 lleno de eventos increíbles y noches 100% bachateras 🤩\n\nArrancamos con una clase especial junto a los patrones Duane y Aleja para despedir el año como se debe 🥳🎄\n\nNo dejes pasar la oportunidad de cerrar el 2026 en la pista, bailando con todos los artistas invitados a esta edición navideña 👑✨\n\n🗓️ Fecha: 19 de diciembre\n🕗 Hora: 8:00 PM (Inicio de clase)\n📍 Lugar: Distrito Social – Cra 29 #68-18\n🎅 Dress code: Vestimenta navideña\n🎟️ Preventa: $30.000 | Puerta: $35.000\n\n👉 Reserva tu entrada en: appdanza.com",
         "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18136255021816216",
+        "permalink": "https://www.instagram.com/reel/Dg_R3EJBxPc/",
+        "media_type": "VIDEO",
+        "published": "2026-12-16T00:09:51+0000",
+        "flyer": "flyers/18136255021816216-0.webp",
+        "caption": "Duane y Aleja ✨\n\nCerramos el año con una clase de los jefes y un social que nos dejará recargados para cerrar el 2026 🤩🔥\n\nNo te lo puedes perder 🥳🥳🥳\n\n🗓️ 19 de Diciembre\n🕗 8:00 PM\n📍 Distrito Social Bogotá \n\nReserva tu entrada en:\n\nappdanza.com",
+        "preview": "previews/18136255021816216-0.mp4",
         "slides": null
       }
     ],
@@ -30438,6 +30692,16 @@
         "published": "2026-11-24T23:16:27+0000",
         "flyer": "flyers/18118235822469472-0.webp",
         "caption": "¡EL ÚLTIMO VACILÓN DEL AÑO! ❤️‍🔥🪩\n\nEste 19 de diciembre nos vemos para vivir una noche llena de sabor, buena música y mucha gozadera con:\n\n🐓 ¡Gallito d’Living!\n💃 Shows especiales.\n🪩 Social para bailar hasta que el cuerpo aguante.\n\n📅 19 de diciembre\n🕕 Desde las 6:00 p. m.\n💿 camilo_barretto \n\n¡Vamos a despedir el año como se debe! Reúne a tu parche, prepara los pasos y ven a vivir el último Vacilón del 2026.\n\n¡Nos vemos en la pista! ❤️‍🔥\n\n🖌️ catalina_05c 💞",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "17919897063472861",
+        "permalink": "https://www.instagram.com/reel/Dg_E_GbPTBB/",
+        "media_type": "VIDEO",
+        "published": "2026-12-15T22:16:42+0000",
+        "flyer": "flyers/17919897063472861-0.webp",
+        "caption": "🔥 ¡Este sábado se prende el último VACILÓN del año en d’Living! 🔥\n\nY no es cualquier fiesta… tenemos una noche llena de baile, shows, música, improvisación y muchas sorpresas. 💃🏻🕺🏻\n\nNos acompañan algunos de los duros de la improvisación en Bogotá para darle vida al GALLITO D’LIVING 🐓🔥, y ustedes también van a ser protagonistas porque podrán hacer sus apuestas, apoyar a sus favoritos y llevarse una parte de la emoción de la competencia 👀💸\n\nAsí que vayan preparando sus predicciones, eligiendo a sus gallos y alistando los zapatos para bailar toda la noche.\n\n📅 Sábado 19 de diciembre\n📍 d’Living Studio\n🎶 Clases, shows, Gallito d’Living, DJs y mucho más.\n\n¡No se queden por fuera del último vacilón del año! ❤️‍🔥\n\n¿Y tú por quién van a apostar? 🐓👇",
         "preview": null,
         "slides": null
       },
@@ -32687,6 +32951,51 @@
     "bar": false
   },
   {
+    "title": "Audiciones Grupo de Competencia",
+    "event_type": "other",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Salsa & Ritmo Latino",
+    "venue": "Sede CC. Plaza de las Américas",
+    "address": "Calle 6A Sur #71D-79, piso 2",
+    "area": null,
+    "date": "2027-01-30",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "16:00",
+    "end_time": null,
+    "prices": [],
+    "artists": [
+      "José Miguel Páez"
+    ],
+    "activities": [
+      "audiciones"
+    ],
+    "contact": "WhatsApp 312 3363405",
+    "confidence": "high",
+    "doubts": [
+      "sin precio"
+    ],
+    "id": "audiciones-grupo-de-competencia-30-ene",
+    "account": "salsayritmolatino",
+    "media": [
+      {
+        "post_id": "18126776872941242",
+        "permalink": "https://www.instagram.com/p/Dg8dyMvyliF/",
+        "media_type": "IMAGE",
+        "published": "2026-12-14T21:54:03+0000",
+        "flyer": "flyers/18126776872941242-0.webp",
+        "caption": "🔥 ¡EL TALENTO ESTÁ LISTO PARA BRILLAR Y QUEREMOS VERTE EN ESCENA! 🔥 En Salsa & Ritmo Latino abrimos nuestras audiciones para conformar nuestro GRUPO DE COMPETENCIA. 💃🕺\n\n¿Tienes pasión por el baile, disciplina, talento y ganas de llevar tu nivel al siguiente escalón? ¡Esta es tu oportunidad de demostrar de qué estás hecho! ❤️‍🔥\n\n📅 Sábado 30 de enero de 2027\n⏰ 4:00 p. m.\n📍 Sede CC. Plaza de las Américas\n📌 Calle 6A Sur #71D-79, segundo piso.\n🔞 Mayores de 17 años.\n\n🕺 Director: José Miguel Páez 👉🏻 IG:  _jmafrosalsa\n\n📲 Más información: 312 336 3405 ¡Prepárate, atrévete y ven a demostrar tu talento! El escenario te está esperando. 🔥\n\n#SalsaYRitmoLatino #Audiciones2027 #GrupoDeCompetencia #Salsa Baile Danza",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
     "title": "Reyes de la Salsa 2027",
     "event_type": "competition",
     "is_recurring": false,
@@ -32916,6 +33225,16 @@
         "flyer": "flyers/18064275404674703-0.webp",
         "caption": "🚨 BACHATA SOCIAL CONGRESS 2027 🚨\n\nWE ARE BACK! 🔥🇨🇴\n\nUna nueva edición está en camino y queremos que seas parte de esta historia.\n\n🌎 Artistas internacionales\n\n🎶 Workshops & Social Dancing\n\n🏆 Bachata Jam Session\n\n❤️ Una comunidad, una pasión.\n\nCOMING SOON… 🔜\n\n👇 ¿Desde qué país nos acompañarías?\n\n#BachataSocialCongress #BSC2027 #BachataJamSession #BachataColombia",
         "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18136547020827069",
+        "permalink": "https://www.instagram.com/reel/Dg_bQObRaiP/",
+        "media_type": "VIDEO",
+        "published": "2026-12-16T01:30:17+0000",
+        "flyer": "flyers/18136547020827069-0.webp",
+        "caption": "🇨🇴🔥 ¡EL FLOW PAISA Y EL BACHAZOUK PRESENTES!\n\n¡Una combinación de musicalidad, conexión y estilo llega al BACHATA SOCIAL CONGRESS 2027! 💎\n\n¡Con ustedes, nuestros artistas nacionales confirmados… YEISON & JENNI! 🔥\n\nDesde Medellín, Colombia, llegan dos grandes representantes del Bachazouk a nivel internacional, con un flow muy particular y una identidad que los hace únicos. 🌎\n\nSu creatividad, la fluidez de sus movimientos y esa increíble musicalidad que los caracteriza harán que todos se enamoren de su manera de bailar. ❤️‍🔥\n\nEstamos muy felices de contar con estos grandes artistas que demuestran la calidad del talento colombiano ante el mundo.\n\n¿ESTÁS LISTO PARA DEJARTE ENAMORAR POR SU MUSICALIDAD Y FLOW? 😍🔥\n\n📍 Bogotá, Colombia.\n📅 Del 24 al 28 de junio de 2027.\n\n#BachataSocialCongress #BSC2027 #YeisonAndJenni #Bachazouk #Bachata BachataColombia",
+        "preview": "previews/18136547020827069-0.mp4",
         "slides": null
       },
       {
