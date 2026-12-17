@@ -29254,6 +29254,61 @@
     "bar": true
   },
   {
+    "title": "Rumba Caribe",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "merengue"
+    ],
+    "organizer": "Casa de Citas",
+    "venue": "Casa de Citas",
+    "address": "Cra 3 #12B - 35",
+    "area": "La Candelaria",
+    "date": "2026-12-18",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": null,
+    "end_time": "03:00",
+    "prices": [
+      {
+        "label": "No Cover",
+        "amount_cop": 0,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "DJ Carlos"
+    ],
+    "activities": [
+      "música tropical",
+      "cocina peruana",
+      "rumba"
+    ],
+    "contact": "315 212 5733",
+    "confidence": "medium",
+    "doubts": [
+      "el flyer indica el año 2025 pero la fecha y día coinciden con 2026",
+      "sin hora de inicio explícita"
+    ],
+    "id": "rumba-caribe-18-dic",
+    "account": "restaurantecasadecitas",
+    "media": [
+      {
+        "post_id": "18115005503224174",
+        "permalink": "https://www.instagram.com/p/DhBNaXqPGTc/",
+        "media_type": "IMAGE",
+        "published": "2026-12-16T18:07:12+0000",
+        "flyer": "flyers/18115005503224174-0.webp",
+        "caption": "Te esperamos este viernes para disfrutar nuestra deliciosa comida, cócteles, y más... Tendremos a nuestro DJ con una muy buena selección musical para remembrar los diciembre de antaño 🎄🎅🏽🎶🍷✨\nLes esperamos 💃🏽\n.\n#Rumba #musica #LaCandelaria #bogota #restaurante",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
     "title": "Clausura 2026 Studio Latin Dance",
     "event_type": "social",
     "is_recurring": false,
@@ -29273,14 +29328,14 @@
     "end_time": null,
     "prices": [
       {
-        "label": "Pareja preventa",
+        "label": "Pareja Preventa",
         "amount_cop": 80000,
-        "condition": "hasta el 10 de diciembre"
+        "condition": "hasta el 17 de diciembre"
       },
       {
-        "label": "Individual preventa",
+        "label": "Individual Preventa",
         "amount_cop": 45000,
-        "condition": "hasta el 10 de diciembre"
+        "condition": "hasta el 17 de diciembre"
       },
       {
         "label": "Taquilla",
@@ -29309,6 +29364,16 @@
         "flyer": "flyers/17915963133515649-0.webp",
         "caption": "¡Cerramos el 2026 con una noche llena de ritmo, elegancia y celebración! ✨🥂🖤\n\nPrepárate para vivir una noche inolvidable junto a toda la familia STUDIO LATIN DANCE. 💃🕺\n\nUna celebración para brindar por los logros, los aprendizajes, las experiencias y, sobre todo, por la pasión que nos une: ¡EL BAILE! 🔥\n\n🎉 CLAUSURA 2026\n📅 Viernes 18 de diciembre\n🕖 Hora: 7:00 p. m.\n📍 Centro de Eventos y Convenciones Las Américas – Salón Bolívar, piso 1.\n🎟️ ¡PRECIOS DE PREVENTA HASTA EL 10 DE DICIEMBRE!\n❤️ Pareja: $80.000\n🖤 Individual: $45.000\n🎫 En taquilla: $60.000 por persona.\n📲 Reserva tu lugar:\n317 447 9689 – 302 720 3206\n\n¡No te quedes por fuera de esta gran celebración! Nos espera una noche para bailar, compartir y crear recuerdos inolvidables. 🥂✨\nSTUDIO LATIN DANCE – ¡Donde la pasión por el baile nos une! ❤",
         "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18118082912164971",
+        "permalink": "https://www.instagram.com/reel/DhBQlCOhcYP/",
+        "media_type": "VIDEO",
+        "published": "2026-12-16T18:38:22+0000",
+        "flyer": "flyers/18118082912164971-0.webp",
+        "caption": "NUESTRO AMIGO LUISMI CON SUS CHICOS DE RITMOS🔥 Uno de nuestros invitados de nuestra clausura, después de su paso por el EUROSON nos estará acompañando esta gran noche de cierre de año ! NO TE LO PUEDES PERDER 😎\n\n🎉 CLAUSURA 2026\n📅 Viernes 18 de diciembre\n🕖 Hora: 7:00 p. m.\n📍 Centro de Eventos y Convenciones Las Américas – Salón Bolívar, piso 1.\n🎟️ ¡PRECIOS DE PREVENTA HASTA EL 17 DE DICIEMBRE!\n❤️ Pareja: $80.000\n🖤 Individual: $45.000\n🎫 En taquilla: $60.000 por persona.\n📲 Reserva tu lugar:\n317 447 9689 – 302 720 3206\n\n¡No te quedes por fuera de esta gran celebración! Nos espera una noche para bailar, compartir y crear recuerdos inolvidables. 🥂✨\nSTUDIO LATIN DANCE – ¡Donde la pasión por el baile nos une! ❤",
+        "preview": "previews/18118082912164971-0.mp4",
         "slides": null
       },
       {
@@ -29413,6 +29478,54 @@
       }
     ],
     "bar": false
+  },
+  {
+    "title": "Salsa vs Reggaetón",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "urbano"
+    ],
+    "organizer": "El Bochinche Café - Bar",
+    "venue": "El Bochinche Café - Bar",
+    "address": "Calle 22 # 01-26",
+    "area": null,
+    "date": "2026-12-18",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": "19:30",
+    "end_time": "02:50",
+    "prices": [
+      {
+        "label": "ENTRADA LIBRE",
+        "amount_cop": 0,
+        "condition": null
+      }
+    ],
+    "artists": [],
+    "activities": [
+      "enfrentamiento en la pista"
+    ],
+    "contact": "@el_bochinche_cafe_",
+    "confidence": "high",
+    "doubts": [],
+    "id": "salsa-vs-reggaeton-18-dic",
+    "account": "el_bochinche_cafe_",
+    "media": [
+      {
+        "post_id": "18134545012835633",
+        "permalink": "https://www.instagram.com/p/DhBoIIFgfFW/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-16T22:00:02+0000",
+        "flyer": "flyers/18134545012835633-0.webp",
+        "caption": "✨Si empiezas bailando salsa y terminas perreando, nadie te va a juzgar. ✨\n\nBueno, de pronto sí, pero con cariño. 🤣\n\n¡Un enfrentamiento de dos gigantes y tú tienes la última palabra en la pista! 💫✊🏼\n\nConvoca tu mejor team y disfruta de esta gran noche !! 🌝✨\n\n📅 Viernes 18 de diciembre.\n🕗 7:30 PM – 2:50 AM.\n📍 Calle 22 # 01-26, El Bochinche Café-Bar.\n🎟️ ENTRADA LIBRE.",
+        "preview": null,
+        "slides": 2
+      }
+    ],
+    "bar": true
   },
   {
     "title": "Fuego Salsero",
@@ -30169,23 +30282,18 @@
     "end_time": null,
     "prices": [
       {
-        "label": "Preventa",
+        "label": "Preventa hasta el viernes",
         "amount_cop": 25000,
         "condition": null
       },
       {
-        "label": "Puerta",
+        "label": "Sábado en puerta",
         "amount_cop": 30000,
         "condition": null
       },
       {
         "label": "Pareja",
         "amount_cop": 50000,
-        "condition": null
-      },
-      {
-        "label": "Apuesta x tu gallito",
-        "amount_cop": 10000,
         "condition": null
       }
     ],
@@ -30207,6 +30315,16 @@
     "id": "el-ultimo-vacilon-del-ano-19-dic",
     "account": "dlivingstudio",
     "media": [
+      {
+        "post_id": "18141185188656809",
+        "permalink": "https://www.instagram.com/p/DhBlivRE6sk/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-16T21:38:00+0000",
+        "flyer": "flyers/18141185188656809-0.webp",
+        "caption": "🔥 ¡EL VACILÓN DE D’LIVING YA ESTÁ A LA VUELTA DE LA ESQUINA! 💃🏻🕺🏻\n\nY para que no se pierdan ningún detalle, les presentamos todo lo que tenemos preparado para esta noche 👀✨\n\n🎧 DJs oficiales: camilo_barretto y r4fa_so7o estarán poniendo la música para que no pares de bailar.\n\n💃 Clase de salsa – 9:00 p. m.: Arrancamos la noche aprendiendo y gozando con armenta.julian29 y valeequiceno 🙊\n\n🌟 Shows especiales: Tendremos presentaciones de artistas invitados y de nuestros grupos de clase de d’Living. ¡Mucho talento sobre la pista!\n\nmedicenpando soylis.move itsjuanito.gg dlivingstudio \n\n🎟️ Entradas:\n\n• Preventa hasta el viernes: $25.000\n• Sábado en puerta: $30.000\n\n🕺 Taxi dancers: juanchopr_ davidruizdancer mateopopayancortes estarán desde el inicio de la fiesta acompañándonos en la pista, sacándonos a bailar y asegurándose de que nadie se quede sentado 😉\n\nAsí que ya saben: aquí les esperamos con ganas de bailar, compartir, disfrutar y vivir una noche diferente❤️‍🔥\n\n📍 Nos vemos este sábado 19 de diciembre en d’Living.\n\n¡No te quedes por fuera del último VACILÓN DEL AÑO! 🥳",
+        "preview": null,
+        "slides": 5
+      },
       {
         "post_id": "18497527417116401",
         "permalink": "https://www.instagram.com/p/Dg3CbLlmyJA/",
@@ -31034,6 +31152,16 @@
     "id": "cena-de-ano-nuevo-en-casa-de-citas-31-dic",
     "account": "restaurantecasadecitas",
     "media": [
+      {
+        "post_id": "18405510847167035",
+        "permalink": "https://www.instagram.com/p/DhAf9KZlAo0/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-16T11:29:56+0000",
+        "flyer": "flyers/18405510847167035-0.webp",
+        "caption": "Año nuevo en Casa de citas 🎆🎶🎹\n31 DE DICIEMBRE \n- Cóctel de bienvenida \n- Entrada, plato especial, bebida y postre \n- Menú infantil \n- 12 Uvas \n- Brindis se media noche \n- Música en vivo \n- DJ con rumba sabrosa\nLes esperamos para despedir el año con muy buena música y una deliciosa cena 🍷✨\n.\n#cena #centro #bogota #anonuevo #musicaenvivo",
+        "preview": null,
+        "slides": 2
+      },
       {
         "post_id": "17938608570142985",
         "permalink": "https://www.instagram.com/p/Dg0DZCDlLrd/",
