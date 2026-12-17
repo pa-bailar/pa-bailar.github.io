@@ -28651,10 +28651,7 @@
     "title": "Rumba Caribe",
     "event_type": "party",
     "is_recurring": false,
-    "styles": [
-      "salsa",
-      "merengue"
-    ],
+    "styles": [],
     "organizer": "Casa de Citas",
     "venue": "Casa de Citas",
     "address": "Cra 3 #12B - 35",
@@ -28667,7 +28664,7 @@
     "end_time": "03:00",
     "prices": [
       {
-        "label": "No Cover",
+        "label": "No cover",
         "amount_cop": 0,
         "condition": null
       }
@@ -28675,16 +28672,12 @@
     "artists": [
       "DJ Carlos"
     ],
-    "activities": [
-      "música tropical",
-      "cocina peruana",
-      "rumba"
-    ],
+    "activities": [],
     "contact": "315 212 5733",
-    "confidence": "medium",
+    "confidence": "high",
     "doubts": [
-      "el flyer indica el año 2025 pero la fecha y día coinciden con 2026",
-      "sin hora de inicio explícita"
+      "el flyer dice 2025 por error tipográfico",
+      "sin hora de inicio"
     ],
     "id": "rumba-caribe-18-dic",
     "account": "restaurantecasadecitas",
@@ -28710,9 +28703,9 @@
       "salsa",
       "urbano"
     ],
-    "organizer": "Salsa al Perreo",
-    "venue": "Salsa al Perreo",
-    "address": "Cra 13 # 82-37",
+    "organizer": "@salsaalperreo",
+    "venue": null,
+    "address": "Cra 13 #82-37",
     "area": "Zona T",
     "date": "2026-12-18",
     "end_date": "2026-12-19",
@@ -28727,21 +28720,16 @@
         "condition": null
       },
       {
-        "label": "Preventa S\u0001bado",
+        "label": "Preventa Sábado",
         "amount_cop": 20000,
         "condition": null
       }
     ],
     "artists": [],
-    "activities": [
-      "novena",
-      "rumba"
-    ],
-    "contact": "WhatsApp 322 830 9511",
+    "activities": [],
+    "contact": "WhatsApp 3228309511",
     "confidence": "high",
-    "doubts": [
-      "sin hora de inicio"
-    ],
+    "doubts": [],
     "id": "novena-bailable-18-dic",
     "account": "salsaalperreo",
     "media": [
@@ -28949,15 +28937,13 @@
     "end_time": "02:50",
     "prices": [
       {
-        "label": "ENTRADA LIBRE",
+        "label": "Entrada libre",
         "amount_cop": 0,
         "condition": null
       }
     ],
     "artists": [],
-    "activities": [
-      "enfrentamiento en la pista"
-    ],
+    "activities": [],
     "contact": "@el_bochinche_cafe_",
     "confidence": "high",
     "doubts": [],
