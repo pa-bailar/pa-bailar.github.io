@@ -5915,5 +5915,739 @@
       }
     ],
     "bar": true
+  },
+  {
+    "title": "Descarga Salsera",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Quema",
+    "venue": "Quema",
+    "address": null,
+    "area": null,
+    "date": "2026-10-17",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [],
+    "activities": [
+      "música en vivo",
+      "salsa en vivo"
+    ],
+    "contact": "@quemaquequema",
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio"
+    ],
+    "id": "descarga-salsera-17-oct",
+    "account": "quemaquequema",
+    "media": [
+      {
+        "post_id": "17953164690272530",
+        "permalink": "https://www.instagram.com/p/DeiJjFSmof-/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-15T23:34:08+0000",
+        "flyer": "archive/flyers/17953164690272530-0.webp",
+        "caption": "Descarga Salsera 🎶 porque tenemos Música en Vivo 🎤\n\nRecordando clásicos de Sonora Matancera, Grupo Niche, Tommy Olivencia, Ismael Miranda y Oscar D’Leon 🎶 \n\nNuestra banda de salsa en vivo los espera viernes 16 y sábado 17 de octubre 🏠\n\nNos vemos en Quema 🔥 \n\n#restaurantequemaquequema #gruponiche #sonoramatancera #salsa #oscardleon",
+        "preview": null,
+        "slides": 5
+      },
+      {
+        "post_id": "18050107592818331",
+        "permalink": "https://www.instagram.com/reel/DenEjYIPID9/",
+        "media_type": "VIDEO",
+        "published": "2026-10-17T21:28:44+0000",
+        "flyer": "archive/flyers/18050107592818331-0.webp",
+        "caption": "Life is better with Salsa 💃 \n\nAquí la salsa no se escucha, se siente y se vive 🎶 Sabor en el plato, sabor en la pista 🎺\n\nVen con tus ganas de bailar 🕺 Nosotros ponemos hoy la banda de salsa en vivo 🎶\n\n#salsa #salsasocial #lalorodriguez #salsaenvivo #restaurantequemaquequema",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Noche de Bolero",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "otro"
+    ],
+    "organizer": "Casa de Citas",
+    "venue": "Casa de Citas Restaurante y Centro Cultural",
+    "address": "Cra 3 #12B - 35",
+    "area": "La Candelaria",
+    "date": "2026-10-17",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": null,
+    "end_time": null,
+    "prices": [
+      {
+        "label": "No cover",
+        "amount_cop": 0,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Jhon Álvaro Cardona",
+      "DJ Jaiime"
+    ],
+    "activities": [
+      "música en vivo"
+    ],
+    "contact": "315 212 5733",
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio"
+    ],
+    "id": "noche-de-bolero-17-oct",
+    "account": "restaurantecasadecitas",
+    "media": [
+      {
+        "post_id": "18012325880971862",
+        "permalink": "https://www.instagram.com/p/DehQ7pOP7jA/",
+        "media_type": "IMAGE",
+        "published": "2026-10-15T15:19:28+0000",
+        "flyer": "archive/flyers/18012325880971862-0.webp",
+        "caption": "Este sábado: música en vivo, deliciosos platos, bebidas, DJ y más... Les esperamos 🍷✨🎶",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Pachito Echavarría y La Gente del Callejón",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Casa Quiebra-Canto",
+    "venue": "Casa Quiebra-Canto",
+    "address": null,
+    "area": null,
+    "date": "2026-10-17",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [
+      "Pachito Echavarría y La Gente del Callejón"
+    ],
+    "activities": [
+      "concierto",
+      "música en vivo"
+    ],
+    "contact": null,
+    "confidence": "high",
+    "doubts": [
+      "sin hora",
+      "sin precio"
+    ],
+    "id": "pachito-echavarria-y-la-gente-del-callejon-17-oct",
+    "account": "casaquiebracanto",
+    "media": [
+      {
+        "post_id": "18117549506055151",
+        "permalink": "https://www.instagram.com/p/Defs08NxtpX/",
+        "media_type": "IMAGE",
+        "published": "2026-10-15T00:44:44+0000",
+        "flyer": "archive/flyers/18117549506055151-0.webp",
+        "caption": "Vamos a echarle salsita a la vida con dannyrosalescastro  pachitoech  a meterle candela al fin de semana",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Taller de Salsa Estilo Caleño",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "salsa caleña"
+    ],
+    "organizer": "Dance in Motion",
+    "venue": "Dance in Motion",
+    "address": "Calle 134 # 9 - 68",
+    "area": null,
+    "date": "2026-10-17",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "14:30",
+    "end_time": "16:30",
+    "prices": [
+      {
+        "label": "Por persona",
+        "amount_cop": 40000,
+        "condition": null
+      },
+      {
+        "label": "Por pareja",
+        "amount_cop": 70000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Daniel Tello"
+    ],
+    "activities": [
+      "ejercicios de técnica",
+      "una secuencia de pasos libres",
+      "una secuencia en pareja"
+    ],
+    "contact": "WhatsApp 3202332984",
+    "confidence": "high",
+    "doubts": [],
+    "id": "taller-de-salsa-estilo-caleno-17-oct",
+    "account": "danceinmotionclub",
+    "media": [
+      {
+        "post_id": "17902083543361973",
+        "permalink": "https://www.instagram.com/p/Dd-AgpkNX3t/",
+        "media_type": "IMAGE",
+        "published": "2026-10-01T22:42:44+0000",
+        "flyer": "archive/flyers/17902083543361973-0.webp",
+        "caption": null,
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Fiesta de Máscaras",
+    "event_type": "social",
+    "is_recurring": false,
+    "styles": [
+      "bachata",
+      "salsa"
+    ],
+    "organizer": "Bogotá Dance Club",
+    "venue": "Bogotá Dance Club",
+    "address": "Calle 25F #36-15",
+    "area": null,
+    "date": "2026-10-17",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "15:00",
+    "end_time": "22:00",
+    "prices": [
+      {
+        "label": "Preventa",
+        "amount_cop": 25000,
+        "condition": null
+      },
+      {
+        "label": "Puerta",
+        "amount_cop": 30000,
+        "condition": null
+      }
+    ],
+    "artists": [],
+    "activities": [
+      "clase de bachata",
+      "fiesta",
+      "dinámicas"
+    ],
+    "contact": "@bogotadanceclub",
+    "confidence": "high",
+    "doubts": [
+      "hora no especificada en esta publicación"
+    ],
+    "id": "fiesta-de-mascaras-17-oct",
+    "account": "bogotadanceclub",
+    "media": [
+      {
+        "post_id": "18098527757424662",
+        "permalink": "https://www.instagram.com/reel/Dekx6-CuQcj/",
+        "media_type": "VIDEO",
+        "published": "2026-10-17T00:08:28+0000",
+        "flyer": "archive/flyers/18098527757424662-0.webp",
+        "caption": "Si te quedaste con ganas de ir a una fiesta de máscaras después de ver Bridgerton, te traemos la solución ✨\n\nEste sábado vuelve nuestra 🎭TINDER DE MÁSCARAS🎭 a Bogotá Dance Club, un espacio para conocer gente más allá de las apariencias 💃🏻\n\nSi quieres más información comenta este video 👇🏻\n\n#planesenbogotá #baile #bachata #salsa #bogota",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18473172046142809",
+        "permalink": "https://www.instagram.com/reel/Defk_3JA0Gl/",
+        "media_type": "VIDEO",
+        "published": "2026-10-14T23:37:31+0000",
+        "flyer": "archive/flyers/18473172046142809-0.webp",
+        "caption": "📱 ¿Cansado de hacer swipe en Tinder? 👀 Deja de migajear un match virtual, y mejor haz match en la pista de baile 😏🔥\n\n📢 Comunidad bailadora de 18 a 45 años ✨\n🗓️ 17 de octubre 🕒 De 3PM A 10PM\n📍 Calle 25F #36-15 - Bogotá Dance Club\n\n🤓 Clase de pre fiesta de bachata (para calentar motores)\n\n💵 Cover en preventa: $25.000\n💰 Cover en puerta: $30.000\n(Incluye antifaz + clase + bebida + fiesta + dinámicas)\n\nOlvídate de los perfiles perfectos y los chats interminables. Aquí vas a romper el hielo bailando, participar en dinámicas y conocer personas sin saber quién está detrás de cada antifaz. 👀🎭 Y cuando llegue el momento… ¡las máscaras caerán!\n\n ¿Te le mides a conocer a alguien en la vida real y no detrás de una pantalla?✨\n\n#planesenbogotá #baile #bachata #salsa",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Javier Guaneme Homenaje a Willie Colón",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Salsa Camará",
+    "venue": "Salsa Camará",
+    "address": "Carrera 11 #70A-22",
+    "area": null,
+    "date": "2026-10-17",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "16:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Aporte cultural",
+        "amount_cop": 20000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Javier Guaneme"
+    ],
+    "activities": [
+      "concierto"
+    ],
+    "contact": "WhatsApp 313 830 8844",
+    "confidence": "high",
+    "doubts": [],
+    "id": "javier-guaneme-homenaje-a-willie-colon-17-oct",
+    "account": "salsacamaraoficial",
+    "media": [
+      {
+        "post_id": "18117980431950593",
+        "permalink": "https://www.instagram.com/p/Dec4NgFlXJs/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-13T22:26:26+0000",
+        "flyer": "archive/flyers/18117980431950593-2.webp",
+        "caption": "Conoce nuestro repertorio salsero de este fin de semana\n\n📆 Jueves 15 de Octubre\n🎺 Mambo Candela\n🎟️ Aporte cultural: 15K\n\n📆 Sábado de 17 de Octubre\n🎺 Javier Guaneme Homenaje a Willie Colón\n🎟️ Aporte cultural: 20K\n\n⏳ Desde las 4 PM\n📍 Carrera 11 #70A-22\n📲 Reserva por WhatsApp: 313 830 8844",
+        "preview": null,
+        "slides": 4
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Video Class Survivor",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Salsa en Bogotá",
+    "venue": "Ile Danza",
+    "address": null,
+    "area": null,
+    "date": "2026-10-17",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "16:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Preventa",
+        "amount_cop": 30000,
+        "condition": "hasta el 30 de septiembre"
+      },
+      {
+        "label": "General",
+        "amount_cop": 40000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Masky"
+    ],
+    "activities": [
+      "video class",
+      "grabación de rutina"
+    ],
+    "contact": "@and1erita",
+    "confidence": "high",
+    "doubts": [],
+    "id": "video-class-survivor-17-oct",
+    "account": "and1erita",
+    "media": [
+      {
+        "post_id": "17901537792596657",
+        "permalink": "https://www.instagram.com/p/DdZk7xEizo9/",
+        "media_type": "IMAGE",
+        "published": "2026-09-17T19:09:00+0000",
+        "flyer": "archive/flyers/17901537792596657-0.webp",
+        "caption": "Quieres tener un video profesional bailando una rutina de Salsa? \nÉste 17 de octubre. Te invito a grabarlo conmigo y el teso de masky_______ \n\nSurvivor no es una canción… es un llamado a ser Resilientes y mostrarle el mundo que detrás de cada paso, hay sacrificios y Pruebas, dudas, ansiedad, miedo… pero la Danza nos hace tan fuertes en el espíritu !! al final, cuando la música nos toca, somos plenos y dejamos salir todo ese amor por lo que hacemos!! \nTe espero!!\n\nPd. Tenemos Pre-venta hasta el 30 de septiembre a 30K. \nSepárame el cupo 🫶🏾",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Taller Especial de Salsa",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Academia de Baile Imperio Latino",
+    "venue": "Imperio Latino Dance Studio",
+    "address": "Cll 72 No 80 23, Segundo Piso",
+    "area": null,
+    "date": "2026-10-17",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "16:30",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Valor",
+        "amount_cop": 20000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Mateo Popayán"
+    ],
+    "activities": [
+      "taller de salsa"
+    ],
+    "contact": "WhatsApp 316 450 1010",
+    "confidence": "high",
+    "doubts": [],
+    "id": "taller-especial-de-salsa-17-oct",
+    "account": "imperiolatino",
+    "media": [
+      {
+        "post_id": "18116044484470489",
+        "permalink": "https://www.instagram.com/p/DeH-WKEP5bT/",
+        "media_type": "IMAGE",
+        "published": "2026-10-05T19:37:19+0000",
+        "flyer": "archive/flyers/18116044484470489-0.webp",
+        "caption": "🔥💃 ¡IMPERIO LATINO PRESENTA: TALLER ESPECIAL DE SALSA! 💃🔥\n\nPrepárate para vivir una experiencia llena de técnica, musicalidad, estilo y mucha energía. 🕺✨\n\n⭐ INVITADO ESPECIAL: Mateo Popayán\n📅 Sábado 17 de octubre de 2026\n⏰ 4:30 P. M.\n💰 Valor: $20.000\n📍 Cll 72 No. 80-23, Segundo Piso\n\n🚨 Cupos limitados 🚨\nNo te quedes por fuera de este taller especial y ven a llevar tu salsa a otro nivel. 🔥\n\n📲 Reservas e información: 316 450 1010\n\nImperio Latino Dance Studio\nDonde el ritmo se convierte en pasión. 💛🖤❤️\n\n#ImperioLatino #TallerDeSalsa #Salsa #SalsaColombia #clasedesalsa",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Salsa Boricua vs Salsa Colombiana",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Galería Café Libro",
+    "venue": "Galería Café Libro",
+    "address": "Cra 11A # 93-42",
+    "area": "Parque 93",
+    "date": "2026-10-17",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "17:00",
+    "end_time": "03:00",
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 25000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Sonora Extrema",
+      "Johan Ancines"
+    ],
+    "activities": [
+      "concierto",
+      "fiesta"
+    ],
+    "contact": "3176608742",
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio",
+      "sin información de cover o precio"
+    ],
+    "id": "salsa-boricua-vs-salsa-colombiana-17-oct",
+    "account": "galeriacafelibro",
+    "media": [
+      {
+        "post_id": "17972147352174515",
+        "permalink": "https://www.instagram.com/p/Dee5W0xs1yW/",
+        "media_type": "IMAGE",
+        "published": "2026-10-14T17:18:47+0000",
+        "flyer": "archive/flyers/17972147352174515-0.webp",
+        "caption": "Este sábado hay mano a mano de salsa boricua 🇵🇷 vs salsa colombiana 🇨🇴 \n\nLa pista va a encenderse con sonoraextrema para gozar con lo mejor del repertorio 🌟 Y en el tornamesa: johanancines con los mejores discos de todos los tiempos ¡Te esperamos para una noche de rumba salsera en Bogotá!\n\n📍 Galeria Cafe Libro 93: Cra 11A#93-42\n🎟️ $25.000 • disponibles en taquilla o galeriacafelibro.com.co\n⏰ 5pm a 3 am • Happy Hour con 2x1 hasta las 8pm",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18117436837790376",
+        "permalink": "https://www.instagram.com/reel/DemukO6McO-/",
+        "media_type": "VIDEO",
+        "published": "2026-10-17T18:17:38+0000",
+        "flyer": "archive/flyers/18117436837790376-0.webp",
+        "caption": "¡Hoy nos vemos a gozar de lo bueno de la salsa! 🔥🎺💃🏽\n\nLa música en vivo se disfruta diferente y con sonoraextrema se prende la pista. 🎶❤️‍🔥\n\n¡Alista los zapatos de baile que hoy se goza como es! 💃🏽🕺🏽",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Fidel peña y su Tono Mayor",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "El Goce Pagano",
+    "venue": "El Goce Pagano",
+    "address": "Diagonal 20A N. 0-82",
+    "area": null,
+    "date": "2026-10-17",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "18:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 20000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Fidel peña y su Tono Mayor"
+    ],
+    "activities": [
+      "concierto salsero"
+    ],
+    "contact": "WhatsApp 3168710646",
+    "confidence": "high",
+    "doubts": [
+      "sin hora",
+      "sin precio"
+    ],
+    "id": "salsoteca-dc-fidel-pena-y-su-tono-mayor-17-oct",
+    "account": "elgocepagano",
+    "media": [
+      {
+        "post_id": "18119308250071145",
+        "permalink": "https://www.instagram.com/p/DehbRw3mqM1/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-15T16:49:49+0000",
+        "flyer": "archive/flyers/18119308250071145-0.webp",
+        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
+        "preview": null,
+        "slides": 2
+      },
+      {
+        "post_id": "17873536227593859",
+        "permalink": "https://www.instagram.com/p/Dd7mV70jn6J/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-01T00:15:22+0000",
+        "flyer": "archive/flyers/17873536227593859-1.webp",
+        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
+        "preview": null,
+        "slides": 2
+      },
+      {
+        "post_id": "18079187786372305",
+        "permalink": "https://www.instagram.com/reel/Dd7pwCYOCNs/",
+        "media_type": "VIDEO",
+        "published": "2026-10-01T00:45:26+0000",
+        "flyer": "archive/flyers/18079187786372305-0.webp",
+        "caption": "Un mes con eventos inolvidables!",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Bachatamania Master League - Competencia Jack & Jill Tercera Sesión",
+    "event_type": "competition",
+    "is_recurring": false,
+    "styles": [
+      "bachata"
+    ],
+    "organizer": "Bachatamania Bogotá",
+    "venue": "Distrito Social",
+    "address": "Cra 29 #68 -18",
+    "area": null,
+    "date": "2026-10-17",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "19:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Inscripción",
+        "amount_cop": 30000,
+        "condition": "hasta el 16 de octubre"
+      }
+    ],
+    "artists": [],
+    "activities": [
+      "competencia Jack & Jill",
+      "clasificación a la final"
+    ],
+    "contact": "appdanza.com",
+    "confidence": "high",
+    "doubts": [],
+    "id": "bachatamania-master-league-competencia-jack-jill-17-oct",
+    "account": "bachatamania_bogota",
+    "media": [
+      {
+        "post_id": "18144786601596399",
+        "permalink": "https://www.instagram.com/p/DeMm9Mjg-DK/",
+        "media_type": "IMAGE",
+        "published": "2026-10-07T14:47:52+0000",
+        "flyer": "archive/flyers/18144786601596399-0.webp",
+        "caption": "Master League 🔥\n\nÚltima sesión de nuestra competencia para clasificar a la final 🥳🥳🥳\n\nPon a prueba tus habilidades y destrezas en esta competencia Jack and Jill y asegura tu pase a la final que se realizará en el Aniversario de Distrito Social 🤩\n\nRecuerda todos nuestros premios, desde dinero acumulado hasta talleristas y pases a congresos 🤯\n\nInscríbete a la competencia hasta el 16 de Octubre\n\n🗓️ 17 de Octubre\n🕖 7 PM\n📍 Distrito Social\n\nReserva en nuestra web:\n\nAppdanza.com",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Bachatamania Social",
+    "event_type": "social",
+    "is_recurring": false,
+    "styles": [
+      "bachata"
+    ],
+    "organizer": "Bachatamania",
+    "venue": "Distrito Social",
+    "address": "Cra 29 #68-18",
+    "area": null,
+    "date": "2026-10-17",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "20:30",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Preventa",
+        "amount_cop": 30000,
+        "condition": null
+      },
+      {
+        "label": "Puerta",
+        "amount_cop": 35000,
+        "condition": null
+      },
+      {
+        "label": "Competidor",
+        "amount_cop": 30000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Adriana Tibaduiza",
+      "DJ Laurin"
+    ],
+    "activities": [
+      "clase bachata tradicional",
+      "social 100% bachata"
+    ],
+    "contact": "appdanza.com",
+    "confidence": "high",
+    "doubts": [],
+    "id": "bachatamania-social-17-oct",
+    "account": "bachatamania_bogota",
+    "media": [
+      {
+        "post_id": "18089307479491744",
+        "permalink": "https://www.instagram.com/p/DeH_ux4GbHG/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-05T19:48:05+0000",
+        "flyer": "archive/flyers/18089307479491744-0.webp",
+        "caption": "Bachatamania Octubre ✨\n\nNo te pierdas de este evento 100% Bachatero dónde traemos a los mejores artistas para que bailes y disfrutes con ellos y ellas \n\nLa clase de inicio estará a cargo de la Reina Adriana Tibaduiza 🤩🤩🤩\n\nY la música a cargo de la bella Laurin 😍😍\n\n🗓️ 17 de Octubre\n🔥 Clase a partir de las 8:30 PM\n\nAsí que ya sabes, no te lo puedes perder, reserva ahora en nuestra web:\n\nappdanza.com",
+        "preview": null,
+        "slides": 2
+      },
+      {
+        "post_id": "18411223324085711",
+        "permalink": "https://www.instagram.com/p/DdzBduzAN8d/",
+        "media_type": "IMAGE",
+        "published": "2026-09-27T16:19:15+0000",
+        "flyer": "archive/flyers/18411223324085711-0.webp",
+        "caption": "Bachatamania Octubre ✨\n\nNo te pierdas este increíble social 100% Bachata dónde vas a bailar hasta que el cuerpo aguante 🤩\n\nLos mejores profes y artistas invitados para que bailes y disfrutes con todos ellos 🥳🥳🥳\n\n🗓️ 17 de Octubre\n🕗 8:30 PM Clase con Adriana Tibaduiza\n🕗 9:30 PM Social 100% Bachata\n🎶 DJ Laurin \n📍 Distrito Social \n\nNo te lo puedes perder, reserva tu boleta en nuestra web\n\nappdanza.com",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Remate Festival Afrodiáspora - El Jam Atípico",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "afro"
+    ],
+    "organizer": "Callejón Salsa & Mecato",
+    "venue": "Callejón Salsa & Mecato",
+    "address": "Calle 12D # 3-84",
+    "area": "La Candelaria",
+    "date": "2026-10-17",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "22:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 25000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "El Jam Atípico"
+    ],
+    "activities": [
+      "música en vivo"
+    ],
+    "contact": null,
+    "confidence": "high",
+    "doubts": [],
+    "id": "remate-festival-afrodiaspora-el-jam-atipico-17-oct",
+    "account": "callejonsalsa",
+    "media": [
+      {
+        "post_id": "17951284272294692",
+        "permalink": "https://www.instagram.com/p/DefBW5_hrHv/",
+        "media_type": "IMAGE",
+        "published": "2026-10-14T18:24:53+0000",
+        "flyer": "archive/flyers/17951284272294692-0.webp",
+        "caption": "El sábado llega al Callejón uno de los proyectos más potentes de Cali, El Jam Atípico liderado por uno de los músicos más impresionantes del occidente colombiano harlysanti 🔥🔥. Improvisación, groove, y mucho sabor para encontrarnos alrededor de buena música. \n¿Quién se apunta? Nos vemos en el Callejón 💥\n\n📍Callejón Salsa y Mecato - La Candelaria, Bogotá.",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
   }
 ]
