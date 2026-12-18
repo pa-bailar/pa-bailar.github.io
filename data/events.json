@@ -28109,7 +28109,9 @@
     "start_time": null,
     "end_time": null,
     "prices": [],
-    "artists": [],
+    "artists": [
+      "Juan Andrade"
+    ],
     "activities": [
       "masterclass de jazz dance",
       "masterclass de ballet",
@@ -28124,6 +28126,16 @@
     "id": "master-class-ultimo-taller-del-ano-17-dic",
     "account": "efadanza",
     "media": [
+      {
+        "post_id": "18100042826693624",
+        "permalink": "https://www.instagram.com/p/DhDqcjaBxmJ/",
+        "media_type": "IMAGE",
+        "published": "2026-12-17T17:03:39+0000",
+        "flyer": "flyers/18100042826693624-0.webp",
+        "caption": "✨ Nuestra última clase del 2026 ✨\n\nNo te puedes perder esta gran clase de contempo con juu_ndrade 🔥\n\n💬 Escríbenos al DM para más info",
+        "preview": null,
+        "slides": null
+      },
       {
         "post_id": "18121824622799630",
         "permalink": "https://www.instagram.com/p/DgviKmChFb4/",
@@ -28184,6 +28196,51 @@
     "bar": true
   },
   {
+    "title": "Noche de Simulacro Fin de Año",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Quema",
+    "venue": "Quema",
+    "address": null,
+    "area": null,
+    "date": "2026-12-17",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [],
+    "activities": [
+      "música en vivo"
+    ],
+    "contact": "@quemaquequema",
+    "confidence": "medium",
+    "doubts": [
+      "fecha inferida por el día de publicación",
+      "sin hora de inicio",
+      "estilos deducidos del texto o de la cuenta, no leídos en el post"
+    ],
+    "id": "noche-de-simulacro-fin-de-ano-17-dic",
+    "account": "quemaquequema",
+    "media": [
+      {
+        "post_id": "18147775471718291",
+        "permalink": "https://www.instagram.com/p/DhETm6KGo7Q/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-17T22:59:00+0000",
+        "flyer": "flyers/18147775471718291-0.webp",
+        "caption": "Noche de Simulacro Fin de Año 🪅 \n\nLos esperamos con puertas abiertas 🏠 para cenar, brindar y bailar 🕺 \n\nMúsica en vivo Decembrina 🎶 \n¿Con quién vas a venir a Quema? 🔥👇\n\n#restaurantequemaquequema #musicaenvivo #diciembre #simulacrofindeaño #navidad2026",
+        "preview": null,
+        "slides": 6
+      }
+    ],
+    "bar": true
+  },
+  {
     "title": "Jueves de Son Gozón con Mambo Candela",
     "event_type": "concert",
     "is_recurring": false,
@@ -28229,104 +28286,6 @@
         "caption": "Conoce nuestro repertorio salsero de este fin de semana navidad salsera, diciembre sabroso.\n🎺 Mambo Candela\n📆 Jueves 17 de Diciembre\n🎟️ Aporte cultural: 15K\n\n🎺 Charanga New York\n📆 Sábado 19 de Diciembre\n🎟️ Aporte cultural: 20K\n\n⏳ Desde las 4 PM\n📍 Carrera 11 #70A-22\n📲 Reserva por WhatsApp: 313 830 8844",
         "preview": null,
         "slides": 4
-      }
-    ],
-    "bar": true
-  },
-  {
-    "title": "¡Cambia el paso! Clases de Salsa",
-    "event_type": "workshop",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "Galería Café Libro",
-    "venue": "Galería Café Libro - Sede Parque 93",
-    "address": "Cra 11A # 93-42",
-    "area": "Parque 93",
-    "date": "2026-12-17",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "jueves",
-    "start_time": "18:30",
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Valor",
-        "amount_cop": 35000,
-        "condition": null
-      }
-    ],
-    "artists": [],
-    "activities": [
-      "clase de salsa"
-    ],
-    "contact": "3176608742",
-    "confidence": "high",
-    "doubts": [
-      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
-    ],
-    "id": "cambia-el-paso-clases-de-salsa-17-dic",
-    "account": "galeriacafelibro",
-    "media": [
-      {
-        "post_id": "18660122659057111",
-        "permalink": "https://www.instagram.com/p/DhA49vgI0J7/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-12-16T15:08:28+0000",
-        "flyer": "flyers/18660122659057111-0.webp",
-        "caption": "Diciembre está en su salsa 🎄🌟Lo gozamos en Galeria Cafe Libro con lo mejor de la rumba y la música en vivo.\n\nEsta semana en nuestro escenario: orquesta_losmelodicos clandelsolar candelariasalsagroove 🎹 \n\n💃 En el tornamesa: nuestros djs residentes 💿 \n\n#GaleriaCafeLibro #Salsa #Bogotá #Diciembre #Rumba",
-        "preview": null,
-        "slides": 8
-      }
-    ],
-    "bar": true
-  },
-  {
-    "title": "¡Cambia el paso! Clases de Salsa",
-    "event_type": "workshop",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "Galería Café Libro",
-    "venue": "Galería Café Libro - Sede Palermo",
-    "address": "Transv. 15B # 46-38",
-    "area": "Palermo",
-    "date": "2026-12-17",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "jueves",
-    "start_time": "19:00",
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Valor",
-        "amount_cop": 35000,
-        "condition": null
-      }
-    ],
-    "artists": [],
-    "activities": [
-      "clase de salsa"
-    ],
-    "contact": "3176608742",
-    "confidence": "high",
-    "doubts": [
-      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
-    ],
-    "id": "cambia-el-paso-clases-de-salsa-17-dic-2",
-    "account": "galeriacafelibro",
-    "media": [
-      {
-        "post_id": "18660122659057111",
-        "permalink": "https://www.instagram.com/p/DhA49vgI0J7/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-12-16T15:08:28+0000",
-        "flyer": "flyers/18660122659057111-1.webp",
-        "caption": "Diciembre está en su salsa 🎄🌟Lo gozamos en Galeria Cafe Libro con lo mejor de la rumba y la música en vivo.\n\nEsta semana en nuestro escenario: orquesta_losmelodicos clandelsolar candelariasalsagroove 🎹 \n\n💃 En el tornamesa: nuestros djs residentes 💿 \n\n#GaleriaCafeLibro #Salsa #Bogotá #Diciembre #Rumba",
-        "preview": null,
-        "slides": 8
       }
     ],
     "bar": true
@@ -29200,7 +29159,7 @@
         "permalink": "https://www.instagram.com/p/DhA49vgI0J7/",
         "media_type": "CAROUSEL_ALBUM",
         "published": "2026-12-16T15:08:28+0000",
-        "flyer": "flyers/18660122659057111-5.webp",
+        "flyer": "flyers/18660122659057111-7.webp",
         "caption": "Diciembre está en su salsa 🎄🌟Lo gozamos en Galeria Cafe Libro con lo mejor de la rumba y la música en vivo.\n\nEsta semana en nuestro escenario: orquesta_losmelodicos clandelsolar candelariasalsagroove 🎹 \n\n💃 En el tornamesa: nuestros djs residentes 💿 \n\n#GaleriaCafeLibro #Salsa #Bogotá #Diciembre #Rumba",
         "preview": null,
         "slides": 8
@@ -29349,53 +29308,6 @@
     "bar": true
   },
   {
-    "title": "Perreo Navideño",
-    "event_type": "party",
-    "is_recurring": false,
-    "styles": [
-      "urbano"
-    ],
-    "organizer": "Bogotá Dance Club",
-    "venue": "Bogotá Dance Club",
-    "address": null,
-    "area": null,
-    "date": "2026-12-19",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "sábado",
-    "start_time": null,
-    "end_time": null,
-    "prices": [],
-    "artists": [],
-    "activities": [
-      "clase de perreo",
-      "concurso con premio en efectivo",
-      "fiesta"
-    ],
-    "contact": "@bogotadanceclub",
-    "confidence": "medium",
-    "doubts": [
-      "fecha deducida a partir de 'este sábado'",
-      "sin hora de inicio",
-      "sin precio especificado"
-    ],
-    "id": "perreo-navideno-19-dic",
-    "account": "bogotadanceclub",
-    "media": [
-      {
-        "post_id": "18062870582802781",
-        "permalink": "https://www.instagram.com/reel/Dg_UtEDu2Pd/",
-        "media_type": "VIDEO",
-        "published": "2026-12-16T00:34:35+0000",
-        "flyer": "flyers/18062870582802781-0.webp",
-        "caption": "🎄 Si usted tambien quiere perrear hasta el piso no se puede perder la fiesta de este sábado en Bogotá Dance Club 😂🔥\n\n🔥 PERREO NAVIDEÑO\n📢 Comunidad bailadora de 18 a 45 años\n\n✨ Tu entrada incluye:\n💃🏻 Clase de perreo para calentar motores\n🍹 1 bebida\n🎉 ¡Y toda la fiesta!\n\n🏆 Además, habrá concurso con premio en efectivo.\n\n👀 Si quieres más info comenta este video 👇🏻\n\n#planesenbogotá #bogota #perreo #baile",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": false
-  },
-  {
     "title": "Radio Bembé en Vivo",
     "event_type": "concert",
     "is_recurring": false,
@@ -29440,16 +29352,16 @@
     "bar": true
   },
   {
-    "title": "Candelaria Salsa Group",
+    "title": "Los Melódicos",
     "event_type": "concert",
     "is_recurring": false,
     "styles": [
       "salsa"
     ],
     "organizer": "Galería Café Libro",
-    "venue": "Galería Café Libro - Sede Palermo",
-    "address": "Transv. 15B # 46-38",
-    "area": "Palermo",
+    "venue": "Galería Café Libro - Sede Parque 93",
+    "address": "Cra 11A # 93-42",
+    "area": "Parque 93",
     "date": "2026-12-19",
     "end_date": null,
     "sessions": null,
@@ -29458,23 +29370,21 @@
     "end_time": null,
     "prices": [
       {
-        "label": "Cover",
-        "amount_cop": 20000,
+        "label": "Boletas",
+        "amount_cop": 150000,
         "condition": null
       }
     ],
     "artists": [
-      "Candelaria Salsa Group"
+      "Los Melódicos"
     ],
     "activities": [
+      "concierto",
       "música en vivo"
     ],
-    "contact": "WhatsApp 3176608742",
+    "contact": "3176608742",
     "confidence": "high",
-    "doubts": [
-      "sin hora de inicio",
-      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
-    ],
+    "doubts": [],
     "id": "candelaria-salsa-group-19-dic",
     "account": "galeriacafelibro",
     "media": [
@@ -29529,6 +29439,74 @@
       }
     ],
     "bar": true
+  },
+  {
+    "title": "Perreo Navideño",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "urbano"
+    ],
+    "organizer": "Bogotá Dance Club",
+    "venue": "Bogotá Dance Club",
+    "address": "Calle 25F #36-15",
+    "area": "Bogotá",
+    "date": "2026-12-19",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "15:00",
+    "end_time": "22:00",
+    "prices": [
+      {
+        "label": "Preventa",
+        "amount_cop": 25000,
+        "condition": null
+      },
+      {
+        "label": "Taquilla",
+        "amount_cop": 30000,
+        "condition": null
+      }
+    ],
+    "artists": [],
+    "activities": [
+      "clase de perreo",
+      "concurso con premio en efectivo",
+      "fiesta"
+    ],
+    "contact": "@bogotadanceclub",
+    "confidence": "medium",
+    "doubts": [
+      "fecha deducida a partir de 'este sábado'",
+      "sin hora de inicio",
+      "sin precio especificado"
+    ],
+    "id": "perreo-navideno-19-dic",
+    "account": "bogotadanceclub",
+    "media": [
+      {
+        "post_id": "17894353188688742",
+        "permalink": "https://www.instagram.com/reel/DhEgO1Ru-jn/",
+        "media_type": "VIDEO",
+        "published": "2026-12-18T00:50:45+0000",
+        "flyer": "flyers/17894353188688742-0.webp",
+        "caption": "🎄 Antes de que arranquen las novenas, la Navidad se calienta en la pista. \n¡Prepárese para un perreo que ni el Niño Dios se pierde! 🔥🍑\n\n🎶 PERREO NAVIDEÑO\n\n📢 Comunidad bailadora de 18 a 45 años\n🗓️ Sábado 19 de diciembre\n🕒 De 3 PM a 10 PM\n📍 Calle 25F #36-15 – Bogotá Dance Club\n\n🎟️ Preventa: $25.000\n💰 Taquilla: $30.000\n\n✨ Tu entrada incluye:\n💃🏻 Clase de perreo para calentar motores\n🍹 1 bebida\n🎉 ¡Y toda la fiesta!\n\n🏆 ¡Habrá concurso con premio en efectivo!\n\nVenga con su mejor energía y ganas de bailar hasta abajo 😉\n¡Nos vemos en la pista! 🪩\n\n#baile #planesenbogotá #navidad2026 #perreo",
+        "preview": "previews/17894353188688742-0.mp4",
+        "slides": null
+      },
+      {
+        "post_id": "18062870582802781",
+        "permalink": "https://www.instagram.com/reel/Dg_UtEDu2Pd/",
+        "media_type": "VIDEO",
+        "published": "2026-12-16T00:34:35+0000",
+        "flyer": "flyers/18062870582802781-0.webp",
+        "caption": "🎄 Si usted tambien quiere perrear hasta el piso no se puede perder la fiesta de este sábado en Bogotá Dance Club 😂🔥\n\n🔥 PERREO NAVIDEÑO\n📢 Comunidad bailadora de 18 a 45 años\n\n✨ Tu entrada incluye:\n💃🏻 Clase de perreo para calentar motores\n🍹 1 bebida\n🎉 ¡Y toda la fiesta!\n\n🏆 Además, habrá concurso con premio en efectivo.\n\n👀 Si quieres más info comenta este video 👇🏻\n\n#planesenbogotá #bogota #perreo #baile",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
   },
   {
     "title": "Sábado de Orquesta y Sabor con Charanga New York",
@@ -29832,6 +29810,51 @@
     "bar": false
   },
   {
+    "title": "Salsa y Música Decembrina",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "El Bochinche Café - Bar",
+    "venue": "El Bochinche Café - Bar",
+    "address": "Calle 22 # 01-26",
+    "area": null,
+    "date": "2026-12-19",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "19:30",
+    "end_time": "02:50",
+    "prices": [
+      {
+        "label": "Entrada libre",
+        "amount_cop": 0,
+        "condition": null
+      }
+    ],
+    "artists": [],
+    "activities": [],
+    "contact": "@el_bochinche_cafe_",
+    "confidence": "high",
+    "doubts": [],
+    "id": "salsa-y-musica-decembrina-19-dic",
+    "account": "el_bochinche_cafe_",
+    "media": [
+      {
+        "post_id": "17870321934694232",
+        "permalink": "https://www.instagram.com/reel/DhEOYgFyW9h/",
+        "media_type": "VIDEO",
+        "published": "2026-12-17T22:15:42+0000",
+        "flyer": "flyers/17870321934694232-0.webp",
+        "caption": "Noche de chucu chucu y movimiento de rodillas: \n\nUna combinación con alto nivel de sonido y mucha nostalgia. \n\nQue la pista y lxs amigxs sean el puente para disfrutar cada canción.\n \nBienvenidxs !!!\n \n\n📅 Sabado 19 de diciembre.\n🕗 7:30 PM – 2:50 AM.\n📍 Calle 22 # 01-26, El Bochinche Café-Bar.\n🎟️ ENTRADA LIBRE.",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
     "title": "Bachatamanía Social - Edición Navideña",
     "event_type": "social",
     "is_recurring": false,
@@ -29995,18 +30018,8 @@
     "end_time": null,
     "prices": [
       {
-        "label": "Preventa hasta el viernes",
-        "amount_cop": 25000,
-        "condition": null
-      },
-      {
-        "label": "Sábado en puerta",
-        "amount_cop": 30000,
-        "condition": null
-      },
-      {
-        "label": "Pareja",
-        "amount_cop": 50000,
+        "label": "Participación en la polla",
+        "amount_cop": 10000,
         "condition": null
       }
     ],
@@ -30075,6 +30088,16 @@
         "published": "2026-11-24T23:16:27+0000",
         "flyer": "flyers/18118235822469472-0.webp",
         "caption": "¡EL ÚLTIMO VACILÓN DEL AÑO! ❤️‍🔥🪩\n\nEste 19 de diciembre nos vemos para vivir una noche llena de sabor, buena música y mucha gozadera con:\n\n🐓 ¡Gallito d’Living!\n💃 Shows especiales.\n🪩 Social para bailar hasta que el cuerpo aguante.\n\n📅 19 de diciembre\n🕕 Desde las 6:00 p. m.\n💿 camilo_barretto \n\n¡Vamos a despedir el año como se debe! Reúne a tu parche, prepara los pasos y ven a vivir el último Vacilón del 2026.\n\n¡Nos vemos en la pista! ❤️‍🔥\n\n🖌️ catalina_05c 💞",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18137781142688672",
+        "permalink": "https://www.instagram.com/reel/DhEWMUTvTdY/",
+        "media_type": "VIDEO",
+        "published": "2026-12-17T23:26:03+0000",
+        "flyer": "flyers/18137781142688672-0.webp",
+        "caption": "¡No te quedes por fuera de la polla del GALLITO D’LIVING! 🐓🔥\n\n¿No sabes cómo jugar? ¡Aquí te dejamos el tutorial para que no tengas excusa! 👀\n\n💰 Pide tu polla, completa tus pronósticos y prepárate para competir por el premio.\n\n🎟️ Participar cuesta solo $10.000\n🏆 ¡Te puedes llevar lo recaudado!\n\nAsí que afina tu intuición, estudia a los improvisadores y haz tus apuestas. 👀\n\nEste 19 de diciembre no solo venimos a bailar… ¡también venimos a jugar! 🙌🏻🌞",
         "preview": null,
         "slides": null
       },
@@ -30869,12 +30892,12 @@
     "end_time": null,
     "prices": [
       {
-        "label": "Menú Adultos",
+        "label": "Menú adultos",
         "amount_cop": 240000,
         "condition": null
       },
       {
-        "label": "Menú Infantil",
+        "label": "Menú infantil",
         "amount_cop": 150000,
         "condition": null
       }
@@ -32742,6 +32765,16 @@
         "flyer": "flyers/18064275404674703-0.webp",
         "caption": "🚨 BACHATA SOCIAL CONGRESS 2027 🚨\n\nWE ARE BACK! 🔥🇨🇴\n\nUna nueva edición está en camino y queremos que seas parte de esta historia.\n\n🌎 Artistas internacionales\n\n🎶 Workshops & Social Dancing\n\n🏆 Bachata Jam Session\n\n❤️ Una comunidad, una pasión.\n\nCOMING SOON… 🔜\n\n👇 ¿Desde qué país nos acompañarías?\n\n#BachataSocialCongress #BSC2027 #BachataJamSession #BachataColombia",
         "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18103206368442806",
+        "permalink": "https://www.instagram.com/reel/DhCEzKfRQ5c/",
+        "media_type": "VIDEO",
+        "published": "2026-12-17T02:12:27+0000",
+        "flyer": "flyers/18103206368442806-0.webp",
+        "caption": "🇨🇴🔥 ¡DESDE LA CAPITAL DE COLOMBIA!\n\nConfirmada para el BACHATA SOCIAL CONGRESS 2027…\n\n👑 MALEJA MORENO 👑\n\nDirectamente desde Bogotá, llega con su Lady Style lleno de carisma, actitud, feminidad y mucha personalidad. Una artista que imprime su esencia en cada movimiento. 💃🏻✨\n\nEstamos felices de contar con su talento y seguir impulsando el talento colombiano.\n\n🇨🇴 BOGOTÁ, COLOMBIA\n\n🎟️ Asegura tu pase y sé parte de esta experiencia internacional.\n\n#BachataSocialCongress #BSC2027 #MalejaMoreno #LadyStyle #BachataColombia",
+        "preview": "previews/18103206368442806-0.mp4",
         "slides": null
       },
       {
