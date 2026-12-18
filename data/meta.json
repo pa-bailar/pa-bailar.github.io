@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T21:21:36-05:00",
+  "generated_at": "2026-12-18T03:09:29-05:00",
   "accounts": [
     "_olorumcongress",
     "academia_cowork",
@@ -137,22 +137,17 @@
     "zaimora24"
   ],
   "stats": {
-    "accounts": 42,
-    "posts_analyzed": 25,
-    "posts_triaged_out": 19,
-    "events_new": 2,
-    "events_merged": 4,
-    "events_discarded": 2,
-    "provisional": 4,
+    "accounts": 50,
+    "posts_analyzed": 11,
+    "posts_triaged_out": 8,
+    "events_new": 1,
+    "events_merged": 2,
+    "events_discarded": 0,
+    "provisional": 0,
     "upgraded": 3,
-    "upgrade_reads": 1,
+    "upgrade_reads": 0,
     "upgrade_misses": 0,
-    "upgrade_changes": {
-      "compared": 3,
-      "dropped": 2,
-      "title": 1,
-      "venue": 1
-    },
+    "upgrade_changes": {},
     "triage_checked": 0,
     "triage_misses": 0,
     "reanalyzed": 0,
@@ -160,17 +155,16 @@
     "batched_posts": 0,
     "batch_rereads": 0,
     "pending": 0,
-    "errors": 0,
-    "events_expired": 0,
+    "errors": 2,
+    "events_expired": 4,
     "processed_forgotten": 0,
-    "flyers_removed": 3,
+    "flyers_removed": 9,
     "rate_limited": false,
     "out_of_time": false,
     "gemini_requests": {
-      "gemini-3.5-flash-lite": 20,
-      "gemini-3.8-flash": 6,
-      "gemini-3.6-flash": 5,
-      "gemini-3-flash-preview": 4
+      "gemini-3.5-flash-lite": 12,
+      "gemini-3.8-flash": 5,
+      "gemini-3.6-flash": 5
     },
     "models_unavailable": [],
     "external": {
@@ -179,71 +173,90 @@
       "problems": {}
     },
     "due_accounts": [
-      "originalstepdance",
-      "ladiezluxury_outlet",
-      "quemaquequema",
-      "teffa_mg",
-      "andonybaron",
-      "festivalsalsaalparque",
-      "sarasandoval.oficial",
-      "mover__se",
-      "bogotadanceclub.academy",
-      "fogal_arte",
-      "salsayritmolatino",
-      "chanchanlatino",
-      "ludancestudios",
-      "meetinghousebogota",
-      "proyectourbandance",
-      "casineafest",
-      "ritmomoderno",
-      "el_bochinche_cafe_",
-      "restaurantecasadecitas",
-      "bachatasocialcongresss",
-      "bachatamania_bogota",
-      "showstarscol",
-      "bureodancestudio",
-      "mariavasquezdancer",
-      "studiolatindance",
-      "sonrumbero",
-      "efadanza",
-      "sondehabana",
-      "reyesdelasalsa.col",
-      "babou_candelaria",
-      "danzaenlaciudad",
-      "soywiwioficial",
-      "dlivingstudio",
-      "academiadebailepasolatino",
-      "germanbaila",
-      "bogotadanceclub",
-      "frank.de.latorre",
-      "and1erita",
-      "la33orquesta",
-      "parchexbogota",
-      "angie__cuesta",
-      "fredyospina"
+      "fernandoespanadj",
+      "casaquiebracanto",
+      "salsacamaraoficial",
+      "valkandela",
+      "bilongocolombia",
+      "ilhehabana",
+      "ebi_dancecompany",
+      "bulevarsalsarooftop",
+      "jen.ssy",
+      "salsalatina.villaluz",
+      "lacoartadacentrocultural",
+      "imperiolatino",
+      "salsalatina.alsacia",
+      "el_panteon_de_la_salsa",
+      "danceinmotionclub",
+      "elratonsalsaclub",
+      "madyumdance",
+      "mambo_y_control",
+      "tibaduiza__",
+      "casavander_",
+      "alejochacon.co",
+      "guadalupebar751",
+      "zafiro_project_team",
+      "iledanza",
+      "bailarito",
+      "aseismanos",
+      "cordillerafestival",
+      "callejonsalsa",
+      "bulevarsalsabar",
+      "arrollando.dc",
+      "herencialatinad.c",
+      "latrinidaddelasalsa",
+      "salsaculto",
+      "elgocepagano",
+      "salsaysonoficial",
+      "lanenamagdalena",
+      "fredyysaraoficial",
+      "salsaalperreo",
+      "cremadeajiaco",
+      "galeriacafelibro",
+      "tubailecom",
+      "foururbandanc",
+      "salsabravadancehallpicante",
+      "distritosocialbog",
+      "dannysalsita.lafabrica",
+      "danitello22",
+      "bembeacademiadebaile",
+      "oronegroclub",
+      "acaparchamos",
+      "jaleocompetencia_",
+      "juancho__salsita",
+      "studio110dance",
+      "tributo.salsayjazz",
+      "latinproductioncolombia",
+      "discojaguar.bta",
+      "rpdancestudio",
+      "sonorasocialclub_",
+      "ikubambayadanza",
+      "mundanobaroficial",
+      "mambolei_",
+      "academia_cowork"
     ],
-    "instagram_usage": 40,
+    "instagram_usage": 52,
     "instagram_usage_detail": {
-      "call_count": 17,
+      "call_count": 20,
       "total_cputime": 0,
-      "total_time": 40
+      "total_time": 52
     },
     "instagram_reads": {
-      "accounts": 43,
-      "mean_seconds": 1.23,
-      "median_seconds": 1.17,
-      "max_seconds": 2.9,
-      "mean_cost": 0.95,
+      "accounts": 50,
+      "mean_seconds": 1.45,
+      "median_seconds": 1.36,
+      "max_seconds": 2.62,
+      "mean_cost": 1.06,
       "max_cost": 3,
-      "max_cost_account": "fogal_arte",
+      "max_cost_account": "elratonsalsaclub",
       "headers": {
-        "X-App-Usage": 43
+        "X-App-Usage": 50
       },
       "expected_cost": 3
     },
     "instagram_stop": null,
     "by_account": {
-      "originalstepdance": {
+      "fernandoespanadj": {
         "posts_analyzed": 0,
         "events_new": 0,
         "events_merged": 0,
@@ -251,9 +264,9 @@
         "errors": 0,
         "backfill": false,
         "fetch_failed": false,
-        "latest_post": "2026-12-12"
+        "latest_post": "2026-12-15"
       },
-      "ladiezluxury_outlet": {
+      "casaquiebracanto": {
         "posts_analyzed": 0,
         "events_new": 0,
         "events_merged": 0,
@@ -261,10 +274,30 @@
         "errors": 0,
         "backfill": false,
         "fetch_failed": false,
-        "latest_post": "2026-12-12"
+        "latest_post": "2026-12-15"
       },
-      "quemaquequema": {
+      "salsacamaraoficial": {
         "posts_analyzed": 2,
+        "events_new": 0,
+        "events_merged": 0,
+        "pending": 0,
+        "errors": 0,
+        "backfill": false,
+        "fetch_failed": false,
+        "latest_post": "2026-12-18"
+      },
+      "valkandela": {
+        "posts_analyzed": 1,
+        "events_new": 0,
+        "events_merged": 0,
+        "pending": 0,
+        "errors": 0,
+        "backfill": false,
+        "fetch_failed": false,
+        "latest_post": "2026-12-17"
+      },
+      "bilongocolombia": {
+        "posts_analyzed": 1,
         "events_new": 1,
         "events_merged": 0,
         "pending": 0,
@@ -273,7 +306,7 @@
         "fetch_failed": false,
         "latest_post": "2026-12-17"
       },
-      "teffa_mg": {
+      "ilhehabana": {
         "posts_analyzed": 0,
         "events_new": 0,
         "events_merged": 0,
@@ -281,9 +314,9 @@
         "errors": 0,
         "backfill": false,
         "fetch_failed": false,
-        "latest_post": "2026-12-06"
+        "latest_post": "2026-12-12"
       },
-      "andonybaron": {
+      "ebi_dancecompany": {
         "posts_analyzed": 0,
         "events_new": 0,
         "events_merged": 0,
@@ -291,9 +324,9 @@
         "errors": 0,
         "backfill": false,
         "fetch_failed": false,
-        "latest_post": "2026-11-30"
+        "latest_post": "2026-11-26"
       },
-      "festivalsalsaalparque": {
+      "bulevarsalsarooftop": {
         "posts_analyzed": 0,
         "events_new": 0,
         "events_merged": 0,
@@ -301,9 +334,9 @@
         "errors": 0,
         "backfill": false,
         "fetch_failed": false,
-        "latest_post": "2026-11-30"
+        "latest_post": "2026-11-18"
       },
-      "sarasandoval.oficial": {
+      "jen.ssy": {
         "posts_analyzed": 0,
         "events_new": 0,
         "events_merged": 0,
@@ -311,9 +344,9 @@
         "errors": 0,
         "backfill": false,
         "fetch_failed": false,
-        "latest_post": "2026-11-02"
+        "latest_post": "2026-12-05"
       },
-      "mover__se": {
+      "salsalatina.villaluz": {
         "posts_analyzed": 0,
         "events_new": 0,
         "events_merged": 0,
@@ -323,27 +356,67 @@
         "fetch_failed": false,
         "latest_post": "2026-11-28"
       },
-      "bogotadanceclub.academy": {
-        "posts_analyzed": 2,
+      "lacoartadacentrocultural": {
+        "posts_analyzed": 0,
         "events_new": 0,
         "events_merged": 0,
         "pending": 0,
         "errors": 0,
         "backfill": false,
         "fetch_failed": false,
-        "latest_post": "2026-12-17"
+        "latest_post": "2026-11-19"
       },
-      "fogal_arte": {
-        "posts_analyzed": 3,
+      "imperiolatino": {
+        "posts_analyzed": 0,
         "events_new": 0,
         "events_merged": 0,
         "pending": 0,
         "errors": 0,
         "backfill": false,
         "fetch_failed": false,
-        "latest_post": "2026-12-17"
+        "latest_post": "2026-11-21"
       },
-      "salsayritmolatino": {
+      "salsalatina.alsacia": {
+        "posts_analyzed": 0,
+        "events_new": 0,
+        "events_merged": 0,
+        "pending": 0,
+        "errors": 0,
+        "backfill": false,
+        "fetch_failed": false,
+        "latest_post": "2026-11-14"
+      },
+      "el_panteon_de_la_salsa": {
+        "posts_analyzed": 0,
+        "events_new": 0,
+        "events_merged": 0,
+        "pending": 0,
+        "errors": 1,
+        "backfill": false,
+        "fetch_failed": true,
+        "latest_post": null
+      },
+      "danceinmotionclub": {
+        "posts_analyzed": 1,
+        "events_new": 0,
+        "events_merged": 0,
+        "pending": 0,
+        "errors": 0,
+        "backfill": false,
+        "fetch_failed": false,
+        "latest_post": "2026-12-16"
+      },
+      "elratonsalsaclub": {
+        "posts_analyzed": 0,
+        "events_new": 0,
+        "events_merged": 0,
+        "pending": 0,
+        "errors": 0,
+        "backfill": false,
+        "fetch_failed": false,
+        "latest_post": "2026-12-16"
+      },
+      "madyumdance": {
         "posts_analyzed": 0,
         "events_new": 0,
         "events_merged": 0,
@@ -353,7 +426,7 @@
         "fetch_failed": false,
         "latest_post": "2026-12-15"
       },
-      "chanchanlatino": {
+      "mambo_y_control": {
         "posts_analyzed": 0,
         "events_new": 0,
         "events_merged": 0,
@@ -363,7 +436,7 @@
         "fetch_failed": false,
         "latest_post": "2026-12-15"
       },
-      "ludancestudios": {
+      "tibaduiza__": {
         "posts_analyzed": 0,
         "events_new": 0,
         "events_merged": 0,
@@ -373,77 +446,7 @@
         "fetch_failed": false,
         "latest_post": "2026-12-14"
       },
-      "meetinghousebogota": {
-        "posts_analyzed": 0,
-        "events_new": 0,
-        "events_merged": 0,
-        "pending": 0,
-        "errors": 0,
-        "backfill": false,
-        "fetch_failed": false,
-        "latest_post": "2026-12-14"
-      },
-      "proyectourbandance": {
-        "posts_analyzed": 0,
-        "events_new": 0,
-        "events_merged": 0,
-        "pending": 0,
-        "errors": 0,
-        "backfill": false,
-        "fetch_failed": false,
-        "latest_post": "2026-12-14"
-      },
-      "casineafest": {
-        "posts_analyzed": 0,
-        "events_new": 0,
-        "events_merged": 0,
-        "pending": 0,
-        "errors": 0,
-        "backfill": false,
-        "fetch_failed": false,
-        "latest_post": "2026-12-16"
-      },
-      "ritmomoderno": {
-        "posts_analyzed": 1,
-        "events_new": 0,
-        "events_merged": 0,
-        "pending": 0,
-        "errors": 0,
-        "backfill": false,
-        "fetch_failed": false,
-        "latest_post": "2026-12-17"
-      },
-      "el_bochinche_cafe_": {
-        "posts_analyzed": 1,
-        "events_new": 1,
-        "events_merged": 0,
-        "pending": 0,
-        "errors": 0,
-        "backfill": false,
-        "fetch_failed": false,
-        "latest_post": "2026-12-17"
-      },
-      "restaurantecasadecitas": {
-        "posts_analyzed": 0,
-        "events_new": 0,
-        "events_merged": 0,
-        "pending": 0,
-        "errors": 0,
-        "backfill": false,
-        "fetch_failed": false,
-        "latest_post": "2026-12-16"
-      },
-      "bachatasocialcongresss": {
-        "posts_analyzed": 1,
-        "events_new": 0,
-        "events_merged": 1,
-        "pending": 0,
-        "errors": 0,
-        "backfill": false,
-        "fetch_failed": false,
-        "latest_post": "2026-12-16"
-      },
-      "bachatamania_bogota": {
+      "casavander_": {
         "posts_analyzed": 0,
         "events_new": 0,
         "events_merged": 0,
@@ -453,17 +456,7 @@
         "fetch_failed": false,
         "latest_post": "2026-12-15"
       },
-      "showstarscol": {
-        "posts_analyzed": 2,
-        "events_new": 0,
-        "events_merged": 0,
-        "pending": 0,
-        "errors": 0,
-        "backfill": false,
-        "fetch_failed": false,
-        "latest_post": "2026-12-17"
-      },
-      "bureodancestudio": {
+      "alejochacon.co": {
         "posts_analyzed": 0,
         "events_new": 0,
         "events_merged": 0,
@@ -471,9 +464,9 @@
         "errors": 0,
         "backfill": false,
         "fetch_failed": false,
-        "latest_post": "2026-12-14"
+        "latest_post": "2026-10-14"
       },
-      "mariavasquezdancer": {
+      "guadalupebar751": {
         "posts_analyzed": 0,
         "events_new": 0,
         "events_merged": 0,
@@ -481,9 +474,19 @@
         "errors": 0,
         "backfill": false,
         "fetch_failed": false,
-        "latest_post": "2026-12-12"
+        "latest_post": "2026-10-18"
       },
-      "studiolatindance": {
+      "zafiro_project_team": {
+        "posts_analyzed": 0,
+        "events_new": 0,
+        "events_merged": 0,
+        "pending": 0,
+        "errors": 0,
+        "backfill": false,
+        "fetch_failed": false,
+        "latest_post": "2026-07-18"
+      },
+      "iledanza": {
         "posts_analyzed": 0,
         "events_new": 0,
         "events_merged": 0,
@@ -493,7 +496,67 @@
         "fetch_failed": false,
         "latest_post": "2026-12-16"
       },
-      "sonrumbero": {
+      "bailarito": {
+        "posts_analyzed": 0,
+        "events_new": 0,
+        "events_merged": 0,
+        "pending": 0,
+        "errors": 0,
+        "backfill": false,
+        "fetch_failed": false,
+        "latest_post": "2026-07-31"
+      },
+      "aseismanos": {
+        "posts_analyzed": 0,
+        "events_new": 0,
+        "events_merged": 0,
+        "pending": 0,
+        "errors": 0,
+        "backfill": false,
+        "fetch_failed": false,
+        "latest_post": "2026-12-15"
+      },
+      "cordillerafestival": {
+        "posts_analyzed": 0,
+        "events_new": 0,
+        "events_merged": 0,
+        "pending": 0,
+        "errors": 0,
+        "backfill": false,
+        "fetch_failed": false,
+        "latest_post": "2026-10-07"
+      },
+      "callejonsalsa": {
+        "posts_analyzed": 0,
+        "events_new": 0,
+        "events_merged": 0,
+        "pending": 0,
+        "errors": 0,
+        "backfill": false,
+        "fetch_failed": false,
+        "latest_post": "2026-11-28"
+      },
+      "bulevarsalsabar": {
+        "posts_analyzed": 1,
+        "events_new": 0,
+        "events_merged": 0,
+        "pending": 0,
+        "errors": 0,
+        "backfill": false,
+        "fetch_failed": false,
+        "latest_post": "2026-12-17"
+      },
+      "arrollando.dc": {
+        "posts_analyzed": 0,
+        "events_new": 0,
+        "events_merged": 0,
+        "pending": 0,
+        "errors": 0,
+        "backfill": false,
+        "fetch_failed": false,
+        "latest_post": "2026-11-12"
+      },
+      "herencialatinad.c": {
         "posts_analyzed": 0,
         "events_new": 0,
         "events_merged": 0,
@@ -503,7 +566,117 @@
         "fetch_failed": false,
         "latest_post": "2026-11-23"
       },
-      "efadanza": {
+      "latrinidaddelasalsa": {
+        "posts_analyzed": 0,
+        "events_new": 0,
+        "events_merged": 0,
+        "pending": 0,
+        "errors": 0,
+        "backfill": false,
+        "fetch_failed": false,
+        "latest_post": "2026-10-20"
+      },
+      "salsaculto": {
+        "posts_analyzed": 0,
+        "events_new": 0,
+        "events_merged": 0,
+        "pending": 0,
+        "errors": 0,
+        "backfill": false,
+        "fetch_failed": false,
+        "latest_post": "2026-11-26"
+      },
+      "elgocepagano": {
+        "posts_analyzed": 0,
+        "events_new": 0,
+        "events_merged": 0,
+        "pending": 0,
+        "errors": 0,
+        "backfill": false,
+        "fetch_failed": false,
+        "latest_post": "2026-12-16"
+      },
+      "salsaysonoficial": {
+        "posts_analyzed": 0,
+        "events_new": 0,
+        "events_merged": 0,
+        "pending": 0,
+        "errors": 0,
+        "backfill": false,
+        "fetch_failed": false,
+        "latest_post": "2026-12-16"
+      },
+      "lanenamagdalena": {
+        "posts_analyzed": 0,
+        "events_new": 0,
+        "events_merged": 0,
+        "pending": 0,
+        "errors": 0,
+        "backfill": false,
+        "fetch_failed": false,
+        "latest_post": "2026-12-11"
+      },
+      "fredyysaraoficial": {
+        "posts_analyzed": 0,
+        "events_new": 0,
+        "events_merged": 0,
+        "pending": 0,
+        "errors": 0,
+        "backfill": false,
+        "fetch_failed": false,
+        "latest_post": "2026-12-07"
+      },
+      "salsaalperreo": {
+        "posts_analyzed": 0,
+        "events_new": 0,
+        "events_merged": 0,
+        "pending": 0,
+        "errors": 0,
+        "backfill": false,
+        "fetch_failed": false,
+        "latest_post": "2026-12-16"
+      },
+      "cremadeajiaco": {
+        "posts_analyzed": 0,
+        "events_new": 0,
+        "events_merged": 0,
+        "pending": 0,
+        "errors": 0,
+        "backfill": false,
+        "fetch_failed": false,
+        "latest_post": "2026-12-13"
+      },
+      "galeriacafelibro": {
+        "posts_analyzed": 2,
+        "events_new": 0,
+        "events_merged": 1,
+        "pending": 0,
+        "errors": 0,
+        "backfill": false,
+        "fetch_failed": false,
+        "latest_post": "2026-12-17"
+      },
+      "tubailecom": {
+        "posts_analyzed": 0,
+        "events_new": 0,
+        "events_merged": 0,
+        "pending": 0,
+        "errors": 0,
+        "backfill": false,
+        "fetch_failed": false,
+        "latest_post": "2026-12-09"
+      },
+      "foururbandanc": {
+        "posts_analyzed": 0,
+        "events_new": 0,
+        "events_merged": 0,
+        "pending": 0,
+        "errors": 1,
+        "backfill": false,
+        "fetch_failed": true,
+        "latest_post": null
+      },
+      "salsabravadancehallpicante": {
         "posts_analyzed": 1,
         "events_new": 0,
         "events_merged": 1,
@@ -513,7 +686,7 @@
         "fetch_failed": false,
         "latest_post": "2026-12-17"
       },
-      "sondehabana": {
+      "distritosocialbog": {
         "posts_analyzed": 0,
         "events_new": 0,
         "events_merged": 0,
@@ -523,17 +696,7 @@
         "fetch_failed": false,
         "latest_post": "2026-12-14"
       },
-      "reyesdelasalsa.col": {
-        "posts_analyzed": 0,
-        "events_new": 0,
-        "events_merged": 0,
-        "pending": 0,
-        "errors": 0,
-        "backfill": false,
-        "fetch_failed": false,
-        "latest_post": "2026-11-25"
-      },
-      "babou_candelaria": {
+      "dannysalsita.lafabrica": {
         "posts_analyzed": 1,
         "events_new": 0,
         "events_merged": 0,
@@ -541,9 +704,29 @@
         "errors": 0,
         "backfill": false,
         "fetch_failed": false,
-        "latest_post": "2026-12-16"
+        "latest_post": "2026-12-17"
       },
-      "danzaenlaciudad": {
+      "danitello22": {
+        "posts_analyzed": 1,
+        "events_new": 0,
+        "events_merged": 0,
+        "pending": 0,
+        "errors": 0,
+        "backfill": false,
+        "fetch_failed": false,
+        "latest_post": "2026-12-17"
+      },
+      "bembeacademiadebaile": {
+        "posts_analyzed": 0,
+        "events_new": 0,
+        "events_merged": 0,
+        "pending": 0,
+        "errors": 0,
+        "backfill": false,
+        "fetch_failed": false,
+        "latest_post": "2026-12-06"
+      },
+      "oronegroclub": {
         "posts_analyzed": 0,
         "events_new": 0,
         "events_merged": 0,
@@ -553,27 +736,7 @@
         "fetch_failed": false,
         "latest_post": "2026-12-11"
       },
-      "soywiwioficial": {
-        "posts_analyzed": 1,
-        "events_new": 0,
-        "events_merged": 0,
-        "pending": 0,
-        "errors": 0,
-        "backfill": false,
-        "fetch_failed": false,
-        "latest_post": "2026-12-17"
-      },
-      "dlivingstudio": {
-        "posts_analyzed": 1,
-        "events_new": 0,
-        "events_merged": 1,
-        "pending": 0,
-        "errors": 0,
-        "backfill": false,
-        "fetch_failed": false,
-        "latest_post": "2026-12-17"
-      },
-      "academiadebailepasolatino": {
+      "acaparchamos": {
         "posts_analyzed": 0,
         "events_new": 0,
         "events_merged": 0,
@@ -581,29 +744,9 @@
         "errors": 0,
         "backfill": false,
         "fetch_failed": false,
-        "latest_post": "2026-12-11"
+        "latest_post": "2026-12-13"
       },
-      "germanbaila": {
-        "posts_analyzed": 1,
-        "events_new": 0,
-        "events_merged": 0,
-        "pending": 0,
-        "errors": 0,
-        "backfill": false,
-        "fetch_failed": false,
-        "latest_post": "2026-12-17"
-      },
-      "bogotadanceclub": {
-        "posts_analyzed": 1,
-        "events_new": 0,
-        "events_merged": 1,
-        "pending": 0,
-        "errors": 0,
-        "backfill": false,
-        "fetch_failed": false,
-        "latest_post": "2026-12-17"
-      },
-      "frank.de.latorre": {
+      "jaleocompetencia_": {
         "posts_analyzed": 0,
         "events_new": 0,
         "events_merged": 0,
@@ -611,57 +754,7 @@
         "errors": 0,
         "backfill": false,
         "fetch_failed": false,
-        "latest_post": "2026-12-11"
-      },
-      "and1erita": {
-        "posts_analyzed": 1,
-        "events_new": 0,
-        "events_merged": 0,
-        "pending": 0,
-        "errors": 0,
-        "backfill": false,
-        "fetch_failed": false,
-        "latest_post": "2026-12-16"
-      },
-      "la33orquesta": {
-        "posts_analyzed": 0,
-        "events_new": 0,
-        "events_merged": 0,
-        "pending": 0,
-        "errors": 0,
-        "backfill": false,
-        "fetch_failed": false,
-        "latest_post": "2026-12-16"
-      },
-      "parchexbogota": {
-        "posts_analyzed": 6,
-        "events_new": 0,
-        "events_merged": 0,
-        "pending": 0,
-        "errors": 0,
-        "backfill": false,
-        "fetch_failed": false,
-        "latest_post": "2026-12-17"
-      },
-      "angie__cuesta": {
-        "posts_analyzed": 0,
-        "events_new": 0,
-        "events_merged": 0,
-        "pending": 0,
-        "errors": 0,
-        "backfill": false,
-        "fetch_failed": false,
-        "latest_post": "2026-12-14"
-      },
-      "fredyospina": {
-        "posts_analyzed": 0,
-        "events_new": 0,
-        "events_merged": 0,
-        "pending": 0,
-        "errors": 0,
-        "backfill": false,
-        "fetch_failed": false,
-        "latest_post": "2026-11-16"
+        "latest_post": "2026-11-14"
       }
     }
   }

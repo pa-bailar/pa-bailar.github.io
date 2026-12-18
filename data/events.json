@@ -200,214 +200,6 @@
     "bar": false
   },
   {
-    "title": "Clase de Bachata Tradicional en Pareja",
-    "event_type": "workshop",
-    "is_recurring": false,
-    "styles": [
-      "bachata dominicana"
-    ],
-    "organizer": "Show Stars",
-    "venue": "Show Stars",
-    "address": null,
-    "area": null,
-    "date": "2026-10-18",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "domingo",
-    "start_time": "10:00",
-    "end_time": null,
-    "prices": [],
-    "artists": [],
-    "activities": [
-      "clase de bachata tradicional en pareja"
-    ],
-    "contact": "@showstarscol",
-    "confidence": "high",
-    "doubts": [
-      "precio no especificado"
-    ],
-    "id": "clase-de-bachata-tradicional-en-pareja-18-oct",
-    "account": "showstarscol",
-    "media": [
-      {
-        "post_id": "18197127829383032",
-        "permalink": "https://www.instagram.com/reel/DekKZIcymOJ/",
-        "media_type": "VIDEO",
-        "published": "2026-10-16T18:24:41+0000",
-        "flyer": "flyers/18197127829383032-0.webp",
-        "caption": "🔥 ¡Vuelve a la raíz, siente la esencia de la bachata! ❤️‍🔥\n¿Quieres aprender a bailar bachata tradicional en pareja? 💃🕺\n\nEste 18 de octubre a las 10:00 a. m. te invitamos a conectar con las raíces de este hermoso ritmo, aprender su esencia, mejorar tu conexión en pareja y disfrutar de la magia de cada movimiento. 🇩🇴✨\n\nPorque la bachata no solo se baila… ¡se siente! ❤️\n\n📍 Te esperamos en Show Stars.\n\n📲 ¿Te animas a vivir esta experiencia? Escríbenos por mensaje directo y reserva tu cupo. ¡Ven a bailar con nosotros!\n\n#BachataTradicional #BachataEnPareja #RaícesDeLaBachata #clasesdebachata",
-        "preview": "previews/18197127829383032-0.mp4",
-        "slides": null
-      }
-    ],
-    "bar": false
-  },
-  {
-    "title": "Una Cita con la Salsa",
-    "event_type": "party",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "El Goce Pagano",
-    "venue": "El Goce Pagano",
-    "address": "Diagonal 20A N. 0-82",
-    "area": "Centro",
-    "date": "2026-10-18",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "domingo",
-    "start_time": "14:00",
-    "end_time": "22:00",
-    "prices": [
-      {
-        "label": "Cover",
-        "amount_cop": 35000,
-        "condition": "incluye bebida clase y concursos"
-      }
-    ],
-    "artists": [],
-    "activities": [
-      "rumba",
-      "social de salsa"
-    ],
-    "contact": "WhatsApp 3168710646",
-    "confidence": "low",
-    "doubts": [
-      "sin hora",
-      "sin precio",
-      "@germanbaila lo anunció cancelado o aplazado: revisar"
-    ],
-    "id": "una-cita-con-la-salsa-18-oct",
-    "account": "elgocepagano",
-    "media": [
-      {
-        "post_id": "18152491579556289",
-        "permalink": "https://www.instagram.com/p/DeZ6iFAFPVs/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-10-12T18:49:00+0000",
-        "flyer": "flyers/18152491579556289-2.webp",
-        "caption": "Si las salidas a comer helado 🍦 o tomar café ☕ ya se quedan cortas para conectar con alguien, Una Cita con la Salsa es lo que necesitas.\n🥳 Una fiesta temprano con clase de baile, actividades para parejas y para solteros. Mucha Salsa y poco guayabo 😍.\n🎟️ Preventa con descuento en TuBaile.com \n🥤 Incluye una bebida \n💃 Clase de Baile 3PM\n📍 Diagonal 20A #0-83 elgocepagano",
-        "preview": null,
-        "slides": 3
-      },
-      {
-        "post_id": "17873536227593859",
-        "permalink": "https://www.instagram.com/p/Dd7mV70jn6J/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-10-01T00:15:22+0000",
-        "flyer": "flyers/17873536227593859-1.webp",
-        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
-        "preview": null,
-        "slides": 2
-      },
-      {
-        "post_id": "18079187786372305",
-        "permalink": "https://www.instagram.com/reel/Dd7pwCYOCNs/",
-        "media_type": "VIDEO",
-        "published": "2026-10-01T00:45:26+0000",
-        "flyer": "flyers/18079187786372305-0.webp",
-        "caption": "Un mes con eventos inolvidables!",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": true
-  },
-  {
-    "title": "Salsa en Familia",
-    "event_type": "concert",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "Tributo Salsa y Jazz",
-    "venue": "Tributo Salsa y Jazz",
-    "address": "Av. Boyacá #64c - 97",
-    "area": "Zona 6",
-    "date": "2026-10-18",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "domingo",
-    "start_time": "14:00",
-    "end_time": null,
-    "prices": [],
-    "artists": [],
-    "activities": [
-      "orquesta en vivo",
-      "música en vivo"
-    ],
-    "contact": "WhatsApp 3105714824",
-    "confidence": "high",
-    "doubts": [],
-    "id": "salsa-en-familia-18-oct",
-    "account": "tributo.salsayjazz",
-    "media": [
-      {
-        "post_id": "17886636120624354",
-        "permalink": "https://www.instagram.com/p/DedM8xUjJwf/",
-        "media_type": "IMAGE",
-        "published": "2026-10-14T01:27:39+0000",
-        "flyer": "flyers/17886636120624354-0.webp",
-        "caption": "¡LLEGÓ EL DOMINGO PARA DISFRUTAR DE 'SALSA EN FAMILIA'! 🎷🎺👨‍👩‍👧‍👦✨ \n\nPorque el fin de semana se remata mejor unidos, te esperamos en tu casa: ¡Tributo Salsa y Jazz! \n\nEste domingo 18 de octubre, prepárate para vivir una tarde inolvidable llena de música, alegría y el mejor ambiente para grandes y chicos. \n\nTrae a tu familia, comparte una experiencia deliciosa y déjate llevar por todo el sabor de nuestra orquesta en vivo. \n\n¡El plan perfecto para compartir, comer sabroso y gozar en grande! 🥂🎁🎉✨ \n📍 Lugar: Av. Boyacá #64c - 97 (Zona 6) \n⏰ Apertura: 2:00 PM | Orquesta en vivo: 3:00 PM \n📲 Reservas: 310 5714 824 \n\n(Nota: Los menores de edad deben ir acompañados y ser supervisados por un adulto responsable) \n\n¡Asegura la mesa para toda la familia antes de que se llene! RESERVA, arma tu parche familiar y nos vemos este domingo. 👇\n\n✨https://wa.me/573105714824",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": true
-  },
-  {
-    "title": "Enrique Barrios en vivo en La Viejoteca",
-    "event_type": "concert",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "Bogotá Dance Club",
-    "venue": "Bogotá Dance Club",
-    "address": "Calle 25F #36-15",
-    "area": null,
-    "date": "2026-10-18",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "domingo",
-    "start_time": "15:00",
-    "end_time": "22:00",
-    "prices": [
-      {
-        "label": "Cover",
-        "amount_cop": 30000,
-        "condition": "incluye 2 bebidas + fiesta"
-      }
-    ],
-    "artists": [
-      "Enrique Barrios",
-      "GerBand"
-    ],
-    "activities": [
-      "música en vivo",
-      "fiesta"
-    ],
-    "contact": null,
-    "confidence": "high",
-    "doubts": [],
-    "id": "enrique-barrios-en-vivo-en-la-viejoteca-18-oct",
-    "account": "bogotadanceclub",
-    "media": [
-      {
-        "post_id": "18106674194266348",
-        "permalink": "https://www.instagram.com/reel/DeiZPvkuoHV/",
-        "media_type": "VIDEO",
-        "published": "2026-10-16T01:54:55+0000",
-        "flyer": "flyers/18106674194266348-0.webp",
-        "caption": "🔥 ¡Este domingo les traemos talento internacional a Bogotá Dance Club! 🇻🇪❤️‍🔥 Desde Venezuela aterriza el Ángel de la Salsa, enriquebarriosg , acompañado nada más y nada menos que la GerBand gerband.latingroup 🎺🎶 ¡Prepárate para una tarde de pura salsa y sabor!\n\n📢 Comunidad bailadora +45\n\n🗓️ Domingo 18 de octubre\n🕒 3:00 p.m. a 10:00 p.m.\n📍 Calle 25F #36-15 – Bogotá Dance Club\n\n💰 Cover $30.000\nIncluye 2 bebidas + fiesta 🍻\n🪑 Mesas compartidas por orden de llegada\n\n💃🕺 Esta Viejoteca será muy especial: música en vivo, grandes artistas y una pista lista para vibrar de principio a fin. ¡No te puedes perder este encuentro con la salsa! 🔥\n\n#baile #planesenbogotá #bogota #planesenbogotá",
-        "preview": "previews/18106674194266348-0.mp4",
-        "slides": null
-      }
-    ],
-    "bar": false
-  },
-  {
     "title": "Taller Female Dancehall: La feminidad en lo urbano",
     "event_type": "workshop",
     "is_recurring": false,
@@ -28038,7 +27830,7 @@
     "end_time": null,
     "prices": [
       {
-        "label": "Cover",
+        "label": "Boleta",
         "amount_cop": 25000,
         "condition": null
       }
@@ -28076,6 +27868,16 @@
         "flyer": "flyers/17983957275137634-0.webp",
         "caption": "En diciembre todos los días parecen viernes 🎄💃 Aprovecha nuestra programación en vivo para celebrar tus fiestas de empresa y despedidas de año 🪇\n\nTodos los jueves y sábados: orquestas en vivo 🎺\nAbiertos desde los martes con la rumba de nuestros djs 💿 \n⭐️ ¡Abrimos 24 y 31 de diciembre con fiesta y cena! \n\n➡️ Reservas: DM / 3176608742 / galeriacafelibro.com.co\n\n#Diciembre #GaleriaCafeLibro #Navidad #Fiesta #Salsa",
         "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18181139443406779",
+        "permalink": "https://www.instagram.com/reel/DhDrxjVMjZz/",
+        "media_type": "VIDEO",
+        "published": "2026-12-17T17:14:03+0000",
+        "flyer": "flyers/18181139443406779-0.webp",
+        "caption": "¡USTEDES LO PIDIERON! 🔥💃🏽\n\n¡La última fiesta del clandelsolar de este año llega con toda!\n\nLa Feria de Cali se toma Bogotá y vamos a despedir el año con mucha salsa, sabor y rumba. ❤️‍🔥\n\n🎟️ Boletas a $25.000.\n📲 Disponibles en nuestra página web y en taquilla.\n\n¡Lleguen temprano para no perderse ni un segundo de esta fiesta!\n\nNos vemos en Galería Café Libro. ¡Que suene la salsa! 🎶",
+        "preview": "previews/18181139443406779-0.mp4",
         "slides": null
       },
       {
@@ -28411,9 +28213,9 @@
     "end_time": null,
     "prices": [
       {
-        "label": "Free cover hasta las 11 en lista",
+        "label": "Free cover",
         "amount_cop": 0,
-        "condition": "hasta las 11 en lista"
+        "condition": "hasta las 11 PM registrándose en el link de historias"
       }
     ],
     "artists": [
@@ -28434,6 +28236,16 @@
     "id": "la-fiesta-de-los-hogares-colombianos-la-33-en-vivo-18-dic",
     "account": "salsabravadancehallpicante",
     "media": [
+      {
+        "post_id": "18137233895494793",
+        "permalink": "https://www.instagram.com/p/DhEXF7XiFUS/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-17T23:29:27+0000",
+        "flyer": "flyers/18137233895494793-0.webp",
+        "caption": "🎄Si suena ese tema, ya sabemos lo que viene: salsa hasta que duelan los pies y una noche de esas que se quedan para la historia.🎄\n\nEste viernes la cita es con LA 33 EN VIVO en La Pámpara. Una celebración para cantar, bailar y vivir diciembre como se debe.\n\n🎺 la33orquesta en vivo.\n🔥 Una noche para romper la pista.\n🎟️ FREE COVER HASTA LAS 11 PM. Regístrate en el link de nuestras historias y asegura tu ingreso.\n\n📍 lapampara_bar",
+        "preview": null,
+        "slides": 2
+      },
       {
         "post_id": "18142692436636788",
         "permalink": "https://www.instagram.com/p/DhBvVnrCODH/",
@@ -28700,6 +28512,51 @@
         "flyer": "flyers/18145549651712521-0.webp",
         "caption": "Los esperamos este fin de semana 🕺🏽💃🏽\nCra 13# 82-37 Zona T📍 \nPreventas:\n•Viernes 10k\n•Sábado 20k\n\nRESERVAS 322 830 9511📲",
         "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Novena Caleña",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Bilongo",
+    "venue": "Bilongo",
+    "address": null,
+    "area": null,
+    "date": "2026-12-18",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [],
+    "activities": [
+      "novena",
+      "rumba"
+    ],
+    "contact": "@bilongocolombia",
+    "confidence": "medium",
+    "doubts": [
+      "sin hora de inicio",
+      "sin precio de cover"
+    ],
+    "id": "novena-calena-18-dic",
+    "account": "bilongocolombia",
+    "media": [
+      {
+        "post_id": "18140031601673668",
+        "permalink": "https://www.instagram.com/reel/DhEOOpAhQwG/",
+        "media_type": "VIDEO",
+        "published": "2026-12-17T22:12:32+0000",
+        "flyer": "flyers/18140031601673668-0.webp",
+        "caption": "NOVENA CALEÑA: SE REZA, SE COME Y SE BAILA. 🙏🏽🍽️\n\nLulada bien fría, aborrajado, marranita y empanada pa’ repartir. Así sí da gusto llegar al noveno día.\n\nEste VIERNES traiga a su parche pa’ el junte decembrino con buenos tragos y salsa sabrosa de fondo.\n\nReservas por DM 📩\n#NovenaDeAguinaldos #ComidaCaleña #CaliEnBogotá #Bilongo",
+        "preview": "previews/18140031601673668-0.mp4",
         "slides": null
       }
     ],
