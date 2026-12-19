@@ -254,61 +254,6 @@
     "bar": false
   },
   {
-    "title": "Máster Class Heels - Maria x Cristi",
-    "event_type": "workshop",
-    "is_recurring": false,
-    "styles": [
-      "heels"
-    ],
-    "organizer": "Bureo Dance Studio",
-    "venue": "Sede 109",
-    "address": null,
-    "area": null,
-    "date": "2026-10-19",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "lunes",
-    "start_time": "17:30",
-    "end_time": "19:00",
-    "prices": [
-      {
-        "label": "Externos",
-        "amount_cop": 70000,
-        "condition": null
-      },
-      {
-        "label": "Members Bureo",
-        "amount_cop": 60000,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "Maria",
-      "Cristi"
-    ],
-    "activities": [
-      "masterclass de heels"
-    ],
-    "contact": "@bureodancestudio",
-    "confidence": "high",
-    "doubts": [],
-    "id": "master-class-heels-19-oct",
-    "account": "bureodancestudio",
-    "media": [
-      {
-        "post_id": "18152455312533608",
-        "permalink": "https://www.instagram.com/p/Def6lOlkXzM/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-10-15T02:44:52+0000",
-        "flyer": "flyers/18152455312533608-0.webp",
-        "caption": "HEELS, ACTITUD Y MUCHO FLOW. 🔥🖤\n\nPrepárate para una experiencia donde la sensualidad, la técnica y la fuerza se encuentran en una sola pista. ✨\n\nLlega nuestra MÁSTER CLASS DE HEELS junto a MARIA X CRISTI en una collab que promete elevar tu nivel y llevar tu expresión al siguiente nivel. 👠\n\n📍 Sede 109\n📅 Lunes 19 de octubre\n⏰ 5:30 p. m. – 7:00 p. m.\n🔥 Nivel intermedio\n\nINVERSIÓN:\n✦ Externos: $70.000\n✦ Members Bureo: $60.000\n\n¿Lista para bailar, explorar tu sensualidad y sacar tu versión más poderosa? ❤️‍🔥\n\nCupos limitados. Escríbenos por DM para reservar tu lugar.",
-        "preview": null,
-        "slides": 4
-      }
-    ],
-    "bar": false
-  },
-  {
     "title": "Taller Acrobalance desde el acroyoga",
     "event_type": "workshop",
     "is_recurring": false,
@@ -28195,141 +28140,6 @@
     "bar": false
   },
   {
-    "title": "La Fiesta de los Hogares Colombianos - La 33 en vivo",
-    "event_type": "concert",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "La Pámpara",
-    "venue": "La Pámpara",
-    "address": "Cra 13 #64-79",
-    "area": "Chapinero",
-    "date": "2026-12-18",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "viernes",
-    "start_time": null,
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Free cover",
-        "amount_cop": 0,
-        "condition": "hasta las 11 PM registrándose en el link de historias"
-      }
-    ],
-    "artists": [
-      "La 33",
-      "La Compli",
-      "Grandsaid",
-      "Coxsone",
-      "Bhang"
-    ],
-    "activities": [
-      "concierto de salsa en vivo"
-    ],
-    "contact": "312 542 29 34",
-    "confidence": "high",
-    "doubts": [
-      "precio VIP no especificado"
-    ],
-    "id": "la-fiesta-de-los-hogares-colombianos-la-33-en-vivo-18-dic",
-    "account": "salsabravadancehallpicante",
-    "media": [
-      {
-        "post_id": "18137233895494793",
-        "permalink": "https://www.instagram.com/p/DhEXF7XiFUS/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-12-17T23:29:27+0000",
-        "flyer": "flyers/18137233895494793-0.webp",
-        "caption": "🎄Si suena ese tema, ya sabemos lo que viene: salsa hasta que duelan los pies y una noche de esas que se quedan para la historia.🎄\n\nEste viernes la cita es con LA 33 EN VIVO en La Pámpara. Una celebración para cantar, bailar y vivir diciembre como se debe.\n\n🎺 la33orquesta en vivo.\n🔥 Una noche para romper la pista.\n🎟️ FREE COVER HASTA LAS 11 PM. Regístrate en el link de nuestras historias y asegura tu ingreso.\n\n📍 lapampara_bar",
-        "preview": null,
-        "slides": 2
-      },
-      {
-        "post_id": "18142692436636788",
-        "permalink": "https://www.instagram.com/p/DhBvVnrCODH/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-12-16T23:03:35+0000",
-        "flyer": "flyers/18142692436636788-4.webp",
-        "caption": "🔥 ¡BOGOTÁ, ESTA ES LA RUMBA QUE NO TE PUEDES PERDER!\n\nLa Navidad se celebra con los clásicos que nos hacen cantar, bailar y recordar. Este 18 de diciembre llega LA 33 EN VIVO a LA PÁMPARA, para convertir diciembre en una noche de pura salsa y sabor. 🎺\n\nPrepárate para cantar a todo pulmón, sacar los mejores pasos y vivir una presentación en vivo que promete poner a bailar a toda Bogotá.\n\n📍 La Pámpara\n📅 18 de diciembre\n🎟️ Consigue tus entradas en AllTickets.\n\n¡La fiesta de los hogares colombianos se vive en La Pámpara! 💃🏽🔥",
-        "preview": "previews/18142692436636788-4.mp4",
-        "slides": 5
-      },
-      {
-        "post_id": "18119250743041475",
-        "permalink": "https://www.instagram.com/p/DgqlM_jCIeI/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-12-07T23:12:30+0000",
-        "flyer": "flyers/18119250743041475-1.webp",
-        "caption": "❤️‍🔥 Bogotá, prepárate para bailar hasta que duelan los pies.\n\nLa Navidad se recibe como se debe: con salsa en vivo, grandes clásicos y todo el sabor de LA 33 poniendo a cantar y azotar baldosa en La Pámpara.\n\n📍 18 de diciembre | La Pámpara\n🎺 LA 33 EN VIVO\n\n🎟️ Regístrate en el link de nuestra BIO o historias y entra GRATIS hasta las 11:00 p. m.\n\nTambién puedes asegurar tu entrada VIP en AllTickets.\n\n¡Nos vemos para recibir la Navidad🎄🔥",
-        "preview": "previews/18119250743041475-1.mp4",
-        "slides": 2
-      },
-      {
-        "post_id": "18222953068348650",
-        "permalink": "https://www.instagram.com/p/DgoAdKIiBvr/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-12-06T23:12:55+0000",
-        "flyer": "flyers/18222953068348650-1.webp",
-        "caption": "❤️‍🔥 UN IDILIO SERÍA TÚ, LA 33 Y UNA NOCHE PARA RECORDAR.🪊\n\nEste 18 de diciembre le damos la bienvenida a la Navidad como se debe: cantando, bailando y azotando baldosa con la33orquesta EN VIVO en La Pámpara. 🎺\n\n📍 lapampara_bar \n📅 18 de diciembre\n\n🎟️ FREE COVER HASTA LAS 11 PM\nRegístrate en el link de nuestra BIO o historias.\n\n¿Quieres asegurar tu entrada? Compra tu VIP en AllTickets.\n\n¡Nos vemos para vivir el mejor idilio salsero de diciembre! ❤️",
-        "preview": "previews/18222953068348650-1.mp4",
-        "slides": 4
-      },
-      {
-        "post_id": "18157463131534535",
-        "permalink": "https://www.instagram.com/p/DgD8Sm1iF2Q/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-11-22T23:03:51+0000",
-        "flyer": "flyers/18157463131534535-0.webp",
-        "caption": "LA FIESTA DE LOS HOGARES COLOMBIANOS . 🔥🇨🇴\n\nla33orquesta la icónica banda de salsa de la capital, llega al escenario de La Pámpara para una noche donde la música y la esencia salsera se encuentran en un solo lugar. \n\nFREE COVER hasta las 11:00 PM.\nAdquiere tu entrada VIP a través de AllTickets y prepárate para vivir una noche a otro nivel.\n\nLa 33 en vivo. La Pámpara",
-        "preview": "previews/18157463131534535-0.mp4",
-        "slides": 3
-      },
-      {
-        "post_id": "18104545130428769",
-        "permalink": "https://www.instagram.com/reel/DhBBh0YxR2E/",
-        "media_type": "VIDEO",
-        "published": "2026-12-16T16:26:30+0000",
-        "flyer": "flyers/18104545130428769-0.webp",
-        "caption": "🎄 ¡La Navidad se celebra bailando y La 33 pone la música! 💃🏽🔥\n\nEste 18 de diciembre tenemos una cita en La Pámpara para vivir una verdadera fiesta decembrina.\n\n🎺 LA 33 EN VIVO llega con toda su fuerza salsera para poner a bailar a Bogotá, acompañados de DJ Complii, la DJ salsera de la noche.\n\nUna noche para cantar, bailar y celebrar como nos gusta: con buena música y sabor colombiano.\n\n📍 La Pámpara\n📅 18 de diciembre\n🎟️ Entradas disponibles por AllTickets.\n\n¡Nos vemos en la pista! ❤️‍🔥",
-        "preview": "previews/18104545130428769-0.mp4",
-        "slides": null
-      },
-      {
-        "post_id": "18145410673723579",
-        "permalink": "https://www.instagram.com/reel/DgvlDEwT4KH/",
-        "media_type": "VIDEO",
-        "published": "2026-12-09T21:54:07+0000",
-        "flyer": "flyers/18145410673723579-0.webp",
-        "caption": "¡La invitación de la33orquesta ya tiene respuesta! 🔥🎺\n\n¡Ya somos más de 1.000 personas confirmadas para vivir una fiesta decembrina única en La Pámpara!\n\n🚫El FREE COVER está oficialmente AGOTADO.🚫\nSi todavía no tienes tu entrada, ahora solo puedes asegurar tu lugar comprando a través de all_tickets \n\nEste 18 de diciembre nos espera una noche para celebrar diciembre como se debe, con La 33 en vivo, sus grandes clásicos y toda la alegría de esta temporada. 💃🏽🎄\n\n¡Que no te lo cuenten! Nos vemos en lapampara_bar",
-        "preview": "previews/18145410673723579-0.mp4",
-        "slides": null
-      },
-      {
-        "post_id": "18356034637251813",
-        "permalink": "https://www.instagram.com/reel/Dgi0mQABuLF/",
-        "media_type": "VIDEO",
-        "published": "2026-12-04T22:55:32+0000",
-        "flyer": "flyers/18356034637251813-0.webp",
-        "caption": "¡BOGOTÁ, PREPÁRATE PARA LA 33 EN VIVO ! 💃🔥\n\nEste 18 de diciembre llega a La Pámpara una noche para cantar, bailar y vivir la salsa como se debe, con todo el sabor de la33orquesta , interpretando esos clásicos que nunca pasan de moda.\n\nY para ponerle el toque salsero a la noche, tendremos a lacomplii , la DJ salsera encargada de mantener la Pampara encendida. 🎧\n\n¡Una noche para celebrar los Hogares Colombianos como se merece!\n\n🎟️ Free cover registrándote en lista hasta las 11:00 p. m. o compra tus entradas en AllTickets.\n\n📍 lapampara_bar \n📅 18 de diciembre",
-        "preview": "previews/18356034637251813-0.mp4",
-        "slides": null
-      },
-      {
-        "post_id": "18101826281451192",
-        "permalink": "https://www.instagram.com/reel/DgF2vyiRLkW/",
-        "media_type": "VIDEO",
-        "published": "2026-11-23T16:58:03+0000",
-        "flyer": "flyers/18101826281451192-0.webp",
-        "caption": "¡La fiesta de los hogares colombianos llega a La Pámpara! 🇨🇴🔥\n\nEste 18 de Diciembre , Bogotá se prepara para vivir una noche de esas que saben a diciembre, a baile y a salsa de verdad.\n\n la33orquesta en vivo, poniendo a sonar la casa con todo su sabor, y sus clásicos.🪊\n\nUna noche para cantar a grito herido, bailar sin parar y darle la bienvenida a diciembre como se merece.\n\n📍 La Pámpara \nKra 13 # 64-79 \n🎺 La 33 en vivo🔴\n\nFree cover hasta las 11 PM. Registra tu entrada gratis a través del link en nuestra bio o historias.🕚\n\nAdquiere tu entrada VIP en AllTickets.🎫\n\nDiciembre tiene su fiesta. Y es en La Pámpara.🎄",
-        "preview": "previews/18101826281451192-0.mp4",
-        "slides": null
-      }
-    ],
-    "bar": false
-  },
-  {
     "title": "Párchese la Salsa",
     "event_type": "social",
     "is_recurring": false,
@@ -28865,6 +28675,151 @@
       }
     ],
     "bar": true
+  },
+  {
+    "title": "La Fiesta de los Hogares Colombianos - La 33 en vivo",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "La Pámpara",
+    "venue": "La Pámpara",
+    "address": "Cra 13 #64-79",
+    "area": "Chapinero",
+    "date": "2026-12-18",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": "21:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Free cover",
+        "amount_cop": 0,
+        "condition": "hasta las 11 PM registrándose en el link de historias"
+      }
+    ],
+    "artists": [
+      "La 33",
+      "La Compli",
+      "Grandsaid",
+      "Coxsone",
+      "Bhang"
+    ],
+    "activities": [
+      "concierto de salsa en vivo"
+    ],
+    "contact": "312 542 29 34",
+    "confidence": "high",
+    "doubts": [
+      "precio VIP no especificado"
+    ],
+    "id": "la-fiesta-de-los-hogares-colombianos-la-33-en-vivo-18-dic",
+    "account": "salsabravadancehallpicante",
+    "media": [
+      {
+        "post_id": "18137233895494793",
+        "permalink": "https://www.instagram.com/p/DhEXF7XiFUS/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-17T23:29:27+0000",
+        "flyer": "flyers/18137233895494793-0.webp",
+        "caption": "🎄Si suena ese tema, ya sabemos lo que viene: salsa hasta que duelan los pies y una noche de esas que se quedan para la historia.🎄\n\nEste viernes la cita es con LA 33 EN VIVO en La Pámpara. Una celebración para cantar, bailar y vivir diciembre como se debe.\n\n🎺 la33orquesta en vivo.\n🔥 Una noche para romper la pista.\n🎟️ FREE COVER HASTA LAS 11 PM. Regístrate en el link de nuestras historias y asegura tu ingreso.\n\n📍 lapampara_bar",
+        "preview": null,
+        "slides": 2
+      },
+      {
+        "post_id": "18142692436636788",
+        "permalink": "https://www.instagram.com/p/DhBvVnrCODH/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-16T23:03:35+0000",
+        "flyer": "flyers/18142692436636788-4.webp",
+        "caption": "🔥 ¡BOGOTÁ, ESTA ES LA RUMBA QUE NO TE PUEDES PERDER!\n\nLa Navidad se celebra con los clásicos que nos hacen cantar, bailar y recordar. Este 18 de diciembre llega LA 33 EN VIVO a LA PÁMPARA, para convertir diciembre en una noche de pura salsa y sabor. 🎺\n\nPrepárate para cantar a todo pulmón, sacar los mejores pasos y vivir una presentación en vivo que promete poner a bailar a toda Bogotá.\n\n📍 La Pámpara\n📅 18 de diciembre\n🎟️ Consigue tus entradas en AllTickets.\n\n¡La fiesta de los hogares colombianos se vive en La Pámpara! 💃🏽🔥",
+        "preview": "previews/18142692436636788-4.mp4",
+        "slides": 5
+      },
+      {
+        "post_id": "18119250743041475",
+        "permalink": "https://www.instagram.com/p/DgqlM_jCIeI/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-07T23:12:30+0000",
+        "flyer": "flyers/18119250743041475-1.webp",
+        "caption": "❤️‍🔥 Bogotá, prepárate para bailar hasta que duelan los pies.\n\nLa Navidad se recibe como se debe: con salsa en vivo, grandes clásicos y todo el sabor de LA 33 poniendo a cantar y azotar baldosa en La Pámpara.\n\n📍 18 de diciembre | La Pámpara\n🎺 LA 33 EN VIVO\n\n🎟️ Regístrate en el link de nuestra BIO o historias y entra GRATIS hasta las 11:00 p. m.\n\nTambién puedes asegurar tu entrada VIP en AllTickets.\n\n¡Nos vemos para recibir la Navidad🎄🔥",
+        "preview": "previews/18119250743041475-1.mp4",
+        "slides": 2
+      },
+      {
+        "post_id": "18222953068348650",
+        "permalink": "https://www.instagram.com/p/DgoAdKIiBvr/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-06T23:12:55+0000",
+        "flyer": "flyers/18222953068348650-1.webp",
+        "caption": "❤️‍🔥 UN IDILIO SERÍA TÚ, LA 33 Y UNA NOCHE PARA RECORDAR.🪊\n\nEste 18 de diciembre le damos la bienvenida a la Navidad como se debe: cantando, bailando y azotando baldosa con la33orquesta EN VIVO en La Pámpara. 🎺\n\n📍 lapampara_bar \n📅 18 de diciembre\n\n🎟️ FREE COVER HASTA LAS 11 PM\nRegístrate en el link de nuestra BIO o historias.\n\n¿Quieres asegurar tu entrada? Compra tu VIP en AllTickets.\n\n¡Nos vemos para vivir el mejor idilio salsero de diciembre! ❤️",
+        "preview": "previews/18222953068348650-1.mp4",
+        "slides": 4
+      },
+      {
+        "post_id": "18157463131534535",
+        "permalink": "https://www.instagram.com/p/DgD8Sm1iF2Q/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-11-22T23:03:51+0000",
+        "flyer": "flyers/18157463131534535-0.webp",
+        "caption": "LA FIESTA DE LOS HOGARES COLOMBIANOS . 🔥🇨🇴\n\nla33orquesta la icónica banda de salsa de la capital, llega al escenario de La Pámpara para una noche donde la música y la esencia salsera se encuentran en un solo lugar. \n\nFREE COVER hasta las 11:00 PM.\nAdquiere tu entrada VIP a través de AllTickets y prepárate para vivir una noche a otro nivel.\n\nLa 33 en vivo. La Pámpara",
+        "preview": "previews/18157463131534535-0.mp4",
+        "slides": 3
+      },
+      {
+        "post_id": "18419353165088570",
+        "permalink": "https://www.instagram.com/reel/DhGXUonxUiL/",
+        "media_type": "VIDEO",
+        "published": "2026-12-18T18:11:23+0000",
+        "flyer": "flyers/18419353165088570-0.webp",
+        "caption": "🚨 ¡LLEGÓ EL DÍA, BOGOTÁ! 💃🔥\n\nHoy la salsa se toma La Pámpara con LA 33 EN VIVO. Una noche para cantar a todo pulmón, bailar sin descanso y celebrar como se merece esta fiesta de los hogares colombianos. 🇨🇴\n\nLa espera terminó. Hoy se baila, hoy se goza y hoy se vive una experiencia decembrina única.\n\n🕘 Apertura de puertas: 9:00 PM\n🎺 La 33 EN VIVO\n🎟️ Entradas disponibles por AllTickets.\n\n¡Nos vemos esta noche!\nLa música del mundo tiene su casa y hoy la salsa también. ❤️‍🔥",
+        "preview": "previews/18419353165088570-0.mp4",
+        "slides": null
+      },
+      {
+        "post_id": "18104545130428769",
+        "permalink": "https://www.instagram.com/reel/DhBBh0YxR2E/",
+        "media_type": "VIDEO",
+        "published": "2026-12-16T16:26:30+0000",
+        "flyer": "flyers/18104545130428769-0.webp",
+        "caption": "🎄 ¡La Navidad se celebra bailando y La 33 pone la música! 💃🏽🔥\n\nEste 18 de diciembre tenemos una cita en La Pámpara para vivir una verdadera fiesta decembrina.\n\n🎺 LA 33 EN VIVO llega con toda su fuerza salsera para poner a bailar a Bogotá, acompañados de DJ Complii, la DJ salsera de la noche.\n\nUna noche para cantar, bailar y celebrar como nos gusta: con buena música y sabor colombiano.\n\n📍 La Pámpara\n📅 18 de diciembre\n🎟️ Entradas disponibles por AllTickets.\n\n¡Nos vemos en la pista! ❤️‍🔥",
+        "preview": "previews/18104545130428769-0.mp4",
+        "slides": null
+      },
+      {
+        "post_id": "18145410673723579",
+        "permalink": "https://www.instagram.com/reel/DgvlDEwT4KH/",
+        "media_type": "VIDEO",
+        "published": "2026-12-09T21:54:07+0000",
+        "flyer": "flyers/18145410673723579-0.webp",
+        "caption": "¡La invitación de la33orquesta ya tiene respuesta! 🔥🎺\n\n¡Ya somos más de 1.000 personas confirmadas para vivir una fiesta decembrina única en La Pámpara!\n\n🚫El FREE COVER está oficialmente AGOTADO.🚫\nSi todavía no tienes tu entrada, ahora solo puedes asegurar tu lugar comprando a través de all_tickets \n\nEste 18 de diciembre nos espera una noche para celebrar diciembre como se debe, con La 33 en vivo, sus grandes clásicos y toda la alegría de esta temporada. 💃🏽🎄\n\n¡Que no te lo cuenten! Nos vemos en lapampara_bar",
+        "preview": "previews/18145410673723579-0.mp4",
+        "slides": null
+      },
+      {
+        "post_id": "18356034637251813",
+        "permalink": "https://www.instagram.com/reel/Dgi0mQABuLF/",
+        "media_type": "VIDEO",
+        "published": "2026-12-04T22:55:32+0000",
+        "flyer": "flyers/18356034637251813-0.webp",
+        "caption": "¡BOGOTÁ, PREPÁRATE PARA LA 33 EN VIVO ! 💃🔥\n\nEste 18 de diciembre llega a La Pámpara una noche para cantar, bailar y vivir la salsa como se debe, con todo el sabor de la33orquesta , interpretando esos clásicos que nunca pasan de moda.\n\nY para ponerle el toque salsero a la noche, tendremos a lacomplii , la DJ salsera encargada de mantener la Pampara encendida. 🎧\n\n¡Una noche para celebrar los Hogares Colombianos como se merece!\n\n🎟️ Free cover registrándote en lista hasta las 11:00 p. m. o compra tus entradas en AllTickets.\n\n📍 lapampara_bar \n📅 18 de diciembre",
+        "preview": "previews/18356034637251813-0.mp4",
+        "slides": null
+      },
+      {
+        "post_id": "18101826281451192",
+        "permalink": "https://www.instagram.com/reel/DgF2vyiRLkW/",
+        "media_type": "VIDEO",
+        "published": "2026-11-23T16:58:03+0000",
+        "flyer": "flyers/18101826281451192-0.webp",
+        "caption": "¡La fiesta de los hogares colombianos llega a La Pámpara! 🇨🇴🔥\n\nEste 18 de Diciembre , Bogotá se prepara para vivir una noche de esas que saben a diciembre, a baile y a salsa de verdad.\n\n la33orquesta en vivo, poniendo a sonar la casa con todo su sabor, y sus clásicos.🪊\n\nUna noche para cantar a grito herido, bailar sin parar y darle la bienvenida a diciembre como se merece.\n\n📍 La Pámpara \nKra 13 # 64-79 \n🎺 La 33 en vivo🔴\n\nFree cover hasta las 11 PM. Registra tu entrada gratis a través del link en nuestra bio o historias.🕚\n\nAdquiere tu entrada VIP en AllTickets.🎫\n\nDiciembre tiene su fiesta. Y es en La Pámpara.🎄",
+        "preview": "previews/18101826281451192-0.mp4",
+        "slides": null
+      }
+    ],
+    "bar": false
   },
   {
     "title": "Vámonos Pa'l Sur - Tributo a Eddie Palmieri",
@@ -30322,10 +30277,22 @@
     ],
     "contact": "WhatsApp 313 830 8844",
     "confidence": "high",
-    "doubts": [],
+    "doubts": [
+      "sin información de cover o precio"
+    ],
     "id": "grandes-noches-navidad-salsera-23-dic",
     "account": "salsacamaraoficial",
     "media": [
+      {
+        "post_id": "18278014345307131",
+        "permalink": "https://www.instagram.com/p/DhG4kDzFWEk/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-18T23:00:00+0000",
+        "flyer": "flyers/18278014345307131-1.webp",
+        "caption": "¡Llegó la Navidad Salsera: Diciembre Sabroso!\n\nEste mes la pista de Salsa Camará se prende como nunca:\n🎉 Dos grandes noches para despedir el año bailando: miércoles 23 y miércoles 30 de diciembre.\n🎁 Sorteo activo: ¿ya nos contaste tu historia más sabrosa? Participa en los comentarios de nuestro último reel.\n🏆 El Clásico Sabroso: tú eliges la salsa del año votando en nuestras historias.\n\nDiciembre se goza con música, con parche y con mucha salsa. Activa las notificaciones para no perderte nada.\n\n⏳ Desde las 4 PM\n📍 Carrera 11 #70A-22\n📲 Reserva por WhatsApp: 313 830 8844\n\n#diciembresabroso #salsacamará",
+        "preview": null,
+        "slides": 4
+      },
       {
         "post_id": "18023801894957206",
         "permalink": "https://www.instagram.com/reel/DhA-4RYM3X3/",
@@ -30589,10 +30556,22 @@
     ],
     "contact": "WhatsApp 313 830 8844",
     "confidence": "high",
-    "doubts": [],
+    "doubts": [
+      "sin información de cover o precio"
+    ],
     "id": "grandes-noches-navidad-salsera-30-dic",
     "account": "salsacamaraoficial",
     "media": [
+      {
+        "post_id": "18278014345307131",
+        "permalink": "https://www.instagram.com/p/DhG4kDzFWEk/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-18T23:00:00+0000",
+        "flyer": "flyers/18278014345307131-1.webp",
+        "caption": "¡Llegó la Navidad Salsera: Diciembre Sabroso!\n\nEste mes la pista de Salsa Camará se prende como nunca:\n🎉 Dos grandes noches para despedir el año bailando: miércoles 23 y miércoles 30 de diciembre.\n🎁 Sorteo activo: ¿ya nos contaste tu historia más sabrosa? Participa en los comentarios de nuestro último reel.\n🏆 El Clásico Sabroso: tú eliges la salsa del año votando en nuestras historias.\n\nDiciembre se goza con música, con parche y con mucha salsa. Activa las notificaciones para no perderte nada.\n\n⏳ Desde las 4 PM\n📍 Carrera 11 #70A-22\n📲 Reserva por WhatsApp: 313 830 8844\n\n#diciembresabroso #salsacamará",
+        "preview": null,
+        "slides": 4
+      },
       {
         "post_id": "18023801894957206",
         "permalink": "https://www.instagram.com/reel/DhA-4RYM3X3/",

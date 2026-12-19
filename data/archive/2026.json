@@ -6857,5 +6857,60 @@
       }
     ],
     "bar": false
+  },
+  {
+    "title": "Máster Class Heels - Maria x Cristi",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "heels"
+    ],
+    "organizer": "Bureo Dance Studio",
+    "venue": "Sede 109",
+    "address": null,
+    "area": null,
+    "date": "2026-10-19",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "lunes",
+    "start_time": "17:30",
+    "end_time": "19:00",
+    "prices": [
+      {
+        "label": "Externos",
+        "amount_cop": 70000,
+        "condition": null
+      },
+      {
+        "label": "Members Bureo",
+        "amount_cop": 60000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Maria",
+      "Cristi"
+    ],
+    "activities": [
+      "masterclass de heels"
+    ],
+    "contact": "@bureodancestudio",
+    "confidence": "high",
+    "doubts": [],
+    "id": "master-class-heels-19-oct",
+    "account": "bureodancestudio",
+    "media": [
+      {
+        "post_id": "18152455312533608",
+        "permalink": "https://www.instagram.com/p/Def6lOlkXzM/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-15T02:44:52+0000",
+        "flyer": "archive/flyers/18152455312533608-0.webp",
+        "caption": "HEELS, ACTITUD Y MUCHO FLOW. 🔥🖤\n\nPrepárate para una experiencia donde la sensualidad, la técnica y la fuerza se encuentran en una sola pista. ✨\n\nLlega nuestra MÁSTER CLASS DE HEELS junto a MARIA X CRISTI en una collab que promete elevar tu nivel y llevar tu expresión al siguiente nivel. 👠\n\n📍 Sede 109\n📅 Lunes 19 de octubre\n⏰ 5:30 p. m. – 7:00 p. m.\n🔥 Nivel intermedio\n\nINVERSIÓN:\n✦ Externos: $70.000\n✦ Members Bureo: $60.000\n\n¿Lista para bailar, explorar tu sensualidad y sacar tu versión más poderosa? ❤️‍🔥\n\nCupos limitados. Escríbenos por DM para reservar tu lugar.",
+        "preview": null,
+        "slides": 4
+      }
+    ],
+    "bar": false
   }
 ]
