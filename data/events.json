@@ -28563,6 +28563,50 @@
     "bar": true
   },
   {
+    "title": "La Fiesta de Pilito",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Quema",
+    "venue": "Quema",
+    "address": null,
+    "area": null,
+    "date": "2026-12-18",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [],
+    "activities": [
+      "banda en vivo"
+    ],
+    "contact": "@quemaquequema",
+    "confidence": "medium",
+    "doubts": [
+      "hora no especificada",
+      "sin información de cover o precio"
+    ],
+    "id": "la-fiesta-de-pilito-18-dic",
+    "account": "quemaquequema",
+    "media": [
+      {
+        "post_id": "18430783546156428",
+        "permalink": "https://www.instagram.com/reel/DhG5y1Iv_sA/",
+        "media_type": "VIDEO",
+        "published": "2026-12-18T23:11:40+0000",
+        "flyer": "flyers/18430783546156428-0.webp",
+        "caption": "Esta Noche 🕺 La Fiesta de Pilito en Quema\n\nHoy nos paramos de la mesa 🕺 con nuestra Banda en Vivo 🎤\n\nVamos a bailar Salsa, Boleros y Clásicos de Diciembre 🎄\n\nY si tuvimos problemas 🎶 Quizás con Salsa no tengamos Más 🔥\n\n#restaurantequemaquequema #elgrancombodepuertorico #elgrancombo #salsa #diciembre2026",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
     "title": "Clausura 2026 Studio Latin Dance",
     "event_type": "social",
     "is_recurring": false,
@@ -28582,19 +28626,19 @@
     "end_time": null,
     "prices": [
       {
-        "label": "Pareja Preventa",
+        "label": "Preventa Pareja",
         "amount_cop": 80000,
         "condition": "hasta el 17 de diciembre"
       },
       {
-        "label": "Individual Preventa",
+        "label": "Preventa Individual",
         "amount_cop": 45000,
         "condition": "hasta el 17 de diciembre"
       },
       {
-        "label": "Taquilla",
+        "label": "En taquilla",
         "amount_cop": 60000,
-        "condition": "por persona"
+        "condition": null
       }
     ],
     "artists": [
@@ -29945,16 +29989,6 @@
         "published": "2026-11-24T23:16:27+0000",
         "flyer": "flyers/18118235822469472-0.webp",
         "caption": "¡EL ÚLTIMO VACILÓN DEL AÑO! ❤️‍🔥🪩\n\nEste 19 de diciembre nos vemos para vivir una noche llena de sabor, buena música y mucha gozadera con:\n\n🐓 ¡Gallito d’Living!\n💃 Shows especiales.\n🪩 Social para bailar hasta que el cuerpo aguante.\n\n📅 19 de diciembre\n🕕 Desde las 6:00 p. m.\n💿 camilo_barretto \n\n¡Vamos a despedir el año como se debe! Reúne a tu parche, prepara los pasos y ven a vivir el último Vacilón del 2026.\n\n¡Nos vemos en la pista! ❤️‍🔥\n\n🖌️ catalina_05c 💞",
-        "preview": null,
-        "slides": null
-      },
-      {
-        "post_id": "18137781142688672",
-        "permalink": "https://www.instagram.com/reel/DhEWMUTvTdY/",
-        "media_type": "VIDEO",
-        "published": "2026-12-17T23:26:03+0000",
-        "flyer": "flyers/18137781142688672-0.webp",
-        "caption": "¡No te quedes por fuera de la polla del GALLITO D’LIVING! 🐓🔥\n\n¿No sabes cómo jugar? ¡Aquí te dejamos el tutorial para que no tengas excusa! 👀\n\n💰 Pide tu polla, completa tus pronósticos y prepárate para competir por el premio.\n\n🎟️ Participar cuesta solo $10.000\n🏆 ¡Te puedes llevar lo recaudado!\n\nAsí que afina tu intuición, estudia a los improvisadores y haz tus apuestas. 👀\n\nEste 19 de diciembre no solo venimos a bailar… ¡también venimos a jugar! 🙌🏻🌞",
         "preview": null,
         "slides": null
       },
@@ -32622,6 +32656,16 @@
         "flyer": "flyers/18064275404674703-0.webp",
         "caption": "🚨 BACHATA SOCIAL CONGRESS 2027 🚨\n\nWE ARE BACK! 🔥🇨🇴\n\nUna nueva edición está en camino y queremos que seas parte de esta historia.\n\n🌎 Artistas internacionales\n\n🎶 Workshops & Social Dancing\n\n🏆 Bachata Jam Session\n\n❤️ Una comunidad, una pasión.\n\nCOMING SOON… 🔜\n\n👇 ¿Desde qué país nos acompañarías?\n\n#BachataSocialCongress #BSC2027 #BachataJamSession #BachataColombia",
         "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18154074448562325",
+        "permalink": "https://www.instagram.com/reel/DhG2HheTfLu/",
+        "media_type": "VIDEO",
+        "published": "2026-12-18T22:40:07+0000",
+        "flyer": "flyers/18154074448562325-0.webp",
+        "caption": "🇨🇴🔥 ¡DESDE LA CIUDAD DE LA ETERNA PRIMAVERA!\n\nConfirmada para el BACHATA SOCIAL CONGRESS 2027…\n\n👑 PAOLA 👑\n\nDirectamente desde Medellín, llega una gran representante del talento colombiano a nivel internacional, quien nos estará acompañando con su estilo, elegancia, personalidad y muchísimo conocimiento por compartir. 💃🏻✨\n\nEstamos felices de contar con su talento y seguir impulsando a los artistas colombianos que dejan en alto el nombre de nuestro país alrededor del mundo.\n\n🇨🇴 MEDELLÍN, COLOMBIA\n\n🎟️ Asegura tu pase y sé parte de esta increíble experiencia internacional.\n\n#BachataSocialCongress #BSC2027 #LadyStyle #BachataColombia #Medellín",
+        "preview": "previews/18154074448562325-0.mp4",
         "slides": null
       },
       {
