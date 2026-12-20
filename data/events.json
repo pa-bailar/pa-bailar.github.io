@@ -412,83 +412,6 @@
     "bar": false
   },
   {
-    "title": "Ritmos Cruzados",
-    "event_type": "workshop",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "Esfera Latina",
-    "venue": "Esfera Latina",
-    "address": null,
-    "area": null,
-    "date": "2026-10-20",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "martes",
-    "start_time": "20:00",
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Estudiantes Esfera",
-        "amount_cop": 10000,
-        "condition": null
-      },
-      {
-        "label": "General",
-        "amount_cop": 20000,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "Mancho Osorio",
-      "Alex Salsita"
-    ],
-    "activities": [
-      "clase de ritmos cruzados"
-    ],
-    "contact": "3135802345",
-    "confidence": "high",
-    "doubts": [
-      "Estilo de salsa específico no especificado"
-    ],
-    "id": "ritmos-cruzados-20-oct",
-    "account": "esferalatinaoficial",
-    "media": [
-      {
-        "post_id": "18026328986860113",
-        "permalink": "https://www.instagram.com/p/DeP18T8pb0G/",
-        "media_type": "IMAGE",
-        "published": "2026-10-10T15:00:23+0000",
-        "flyer": "flyers/18026328986860113-0.webp",
-        "caption": "Dos estilos, una sola clase y mucha energía. 🔥\n\nPrepárate para una clase diferente junto a manchoosorio & alexsalsitaoficial 💥\n\nReserva tu cupo y nos vemos en la pista! 💃🏽🕺🏽",
-        "preview": null,
-        "slides": null
-      },
-      {
-        "post_id": "18109663904592419",
-        "permalink": "https://www.instagram.com/p/Dd4hT0Rx8hD/",
-        "media_type": "IMAGE",
-        "published": "2026-10-06T18:00:06+0000",
-        "flyer": "flyers/18109663904592419-0.webp",
-        "caption": "🔥 MARTES 20 DE OCTUBRE - Dos estilos, una sola clase y mucha energía. 🔥\n\nPrepárate para una clase diferente junto a manchoosorio & alexsalsitaoficial 💥\n\nReserva tu cupo y nos vemos en la pista! 💃🏽🕺🏽",
-        "preview": null,
-        "slides": null
-      },
-      {
-        "post_id": "18112581790860968",
-        "permalink": "https://www.instagram.com/p/DdwoUWYDUwb/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-09-26T18:00:04+0000",
-        "flyer": "flyers/18112581790860968-1.webp",
-        "caption": "🔥 OCTUBRE SE VIVE EN ESFERA LATINA 🔥\n\nUn mes para aprender, entrenar, disfrutar y, sobre todo… BAILAR. 💃🕺\n\nEscríbenos para más información y reservas\n\n📱3135802345",
-        "preview": null,
-        "slides": 2
-      }
-    ],
-    "bar": false
-  },
-  {
     "title": "Los Miércoles son de Tango",
     "event_type": "party",
     "is_recurring": false,
@@ -29011,6 +28934,16 @@
     "account": "galeriacafelibro",
     "media": [
       {
+        "post_id": "17971865124078488",
+        "permalink": "https://www.instagram.com/p/DhJBIqssTZx/",
+        "media_type": "IMAGE",
+        "published": "2026-12-19T18:57:03+0000",
+        "flyer": "flyers/17971865124078488-0.webp",
+        "caption": "¡HOY ES LA NOCHE DE LOS MELÓDICOS! 💃🏻🎶🔥\n\nEsta noche nos vemos en Galería Café Libro para cantar, bailar y disfrutar de todos esos clásicos que nos encantan. ❤️\n\n🚨 ¡ÚLTIMAS ENTRADAS DISPONIBLES!\n\nNo te quedes por fuera de esta noche. ¡Consigue tus boletas y nos vemos en la pista!\n\n🎟️ Informes y reservas:\n📲 317 660 8742\n📲 300 648 0085\n☎️ 601 285 1794\n\n📍 Galería Café Libro – Parque de la 93.",
+        "preview": null,
+        "slides": null
+      },
+      {
         "post_id": "18660122659057111",
         "permalink": "https://www.instagram.com/p/DhA49vgI0J7/",
         "media_type": "CAROUSEL_ALBUM",
@@ -29184,7 +29117,9 @@
     "artists": [
       "Radio Bembé"
     ],
-    "activities": [],
+    "activities": [
+      "música en vivo"
+    ],
     "contact": "@casaquiebracanto",
     "confidence": "high",
     "doubts": [
@@ -29201,6 +29136,16 @@
         "published": "2026-12-15T15:13:11+0000",
         "flyer": "flyers/18125131123991908-0.webp",
         "caption": "Cerramos el año con buena salsa y la mejor energía quiebracombo y radiobembeofficial",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18010225374002105",
+        "permalink": "https://www.instagram.com/reel/DhKGdjgEcIr/",
+        "media_type": "VIDEO",
+        "published": "2026-12-20T04:59:52+0000",
+        "flyer": "flyers/18010225374002105-0.webp",
+        "caption": "Llego radiobembeofficial a despedir el año",
         "preview": null,
         "slides": null
       }
@@ -29283,6 +29228,16 @@
     "id": "tardeo-de-bulevar-19-dic",
     "account": "bulevarsalsabar",
     "media": [
+      {
+        "post_id": "18476064127189474",
+        "permalink": "https://www.instagram.com/reel/DhI3D8JAuwp/",
+        "media_type": "VIDEO",
+        "published": "2026-12-19T17:28:26+0000",
+        "flyer": "flyers/18476064127189474-0.webp",
+        "caption": "Este es el Tardeo de Bulevar a cielo abierto ❤️‍🔥✨ \n\nDesde la 1PM hasta las 6PM\nBULEVAR ROOFTOP\n📍Carrera 13 # 82 - 37",
+        "preview": "previews/18476064127189474-0.mp4",
+        "slides": null
+      },
       {
         "post_id": "18004599192104879",
         "permalink": "https://www.instagram.com/reel/Dg8Gh9YgN1F/",
