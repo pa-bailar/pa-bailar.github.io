@@ -68,70 +68,6 @@
     "bar": false
   },
   {
-    "title": "Taller Breakin, con Rudolf Laban",
-    "event_type": "workshop",
-    "is_recurring": false,
-    "styles": [
-      "urbano"
-    ],
-    "organizer": "La Casona de la Danza",
-    "venue": "La Casona de la Danza",
-    "address": "Cra 1 No. 17-01",
-    "area": null,
-    "date": "2026-10-14",
-    "end_date": "2026-10-21",
-    "sessions": [
-      {
-        "date": "2026-10-14",
-        "start_time": "16:00",
-        "end_time": "18:00"
-      },
-      {
-        "date": "2026-10-21",
-        "start_time": "16:00",
-        "end_time": "18:00"
-      }
-    ],
-    "weekday": "miércoles",
-    "start_time": "16:00",
-    "end_time": "18:00",
-    "prices": [],
-    "artists": [],
-    "activities": [
-      "taller"
-    ],
-    "contact": "www.danzaenlaciudad.gov.co",
-    "confidence": "high",
-    "doubts": [
-      "sin precio explícito"
-    ],
-    "id": "taller-breakin-con-rudolf-laban-14-oct",
-    "account": "danzaenlaciudad",
-    "media": [
-      {
-        "post_id": "18130009276722897",
-        "permalink": "https://www.instagram.com/p/Dek4LQFEVc6/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-10-17T01:00:04+0000",
-        "flyer": "flyers/18130009276722897-1.webp",
-        "caption": "En el marco de #HipHopAlParque2026, la Franja Académica de Danza abre espacios para explorar las danzas urbanas desde la técnica, la creatividad y el intercambio de saberes. 💥\n\n💃 Female Dancehall: la feminidad en lo urbano\nUna experiencia para explorar la musicalidad, el groove, la coordinación y la presencia escénica, reconociendo la identidad, la fuerza y la expresión de los cuerpos femeninos y disidentes.\n\n🤸 Breakin, con Rudolf Laban\nUn encuentro entre el breaking y los estudios del movimiento de Rudolf Laban para descubrir nuevas dinámicas, intenciones y calidades corporales desde la danza urbana.\n\n🎧 DJs Breakin: Each One, Teach One Vol. 2\nUn espacio para aprender sobre mezcla, scratch, beat juggling y gramática musical, conectando el sonido con el movimiento y la energía de las batallas de breaking.\n\n📍 La Casona de la Danza (carrera 1 n.º 17-01).\n\n📅 Female Dancehall: 19, 20 y 21 de octubre | 2 p.m. a 4 p.m.\n📅 Breakin, con Rudolf Laban: 21 de octubre | 4 p.m. a 6 p.m.\n📅 DJs Breakin: Each One, Teach One Vol. 2: 22 y 23 de octubre | 6 p.m. a 9 p.m.\n\n📝 ¡Recuerde que los talleres requieren inscripción previa!\n\nLink en la bio.\n\n #DeLaEsquinaAlParque #BogotáMiCiudadMiCasa",
-        "preview": null,
-        "slides": 3
-      },
-      {
-        "post_id": "18380887969228934",
-        "permalink": "https://www.instagram.com/p/Dd92TeoCUUO/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-10-01T21:13:19+0000",
-        "flyer": "flyers/18380887969228934-4.webp",
-        "caption": "Octubre trae nuevas formas de moverse, sentir y crear. ✨\r\n\r\nEn La Casona de la Danza, el cuerpo es la puerta de entrada a experiencias que invitan a explorar el movimiento, despertar la imaginación y encontrarse con otras personas a través de la danza. 💫\r\n\r\nEste mes, déjese sorprender por una programación pensada para experimentar, aprender y disfrutar el movimiento desde diferentes perspectivas. Talleres, encuentros y experiencias donde cada paso puede convertirse en una nueva manera de expresarse. 🌿\r\n\r\nHaga una pausa, escuche su cuerpo y anímese a descubrir todo lo que puede pasar cuando el movimiento toma el espacio. 💃🕺\r\n\r\n📍 Deslice y explore la programación de octubre.\r\n\r\n#CasonaDeLaDanza #BogotáMiCiudadMiCasa",
-        "preview": null,
-        "slides": 19
-      }
-    ],
-    "bar": false
-  },
-  {
     "title": "Taller de salsa caleña",
     "event_type": "workshop",
     "is_recurring": false,
@@ -195,60 +131,6 @@
         "caption": "Si quieres entender mejor la salsa caleña, este video es para ti 🔥\n\n📅 17, 18, 24 y 25 de octubre\n🕦 11:30 a. m. a 1:30 p. m.\n📍 Bogotá Dance Club\n💰 Inversión: $260.000\n\n¿Te gustaría ser parte de esta nueva edición? 🔥🕺💛\nComenta 👇🏻👇🏻👇🏻\n\n#aprenderabailar #salsa #salsadancing #salsacaleña #dancereels",
         "preview": "previews/18076363700727121-0.mp4",
         "slides": null
-      }
-    ],
-    "bar": false
-  },
-  {
-    "title": "Taller Female Dancehall: La feminidad en lo urbano",
-    "event_type": "workshop",
-    "is_recurring": false,
-    "styles": [
-      "dancehall",
-      "urbano"
-    ],
-    "organizer": "La Casona de la Danza",
-    "venue": "La Casona de la Danza",
-    "address": "Cra 1 No. 17-01",
-    "area": null,
-    "date": "2026-10-19",
-    "end_date": "2026-10-21",
-    "sessions": null,
-    "weekday": "lunes",
-    "start_time": "14:00",
-    "end_time": "16:00",
-    "prices": [],
-    "artists": [],
-    "activities": [
-      "taller"
-    ],
-    "contact": "www.danzaenlaciudad.gov.co",
-    "confidence": "high",
-    "doubts": [
-      "sin precio explícito"
-    ],
-    "id": "taller-female-dancehall-la-feminidad-en-lo-urbano-19-oct",
-    "account": "danzaenlaciudad",
-    "media": [
-      {
-        "post_id": "18130009276722897",
-        "permalink": "https://www.instagram.com/p/Dek4LQFEVc6/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-10-17T01:00:04+0000",
-        "flyer": "flyers/18130009276722897-0.webp",
-        "caption": "En el marco de #HipHopAlParque2026, la Franja Académica de Danza abre espacios para explorar las danzas urbanas desde la técnica, la creatividad y el intercambio de saberes. 💥\n\n💃 Female Dancehall: la feminidad en lo urbano\nUna experiencia para explorar la musicalidad, el groove, la coordinación y la presencia escénica, reconociendo la identidad, la fuerza y la expresión de los cuerpos femeninos y disidentes.\n\n🤸 Breakin, con Rudolf Laban\nUn encuentro entre el breaking y los estudios del movimiento de Rudolf Laban para descubrir nuevas dinámicas, intenciones y calidades corporales desde la danza urbana.\n\n🎧 DJs Breakin: Each One, Teach One Vol. 2\nUn espacio para aprender sobre mezcla, scratch, beat juggling y gramática musical, conectando el sonido con el movimiento y la energía de las batallas de breaking.\n\n📍 La Casona de la Danza (carrera 1 n.º 17-01).\n\n📅 Female Dancehall: 19, 20 y 21 de octubre | 2 p.m. a 4 p.m.\n📅 Breakin, con Rudolf Laban: 21 de octubre | 4 p.m. a 6 p.m.\n📅 DJs Breakin: Each One, Teach One Vol. 2: 22 y 23 de octubre | 6 p.m. a 9 p.m.\n\n📝 ¡Recuerde que los talleres requieren inscripción previa!\n\nLink en la bio.\n\n #DeLaEsquinaAlParque #BogotáMiCiudadMiCasa",
-        "preview": null,
-        "slides": 3
-      },
-      {
-        "post_id": "18380887969228934",
-        "permalink": "https://www.instagram.com/p/Dd92TeoCUUO/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-10-01T21:13:19+0000",
-        "flyer": "flyers/18380887969228934-7.webp",
-        "caption": "Octubre trae nuevas formas de moverse, sentir y crear. ✨\r\n\r\nEn La Casona de la Danza, el cuerpo es la puerta de entrada a experiencias que invitan a explorar el movimiento, despertar la imaginación y encontrarse con otras personas a través de la danza. 💫\r\n\r\nEste mes, déjese sorprender por una programación pensada para experimentar, aprender y disfrutar el movimiento desde diferentes perspectivas. Talleres, encuentros y experiencias donde cada paso puede convertirse en una nueva manera de expresarse. 🌿\r\n\r\nHaga una pausa, escuche su cuerpo y anímese a descubrir todo lo que puede pasar cuando el movimiento toma el espacio. 💃🕺\r\n\r\n📍 Deslice y explore la programación de octubre.\r\n\r\n#CasonaDeLaDanza #BogotáMiCiudadMiCasa",
-        "preview": null,
-        "slides": 19
       }
     ],
     "bar": false
@@ -410,227 +292,6 @@
       }
     ],
     "bar": false
-  },
-  {
-    "title": "Los Miércoles son de Tango",
-    "event_type": "party",
-    "is_recurring": false,
-    "styles": [
-      "tango"
-    ],
-    "organizer": "Callejón Salsa & Mecato",
-    "venue": "Callejón Salsa & Mecato",
-    "address": "Calle 12D #3-84",
-    "area": null,
-    "date": "2026-10-21",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "miércoles",
-    "start_time": null,
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Entrada libre",
-        "amount_cop": 0,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "Francisco",
-      "Oscar Rivillas",
-      "Javier y Gina"
-    ],
-    "activities": [
-      "show de baile"
-    ],
-    "contact": "@callejonsalsa",
-    "confidence": "high",
-    "doubts": [
-      "hora de inicio no especificada"
-    ],
-    "id": "los-miercoles-son-de-tango-21-oct",
-    "account": "callejonsalsa",
-    "media": [
-      {
-        "post_id": "17900809557387861",
-        "permalink": "https://www.instagram.com/p/DeshhWoN4OP/",
-        "media_type": "IMAGE",
-        "published": "2026-10-20T00:16:04+0000",
-        "flyer": "flyers/17900809557387861-0.webp",
-        "caption": "Comenzamos con mucha gratitud hacia estos géneros y la tradición que han cuidado por décadas grandes cantineros y cantineras que han liderado verdaderos templos de la música argentina, nuestros miércoles de Tango en Callejón. Los invitados, un verdadero lujo y privilegio, en la selección musical Francisco (el hijo de Marielita) de El Viejo Almacén, y Oscar Rivillas de cafetindebuenos y en el show especial de baile, nada más y nada menos que los inmensos Javier y Gina javierandres_sanchez soyginamedina \nQue la magia de estos grandes impregne el Callejón, y nos dejen la suerte para que todos los miércoles sea un punto de encuentro de los amantes del tango.  Los esperamos a todos, conocedores y curiosos, bailarines profesionales o aprendices, selectores y selectoras con trayectoria o principiantes. La música nos Iguala a todos. Bienvenid@s este miércoles 21 de octubre y todos los miércoles.",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": true
-  },
-  {
-    "title": "Miércoles de salsa en vivo",
-    "event_type": "concert",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "Bilongo",
-    "venue": "Bilongo",
-    "address": null,
-    "area": null,
-    "date": "2026-10-21",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "miércoles",
-    "start_time": null,
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Cover",
-        "amount_cop": 25000,
-        "condition": null
-      }
-    ],
-    "artists": [],
-    "activities": [
-      "salsa en vivo"
-    ],
-    "contact": "@bilongocolombia",
-    "confidence": "medium",
-    "doubts": [
-      "sin hora de inicio"
-    ],
-    "id": "miercoles-de-salsa-en-vivo-21-oct",
-    "account": "bilongocolombia",
-    "media": [
-      {
-        "post_id": "17894197653438041",
-        "permalink": "https://www.instagram.com/p/DeujqNsBBvI/",
-        "media_type": "IMAGE",
-        "published": "2026-10-20T19:13:24+0000",
-        "flyer": "flyers/17894197653438041-0.webp",
-        "caption": "No me mire así que yo me conozco. 👀 Caiga este MIÉRCOLES de salsa en vivo. 💃🏽\n\nCover 25k\nReservas por DM 📩\n\n#SalsaBogotá #SalsaEnBogotá #SalsaYAmor #Bilongo",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": true
-  },
-  {
-    "title": "VideoClass",
-    "event_type": "workshop",
-    "is_recurring": false,
-    "styles": [],
-    "organizer": "Esfera Latina",
-    "venue": "Esfera Latina",
-    "address": null,
-    "area": null,
-    "date": "2026-10-21",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "miércoles",
-    "start_time": "19:00",
-    "end_time": "21:00",
-    "prices": [
-      {
-        "label": "Bailarines Esfera Latina",
-        "amount_cop": 25000,
-        "condition": null
-      },
-      {
-        "label": "General",
-        "amount_cop": 40000,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "Omar Crespo"
-    ],
-    "activities": [
-      "videoclass"
-    ],
-    "contact": "3135802345",
-    "confidence": "high",
-    "doubts": [
-      "Estilo de baile no especificado"
-    ],
-    "id": "videoclass-21-oct",
-    "account": "esferalatinaoficial",
-    "media": [
-      {
-        "post_id": "17911542237516047",
-        "permalink": "https://www.instagram.com/p/Dena3JBkeia/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-10-18T00:41:37+0000",
-        "flyer": "flyers/17911542237516047-0.webp",
-        "caption": "🔥🎥 ¡LLEGA VIDEO CLASS A ESFERA LATINA!\n\nEste 21 de octubre prepárate para vivir una clase increíble junto a Omar Crespo. 🔥💃\n\n📲 Información y reservas: 3135802345\n\n✨ ¡Ven, baila, disfruta y demuestra todo tu talento frente a la cámara!",
-        "preview": null,
-        "slides": 2
-      },
-      {
-        "post_id": "18112581790860968",
-        "permalink": "https://www.instagram.com/p/DdwoUWYDUwb/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-09-26T18:00:04+0000",
-        "flyer": "flyers/18112581790860968-1.webp",
-        "caption": "🔥 OCTUBRE SE VIVE EN ESFERA LATINA 🔥\n\nUn mes para aprender, entrenar, disfrutar y, sobre todo… BAILAR. 💃🕺\n\nEscríbenos para más información y reservas\n\n📱3135802345",
-        "preview": null,
-        "slides": 2
-      }
-    ],
-    "bar": false
-  },
-  {
-    "title": "Clase de baile salsa y bachata",
-    "event_type": "workshop",
-    "is_recurring": false,
-    "styles": [
-      "salsa",
-      "bachata"
-    ],
-    "organizer": "A Seis Manos",
-    "venue": "A Seis Manos",
-    "address": "Calle 22 # 8 - 60",
-    "area": "Centro",
-    "date": "2026-10-21",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "miércoles",
-    "start_time": "19:00",
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Persona",
-        "amount_cop": 25000,
-        "condition": "incluye $5.000 consumibles"
-      },
-      {
-        "label": "Pareja",
-        "amount_cop": 30000,
-        "condition": "sin consumibles"
-      }
-    ],
-    "artists": [
-      "esteban_1024"
-    ],
-    "activities": [
-      "clases de salsa y bachata"
-    ],
-    "contact": "@aseismanos",
-    "confidence": "high",
-    "doubts": [],
-    "id": "clase-de-baile-salsa-y-bachata-21-oct",
-    "account": "aseismanos",
-    "media": [
-      {
-        "post_id": "18115124420018063",
-        "permalink": "https://www.instagram.com/p/Dep5BshNBHT/",
-        "media_type": "IMAGE",
-        "published": "2026-10-18T23:43:44+0000",
-        "flyer": "flyers/18115124420018063-0.webp",
-        "caption": "Miércoles 21 de octubre 7:00 P.M.\n💃🔥 ¡EL CENTRO SE BAILA A RITMO DE SALSA Y BACHATA! 🔥🕺\nSuelta la pena, mueve las caderas y déjate llevar por el ritmo con el mejor profe esteban_1024\n\nVen a aprender, conectar y disfrutar de una noche donde la música, el baile y la buena energía se encuentran. No importa si tienes dos pies izquierdos: ¡aquí vinimos a bailar!\n\n🍹 Clases de salsa y bachata\n🎶 Música, cócteles y buena compañía\n🔥 Happy hour para calentar motores\n\n📍 A Seis Manos Calle 22 # 8 - 60\n Un lugar para bailar, compartir y vivir el Centro de otra manera.\n\n🎟️$25.000 persona ($5.000 consumibles)\n$30.000 pareja (sin consumibles)\n\n¡Tu próximo paso de baile empieza aquí! 💃🕺",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": true
   },
   {
     "title": "Bachata Lady Style",
@@ -30154,6 +29815,131 @@
         "flyer": "flyers/17911548129332106-0.webp",
         "caption": "✨ ¡LLEGÓ EL MOMENTO DE CELEBRAR NUESTRO TALENTO! ✨\n\nCon mucha alegría queremos invitarlos a ser parte de nuestra GRAN CLAUSURA 2026. ❤️‍🔥\n\nSerá una tarde  llena de ritmo, pasión, talento y grandes emociones, donde nuestros bailarines serán los protagonistas y nos demostrarán que cada ensayo, cada esfuerzo y cada paso han valido la pena. 💃🕺\n\nQueremos compartir con ustedes todo lo que hemos construido a través de la danza y celebrar juntos este camino lleno de sueños y aprendizajes.\n\n🎟️ ¡Adquiere tus boletas con anticipación y aprovecha el precio de preventa!\n\n¡Acompáñanos y sé parte de esta gran celebración!\n\nPorque los grandes sueños también se bailan. ✨\n\n #GranClausura2026 \n\n#salsadancing #baile #reelsinstagram",
         "preview": "previews/17911548129332106-0.mp4",
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Intensivo Vacacional The Last Dance 2026",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "salsa en línea",
+      "bachata sensual"
+    ],
+    "organizer": "Esfera Latina",
+    "venue": "Esfera Latina",
+    "address": "Calle 8va Sur # 37 - 42, Segundo Piso",
+    "area": null,
+    "date": "2026-12-21",
+    "end_date": "2026-12-29",
+    "sessions": [
+      {
+        "date": "2026-12-21",
+        "start_time": "19:00",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2026-12-22",
+        "start_time": "19:00",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2026-12-23",
+        "start_time": "19:00",
+        "end_time": "21:00"
+      },
+      {
+        "date": "2026-12-28",
+        "start_time": "19:00",
+        "end_time": "20:30"
+      },
+      {
+        "date": "2026-12-29",
+        "start_time": "19:00",
+        "end_time": "20:30"
+      }
+    ],
+    "weekday": "lunes",
+    "start_time": "19:00",
+    "end_time": "20:30",
+    "prices": [
+      {
+        "label": "1 clase - Estudiantes Esfera Latina",
+        "amount_cop": 25000,
+        "condition": null
+      },
+      {
+        "label": "1 clase - Público General",
+        "amount_cop": 35000,
+        "condition": null
+      },
+      {
+        "label": "2 clases - Estudiantes Esfera Latina",
+        "amount_cop": 45000,
+        "condition": null
+      },
+      {
+        "label": "2 clases - Público General",
+        "amount_cop": 60000,
+        "condition": null
+      },
+      {
+        "label": "3 clases - Estudiantes Esfera Latina",
+        "amount_cop": 65000,
+        "condition": null
+      },
+      {
+        "label": "3 clases - Público General",
+        "amount_cop": 90000,
+        "condition": null
+      },
+      {
+        "label": "4 clases - Estudiantes Esfera Latina",
+        "amount_cop": 85000,
+        "condition": null
+      },
+      {
+        "label": "4 clases - Público General",
+        "amount_cop": 115000,
+        "condition": null
+      },
+      {
+        "label": "Intensivo completo (5 clases) - Estudiantes Esfera Latina",
+        "amount_cop": 100000,
+        "condition": null
+      },
+      {
+        "label": "Intensivo completo (5 clases) - Público General",
+        "amount_cop": 140000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Alex Salsita"
+    ],
+    "activities": [
+      "clase de Salsa ON2 Footwork & Musicalidad",
+      "clase de Bachata Sensual en Pareja",
+      "clase de Crazy Shines Christmas Edition",
+      "clase de Salsa Fusión Pasos Libres",
+      "clase de Salsa Combo Class Last Dance"
+    ],
+    "contact": "WhatsApp 3135802345",
+    "confidence": "high",
+    "doubts": [],
+    "id": "intensivo-vacacional-the-last-dance-2026-21-dic",
+    "account": "esferalatinaoficial",
+    "media": [
+      {
+        "post_id": "17876964045643195",
+        "permalink": "https://www.instagram.com/p/DhLgLcuRXQM/",
+        "media_type": "IMAGE",
+        "published": "2026-12-20T18:03:59+0000",
+        "flyer": "flyers/17876964045643195-0.webp",
+        "caption": "🔥 THE LAST DANCE 2026 | INTENSIVO VACACIONAL\n\n¡El año termina, pero tu baile no!\n\nDespide el 2026 entrenando de la mano de nuestro director general, Alex Salsita, en cinco clases especiales diseñadas para potenciar tu técnica, musicalidad, estilo y expresión corporal.\n\nPuedes elegir tus clases favoritas o vivir la experiencia completa del intensivo.\n\nTarifas especiales para estudiantes de Esfera Latina y público general.\n\n📍 Calle 8va Sur #37-42, segundo piso.\n📲 Reserva tu cupo: 313 580 2345.\n\nActividad independiente de los paquetes regulares de Esfera Latina.\n\n¡Terminemos el año haciendo lo que más nos apasiona: BAILAR!",
+        "preview": null,
         "slides": null
       }
     ],
