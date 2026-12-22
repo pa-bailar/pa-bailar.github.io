@@ -29671,13 +29671,12 @@
     "bar": true
   },
   {
-    "title": "Ven, no tardes tanto (Fiesta Decembrina)",
+    "title": "Ven, no tardes tanto",
     "event_type": "party",
     "is_recurring": false,
     "styles": [
       "salsa",
-      "urbano",
-      "otro"
+      "urbano"
     ],
     "organizer": "El Bochinche Café - Bar",
     "venue": "El Bochinche Café - Bar",
@@ -29691,16 +29690,12 @@
     "end_time": null,
     "prices": [],
     "artists": [],
-    "activities": [
-      "natilla",
-      "buñuelos",
-      "baile"
-    ],
+    "activities": [],
     "contact": "@el_bochinche_cafe_",
     "confidence": "high",
     "doubts": [
-      "sin hora de inicio ni precio",
-      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+      "sin hora de inicio",
+      "sin precio"
     ],
     "id": "ven-no-tardes-tanto-fiesta-decembrina-23-dic",
     "account": "el_bochinche_cafe_",
@@ -30060,14 +30055,10 @@
     "artists": [
       "Real Charanga"
     ],
-    "activities": [
-      "música en vivo"
-    ],
-    "contact": "WhatsApp 313 830 8844",
+    "activities": [],
+    "contact": "WhatsApp 3138308844",
     "confidence": "high",
-    "doubts": [
-      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
-    ],
+    "doubts": [],
     "id": "real-charanga-26-dic",
     "account": "salsacamaraoficial",
     "media": [
@@ -30104,14 +30095,12 @@
     "end_time": null,
     "prices": [],
     "artists": [],
-    "activities": [
-      "baile"
-    ],
+    "activities": [],
     "contact": "@el_bochinche_cafe_",
     "confidence": "high",
     "doubts": [
-      "sin hora de inicio ni precio",
-      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+      "sin hora de inicio",
+      "sin precio"
     ],
     "id": "la-ultima-y-nos-vamos-30-dic",
     "account": "el_bochinche_cafe_",
@@ -30521,14 +30510,12 @@
     "end_time": null,
     "prices": [],
     "artists": [],
-    "activities": [
-      "baile"
-    ],
+    "activities": [],
     "contact": "@el_bochinche_cafe_",
     "confidence": "high",
     "doubts": [
-      "sin hora de inicio ni precio",
-      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+      "sin hora de inicio",
+      "sin precio"
     ],
     "id": "noche-de-salsa-fiesta-de-ano-nuevo-31-dic",
     "account": "el_bochinche_cafe_",
@@ -30622,8 +30609,8 @@
     "is_recurring": false,
     "styles": [
       "salsa",
-      "otro",
-      "dancehall"
+      "dancehall",
+      "otro"
     ],
     "organizer": "El Bochinche Café - Bar",
     "venue": "El Bochinche Café - Bar",
@@ -30637,15 +30624,13 @@
     "end_time": null,
     "prices": [],
     "artists": [],
-    "activities": [
-      "baile"
-    ],
+    "activities": [],
     "contact": "@el_bochinche_cafe_",
-    "confidence": "low",
+    "confidence": "high",
     "doubts": [
-      "contradicción en el día de la semana entre imágenes (jueves vs sábado)",
-      "sin hora de inicio ni precio",
-      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+      "discrepancia de día de la semana entre imagen 0 (jueves) e imagen 2 (sábado)",
+      "sin hora de inicio",
+      "sin precio"
     ],
     "id": "fiesta-de-regreso-salsa-cumbia-dancehall-7-ene",
     "account": "el_bochinche_cafe_",
