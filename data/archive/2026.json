@@ -7032,6 +7032,60 @@
     "bar": false
   },
   {
+    "title": "Taller Acrobalance desde el acroyoga",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "otro"
+    ],
+    "organizer": "La Casona de la Danza",
+    "venue": "La Casona de la Danza",
+    "address": "Cra 1 No. 17-01",
+    "area": null,
+    "date": "2026-10-20",
+    "end_date": "2026-10-22",
+    "sessions": [
+      {
+        "date": "2026-10-20",
+        "start_time": "14:00",
+        "end_time": "16:00"
+      },
+      {
+        "date": "2026-10-22",
+        "start_time": "14:00",
+        "end_time": "16:00"
+      }
+    ],
+    "weekday": "martes",
+    "start_time": "14:00",
+    "end_time": "16:00",
+    "prices": [],
+    "artists": [],
+    "activities": [
+      "taller"
+    ],
+    "contact": "www.danzaenlaciudad.gov.co",
+    "confidence": "high",
+    "doubts": [
+      "sin precio explícito"
+    ],
+    "id": "taller-fenomenologia-sueno-y-luego-produzco-20-oct",
+    "account": "danzaenlaciudad",
+    "media": [
+      {
+        "post_id": "18380887969228934",
+        "permalink": "https://www.instagram.com/p/Dd92TeoCUUO/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-01T21:13:19+0000",
+        "flyer": "archive/flyers/18380887969228934-9.webp",
+        "caption": "Octubre trae nuevas formas de moverse, sentir y crear. ✨\r\n\r\nEn La Casona de la Danza, el cuerpo es la puerta de entrada a experiencias que invitan a explorar el movimiento, despertar la imaginación y encontrarse con otras personas a través de la danza. 💫\r\n\r\nEste mes, déjese sorprender por una programación pensada para experimentar, aprender y disfrutar el movimiento desde diferentes perspectivas. Talleres, encuentros y experiencias donde cada paso puede convertirse en una nueva manera de expresarse. 🌿\r\n\r\nHaga una pausa, escuche su cuerpo y anímese a descubrir todo lo que puede pasar cuando el movimiento toma el espacio. 💃🕺\r\n\r\n📍 Deslice y explore la programación de octubre.\r\n\r\n#CasonaDeLaDanza #BogotáMiCiudadMiCasa",
+        "preview": null,
+        "slides": 19
+      }
+    ],
+    "bar": false
+  },
+  {
     "title": "Ritmos Cruzados",
     "event_type": "workshop",
     "is_recurring": false,
@@ -7323,6 +7377,291 @@
         "published": "2026-09-26T18:00:04+0000",
         "flyer": "archive/flyers/18112581790860968-1.webp",
         "caption": "🔥 OCTUBRE SE VIVE EN ESFERA LATINA 🔥\n\nUn mes para aprender, entrenar, disfrutar y, sobre todo… BAILAR. 💃🕺\n\nEscríbenos para más información y reservas\n\n📱3135802345",
+        "preview": null,
+        "slides": 2
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Enrique Barrios & Gerband Latin Group",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Galería Café Libro",
+    "venue": "Galería Café Libro Parque 93",
+    "address": "Cra. 11A #93-42",
+    "area": "Parque 93",
+    "date": "2026-10-22",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": null,
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 20000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Enrique Barrios",
+      "Gerband Latin Group"
+    ],
+    "activities": [
+      "salsa en vivo",
+      "música en vivo"
+    ],
+    "contact": "@galeriacafelibro",
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio"
+    ],
+    "id": "celebrando-40-anos-de-trayectoria-enrique-barrios-22-oct",
+    "account": "galeriacafelibro",
+    "media": [
+      {
+        "post_id": "18142046725721585",
+        "permalink": "https://www.instagram.com/p/Det1kJqjAUN/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-20T12:30:02+0000",
+        "flyer": "archive/flyers/18142046725721585-6.webp",
+        "caption": "Semana de salsa, son y rumba de martes a sábado🔥💿 \n\n🎺Nuestro escenario se ilumina con las mejores orquestas capitalinas esta semana: clandelsolar gerband.latingroup enriquebarriosg tumbaque_ \n\n💃 Clases de baile miércoles y jueves en Parque 93, y jueves en Palermo 👌🏻\n\nLa mejor rumba con nuestros djs residentes 🎧 y todo el ambiente Caribe para bailar, tomar unos buenos tragos y disfrutar de nuestro restaurante toda la noche 🥂\n\n¡Nos vemos por aquí! ✨\n\n➡️ Entradas y reservas en galeriacafelibro.com.co \n3176608742 / DM\n\n#galeriacafelibro #salsa #salsaenbogotá",
+        "preview": null,
+        "slides": 11
+      },
+      {
+        "post_id": "18098327756083808",
+        "permalink": "https://www.instagram.com/p/Deot953sv4u/",
+        "media_type": "IMAGE",
+        "published": "2026-10-18T14:30:06+0000",
+        "flyer": "archive/flyers/18098327756083808-0.webp",
+        "caption": "Este jueves te traemos una rumba irrepetible con gerband.latingroup y la voz del gran enriquebarriosg como artista invitado de la noche🎙️ \n\nTributo a los grandes soneros de la salsa y noche de grandes clásicos🌟 ¡Ven a disfrutar la mejor rumba con música en vivo!\n\nLa cita es en Galería Café Libro 93\n✨Las entradas están a la venta en galeriacafelibro.com.co 🎟️",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18077925755706373",
+        "permalink": "https://www.instagram.com/p/DeE-Oo0seCp/",
+        "media_type": "IMAGE",
+        "published": "2026-10-04T15:39:06+0000",
+        "flyer": "archive/flyers/18077925755706373-0.webp",
+        "caption": "Celebrando una vida de salsa 🌟 Llega Enrique Barrios junto a gerbandlatingroup con lo mejor de su repertorio y todo el poder de la salsa en vivo. \n\nColombia y Venezuela unidos en tarima 🇻🇪🇨🇴\n\nLa cita es este jueves, 22 de octubre, en Galeria Café Libro sede Parque 93.\n\n🎟️ $20k\n📍 Cra 11A#93-42",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18075504902737968",
+        "permalink": "https://www.instagram.com/reel/DeaetXnMksq/",
+        "media_type": "VIDEO",
+        "published": "2026-10-13T00:05:46+0000",
+        "flyer": "archive/flyers/18075504902737968-0.webp",
+        "caption": "Una noche para vivir la salsa como se debe. 🔥🎶\n\nEste jueves 22 de octubre, Enrique Barrios llega a Galería Café Libro junto a gerbandlatingroup para poner a bailar Parque 93 con una noche llena de sabor, música en vivo y grandes clásicos.\n\n🎶 Salsa en vivo, buena música y una noche para bailar sin parar.\n\n📍 Galería Café Libro Parque 93\nCra. 11A #93-42\n🎟️ Entrada: $20.000\n\nNos vemos en la pista. 💃🏽🕺🏽",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Párchate Bailando Salsa",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Salsa y Son",
+    "venue": "Salsa y Son",
+    "address": "Cra. 14A #82-87",
+    "area": "Zona T",
+    "date": "2026-10-22",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [
+      "Mali Bullet"
+    ],
+    "activities": [
+      "clase de salsa"
+    ],
+    "contact": "WhatsApp 322 728 3910",
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio",
+      "sin precio"
+    ],
+    "id": "parchate-bailando-salsa-22-oct",
+    "account": "salsaysonoficial",
+    "media": [
+      {
+        "post_id": "18131083546764404",
+        "permalink": "https://www.instagram.com/p/DeigSkah2b0/",
+        "media_type": "IMAGE",
+        "published": "2026-10-16T02:53:13+0000",
+        "flyer": "archive/flyers/18131083546764404-0.webp",
+        "caption": "✨💃 ¡BOGOTÁ, PÁRCHATE BAILANDO SALSA! 🔥\n\nEste jueves 22 de octubre, Salsa y Son se convierte en el punto de encuentro para los amantes del baile, el sabor y la buena rumba. ❤️‍🔥\n\n💃 Aprende, disfruta y déjate llevar por el ritmo junto a la profe Mali_bullet.\n\n🍸 CÓCTELES 2x1 para brindar y disfrutar la noche como se debe.\n\n📍 Salsa y Son — Zona T, Bogotá\n📌 Cra. 14A #82-87\n📲 Reservas: 322 728 3910\n\nEtiqueta a tu parche salsero y nos vemos en la pista. 🔥\n\n#SalsaYSon #ParchateBailandoSalsa #SalsaEnBogotá #ZonaT JuevesDeSalsa",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18477036196112927",
+        "permalink": "https://www.instagram.com/reel/Deu45n1s85_/",
+        "media_type": "VIDEO",
+        "published": "2026-10-20T22:19:11+0000",
+        "flyer": "archive/flyers/18477036196112927-0.webp",
+        "caption": "🔥 OCTUBRE SE VIVE EN SALSA Y SON 🔥\n\n¡Prográmate y prepárate para un mes lleno de ritmo, sabor y noches inolvidables! 💃🏻🕺🏻\n\n📅 22 DE OCTUBRE: Clases de baile 💃\n🎤 24 DE OCTUBRE: Argy Gómez\n🎃 31 DE OCTUBRE: ¡Una noche de Halloween que no te puedes perder!\n\n✨ La música, el baile y la mejor energía te esperan en Salsa y Son.\n\n📲 Reserva tu mesa con anticipación y vive cada fecha como se merece.\n\n📍 Salsa y Son, Bogotá\n🥂 ¡Tu próximo gran plan está aquí!\n\n#SalsaYSon #PrográmateEnOctubre #BogotáNocturna #Salsa #AgendaDeOctubre",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Tributo a Bob Marley",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "otro"
+    ],
+    "organizer": "El Bochinche",
+    "venue": "El Bochinche",
+    "address": null,
+    "area": null,
+    "date": "2026-10-22",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [],
+    "activities": [],
+    "contact": "@el_bochinche_cafe_",
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio",
+      "sin precio"
+    ],
+    "id": "tributo-a-bob-marley-22-oct",
+    "account": "el_bochinche_cafe_",
+    "media": [
+      {
+        "post_id": "18118313924044117",
+        "permalink": "https://www.instagram.com/p/DehvTBfCVxy/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-15T19:44:45+0000",
+        "flyer": "archive/flyers/18118313924044117-1.webp",
+        "caption": "Octubre es el mes para sacar tus múltiples personalidades y El Bochi se disfrazará de muchas cosas: de rockera, de reguee y de perreadora 🔥 no te pierdas ninguno de estos tres eventos que mostrarán lo multifacéticas que podemos ser ✨\n\nToda la información de cada evento la puedes encontrar en nuestro feed",
+        "preview": null,
+        "slides": 2
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Jueves de Son Gozón: Güije & Su Combo",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "son"
+    ],
+    "organizer": "Salsa Camará",
+    "venue": "Salsa Camará",
+    "address": "Carrera 11 #70A - 22",
+    "area": null,
+    "date": "2026-10-22",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": "16:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Aporte cultural",
+        "amount_cop": 15000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Güije & Su Combo"
+    ],
+    "activities": [
+      "música en vivo"
+    ],
+    "contact": "WhatsApp 313 830 8844",
+    "confidence": "high",
+    "doubts": [],
+    "id": "jueves-de-son-gozon-guije-su-combo-22-oct",
+    "account": "salsacamaraoficial",
+    "media": [
+      {
+        "post_id": "17920212738242048",
+        "permalink": "https://www.instagram.com/p/DesMQG2FZXf/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-19T21:10:10+0000",
+        "flyer": "archive/flyers/17920212738242048-0.webp",
+        "caption": "Conoce nuestro repertorio salsero de este fin de semana\n\n📆 Jueves 22 de Octubre\n🎺 Güije y su combo\n🎟️ Aporte cultural: 15K\n\n📆 Sábado de 24 de Octubre\n🎺 Sonora Extrema\n🎟️ Aporte cultural: 20K\n\n⏳ Desde las 4 PM\n📍 Carrera 11 #70A-22\n📲 Reserva por WhatsApp: 313 830 8844",
+        "preview": null,
+        "slides": 4
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Pop Up Class con Andrea",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "urbano"
+    ],
+    "organizer": "Danceholic Project",
+    "venue": "Danceholic Project",
+    "address": "Calle 57 # 13-76",
+    "area": "Chapinero",
+    "date": "2026-10-22",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": "18:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "General",
+        "amount_cop": 35000,
+        "condition": null
+      },
+      {
+        "label": "Afiliados",
+        "amount_cop": 0,
+        "condition": "afiliados a Danceholic Project con carnet"
+      }
+    ],
+    "artists": [
+      "andreeaaa.av"
+    ],
+    "activities": [
+      "pop up class"
+    ],
+    "contact": "@andreeaaa.av",
+    "confidence": "high",
+    "doubts": [],
+    "id": "pop-up-class-con-andrea-22-oct",
+    "account": "danceholicproject",
+    "media": [
+      {
+        "post_id": "18491585851128472",
+        "permalink": "https://www.instagram.com/p/DeuPqdHkV04/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-20T16:18:27+0000",
+        "flyer": "archive/flyers/18491585851128472-0.webp",
+        "caption": "POP UP CLASS 🔥 \n\nContinuamos con más sorpresas en la mansión, para este JUEVES 22 DE OCTUBRE tenemos como invitada Especial a andreeaaa.av desde Cali 🇨🇴 quien estará nuevamente con nosotros compartiendo un poco de su conocimiento y experiencia en la Mansión 🔥\n\nFECHA: JUEVES 22 DE OCTUBRE \nHORA: 6:00PM\nVALOR : 35K\nLUGAR: DANCEHOLIC PROJECT ( Calle 57 13 76\nChapinero\nPOST: para las personas afiliadas a Danceholic Project, esta clase no tiene ningún costo adicional (se cuenta como una clase con el carnet)\nEs importante reservar para la clase !\nworkshop danceholicproject \n\nDesign : jaydanceholic\n#danceholicproject #popupclass #choreo",
         "preview": null,
         "slides": 2
       }
