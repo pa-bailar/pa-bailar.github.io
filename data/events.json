@@ -29994,6 +29994,54 @@
     "bar": true
   },
   {
+    "title": "Ven, no tardes tanto (Fiesta Decembrina)",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "urbano",
+      "otro"
+    ],
+    "organizer": "El Bochinche Café - Bar",
+    "venue": "El Bochinche Café - Bar",
+    "address": null,
+    "area": null,
+    "date": "2026-12-23",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "miércoles",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [],
+    "activities": [
+      "natilla",
+      "buñuelos",
+      "baile"
+    ],
+    "contact": "@el_bochinche_cafe_",
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio ni precio",
+      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+    ],
+    "id": "ven-no-tardes-tanto-fiesta-decembrina-23-dic",
+    "account": "el_bochinche_cafe_",
+    "media": [
+      {
+        "post_id": "18029247545937319",
+        "permalink": "https://www.instagram.com/p/DhOqqbFgQFN/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-21T23:32:52+0000",
+        "flyer": "flyers/18029247545937319-1.webp",
+        "caption": "Si pensabas quedarte en casa esperando que termine el año…🙂‍↔️\n tenemos malas noticias 😮‍💨💅🏽.\n\n⭐️En El Bochinche todavía hay salsa, cumbia, baile y razones de sobra para perder la compostura.\n🔥 23, 26, 30 y 31 de diciembre; regresamos el  7 de enero recargadxs con el mismo sabor.\n\n¡Las últimas fiestas están servidas y tú tienes que estar en la pista!",
+        "preview": null,
+        "slides": 3
+      }
+    ],
+    "bar": true
+  },
+  {
     "title": "Grandes Noches - Navidad Salsera",
     "event_type": "party",
     "is_recurring": false,
@@ -30278,6 +30326,51 @@
         "caption": "Cena de Navidad en Casa de citas ✨🍷🎄\n24 DE DICIEMBRE \n- Cóctel de bienvenida \n- Entrada, plato especial, bebida y postre\n- Menú infantil \nMúsica en Vivo 💃🏽🎶🪇\n¡Te esperamos!\n.\n#Cena #Bogota #lacandelaria #navidad #nochebuena",
         "preview": null,
         "slides": 2
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "La última y nos vamos",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "urbano"
+    ],
+    "organizer": "El Bochinche Café - Bar",
+    "venue": "El Bochinche Café - Bar",
+    "address": null,
+    "area": null,
+    "date": "2026-12-30",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "miércoles",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [],
+    "activities": [
+      "baile"
+    ],
+    "contact": "@el_bochinche_cafe_",
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio ni precio",
+      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+    ],
+    "id": "la-ultima-y-nos-vamos-30-dic",
+    "account": "el_bochinche_cafe_",
+    "media": [
+      {
+        "post_id": "18029247545937319",
+        "permalink": "https://www.instagram.com/p/DhOqqbFgQFN/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-21T23:32:52+0000",
+        "flyer": "flyers/18029247545937319-1.webp",
+        "caption": "Si pensabas quedarte en casa esperando que termine el año…🙂‍↔️\n tenemos malas noticias 😮‍💨💅🏽.\n\n⭐️En El Bochinche todavía hay salsa, cumbia, baile y razones de sobra para perder la compostura.\n🔥 23, 26, 30 y 31 de diciembre; regresamos el  7 de enero recargadxs con el mismo sabor.\n\n¡Las últimas fiestas están servidas y tú tienes que estar en la pista!",
+        "preview": null,
+        "slides": 3
       }
     ],
     "bar": true
@@ -30646,6 +30739,50 @@
     "bar": true
   },
   {
+    "title": "Noche de Salsa (Fiesta de Año Nuevo)",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "El Bochinche Café - Bar",
+    "venue": "El Bochinche Café - Bar",
+    "address": null,
+    "area": null,
+    "date": "2026-12-31",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [],
+    "activities": [
+      "baile"
+    ],
+    "contact": "@el_bochinche_cafe_",
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio ni precio",
+      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+    ],
+    "id": "noche-de-salsa-fiesta-de-ano-nuevo-31-dic",
+    "account": "el_bochinche_cafe_",
+    "media": [
+      {
+        "post_id": "18029247545937319",
+        "permalink": "https://www.instagram.com/p/DhOqqbFgQFN/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-21T23:32:52+0000",
+        "flyer": "flyers/18029247545937319-2.webp",
+        "caption": "Si pensabas quedarte en casa esperando que termine el año…🙂‍↔️\n tenemos malas noticias 😮‍💨💅🏽.\n\n⭐️En El Bochinche todavía hay salsa, cumbia, baile y razones de sobra para perder la compostura.\n🔥 23, 26, 30 y 31 de diciembre; regresamos el  7 de enero recargadxs con el mismo sabor.\n\n¡Las últimas fiestas están servidas y tú tienes que estar en la pista!",
+        "preview": null,
+        "slides": 3
+      }
+    ],
+    "bar": true
+  },
+  {
     "title": "Semana de Entrenamiento",
     "event_type": "workshop",
     "is_recurring": false,
@@ -30714,6 +30851,53 @@
       }
     ],
     "bar": false
+  },
+  {
+    "title": "Fiesta de Regreso (Salsa, Cumbia, Dancehall)",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "otro",
+      "dancehall"
+    ],
+    "organizer": "El Bochinche Café - Bar",
+    "venue": "El Bochinche Café - Bar",
+    "address": null,
+    "area": null,
+    "date": "2027-01-07",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [],
+    "activities": [
+      "baile"
+    ],
+    "contact": "@el_bochinche_cafe_",
+    "confidence": "low",
+    "doubts": [
+      "contradicción en el día de la semana entre imágenes (jueves vs sábado)",
+      "sin hora de inicio ni precio",
+      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+    ],
+    "id": "fiesta-de-regreso-salsa-cumbia-dancehall-7-ene",
+    "account": "el_bochinche_cafe_",
+    "media": [
+      {
+        "post_id": "18029247545937319",
+        "permalink": "https://www.instagram.com/p/DhOqqbFgQFN/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-21T23:32:52+0000",
+        "flyer": "flyers/18029247545937319-2.webp",
+        "caption": "Si pensabas quedarte en casa esperando que termine el año…🙂‍↔️\n tenemos malas noticias 😮‍💨💅🏽.\n\n⭐️En El Bochinche todavía hay salsa, cumbia, baile y razones de sobra para perder la compostura.\n🔥 23, 26, 30 y 31 de diciembre; regresamos el  7 de enero recargadxs con el mismo sabor.\n\n¡Las últimas fiestas están servidas y tú tienes que estar en la pista!",
+        "preview": null,
+        "slides": 3
+      }
+    ],
+    "bar": true
   },
   {
     "title": "Taller de Heels - Carolina Bonilla",
