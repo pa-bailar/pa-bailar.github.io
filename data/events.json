@@ -29671,49 +29671,6 @@
     "bar": true
   },
   {
-    "title": "Ven, no tardes tanto",
-    "event_type": "party",
-    "is_recurring": false,
-    "styles": [
-      "salsa",
-      "urbano"
-    ],
-    "organizer": "El Bochinche Café - Bar",
-    "venue": "El Bochinche Café - Bar",
-    "address": null,
-    "area": null,
-    "date": "2026-12-23",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "miércoles",
-    "start_time": null,
-    "end_time": null,
-    "prices": [],
-    "artists": [],
-    "activities": [],
-    "contact": "@el_bochinche_cafe_",
-    "confidence": "high",
-    "doubts": [
-      "sin hora de inicio",
-      "sin precio"
-    ],
-    "id": "ven-no-tardes-tanto-fiesta-decembrina-23-dic",
-    "account": "el_bochinche_cafe_",
-    "media": [
-      {
-        "post_id": "18029247545937319",
-        "permalink": "https://www.instagram.com/p/DhOqqbFgQFN/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-12-21T23:32:52+0000",
-        "flyer": "flyers/18029247545937319-1.webp",
-        "caption": "Si pensabas quedarte en casa esperando que termine el año…🙂‍↔️\n tenemos malas noticias 😮‍💨💅🏽.\n\n⭐️En El Bochinche todavía hay salsa, cumbia, baile y razones de sobra para perder la compostura.\n🔥 23, 26, 30 y 31 de diciembre; regresamos el  7 de enero recargadxs con el mismo sabor.\n\n¡Las últimas fiestas están servidas y tú tienes que estar en la pista!",
-        "preview": null,
-        "slides": 3
-      }
-    ],
-    "bar": true
-  },
-  {
     "title": "Grandes Noches - Navidad Salsera",
     "event_type": "party",
     "is_recurring": false,
@@ -29779,6 +29736,71 @@
         "caption": "SORTEO NAVIDAD SALSERA 💃🏻🕺🏻\nEn 38 años la pista de Salsa Camará ha visto de todo… ¡y queremos leer tu historia!\n\nPara participar:\n1️⃣ Sigue a salsacamaraoficial \n2️⃣ Cuéntanos en los comentarios tu experiencia más creativa, curiosa o chévere en Salsa Camará o bailando salsa\nLa historia más sabrosa se gana NOCHE DE RUMBA TODO INCLUÍDO PARA TI Y TU ACOMPAÑANTE 🎁\n\n🎉 Grandes noches: miércoles 23 y 30 de diciembre\n\n⏳ Desde las 4 PM\n📍 Carrera 11 #70A-22\n📲 Reserva por WhatsApp: 313 830 8844\n\n#diciembresabroso #salsacamará #rumbaysalsa #sorteonavideño",
         "preview": "previews/18023801894957206-0.mp4",
         "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Ven, no tardes tanto",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "urbano"
+    ],
+    "organizer": "El Bochinche Café - Bar",
+    "venue": "El Bochinche Café - Bar",
+    "address": "Calle 22 # 01 - 26",
+    "area": null,
+    "date": "2026-12-23",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "miércoles",
+    "start_time": "19:30",
+    "end_time": "02:50",
+    "prices": [
+      {
+        "label": "Entrada Libre",
+        "amount_cop": 0,
+        "condition": null
+      }
+    ],
+    "artists": [],
+    "activities": [
+      "natilla",
+      "buñuelos",
+      "baile de salsa",
+      "baile de reggaetón",
+      "clásicos decembrinos"
+    ],
+    "contact": "@el_bochinche_cafe_",
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio",
+      "sin precio"
+    ],
+    "id": "ven-no-tardes-tanto-fiesta-decembrina-23-dic",
+    "account": "el_bochinche_cafe_",
+    "media": [
+      {
+        "post_id": "18118644011328538",
+        "permalink": "https://www.instagram.com/p/DhQy9umH34P/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-22T19:23:53+0000",
+        "flyer": "flyers/18118644011328538-0.webp",
+        "caption": "El Bochinche es un lugar de fiesta, baile, encuentros, reflexiones y alegrías. Pero, sobre todo, somos un lugar que se construye con quienes nos visitan, con quienes vuelven y quienes hacen de este espacio también su casa. ❤️\n\nEste miércoles 23, queremos abrirle las puertas a la Navidad haciendo lo que más nos gusta: juntarnos a bailar salsa, reggaetón y esos clásicos decembrinos que no pueden faltar. Habrá buñuelos, natilla y mucho cariño para compartir.\nQuienes hacen parte del Bochinche también son nuestra familia. Y queremos que estas últimas alegrías del año nos encuentren juntxs, bailando, riendo y compartiendo.\n\n¡La casa está abierta y la Navidad se baila en El Bochinche! 🎄❤️\n\n📅 Miercoles 23 de diciembre.\n🕗 7:30 PM – 2:50 AM.\n📍 Calle 22 # 01-26, El Bochinche Café-Bar.\n🎟️ ENTRADA LIBRE.",
+        "preview": null,
+        "slides": 5
+      },
+      {
+        "post_id": "18029247545937319",
+        "permalink": "https://www.instagram.com/p/DhOqqbFgQFN/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-21T23:32:52+0000",
+        "flyer": "flyers/18029247545937319-1.webp",
+        "caption": "Si pensabas quedarte en casa esperando que termine el año…🙂‍↔️\n tenemos malas noticias 😮‍💨💅🏽.\n\n⭐️En El Bochinche todavía hay salsa, cumbia, baile y razones de sobra para perder la compostura.\n🔥 23, 26, 30 y 31 de diciembre; regresamos el  7 de enero recargadxs con el mismo sabor.\n\n¡Las últimas fiestas están servidas y tú tienes que estar en la pista!",
+        "preview": null,
+        "slides": 3
       }
     ],
     "bar": true
@@ -30029,6 +30051,129 @@
     "bar": true
   },
   {
+    "title": "Borondo al ritmo de Cali",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "dancehall",
+      "afro"
+    ],
+    "organizer": "Ritmo Moderno",
+    "venue": "Ritmo Moderno",
+    "address": "Carrera 4 # 17 - 39",
+    "area": "Centro",
+    "date": "2026-12-26",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": null,
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Preventa",
+        "amount_cop": 20000,
+        "condition": null
+      },
+      {
+        "label": "Puerta",
+        "amount_cop": 30000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Lion Bigmao",
+      "DJ Cali (@dianaguerrero95)",
+      "Dyno (@dynodeejay)",
+      "Mick Lasso (@davidlasso97)"
+    ],
+    "activities": [
+      "música en vivo",
+      "set de DJs",
+      "viche",
+      "lulada"
+    ],
+    "contact": "WhatsApp 3206040857",
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio"
+    ],
+    "id": "borondo-al-ritmo-de-cali-26-dic",
+    "account": "ritmomoderno",
+    "media": [
+      {
+        "post_id": "18135016240932720",
+        "permalink": "https://www.instagram.com/p/DhRVuohFwGy/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-23T00:27:39+0000",
+        "flyer": "flyers/18135016240932720-0.webp",
+        "caption": "Como ya es tradición en la casa del ritmo \nDespedimos el año con un ¡ BORONDO AL RITMO DE CALI !\nNo vamos a la feria pero acá se arma con lulada, viche,\ndancehall, salsa y sonidos afrocaribeños.\nDesde  la sucursal del cielo llega DJ Cali (dianaguerrero95)  a celebrar su vids y su cumpleaños en su casa ritmomoderno\nDesde Palmira  uno de los representantes más aletosos, talentosos y calidosos del dancehall colombiano lionbigmao \nAdemás nutriendo este coctel valluno estarán : dynodeejay  davidlasso97 \n\nAproveche la pre venta 20k : 3206040857\nPuerta 30k \nShot de viche uhuru uhuru.viche  para las primeras 30 personas en llegar.\n\nFlyer por ___n_a_d_i_e___",
+        "preview": null,
+        "slides": 6
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Tardeo Latino: Simulacro de Año Nuevo",
+    "event_type": "social",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "bachata",
+      "merengue",
+      "urbano"
+    ],
+    "organizer": "Bogotá Dance Club",
+    "venue": "Bogotá Dance Club",
+    "address": "Calle 25F #36-15",
+    "area": null,
+    "date": "2026-12-26",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "15:00",
+    "end_time": "22:00",
+    "prices": [
+      {
+        "label": "Preventa",
+        "amount_cop": 25000,
+        "condition": null
+      },
+      {
+        "label": "Taquilla",
+        "amount_cop": 30000,
+        "condition": null
+      }
+    ],
+    "artists": [],
+    "activities": [
+      "clase de baile",
+      "fiesta",
+      "bebida"
+    ],
+    "contact": "WhatsApp 3114964964",
+    "confidence": "high",
+    "doubts": [
+      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+    ],
+    "id": "tardeo-latino-simulacro-de-ano-nuevo-26-dic",
+    "account": "bogotadanceclub",
+    "media": [
+      {
+        "post_id": "18157777603472045",
+        "permalink": "https://www.instagram.com/p/DhRWH_anfIg/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-23T00:31:07+0000",
+        "flyer": "flyers/18157777603472045-0.webp",
+        "caption": "🔥 ¡Se viene nuestro último fin de semana de baile del 2026 en Bogotá Dance Club! 💃🏻🕺🏻\n\n🥂 SÁBADO 26 DE DICIEMBRE | SIMULACRO DE AÑO NUEVO 🎆\n📢 Comunidad bailadora 20 a 45 años\n\n🕒 De 3:00 p.m. a 10:00 p.m.\n🎟️ Preventa: $25.000 | Puerta: $30.000\n🍺 Incluye clase de baile, una bebida y fiesta.\n\n🎷 DOMINGO 27 DE DICIEMBRE | LA VÍSPERA DE AÑO NUEVO 🎉\n📢 Comunidad bailadora +45 años\n\n🎺 Orquesta en vivo: ¡GERBAND!\n🕒 De 3:00 p.m. a 10:00 p.m.\n🎟️ Cover: $30.000 (incluye 2 bebidas)\n🪑 Mesas compartidas por orden de llegada.\n\n📍 Calle 25F #36-15 | Bogotá Dance Club.\n\n🥳 ¡Despidamos el 2026 como más nos gusta: bailando! Ven a cerrar el año con broche de oro. ¿Con cuál fiesta nos vemos? 💃🏻✨\n\n#planesenbogotá #quehacerenbogotá #viejoteca #añonuevo",
+        "preview": null,
+        "slides": 2
+      }
+    ],
+    "bar": false
+  },
+  {
     "title": "Real Charanga",
     "event_type": "concert",
     "is_recurring": false,
@@ -30074,6 +30219,60 @@
       }
     ],
     "bar": true
+  },
+  {
+    "title": "Domingo Super Bailable: La Víspera de Año Nuevo",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "merengue",
+      "otro"
+    ],
+    "organizer": "Bogotá Dance Club",
+    "venue": "Bogotá Dance Club",
+    "address": "Calle 25F #36-15",
+    "area": null,
+    "date": "2026-12-27",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "domingo",
+    "start_time": "15:00",
+    "end_time": "22:00",
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 30000,
+        "condition": "incluye 2 bebidas"
+      }
+    ],
+    "artists": [
+      "GerBand"
+    ],
+    "activities": [
+      "orquesta en vivo",
+      "fiesta"
+    ],
+    "contact": "WhatsApp 3114964964",
+    "confidence": "high",
+    "doubts": [
+      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+    ],
+    "id": "domingo-super-bailable-la-vispera-de-ano-nuevo-27-dic",
+    "account": "bogotadanceclub",
+    "media": [
+      {
+        "post_id": "18157777603472045",
+        "permalink": "https://www.instagram.com/p/DhRWH_anfIg/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-23T00:31:07+0000",
+        "flyer": "flyers/18157777603472045-1.webp",
+        "caption": "🔥 ¡Se viene nuestro último fin de semana de baile del 2026 en Bogotá Dance Club! 💃🏻🕺🏻\n\n🥂 SÁBADO 26 DE DICIEMBRE | SIMULACRO DE AÑO NUEVO 🎆\n📢 Comunidad bailadora 20 a 45 años\n\n🕒 De 3:00 p.m. a 10:00 p.m.\n🎟️ Preventa: $25.000 | Puerta: $30.000\n🍺 Incluye clase de baile, una bebida y fiesta.\n\n🎷 DOMINGO 27 DE DICIEMBRE | LA VÍSPERA DE AÑO NUEVO 🎉\n📢 Comunidad bailadora +45 años\n\n🎺 Orquesta en vivo: ¡GERBAND!\n🕒 De 3:00 p.m. a 10:00 p.m.\n🎟️ Cover: $30.000 (incluye 2 bebidas)\n🪑 Mesas compartidas por orden de llegada.\n\n📍 Calle 25F #36-15 | Bogotá Dance Club.\n\n🥳 ¡Despidamos el 2026 como más nos gusta: bailando! Ven a cerrar el año con broche de oro. ¿Con cuál fiesta nos vemos? 💃🏻✨\n\n#planesenbogotá #quehacerenbogotá #viejoteca #añonuevo",
+        "preview": null,
+        "slides": 2
+      }
+    ],
+    "bar": false
   },
   {
     "title": "La última y nos vamos",
@@ -32339,6 +32538,16 @@
         "flyer": "flyers/18064275404674703-0.webp",
         "caption": "🚨 BACHATA SOCIAL CONGRESS 2027 🚨\n\nWE ARE BACK! 🔥🇨🇴\n\nUna nueva edición está en camino y queremos que seas parte de esta historia.\n\n🌎 Artistas internacionales\n\n🎶 Workshops & Social Dancing\n\n🏆 Bachata Jam Session\n\n❤️ Una comunidad, una pasión.\n\nCOMING SOON… 🔜\n\n👇 ¿Desde qué país nos acompañarías?\n\n#BachataSocialCongress #BSC2027 #BachataJamSession #BachataColombia",
         "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "17883315204634005",
+        "permalink": "https://www.instagram.com/reel/DhRY7JvxdI7/",
+        "media_type": "VIDEO",
+        "published": "2026-12-23T01:01:00+0000",
+        "flyer": "flyers/17883315204634005-0.webp",
+        "caption": "🇻🇪 ¡VENEZUELA PRESENTE EN EL BACHATA SOCIAL CONGRESS 2027! 🔥\n\nNos llena de alegría anunciar a Diego & Zaivis, grandes representantes de la Bachata Pacheco en Latinoamérica, quienes llegarán a Colombia para compartir su talento, conocimiento, técnica y pasión por el baile.\n\nCon su estilo, dedicación y compromiso, han contribuido a la difusión y al crecimiento de la Bachata Pacheco en nuestro continente, inspirando a bailarines y transmitiendo la esencia de esta metodología.\n\nEstamos muy felices de contar con ellos y de seguir construyendo puentes entre las comunidades de bachata de Latinoamérica y el mundo.\n\n¡Prepárate para aprender, bailar y disfrutar junto a esta increíble pareja! 🔥\n\n¡Bienvenidos, Diego & Zaivis, a la familia del Bachata Social Congress 2027! 💜👑\n\n🇻🇪 Venezuela ➡️ 🇨🇴 Bogotá, Colombia.\n\n#BachataSocialCongress #BSC2027 #BachataPacheco #DiegoYZaivis #BachataSocial",
+        "preview": "previews/17883315204634005-0.mp4",
         "slides": null
       },
       {
