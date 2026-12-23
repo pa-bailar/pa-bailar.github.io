@@ -30308,6 +30308,54 @@
     "bar": true
   },
   {
+    "title": "Merry Christmas",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "urbano"
+    ],
+    "organizer": "Salsa al Perreo Bar",
+    "venue": "Salsa al Perreo Bar",
+    "address": "Carrera 13 # 82 - 43",
+    "area": "Zona T",
+    "date": "2026-12-26",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": null,
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Ascendente",
+        "amount_cop": 20000,
+        "condition": null
+      }
+    ],
+    "artists": [],
+    "activities": [],
+    "contact": null,
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio"
+    ],
+    "id": "merry-christmas-26-dic",
+    "account": "salsaalperreo",
+    "media": [
+      {
+        "post_id": "story-f33634b2a6f3aec6",
+        "permalink": "https://www.instagram.com/salsaalperreo/",
+        "media_type": "STORY",
+        "published": "2026-12-23T02:09:15+0000",
+        "flyer": "flyers/story-f33634b2a6f3aec6-0.webp",
+        "caption": null,
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
     "title": "Tardeo Latino: Simulacro de Año Nuevo",
     "event_type": "social",
     "is_recurring": false,
