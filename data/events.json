@@ -30100,6 +30100,53 @@
     "bar": true
   },
   {
+    "title": "Viernes de Bulevar - Feria de Cali",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Bulevar Salsa Bar",
+    "venue": "Bulevar Salsa Bar",
+    "address": "Cll 51 # 7-57",
+    "area": "Chapinero",
+    "date": "2026-12-25",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": null,
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 10000,
+        "condition": null
+      }
+    ],
+    "artists": [],
+    "activities": [],
+    "contact": null,
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio"
+    ],
+    "id": "viernes-de-bulevar-feria-de-cali-25-dic-2",
+    "account": "bulevarsalsabar",
+    "media": [
+      {
+        "post_id": "story-32ce65b43c831d5b",
+        "permalink": "https://www.instagram.com/bulevarsalsabar/",
+        "media_type": "STORY",
+        "published": "2026-12-23T02:08:27+0000",
+        "flyer": "flyers/story-32ce65b43c831d5b-0.webp",
+        "caption": null,
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
     "title": "Borondo al ritmo de Cali",
     "event_type": "party",
     "is_recurring": false,
