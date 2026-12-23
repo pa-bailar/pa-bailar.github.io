@@ -230,7 +230,10 @@ The light theme's creams are the paper of 1970s salsa flyers and sleeves: the pa
   opens its own details and is its own Tab and arrow stop; the flyer and "Detalles" open the first. The place, price
   ("Desde" the lowest when they differ) and styles they share go at the foot. Before, it was one card per event: the
   same flyer nine times in a row on a phone. Events of the same post on other days keep their own cards (the day tells
-  them apart), and so do a series and an event over several days. With a filter on, only the rows that match are
+  them apart), and so do a series and an event over several days. **A post that gives each event its own flyer** (a
+  carousel: Galería Café Libro's concerts at its two places) keeps a card each too, unless they're parts of one bigger
+  event (the owner, 23 Dec 2026; `partsOfOne`): classes at one place (a studio's day over two flyers), or a name their
+  titles share ("… - XIX Festival Danza en la Ciudad"). With a filter on, only the rows that match are
   listed (the flyer still shows the whole day, as on Instagram); a schedule left with one row is an ordinary card. The
   list, the calendar's day and Guardados all do it (`lib/flyerGroups.ts`). On a narrow card (wide screens with the
   side panel open) the time goes over the title; with no time on any row (a bar's two concerts), there's no time column.
