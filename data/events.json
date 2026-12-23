@@ -30164,6 +30164,55 @@
     "bar": true
   },
   {
+    "title": "Feria de Cali en Bulevar",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Bulevar Rooftop",
+    "venue": "Bulevar Rooftop",
+    "address": "Cra 13 # 82 - 37",
+    "area": "Zona T",
+    "date": "2026-12-26",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": null,
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 30000,
+        "condition": "ascendente"
+      }
+    ],
+    "artists": [],
+    "activities": [
+      "orquesta en vivo"
+    ],
+    "contact": null,
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio"
+    ],
+    "id": "feria-de-cali-en-bulevar-26-dic",
+    "account": "bulevarsalsarooftop",
+    "media": [
+      {
+        "post_id": "story-0b15a7c50bfa4791",
+        "permalink": "https://www.instagram.com/bulevarsalsarooftop/",
+        "media_type": "STORY",
+        "published": "2026-12-23T02:08:11+0000",
+        "flyer": "flyers/story-0b15a7c50bfa4791-0.webp",
+        "caption": null,
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
     "title": "Tardeo Latino: Simulacro de Año Nuevo",
     "event_type": "social",
     "is_recurring": false,
