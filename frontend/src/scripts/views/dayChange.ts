@@ -6,7 +6,7 @@
 //     installed app opened at 7 p.m. and again at 11 p.m. still listed the 7–10 p.m. social under Hoy: the iPhone
 //     audit, 8 Oct 2026).
 //   - Hours later (STALE_AFTER_MS) and online, it loads again instead: the events are embedded at build time, and the
-//     site is rebuilt twice a day with the sweep. The service worker serves pages network first, so that's the latest.
+//     site is rebuilt three times a day with the sweep. The service worker serves pages network first, so that's the latest.
 //   - A page on screen across midnight (Bogotá's): a timer for the next midnight draws it again then (never a reload
 //     under the visitor's eyes), and is set again for the one after.
 

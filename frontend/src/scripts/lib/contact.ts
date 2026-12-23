@@ -18,7 +18,7 @@ export interface ContactLink {
 
 const WHATSAPP = /\b(whats\s*app|wpp|wsp)\b/i; // the backend may mark a number "WhatsApp …"
 const HANDLE = /^@([A-Za-z0-9._]+)$/;
-const WEBSITE = /^(https?:\/\/)?[\w-]+(\.[\w-]+)+(\/\S*)?$/i;
+const WEBSITE = /^(https?:\/\/)?[\w-]+(\.[\w-]+)*\.[a-z][\w-]*(\/\S*)?$/i; // a phone with dots isn't one
 const LANDLINE = /^5760\d{8}$/; // Colombian landlines: 60 + area digit + 7 digits
 
 /** "320 233 2984" → "573202332984"; null when it isn't a full number. */

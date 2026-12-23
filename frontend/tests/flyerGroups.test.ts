@@ -50,6 +50,12 @@ describe("which events share a card", () => {
     expect(ids(cardItems([series, festival, day]))).toEqual(["series", "festival", "day"]);
   });
 
+  it("two nights of a flyer both listed today (last night's still on after midnight) keep a card each", () => {
+    const friday = onFlyer("p1", { id: "vie", date: "2026-12-25", start_time: "21:00", end_time: "03:00" });
+    const saturday = onFlyer("p1", { id: "sab", date: "2026-12-26", start_time: "21:00", end_time: "03:00" });
+    expect(ids(cardItems([friday, saturday], () => "2026-12-26"))).toEqual(["vie", "sab"]);
+  });
+
   it("goes by the day each is listed under (the calendar's day, a series' session)", () => {
     const a = onFlyer("p1", { id: "a", date: "2026-10-31" });
     const b = onFlyer("p1", { id: "b", date: "2026-10-31" });

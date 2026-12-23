@@ -14,7 +14,7 @@ export interface MediaLabel {
 }
 
 /**
- * A screenshot of an Instagram story (docs/DATA.md): its flyer is all there is. Instagram's player can't show it
+ * An Instagram story, read by itself or from a screenshot (docs/DATA.md): its flyer is all there is. Instagram's player can't show it
  * (its link is the account's profile), so it's shown as a plain image, and its link says "Ver perfil".
  */
 export const isStory = (media: EventMedia): boolean => media.media_type === "STORY";
