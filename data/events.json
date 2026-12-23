@@ -29695,9 +29695,9 @@
     "event_type": "party",
     "is_recurring": false,
     "styles": [
-      "salsa"
+      "salsa caleña"
     ],
-    "organizer": "Bulevar Salsa Bar",
+    "organizer": "@bulevarsalsabar",
     "venue": "Bulevar Salsa Bar",
     "address": "Cll 51 # 7-57",
     "area": "Chapinero",
@@ -29718,7 +29718,7 @@
     "activities": [
       "delicias caleñas de bienvenida"
     ],
-    "contact": "WhatsApp 322 437 6825  320 965 8265",
+    "contact": "WhatsApp 3224376825",
     "confidence": "high",
     "doubts": [
       "sin hora de inicio"
@@ -29976,9 +29976,9 @@
     "event_type": "party",
     "is_recurring": false,
     "styles": [
-      "salsa"
+      "salsa caleña"
     ],
-    "organizer": "Bulevar Salsa Bar",
+    "organizer": "@bulevarsalsabar",
     "venue": "Bulevar Salsa Bar",
     "address": "Cll 51 # 7-57",
     "area": "Chapinero",
@@ -29999,7 +29999,7 @@
     "activities": [
       "delicias caleñas de bienvenida"
     ],
-    "contact": "WhatsApp 322 437 6825  320 965 8265",
+    "contact": "WhatsApp 3224376825",
     "confidence": "high",
     "doubts": [
       "sin hora de inicio"
