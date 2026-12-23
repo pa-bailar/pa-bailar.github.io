@@ -30356,6 +30356,53 @@
     "bar": true
   },
   {
+    "title": "Feria de Cali en Bulevar",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Bulevar Salsa Bar",
+    "venue": "Bulevar Salsa Bar",
+    "address": "Cll 51 # 7-57",
+    "area": "Chapinero",
+    "date": "2026-12-26",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": null,
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover ascendente",
+        "amount_cop": 20000,
+        "condition": null
+      }
+    ],
+    "artists": [],
+    "activities": [],
+    "contact": null,
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio"
+    ],
+    "id": "feria-de-cali-en-bulevar-26-dic-2",
+    "account": "bulevarsalsabar",
+    "media": [
+      {
+        "post_id": "story-40e9955cc384089a",
+        "permalink": "https://www.instagram.com/bulevarsalsabar/",
+        "media_type": "STORY",
+        "published": "2026-12-23T02:35:34+0000",
+        "flyer": "flyers/story-40e9955cc384089a-0.webp",
+        "caption": null,
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
     "title": "Tardeo Latino: Simulacro de Año Nuevo",
     "event_type": "social",
     "is_recurring": false,
