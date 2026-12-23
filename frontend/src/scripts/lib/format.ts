@@ -314,12 +314,17 @@ export function stickerDate(
   };
 }
 
-/** "Desde $ 20.000", "$ 15.000", "Gratis" or "" when there are no prices. */
+/**
+ * "Desde $ 20.000", "$ 15.000", "Gratis" or "" when there are no prices. "Gratis" only when every price is $0, as the
+ * filter says (state.ts isFree): "Cover 25.000 · Cumpleañeros gratis" read "Gratis" on its card, its link's preview and
+ * in the search (the audit of 23 Dec 2026). The free one is in the details, with the rest.
+ */
 export function priceSummary(event: DanceEvent): string {
   if (!event.prices.length) return "";
-  const lowest = Math.min(...event.prices.map((price) => price.amount_cop));
-  const amount = formatMoney(lowest);
-  return event.prices.length > 1 && lowest > 0 ? `Desde ${amount}` : amount;
+  const paid = event.prices.map((price) => price.amount_cop).filter((amount) => amount > 0);
+  if (!paid.length) return FREE;
+  const amount = formatMoney(Math.min(...paid));
+  return paid.length > 1 ? `Desde ${amount}` : amount;
 }
 
 /** Venue (when different from the organizer), address and area joined with dots. */

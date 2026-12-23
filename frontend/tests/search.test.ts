@@ -66,8 +66,8 @@ describe("search", () => {
       expect(matchesWords(free, "entrada libre bachata")).toBe(false);
     });
 
-    it("free on the card: the lowest price is nothing", () => {
-      expect(matchesWords(event({ prices: [price(0), price(20000)] }), "gratis")).toBe(true); // "Gratis" on its card
+    it("free for someone: one of its prices is nothing", () => {
+      expect(matchesWords(event({ prices: [price(0), price(20000)] }), "gratis")).toBe(true);
       expect(matchesWords(event({ prices: [] }), "gratis")).toBe(false); // no price said: not known to be free
     });
 

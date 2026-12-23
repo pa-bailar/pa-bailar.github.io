@@ -103,7 +103,13 @@ function drawRow(context: CanvasRenderingContext2D, { event, listed, thumb }: Ro
   context.clip();
   context.fillStyle = PALETTE.card;
   context.fillRect(PAD, top, THUMB, THUMB);
-  if (thumb) context.drawImage(thumb, PAD, top, THUMB, THUMB);
+  if (thumb) {
+    // The thumbnail is 3:4 and its place a square: its middle, not the whole of it squashed.
+    const side = Math.min(thumb.naturalWidth, thumb.naturalHeight);
+    const x = (thumb.naturalWidth - side) / 2;
+    const y = (thumb.naturalHeight - side) / 2;
+    context.drawImage(thumb, x, y, side, side, PAD, top, THUMB, THUMB);
+  }
   context.restore();
   context.strokeStyle = PALETTE.ink;
   context.lineWidth = 3;

@@ -30,6 +30,10 @@ describe("formatting", () => {
     expect(priceSummary(event({ prices: [price(0)] }))).toBe("Gratis");
     expect(priceSummary(event({ prices: [price(20000), price(15000)] }))).toMatch(/^Desde \$\s?15\.000$/);
     expect(priceSummary(event())).toBe("");
+    // Free only for some: what the others pay (golazo-13-nov, kea-moderno-5-nov).
+    expect(priceSummary(event({ prices: [price(25000), price(0)] }))).toMatch(/^\$\s?25\.000$/);
+    expect(priceSummary(event({ prices: [price(0), price(20000), price(10000)] }))).toMatch(/^Desde \$\s?10\.000$/);
+    expect(priceSummary(event({ prices: [price(0), price(0)] }))).toBe("Gratis");
   });
 
   it("event counts", () => {
