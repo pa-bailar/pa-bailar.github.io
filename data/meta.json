@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T21:54:58-05:00",
+  "generated_at": "2026-12-22T21:59:58-05:00",
   "accounts": [
     "_olorumcongress",
     "academia_cowork",
@@ -162,7 +162,7 @@
     "rate_limited": false,
     "out_of_time": false,
     "gemini_requests": {
-      "gemini-3.6-flash": 2
+      "gemini-3.6-flash": 1
     },
     "models_unavailable": [],
     "external": {
@@ -176,7 +176,7 @@
     "instagram_reads": null,
     "instagram_stop": null,
     "by_account": {
-      "salsaalperreo": {
+      "bulevarsalsabar": {
         "posts_analyzed": 1,
         "events_new": 1,
         "events_merged": 0,
