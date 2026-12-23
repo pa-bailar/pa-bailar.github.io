@@ -1,7 +1,8 @@
 import { describe, expect, it } from "vitest";
 import { filtersLabel, shareSources } from "../src/scripts/lib/shareSources";
+import { shareRowWhen } from "../src/scripts/lib/shareText";
 import type { AgendaGroup } from "../src/scripts/state";
-import { event } from "./factories";
+import { event, seriesEvent, sessionsOn } from "./factories";
 
 // Far enough ahead that "today" never reaches them.
 const salsa = event({ id: "salsa", title: "Salsa Freestyle", date: "2030-10-04", start_time: "18:00", account: "madyumdance" });
@@ -18,6 +19,22 @@ describe("what the list's share buttons share", () => {
     expect(filtersLabel({ types: ["workshop", "social"], styles: ["salsa", "otro"], query: " cubana " })).toBe(
       "Taller, Social · Salsa, Otros ritmos · «cubana»",
     );
+  });
+
+  it("names Gratis too: an unnamed filter made the list look complete (the audit of 23 Dec 2026)", () => {
+    expect(filtersLabel({ types: [], styles: ["salsa"], query: "", onlyFree: true })).toBe("Salsa · Gratis");
+  });
+
+  it("a series says the session it's listed under, not its next one", () => {
+    const series = seriesEvent({ id: "serie", sessions: sessionsOn(["2030-10-02", "2030-10-05"]) });
+    const state = { ...noFilters, query: "sábado" }; // listed on its Saturday
+    const source = shareSources({ groups: [group("fin-de-semana", [series])], state, plans: [], planUrl }).get(
+      "periodo-fin-de-semana",
+    )!;
+    expect(source.days).toEqual(["2030-10-05"]);
+    expect(source.text).toContain("• Sáb 5");
+    expect(shareRowWhen(series, undefined, source.days![0])).toContain("SÁB 5");
+    expect(shareRowWhen(series)).toContain("MIÉ 2");
   });
 
   it("a near period: its title, its days and filters, its list", () => {

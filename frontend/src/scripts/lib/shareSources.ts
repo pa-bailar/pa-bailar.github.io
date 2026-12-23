@@ -14,14 +14,16 @@ export interface ShareSource {
   subtitle: string; // "Viernes 2 al domingo 4 de octubre · Salsa"
   text: string; // the message
   events: DanceEvent[];
+  days?: string[]; // the day each event is listed under in that period (a series: which of its sessions)
 }
 
-type Filters = Pick<AppState, "types" | "styles" | "query">;
+type Filters = Pick<AppState, "types" | "styles" | "query"> & Partial<Pick<AppState, "onlyFree">>;
 
-/** What narrows the list, for a shared image's subtitle: "Salsa, Bachata", "Talleres", «búsqueda». (The period is
- * the title.) */
-export function filtersLabel({ types, styles, query }: Filters): string {
-  return [types.map(typeLabel).join(", "), styles.map(styleLabel).join(", "), query.trim() ? `«${query.trim()}»` : ""]
+/** What narrows the list, for a shared image's subtitle: "Salsa, Bachata", "Talleres", "Gratis", «búsqueda». (The
+ * period is the title.) */
+export function filtersLabel({ types, styles, query, onlyFree }: Filters): string {
+  const words = query.trim();
+  return [types.map(typeLabel).join(", "), styles.map(styleLabel).join(", "), onlyFree && "Gratis", words && `«${words}»`]
     .filter(Boolean)
     .join(" · ");
 }
@@ -49,8 +51,9 @@ export function shareSources({ groups, state, plans, planUrl }: ShareSourcesInpu
     sources.set(`periodo-${group.key}`, {
       title,
       subtitle: [dateRangeLabel(first, last), filters].filter(Boolean).join(" · "),
-      text: periodShareText(filters ? `${title} · ${filters}` : title, group.events),
+      text: periodShareText(filters ? `${title} · ${filters}` : title, group.events, days),
       events: group.events,
+      days,
     });
   }
   const [firstPlan] = plans;

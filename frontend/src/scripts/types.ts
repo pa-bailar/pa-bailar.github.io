@@ -17,7 +17,7 @@ export interface Price {
   condition: string | null;
 }
 
-// STORY: a screenshot of an Instagram story, added by hand (docs/DATA.md). Stories disappear after 24 hours, so its
+// STORY: an Instagram story, read by itself or added by hand from a screenshot (docs/DATA.md). Stories disappear after 24 hours, so its
 // permalink is the account's profile and its flyer is the only copy of it.
 export type MediaType = "IMAGE" | "CAROUSEL_ALBUM" | "VIDEO" | "STORY";
 

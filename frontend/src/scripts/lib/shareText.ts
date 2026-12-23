@@ -17,40 +17,42 @@ import {
   shortWeekdayAndDay,
 } from "./format";
 
-/** The day an event is shared on, and its start time: its date, or a series' next session (as listed). */
-function sharedDay(event: DanceEvent, today: string): { day: string; time: string | null } {
+/** The day an event is shared on, and its start time: its date, or the session of a series it's `listed` under (its
+ * next one, without it). */
+function sharedDay(event: DanceEvent, today: string, listed?: string): { day: string; time: string | null } {
   if (!isSeries(event)) return { day: event.date, time: event.start_time };
-  const session = shownSession(event, today);
+  const session = shownSession(event, today, listed);
   return { day: session.date, time: session.start_time };
 }
 
-/** "Sáb 3", "Vie 13 – dom 15" for an event over several days, or a series' next session. */
-function shortDays(event: DanceEvent, today = todayIso()): string {
+/** "Sáb 3", "Vie 13 – dom 15" for an event over several days, or a series' session (sharedDay). */
+function shortDays(event: DanceEvent, today: string, listed?: string): string {
   if (isMultiDay(event)) return shortRangeLabel(event.date, lastDay(event), false);
-  return capitalize(shortWeekdayAndDay(sharedDay(event, today).day));
+  return capitalize(shortWeekdayAndDay(sharedDay(event, today, listed).day));
 }
 
-/** "Sáb 3 · 6:00 p. m.": a line's start in a shared list (a series: its next session's day and time). */
-function listDay(event: DanceEvent, today = todayIso()): string {
-  const day = shortDays(event, today);
-  const time = formatTime(sharedDay(event, today).time);
+/** "Sáb 3 · 6:00 p. m.": a line's start in a shared list (a series: its session's day and time, sharedDay). */
+function listDay(event: DanceEvent, listed?: string, today = todayIso()): string {
+  const day = shortDays(event, today, listed);
+  const time = formatTime(sharedDay(event, today, listed).time);
   return time ? `${day} · ${time}` : day;
 }
 
-/** "SÁB 3 · 6:00 p. m." or "VIE 13 – DOM 15": when, on a shared list's image (lib/shareCard.ts); a series: its next
+/** "SÁB 3 · 6:00 p. m." or "VIE 13 – DOM 15": when, on a shared list's image (lib/shareCard.ts); a series: its
  * session's day and time, as in the list's text. */
-export function shareRowWhen(event: DanceEvent, today = todayIso()): string {
-  return [shortDays(event, today).toUpperCase(), formatTime(sharedDay(event, today).time)].filter(Boolean).join(" · ");
+export function shareRowWhen(event: DanceEvent, today = todayIso(), listed?: string): string {
+  const time = formatTime(sharedDay(event, today, listed).time);
+  return [shortDays(event, today, listed).toUpperCase(), time].filter(Boolean).join(" · ");
 }
 
 /** One line per event: "• Sáb 3 · 6:00 p. m. — *Salsa Freestyle* (@madyumdance)". */
-function listLines(events: DanceEvent[]): string[] {
-  return events.map((event) => `• ${listDay(event)} — *${event.title}* (@${event.account})`);
+function listLines(events: DanceEvent[], days: string[] = []): string[] {
+  return events.map((event, index) => `• ${listDay(event, days[index])} — *${event.title}* (@${event.account})`);
 }
 
-/** A period of the list: its name, then its events. */
-export function periodShareText(heading: string, events: DanceEvent[]): string {
-  return [`*${heading}* 💃🕺`, ...listLines(events)].join("\n");
+/** A period of the list: its name, then its events. `days`: the day each is listed under there. */
+export function periodShareText(heading: string, events: DanceEvent[], days?: string[]): string {
+  return [`*${heading}* 💃🕺`, ...listLines(events, days)].join("\n");
 }
 
 /** The visitor's saved events, each with its own link (each opens with its flyer in the chat). */

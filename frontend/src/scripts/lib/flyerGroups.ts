@@ -14,11 +14,14 @@ import { mainMedia } from "./links";
 /** One card in a list: an event alone, or a flyer's events of one day (two or more). */
 export type CardItem = { kind: "event"; event: DanceEvent } | { kind: "schedule"; events: DanceEvent[] };
 
-/** What groups an event with others: its account, its main post and the day it's listed under. Null: never grouped. */
+/**
+ * What groups an event with others: its account, its main post, its date and the day it's listed under (after midnight
+ * last night's, still going on, is listed today with tonight's: two nights, two cards). Null: never grouped.
+ */
 export function flyerKey(event: DanceEvent, listed?: string): string | null {
   if (isSeries(event) || isMultiDay(event)) return null;
   const post = mainMedia(event)?.post_id;
-  return post ? `${event.account}|${post}|${listed ?? event.date}` : null;
+  return post ? `${event.account}|${post}|${event.date}|${listed ?? event.date}` : null;
 }
 
 /**
