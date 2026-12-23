@@ -17,7 +17,7 @@
 
 import type { DanceEvent } from "../types";
 import { todayIso } from "./dates";
-import { FREE, priceSummary, styleLabel, typeLabel } from "./format";
+import { styleLabel, typeLabel } from "./format";
 import { DAY_NAMES, daysAt, type DayTest, timeOfDayAt } from "./searchDays";
 import { alsoFinds, FREE_SAID, FREE_WORD, LEFT_OUT, OWN_WORDS, PHRASES } from "./searchWords";
 
@@ -76,7 +76,8 @@ function searchableOf(event: DanceEvent): Searchable {
     const folded = fold(shown.filter(Boolean).join(" "));
     const words = wordsOf(folded);
     const said = ` ${words.join(" ")} `;
-    const free = priceSummary(event) === FREE || FREE_SAID.some((phrase) => said.includes(` ${phrase} `));
+    // Free for someone is enough here ("libre hasta las 10 p. m."); the card and the filter say it only when it's for all.
+    const free = event.prices.some((price) => price.amount_cop === 0) || FREE_SAID.some((phrase) => said.includes(` ${phrase} `));
     // Words joined by a hyphen or an apostrophe are also one: "K-POP" is kpop, "Pa'lante" palante, "Quiebra-Canto"
     // quiebracanto (the bug hunt of 7 Oct 2026). After the others, so no phrase runs into them.
     const joined = (folded.match(/[a-z]+(?:['’-][a-z]+)+/g) ?? []).map((compound) => compound.replace(/['’-]/g, ""));
