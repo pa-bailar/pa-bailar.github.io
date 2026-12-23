@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T21:41:00-05:00",
+  "generated_at": "2026-12-22T21:47:27-05:00",
   "accounts": [
     "_olorumcongress",
     "academia_cowork",
@@ -176,7 +176,7 @@
     "instagram_reads": null,
     "instagram_stop": null,
     "by_account": {
-      "bulevarsalsabar": {
+      "salsaalperreo": {
         "posts_analyzed": 1,
         "events_new": 1,
         "events_merged": 0,

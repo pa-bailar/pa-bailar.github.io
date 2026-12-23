@@ -30147,6 +30147,54 @@
     "bar": true
   },
   {
+    "title": "El Último Golazo del Año",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "urbano"
+    ],
+    "organizer": "Salsa al Perreo Bar",
+    "venue": "Salsa al Perreo Bar",
+    "address": "Carrera 13 # 82 - 43",
+    "area": "Zona T",
+    "date": "2026-12-25",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "viernes",
+    "start_time": null,
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 30000,
+        "condition": null
+      }
+    ],
+    "artists": [],
+    "activities": [],
+    "contact": null,
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio"
+    ],
+    "id": "el-ultimo-golazo-del-ano-25-dic",
+    "account": "salsaalperreo",
+    "media": [
+      {
+        "post_id": "story-a5505b87fa632ef1",
+        "permalink": "https://www.instagram.com/salsaalperreo/",
+        "media_type": "STORY",
+        "published": "2026-12-23T02:08:45+0000",
+        "flyer": "flyers/story-a5505b87fa632ef1-0.webp",
+        "caption": null,
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
     "title": "Borondo al ritmo de Cali",
     "event_type": "party",
     "is_recurring": false,
