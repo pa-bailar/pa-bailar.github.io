@@ -254,7 +254,8 @@ The light theme's creams are the paper of 1970s salsa flyers and sleeves: the pa
   abajo" when their times differ), and shared texts the same; a period's shared list gives the session it's listed
   under there.
 - **Every @account is one link** (`lib/accountLink.ts`; `tests/accountLink.test.ts` fails on any other instagram.com profile link): wherever an account shows (card, details, Contacto, the footer's sources), it opens the profile inside the site, in the media viewer with Instagram's profile embed (`openProfileViewer` in `views/postViewer.ts`); a new tab still gets Instagram. Not a filter to the account: the owner dropped that on 4 October 2026 (an academy rarely has several events at once, and people expected its Instagram); not Instagram's app either, whose back button leaves the site.
-- **Free events** show their price as a green "Gratis" label (`--free` / `--on-free`, checked for contrast).
+- **Free events** show their price as a green "Gratis" label (`--free` / `--on-free`, checked for contrast): only when
+  every price is $0. One free for some ("Cumpleañeros gratis") shows what the others pay.
 - **Empty results** always offer a way out (see "Filters"): "Limpiar filtros", "Borrar la búsqueda".
 - **Dance styles** are one line of text joined by a middle dot glued to the previous word with a no-break space (`stylesLabel`), never separate elements with CSS separators. The dot stays centered between words, and a wrapped line never starts with a dot. Each is named as in the filters (`styleLabel`): "Salsa · Urbano · Otros ritmos", never the data's "otro".
 
