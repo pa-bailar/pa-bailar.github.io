@@ -117,6 +117,25 @@ describe("the details drawer", () => {
   });
 });
 
+describe("when an event is, in the details", () => {
+  const when = (times: { start_time: string | null; end_time: string | null }) =>
+    eventDrawerHtml(event(times), { titleId: "t" })
+      .match(/<dt>Cuándo<\/dt><dd>(.*?)<\/dd>/)![1]!
+      .replace(/<[^>]+>/g, "");
+
+  it("says its start and its end", () => {
+    expect(when({ start_time: "21:00", end_time: "03:00" })).toBe("Sábado, 24 de octubre · 9:00 p. m. – 3:00 a. m.");
+    expect(when({ start_time: "21:00", end_time: null })).toBe("Sábado, 24 de octubre · 9:00 p. m.");
+    expect(when({ start_time: null, end_time: null })).toBe("Sábado, 24 de octubre · hora por confirmar");
+  });
+
+  // Until 24 Dec 2026 "hasta las 5 a. m." read "· 5:00 a. m.", as if it started then.
+  it("never says an end alone as if it were the start", () => {
+    expect(when({ start_time: null, end_time: "05:00" })).toBe("Sábado, 24 de octubre · hora por confirmar, hasta las 5:00 a. m.");
+    expect(when({ start_time: null, end_time: "01:30" })).toContain("hora por confirmar, hasta la 1:30 a. m.");
+  });
+});
+
 describe("an event's page, with a story", () => {
   it("shows a story's flyer as a plain image labeled Historia: no link to play it", () => {
     const page = eventDetailHtml(storyEvent(), 0);

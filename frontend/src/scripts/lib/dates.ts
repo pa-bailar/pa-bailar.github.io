@@ -133,17 +133,22 @@ export function shownSession(event: EventDays & { sessions: Session[] }, today =
 /** What endsAt reads of an event. */
 type EventEnd = EventDays & Pick<DanceEvent, "start_time" | "end_time">;
 
+/** An end before this hour is the morning after's when the start isn't known ("hasta las 5 a. m."): no dance event ends
+ * this early on the day it's announced for. */
+const SMALL_HOURS_END = "09:00";
+
 /**
  * When the event is over, "YYYY-MM-DD HH:MM" in Bogotá: the end of its last day ("24:00"), or, for a night past
  * midnight (a one-day event, or a series' last session, ending before it starts: 21:00–03:00; end_date stays null,
- * docs/DATA.md), its end time the morning after. Over several days the times are the first day's start and the last
+ * docs/DATA.md), its end time the morning after; so is one with
+ * only its end known, in the small hours (SMALL_HOURS_END). Over several days the times are the first day's start and the last
  * day's end, so they don't say that.
  */
 export function endsAt(event: EventEnd): string {
   const last = lastDay(event);
   const times = isSeries(event) ? event.sessions.at(-1)! : isMultiDay(event) ? null : event;
   const { start_time: start, end_time: end } = times ?? {};
-  return start && end && end > "00:00" && end < start ? `${addDays(last, 1)} ${end}` : `${last} 24:00`;
+  return end && end > "00:00" && end < (start || SMALL_HOURS_END) ? `${addDays(last, 1)} ${end}` : `${last} 24:00`;
 }
 
 /**

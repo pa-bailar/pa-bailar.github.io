@@ -39,6 +39,18 @@ describe("when an event is over (endsAt, isUpcoming)", () => {
     }
   });
 
+  // "Sandunguera", 23 Dec 2026: the flyer said only "hasta las 5 a. m.", and the night left the site at midnight.
+  it("only its end known, in the small hours: that night too", () => {
+    const untilFive = event({ date: "2026-10-03", start_time: null, end_time: "05:00" });
+    expect(endsAt(untilFive)).toBe("2026-10-04 05:00");
+    expect(isUpcoming(untilFive, "2026-10-04 01:00")).toBe(true);
+    expect(isUpcoming(untilFive, "2026-10-04 05:00")).toBe(false);
+    // An end later in the day is that day's: a morning class whose start isn't known.
+    for (const end_time of ["11:00", "22:00", "00:00"]) {
+      expect(endsAt(event({ date: "2026-10-03", start_time: null, end_time }))).toBe("2026-10-03 24:00");
+    }
+  });
+
   it("a workshop series: its last session's times", () => {
     const late = seriesEvent({
       sessions: [
