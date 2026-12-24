@@ -1,73 +1,5 @@
 [
   {
-    "title": "Iniciación a la Salsa en Línea",
-    "event_type": "workshop",
-    "is_recurring": false,
-    "styles": [
-      "salsa en línea"
-    ],
-    "organizer": "Academia EFA Danza",
-    "venue": "Academia EFA Danza",
-    "address": "Cra 19 #51-76",
-    "area": null,
-    "date": "2026-10-03",
-    "end_date": "2026-10-24",
-    "sessions": [
-      {
-        "date": "2026-10-03",
-        "start_time": "17:00",
-        "end_time": "18:00"
-      },
-      {
-        "date": "2026-10-10",
-        "start_time": "17:00",
-        "end_time": "18:00"
-      },
-      {
-        "date": "2026-10-17",
-        "start_time": "17:00",
-        "end_time": "18:00"
-      },
-      {
-        "date": "2026-10-24",
-        "start_time": "17:00",
-        "end_time": "18:00"
-      }
-    ],
-    "weekday": "sábado",
-    "start_time": "17:00",
-    "end_time": "18:00",
-    "prices": [
-      {
-        "label": "Paquete por persona",
-        "amount_cop": 150000,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "@frank.de.latorre"
-    ],
-    "activities": [],
-    "contact": "WhatsApp 3016256707",
-    "confidence": "high",
-    "doubts": [],
-    "id": "iniciacion-a-la-salsa-en-linea-3-oct",
-    "account": "frank.de.latorre",
-    "media": [
-      {
-        "post_id": "18137899501621419",
-        "permalink": "https://www.instagram.com/reel/DdIYEktxrHo/",
-        "media_type": "VIDEO",
-        "published": "2026-09-11T02:50:52+0000",
-        "flyer": "flyers/18137899501621419-0.webp",
-        "caption": "🙌Esta es tu señal para aprender a bailar el estilo internacional!… 🙌\n\nSi quieres aprender desde ceros y entender las bases del baile social (línea on1 en parejas) esta curso de iniciación es para ti! 🏁\n\n📔4 Sabados 3, 10, 17 y 24 de octubre\n\n⏰Hora de 5pm a 6pm\n💵Valor del paquete por persona 150k\n📍Academia de baile Efa Danza; Cra 19 #51 76, Bogotá\nefadanza \n\nPara más información deja tu mensaje al interno! 💬",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": false
-  },
-  {
     "title": "Taller de salsa caleña",
     "event_type": "workshop",
     "is_recurring": false,
@@ -136,65 +68,6 @@
     "bar": false
   },
   {
-    "title": "Taller Fenomenología: Sueño y luego produzco movimiento",
-    "event_type": "workshop",
-    "is_recurring": false,
-    "styles": [
-      "otro"
-    ],
-    "organizer": "La Casona de la Danza",
-    "venue": "La Casona de la Danza",
-    "address": "Cra 1 No. 17-01",
-    "area": null,
-    "date": "2026-10-20",
-    "end_date": "2026-10-24",
-    "sessions": [
-      {
-        "date": "2026-10-20",
-        "start_time": "16:00",
-        "end_time": "18:00"
-      },
-      {
-        "date": "2026-10-22",
-        "start_time": "16:00",
-        "end_time": "18:00"
-      },
-      {
-        "date": "2026-10-24",
-        "start_time": "14:00",
-        "end_time": "16:00"
-      }
-    ],
-    "weekday": "martes",
-    "start_time": "16:00",
-    "end_time": "18:00",
-    "prices": [],
-    "artists": [],
-    "activities": [
-      "taller"
-    ],
-    "contact": "www.danzaenlaciudad.gov.co",
-    "confidence": "high",
-    "doubts": [
-      "sin precio explícito"
-    ],
-    "id": "taller-acrobalance-desde-el-acroyoga-20-oct",
-    "account": "danzaenlaciudad",
-    "media": [
-      {
-        "post_id": "18380887969228934",
-        "permalink": "https://www.instagram.com/p/Dd92TeoCUUO/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-10-01T21:13:19+0000",
-        "flyer": "flyers/18380887969228934-8.webp",
-        "caption": "Octubre trae nuevas formas de moverse, sentir y crear. ✨\r\n\r\nEn La Casona de la Danza, el cuerpo es la puerta de entrada a experiencias que invitan a explorar el movimiento, despertar la imaginación y encontrarse con otras personas a través de la danza. 💫\r\n\r\nEste mes, déjese sorprender por una programación pensada para experimentar, aprender y disfrutar el movimiento desde diferentes perspectivas. Talleres, encuentros y experiencias donde cada paso puede convertirse en una nueva manera de expresarse. 🌿\r\n\r\nHaga una pausa, escuche su cuerpo y anímese a descubrir todo lo que puede pasar cuando el movimiento toma el espacio. 💃🕺\r\n\r\n📍 Deslice y explore la programación de octubre.\r\n\r\n#CasonaDeLaDanza #BogotáMiCiudadMiCasa",
-        "preview": null,
-        "slides": 19
-      }
-    ],
-    "bar": false
-  },
-  {
     "title": "Bachata Lady Style",
     "event_type": "workshop",
     "is_recurring": false,
@@ -258,241 +131,6 @@
       }
     ],
     "bar": false
-  },
-  {
-    "title": "Charanga New York / Armando Quintana y la Expresividad",
-    "event_type": "concert",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "Casa Quiebra-Canto",
-    "venue": "Casa Quiebra-Canto",
-    "address": null,
-    "area": null,
-    "date": "2026-10-23",
-    "end_date": "2026-10-24",
-    "sessions": null,
-    "weekday": "viernes",
-    "start_time": null,
-    "end_time": null,
-    "prices": [],
-    "artists": [
-      "Charanga New York",
-      "Armando Quintana y la Expresividad"
-    ],
-    "activities": [
-      "música en vivo"
-    ],
-    "contact": "@casaquiebracanto",
-    "confidence": "high",
-    "doubts": [
-      "sin hora de inicio",
-      "sin precio"
-    ],
-    "id": "charanga-new-york-con-armando-quintana-y-la-23-oct",
-    "account": "casaquiebracanto",
-    "media": [
-      {
-        "post_id": "18201605854377858",
-        "permalink": "https://www.instagram.com/p/Deu9D4rR1D5/",
-        "media_type": "IMAGE",
-        "published": "2026-10-20T22:55:11+0000",
-        "flyer": "flyers/18201605854377858-0.webp",
-        "caption": "A celebrar con salsa , amigos , familia,  en la casa de todos !\n#massalsaparatuvida \n#amorporlasalsa",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": true
-  },
-  {
-    "title": "Clase Dinamita de Heels",
-    "event_type": "workshop",
-    "is_recurring": false,
-    "styles": [
-      "heels"
-    ],
-    "organizer": "Esfera Latina",
-    "venue": "Esfera Latina",
-    "address": null,
-    "area": null,
-    "date": "2026-10-24",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "viernes",
-    "start_time": null,
-    "end_time": null,
-    "prices": [],
-    "artists": [],
-    "activities": [
-      "clase dinamita de heels"
-    ],
-    "contact": "3135802345",
-    "confidence": "high",
-    "doubts": [
-      "Discrepancia de fecha: El folleto dice Viernes 24, pero el 24 de octubre de 2026 es sábado"
-    ],
-    "id": "clase-dinamita-de-heels-24-oct",
-    "account": "esferalatinaoficial",
-    "media": [
-      {
-        "post_id": "18112581790860968",
-        "permalink": "https://www.instagram.com/p/DdwoUWYDUwb/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-09-26T18:00:04+0000",
-        "flyer": "flyers/18112581790860968-1.webp",
-        "caption": "🔥 OCTUBRE SE VIVE EN ESFERA LATINA 🔥\n\nUn mes para aprender, entrenar, disfrutar y, sobre todo… BAILAR. 💃🕺\n\nEscríbenos para más información y reservas\n\n📱3135802345",
-        "preview": null,
-        "slides": 2
-      }
-    ],
-    "bar": false
-  },
-  {
-    "title": "Argy Gómez en Salsa & Son",
-    "event_type": "concert",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "Salsa & Son",
-    "venue": "Salsa & Son",
-    "address": "Cra. 14A #82-87",
-    "area": "Zona T",
-    "date": "2026-10-24",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "sábado",
-    "start_time": null,
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Cover",
-        "amount_cop": 20000,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "Argy Gómez"
-    ],
-    "activities": [
-      "música en vivo",
-      "rumba",
-      "show"
-    ],
-    "contact": "WhatsApp 3227283910",
-    "confidence": "high",
-    "doubts": [
-      "sin hora de inicio"
-    ],
-    "id": "argy-gomez-en-salsa-son-24-oct",
-    "account": "salsaysonoficial",
-    "media": [
-      {
-        "post_id": "17902055949596846",
-        "permalink": "https://www.instagram.com/p/Dd5Qx2xN2_5/",
-        "media_type": "IMAGE",
-        "published": "2026-09-30T02:29:47+0000",
-        "flyer": "flyers/17902055949596846-0.webp",
-        "caption": "🔥 argygomezoficial  EN SALSA & SON 🔥\n\nEste sábado 24 de octubre, prepárate para una noche de música, baile y mucho sabor junto a argygomezoficial 🎤✨\n\nUna noche para cantar, bailar y disfrutar al ritmo de la salsa. 💃🕺\n\n🎟️ Cover: $20.000 por persona\n📲 Reservas: 322 728 3910\n📍 Cra. 14A #82-87 — Zona T, Bogotá\n\n¿Listos para vivirla? 🔥\nNos vemos en Salsa & Son. ❤️‍🔥\n\n#SalsaYSon #ArgyGomez #SalsaEnBogota #ZonaT Salsa Bogota NocheDeSalsa MusicaEnVivo PlanEnBogota",
-        "preview": null,
-        "slides": null
-      },
-      {
-        "post_id": "18119565430959380",
-        "permalink": "https://www.instagram.com/reel/De10Dw5hHxs/",
-        "media_type": "VIDEO",
-        "published": "2026-10-23T14:51:38+0000",
-        "flyer": "flyers/18119565430959380-0.webp",
-        "caption": "🔥 OCTUBRE SE VIVE EN SALSA Y SON 🔥\n\nTres fechas, tres razones para vivir noches inolvidables. 💃🏻🕺🏻\n\n📅 JUEVES 22 DE OCTUBRE\n💃 Clases de salsa para encender la pista.\n\n🎤 SÁBADO 24 DE OCTUBRE\n🔥 Argy Gómez en vivo.\n🎟️ Cover: $20.000.\n\n🎃 SÁBADO 31 DE OCTUBRE\n👻 ¡Prepárate para Halloween!\n🏆 $600.000 de premio al mejor disfraz.\n\n✨ La música, el baile y las mejores noches se viven en SALSA Y SON.\n\n📲 Reserva tu lugar y asegura tu mesa.\n¡Nos vemos en la pista! 🔥\n\n#SalsaYSon #AgendaDeOctubre #Salsa #Halloween #Bogotá",
-        "preview": null,
-        "slides": null
-      },
-      {
-        "post_id": "18477036196112927",
-        "permalink": "https://www.instagram.com/reel/Deu45n1s85_/",
-        "media_type": "VIDEO",
-        "published": "2026-10-20T22:19:11+0000",
-        "flyer": "flyers/18477036196112927-0.webp",
-        "caption": "🔥 OCTUBRE SE VIVE EN SALSA Y SON 🔥\n\n¡Prográmate y prepárate para un mes lleno de ritmo, sabor y noches inolvidables! 💃🏻🕺🏻\n\n📅 22 DE OCTUBRE: Clases de baile 💃\n🎤 24 DE OCTUBRE: Argy Gómez\n🎃 31 DE OCTUBRE: ¡Una noche de Halloween que no te puedes perder!\n\n✨ La música, el baile y la mejor energía te esperan en Salsa y Son.\n\n📲 Reserva tu mesa con anticipación y vive cada fecha como se merece.\n\n📍 Salsa y Son, Bogotá\n🥂 ¡Tu próximo gran plan está aquí!\n\n#SalsaYSon #PrográmateEnOctubre #BogotáNocturna #Salsa #AgendaDeOctubre",
-        "preview": "previews/18477036196112927-0.mp4",
-        "slides": null
-      },
-      {
-        "post_id": "18029776727687077",
-        "permalink": "https://www.instagram.com/reel/DeIvIFXsVSm/",
-        "media_type": "VIDEO",
-        "published": "2026-10-06T02:42:38+0000",
-        "flyer": "flyers/18029776727687077-0.webp",
-        "caption": "🔥 ¡YA ESTÁN AVISADOS! 🔥\n\nCandelaria y Rocha ya lo dijeron… y este sábado 24 de octubre la cita es en Salsa y Son. 🕺💃\n\n🎤 ARGY GÓMEZ EN VIVO\n🎶 Interpretando “Sin Mentiras”\n❤️ Una noche de sabor, sentimiento y mucha salsa.\n\nSi ellos ya confirmaron la rumba… ¿tú qué estás esperando? 👀🔥\n\n📍 Salsa y Son\n🎟️ Cover: $20.000\n📲 Reservas: 322 728 3910\n\nEste sábado nos vemos en Salsa y Son.\n#SalsaYSon #ArgyGómez #SinMentiras #SalsaEnBogotá #BogotáDeNoche",
-        "preview": "previews/18029776727687077-0.mp4",
-        "slides": null
-      },
-      {
-        "post_id": "18131404057600217",
-        "permalink": "https://www.instagram.com/reel/DeIkOlaR0Kq/",
-        "media_type": "VIDEO",
-        "published": "2026-10-06T01:07:30+0000",
-        "flyer": "flyers/18131404057600217-0.webp",
-        "caption": "argygomezoficial 🔥 ¡BOGOTÁ, ESTE SÁBADO 24 DE OCTUBRE SE BAILA SALSA! 🔥Salsa y Son recibe en vivo a ARGY GÓMEZ 🎤✨\n\nPrepárate para cantar, bailar y disfrutar una noche cargada de sabor, sentimiento y buena salsa, con su gran éxito “Sin Mentiras”. ❤️‍🔥\n\n📍 Salsa y Son | Zona T, Bogotá\n🎟️ Cover: $20.000\n📲 Reservas: 322 728 3910",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": true
-  },
-  {
-    "title": "La Noche de los Clásicos - Tributo a los Malos del Bronx Willie Colón & Héctor Lavoe",
-    "event_type": "party",
-    "is_recurring": false,
-    "styles": [
-      "salsa",
-      "merengue"
-    ],
-    "organizer": "Pachanga & Pochola",
-    "venue": "Pachanga & Pochola",
-    "address": "Calle 73 #14-53",
-    "area": null,
-    "date": "2026-10-24",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "sábado",
-    "start_time": null,
-    "end_time": null,
-    "prices": [],
-    "artists": [
-      "Javier Guaneme",
-      "Franky Rodriguez",
-      "Jhonny Arredondo",
-      "Lore DJ",
-      "Andrés Party",
-      "Cristian CJ"
-    ],
-    "activities": [
-      "tributo a Willie Colón & Héctor Lavoe"
-    ],
-    "contact": "WhatsApp 3223763994",
-    "confidence": "high",
-    "doubts": [
-      "sin hora de inicio",
-      "sin precio explícito"
-    ],
-    "id": "la-noche-de-los-clasicos-tributo-a-los-malos-del-24-oct",
-    "account": "pachanga_y_pochola",
-    "media": [
-      {
-        "post_id": "18135151237576897",
-        "permalink": "https://www.instagram.com/reel/DeJ-f4uxBa7/",
-        "media_type": "VIDEO",
-        "published": "2026-10-06T14:25:19+0000",
-        "flyer": "flyers/18135151237576897-0.webp",
-        "caption": "🪩 LA NOCHE DE LOS CLÁSICOS\n\nSaca el cassette😅, prende la vieja radio, desempolva esos pasos que juraste que ya no sabías bailar… porque el sábado 24 de octubre los clásicos vuelven a apoderarse de \nPachanga & Pochola. 🔥\n\n¡TRIBUTO A LOS MALOS DEL BRONX\nWILLIE COLÓN & HÉCTOR LAVOE! 😬🔥🎙️\n\n🎟️ Boletas en BlastTickets. 👇🏿\n\nhttps://www.blasttickets.com/home/categorias/6658ee7ff7bebec1f461f169/eventos/6abd1b36e2573950761d4867\n 📲 Info: 3241770747\n📍 Pachanga & Pochola — Calle 73 #14-53 📅 Sábado 24 de octubre\n\nSi tu playlist todavía tiene clásicos… esta noche es tuya. 🪩🔥 \nTe esperamos. #pachanga #nochedeclasicos #tributoalosmalosdelbronx",
-        "preview": "previews/18135151237576897-0.mp4",
-        "slides": null
-      }
-    ],
-    "bar": true
   },
   {
     "title": "Batalla Internacional ViaAlternativa 2026 - Hip Hop al Parque",
@@ -598,1053 +236,6 @@
         "published": "2026-10-09T15:46:17+0000",
         "flyer": "flyers/18145682326569942-0.webp",
         "caption": "🔥 ¡El breaking se toma Hip Hop al Parque 2026! 🕺🎶\n\nBrothers Fresh, Capital Style, Último Enjambre y Old School Breakin Bogotá llegan para demostrar que el hip hop es mucho más que baile: es cultura, disciplina, identidad y comunidad. 💥\n\nDesde las nuevas generaciones hasta quienes han mantenido viva la esencia del breaking durante décadas, estos colectivos representan el talento, la historia y la fuerza de la escena urbana bogotana. 🏙️🤘\n\n📍 Parque Simón Bolívar\n📅 24 y 25 de octubre\n\n#HipHopAlParque2026 #DeLaEsquinaAlParque #BogotáMiCiudadMiCasa",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": false
-  },
-  {
-    "title": "Salsa al Perreo - Privado con Los Morochos",
-    "event_type": "party",
-    "is_recurring": false,
-    "styles": [
-      "salsa",
-      "urbano"
-    ],
-    "organizer": "Salsa al Perreo",
-    "venue": null,
-    "address": "Carrera 13 # 82 - 43",
-    "area": "Zona T",
-    "date": "2026-10-24",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "sábado",
-    "start_time": null,
-    "end_time": null,
-    "prices": [],
-    "artists": [
-      "Los Morochos"
-    ],
-    "activities": [],
-    "contact": "322 830 9511",
-    "confidence": "high",
-    "doubts": [
-      "sin hora de inicio",
-      "sin precio"
-    ],
-    "id": "salsa-al-perreo-privado-con-los-morochos-24-oct",
-    "account": "soywiwioficial",
-    "media": [
-      {
-        "post_id": "17994944046023025",
-        "permalink": "https://www.instagram.com/reel/DewyUrbRL9B/",
-        "media_type": "VIDEO",
-        "published": "2026-10-21T16:01:49+0000",
-        "flyer": "flyers/17994944046023025-0.webp",
-        "caption": "Privado con los Morochos 🍫❤️‍🔥✨\nSábado 24 octubre\nsalsaalperreo \n📍Carrera 13 # 82 - 43",
-        "preview": "previews/17994944046023025-0.mp4",
-        "slides": null
-      },
-      {
-        "post_id": "18136823818634666",
-        "permalink": "https://www.instagram.com/reel/DesdYN0sAw8/",
-        "media_type": "VIDEO",
-        "published": "2026-10-19T23:54:51+0000",
-        "flyer": "flyers/18136823818634666-0.webp",
-        "caption": "Un privado con los Morochos🔥🍫\n salsaalperreo \n\nSábado 24 Octubre \nSALSA AL PERREO\n📍Carrera 13 # 82 - 43 ( Zona T )\n\nEntradas 322 830 9511📲",
-        "preview": "previews/18136823818634666-0.mp4",
-        "slides": null
-      }
-    ],
-    "bar": false
-  },
-  {
-    "title": "Clan del Solar: La feria de Cali se toma Bogotá",
-    "event_type": "concert",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "Galería Café Libro",
-    "venue": "Galería Café Libro - Sede Parque 93",
-    "address": "Cra 11A # 93-42",
-    "area": "Parque 93",
-    "date": "2026-10-24",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "sábado",
-    "start_time": null,
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Preventa",
-        "amount_cop": 25000,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "Clan del Solar"
-    ],
-    "activities": [
-      "concierto"
-    ],
-    "contact": "WhatsApp 301 239 8194",
-    "confidence": "high",
-    "doubts": [
-      "sin hora de inicio"
-    ],
-    "id": "la-feria-de-cali-se-toma-bogot1-clan-del-solar-24-oct",
-    "account": "galeriacafelibro",
-    "media": [
-      {
-        "post_id": "18142046725721585",
-        "permalink": "https://www.instagram.com/p/Det1kJqjAUN/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-10-20T12:30:02+0000",
-        "flyer": "flyers/18142046725721585-9.webp",
-        "caption": "Semana de salsa, son y rumba de martes a sábado🔥💿 \n\n🎺Nuestro escenario se ilumina con las mejores orquestas capitalinas esta semana: clandelsolar gerband.latingroup enriquebarriosg tumbaque_ \n\n💃 Clases de baile miércoles y jueves en Parque 93, y jueves en Palermo 👌🏻\n\nLa mejor rumba con nuestros djs residentes 🎧 y todo el ambiente Caribe para bailar, tomar unos buenos tragos y disfrutar de nuestro restaurante toda la noche 🥂\n\n¡Nos vemos por aquí! ✨\n\n➡️ Entradas y reservas en galeriacafelibro.com.co \n3176608742 / DM\n\n#galeriacafelibro #salsa #salsaenbogotá",
-        "preview": null,
-        "slides": 11
-      },
-      {
-        "post_id": "18120997537950860",
-        "permalink": "https://www.instagram.com/reel/De0MjbosZ2i/",
-        "media_type": "VIDEO",
-        "published": "2026-10-22T23:48:09+0000",
-        "flyer": "flyers/18120997537950860-0.webp",
-        "caption": "🔥 CLAN DEL SOLAR LLEGA A GALERÍA CAFÉ LIBRO! 🔥\n\nEste sábado 24 de octubre tenemos un duelo salsero de esos que se viven con el alma: Niche vs. Guayacán. 🎺💃🏽\n\nEl Clan del Solar llega con toda la esencia de la salsa hecha en Bogotá pa’l mundo entero. ¿Ya sabes de qué lado estás? 👀🔥\n\n🎟️ Preventa: $25.000\n📍 Galería Café Libro · Parque de la 93\n📲 Info y reservas: 317 660 8742 – 601 285 1794\n\n¡Etiqueta a tu parche salsero y nos vemos en la pista! ❤️‍🔥",
-        "preview": "previews/18120997537950860-0.mp4",
-        "slides": null
-      },
-      {
-        "post_id": "17878845378562448",
-        "permalink": "https://www.instagram.com/reel/Deu4KfMMhC-/",
-        "media_type": "VIDEO",
-        "published": "2026-10-20T22:27:02+0000",
-        "flyer": "flyers/17878845378562448-0.webp",
-        "caption": "🔥💃 ¡BOGOTÁ, LA FERIA DE CALI SE TOMA LA CIUDAD! 🥁❤️‍🔥\n\nEste sábado 24 de octubre, la salsa se vive a otro nivel con clandelsolar\n\nPrepárate para una noche de salsa, sabor, guaguancó y mucho tumbao con un duelo que promete poner a bailar hasta al más tímido:\n\n⚔️ los temas de NICHE 🆚 GUAYACÁN ⚔️ Clásicos de dos leyendas colombianas sonando en el mismo escenario y en una fiesta que no te puedes perder. 🔥\n\n📍 Galería Café Libro – Parque de la 93 \n📅 Sábado 24 de octubre de 2026 \n🎟️ Preventa: $25.000\n\n📲 Info y reservas: 317 660 8742 – 601 285 1794 🌐 www.galeriacafelibro.com.co\n\nEtiqueta a tu combo salsero y ve preparando los pasos, porque esa noche… ¡TE TRAEMOS UN PEDACITO DE LA SUCURSAL! 💥💃🕺\n\n#LaFeriaDeCali #NicheVsGuayacán #SalsaEnBogotá #GaleríaCaféLibro #OrquestaClandelSolar",
-        "preview": "previews/17878845378562448-0.mp4",
-        "slides": null
-      }
-    ],
-    "bar": true
-  },
-  {
-    "title": "Orquesta Tumbaqué: la música de Niche Vs Gran Combo",
-    "event_type": "concert",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "Galería Café Libro",
-    "venue": "Galería Café Libro - Sede Palermo",
-    "address": "Transv. 15B # 46-38",
-    "area": "Palermo",
-    "date": "2026-10-24",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "sábado",
-    "start_time": null,
-    "end_time": null,
-    "prices": [],
-    "artists": [
-      "Orquesta Tumbaqué"
-    ],
-    "activities": [
-      "concierto"
-    ],
-    "contact": "3176608742",
-    "confidence": "high",
-    "doubts": [
-      "sin hora de inicio",
-      "sin precio"
-    ],
-    "id": "orquesta-tumbaque-la-m3sica-de-niche-vs-gran-combo-24-oct",
-    "account": "galeriacafelibro",
-    "media": [
-      {
-        "post_id": "18142046725721585",
-        "permalink": "https://www.instagram.com/p/Det1kJqjAUN/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-10-20T12:30:02+0000",
-        "flyer": "flyers/18142046725721585-1.webp",
-        "caption": "Semana de salsa, son y rumba de martes a sábado🔥💿 \n\n🎺Nuestro escenario se ilumina con las mejores orquestas capitalinas esta semana: clandelsolar gerband.latingroup enriquebarriosg tumbaque_ \n\n💃 Clases de baile miércoles y jueves en Parque 93, y jueves en Palermo 👌🏻\n\nLa mejor rumba con nuestros djs residentes 🎧 y todo el ambiente Caribe para bailar, tomar unos buenos tragos y disfrutar de nuestro restaurante toda la noche 🥂\n\n¡Nos vemos por aquí! ✨\n\n➡️ Entradas y reservas en galeriacafelibro.com.co \n3176608742 / DM\n\n#galeriacafelibro #salsa #salsaenbogotá",
-        "preview": null,
-        "slides": 11
-      }
-    ],
-    "bar": true
-  },
-  {
-    "title": "Remate de concierto de Yuri Buenaventura",
-    "event_type": "party",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "Callejón Salsa & Mecato",
-    "venue": "Callejón Salsa & Mecato",
-    "address": "Calle 12D #3-84",
-    "area": null,
-    "date": "2026-10-24",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "sábado",
-    "start_time": null,
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Entrada",
-        "amount_cop": 15000,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "Yuri Buenaventura",
-      "Carlos Sepúlveda"
-    ],
-    "activities": [
-      "set de vinilos"
-    ],
-    "contact": null,
-    "confidence": "high",
-    "doubts": [],
-    "id": "remate-de-concierto-de-yuri-buenaventura-24-oct",
-    "account": "callejonsalsa",
-    "media": [
-      {
-        "post_id": "18470115154184556",
-        "permalink": "https://www.instagram.com/p/De2Em7UOoOE/",
-        "media_type": "IMAGE",
-        "published": "2026-10-23T17:15:50+0000",
-        "flyer": "flyers/18470115154184556-0.webp",
-        "caption": "Mañana sábado 24 de octubre va arder el Callejón, porque estaremos de remate del concierto sinfónico que tendrá el maestro yuri_buenaventura en Bogotá. Un invitado muy especial en las tornas seleccionando la mejor salsa carlos.occidente \nY que el encuentro nos dure hasta la madrugada con el maestro Yuri y los músicos de su banda, que estarán compartiendo y celebrando en Callejón. \n📍Callejón Salsa & Mecato. Calle 12D #3-84\n🎟️ 15K",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": true
-  },
-  {
-    "title": "TARDEO DE MUERTOS",
-    "event_type": "social",
-    "is_recurring": false,
-    "styles": [
-      "merengue",
-      "salsa"
-    ],
-    "organizer": "Bogotá Dance Club",
-    "venue": "Bogotá Dance Club",
-    "address": "Calle 25F # 36-15",
-    "area": null,
-    "date": "2026-10-24",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "sábado",
-    "start_time": "15:00",
-    "end_time": "22:00",
-    "prices": [
-      {
-        "label": "Preventa",
-        "amount_cop": 25000,
-        "condition": null
-      },
-      {
-        "label": "Puerta",
-        "amount_cop": 30000,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "sonidosudakaoficial"
-    ],
-    "activities": [
-      "clase de pre fiesta de merengue",
-      "rock en vivo",
-      "maquillaje calavérico"
-    ],
-    "contact": "@bogotadanceclub",
-    "confidence": "high",
-    "doubts": [
-      "fecha exacta no escrita en el texto, deducida del evento previo"
-    ],
-    "id": "tardeo-de-muertos-24-oct",
-    "account": "bogotadanceclub",
-    "media": [
-      {
-        "post_id": "17942995878095401",
-        "permalink": "https://www.instagram.com/reel/De3BsI4OXO0/",
-        "media_type": "VIDEO",
-        "published": "2026-10-24T02:14:52+0000",
-        "flyer": "flyers/17942995878095401-0.webp",
-        "caption": "No te puedes perder nuestra fiesta pre Halloween: Tardeo de Muertos 💀🎃\n\n🕒 De 3PM a 10PM\n📍 Bogotá Dance Club \n\nUna fiesta con mucha baile, buena música y el rock de parte de sonidosudakaoficial en vivo 🎸🔥\n\nSi quieres más información comenta este video 👇🏻\n\n#baile #planesenbogotá #salsa #bachata #bogotá",
-        "preview": "previews/17942995878095401-0.mp4",
-        "slides": null
-      },
-      {
-        "post_id": "17948259135068964",
-        "permalink": "https://www.instagram.com/reel/De0JPB6Ojhr/",
-        "media_type": "VIDEO",
-        "published": "2026-10-22T23:22:41+0000",
-        "flyer": "flyers/17948259135068964-0.webp",
-        "caption": "💀🪇 Si tú también ya estás calentando motores para Halloween, ¡no te puedes perder nuestra fiesta de Día de Muertos! 🔥Una tarde para bailar sin parar y vivir la música en vivo con sonidosudakaoficial 🎶🎸\n\n📢 Comunidad bailadora de 18 a 45 años ✨\n🗓️ 24 de octubre | 🕒 3PM a 10PM\n📍 Calle 25F #36-15 - Bogotá Dance Club\n\n🤓 Clase de pre fiesta de merengue (para calentar motores)\n\n💵 Cover en preventa: $25.000\n💰 Cover en puerta: $30.000\n(Incluye maquillaje calavérico + clase + 1 bebida)\n\n🕯️💀 Una tarde en la que los muertos se levantan del más allá solo por una razón: ¡venir a bailar hasta que el cuerpo aguante! ⚰️🔥 \n\n#planesenbogotá #halloween #salsa #baile",
-        "preview": "previews/17948259135068964-0.mp4",
-        "slides": null
-      },
-      {
-        "post_id": "18130957972687765",
-        "permalink": "https://www.instagram.com/reel/Deu9k4fOXkB/",
-        "media_type": "VIDEO",
-        "published": "2026-10-20T23:00:41+0000",
-        "flyer": "flyers/18130957972687765-0.webp",
-        "caption": "¡Este sábado la muerte se viene de rumba! 💀🔥 \nLlega nuestro TARDEO DE MUERTOS en el que tendremos mucho baile 💃🏻 y el rock en vivo de sonidosudakaoficial 🤘🎸\n\n📢 Comunidad bailadora de 18 a 45 años ✨\n🗓️ 24 de octubre | 🕒 3PM a 10PM\n📍 Calle 25F # 36-15 - Bogotá Dance Club\n\n🤓 Clase de pre fiesta de merengue (para calentar motores)\n\n💵 Cover en preventa: $25.000\n💰 Cover en puerta: $30.000\n(Incluye maquillaje calavérico + clase + 1 bebida)\n\nNo hace falta que te disfraces, vamos a tener una maquilladora que los convertirá a todos en catrinas y esqueletos 💀✨\n\n¡Una fiesta de otro mundo en la que nadie se queda sentado! 🔥\n\n#planesenbogotá #halloween #baile #salsa",
-        "preview": "previews/18130957972687765-0.mp4",
-        "slides": null
-      }
-    ],
-    "bar": false
-  },
-  {
-    "title": "Homenaje al Grupo Niche: Sonora Extrema",
-    "event_type": "concert",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "Salsa Camará",
-    "venue": "Salsa Camará",
-    "address": "Carrera 11 #70A - 22",
-    "area": null,
-    "date": "2026-10-24",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "sábado",
-    "start_time": "16:00",
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Aporte cultural",
-        "amount_cop": 20000,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "Sonora Extrema"
-    ],
-    "activities": [
-      "música en vivo",
-      "homenaje al Grupo Niche"
-    ],
-    "contact": "WhatsApp 313 830 8844",
-    "confidence": "high",
-    "doubts": [],
-    "id": "homenaje-al-grupo-niche-sonora-extrema-24-oct",
-    "account": "salsacamaraoficial",
-    "media": [
-      {
-        "post_id": "17920212738242048",
-        "permalink": "https://www.instagram.com/p/DesMQG2FZXf/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-10-19T21:10:10+0000",
-        "flyer": "flyers/17920212738242048-2.webp",
-        "caption": "Conoce nuestro repertorio salsero de este fin de semana\n\n📆 Jueves 22 de Octubre\n🎺 Güije y su combo\n🎟️ Aporte cultural: 15K\n\n📆 Sábado de 24 de Octubre\n🎺 Sonora Extrema\n🎟️ Aporte cultural: 20K\n\n⏳ Desde las 4 PM\n📍 Carrera 11 #70A-22\n📲 Reserva por WhatsApp: 313 830 8844",
-        "preview": null,
-        "slides": 4
-      }
-    ],
-    "bar": true
-  },
-  {
-    "title": "Taller de Bachata Ladies",
-    "event_type": "workshop",
-    "is_recurring": false,
-    "styles": [
-      "bachata"
-    ],
-    "organizer": "Soondanz Company",
-    "venue": null,
-    "address": null,
-    "area": null,
-    "date": "2026-10-24",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "sábado",
-    "start_time": "18:00",
-    "end_time": "19:30",
-    "prices": [
-      {
-        "label": "Público general",
-        "amount_cop": 40000,
-        "condition": null
-      },
-      {
-        "label": "Alumnas",
-        "amount_cop": 25000,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "Keyla Gómez"
-    ],
-    "activities": [
-      "coreografía de bachata ladies",
-      "grabación del taller"
-    ],
-    "contact": "@soondanz_company",
-    "confidence": "high",
-    "doubts": [
-      "lugar no especificado"
-    ],
-    "id": "taller-de-bachata-ladies-24-oct",
-    "account": "soondanz_company",
-    "media": [
-      {
-        "post_id": "17994756708102808",
-        "permalink": "https://www.instagram.com/reel/DeZ3SvcvdDH/",
-        "media_type": "VIDEO",
-        "published": "2026-10-12T18:20:22+0000",
-        "flyer": "flyers/17994756708102808-0.webp",
-        "caption": "Te invitamos a un taller especial con la profe keylagomezy donde trabajaremos:\n\n💃 Coreografía de Bachata Ladies.\n✨ Detalles de estilo, técnica y expresión.\n🎥 Grabación del taller jei.studio_ para llevarte un recuerdo de tu proceso.\n\n📅 Sábado 24 de octubre\n🕕 6:00 p. m.\n⏳ Duración: 1 hora y media + grabación.\n\n💰 Inversión:\n🔥 Público general: $40.000\n❤️ Alumnas: $25.000\n\n⚠️ ¡Prepárate para bailar, sentir y brillar!\n\n📩 Escríbeme por DM para reservar tu cupo.\n\n Los espacios pueden ser limitados.\n#BachataLadies #BachataBogotá #BachataStyle #TallerDeBachata #BaileBogotá 💃👑",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": false
-  },
-  {
-    "title": "La Pambelé",
-    "event_type": "concert",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "El Goce Pagano",
-    "venue": "El Goce Pagano",
-    "address": "Diagonal 20A N. 0-82",
-    "area": null,
-    "date": "2026-10-24",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "sábado",
-    "start_time": "18:30",
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Preventa",
-        "amount_cop": 40000,
-        "condition": null
-      },
-      {
-        "label": "Taquilla",
-        "amount_cop": 50000,
-        "condition": null
-      },
-      {
-        "label": "Taquilla con donación de chocolate",
-        "amount_cop": 40000,
-        "condition": "si traes chocolate de mesa para donar"
-      }
-    ],
-    "artists": [
-      "La Pambelé"
-    ],
-    "activities": [
-      "concierto salsero"
-    ],
-    "contact": "WhatsApp 3168710646",
-    "confidence": "high",
-    "doubts": [
-      "sin hora",
-      "sin precio"
-    ],
-    "id": "salsoteca-dc-la-pambele-24-oct",
-    "account": "elgocepagano",
-    "media": [
-      {
-        "post_id": "18027082292866197",
-        "permalink": "https://www.instagram.com/p/DesmPBBju0z/",
-        "media_type": "IMAGE",
-        "published": "2026-10-20T00:57:12+0000",
-        "flyer": "flyers/18027082292866197-0.webp",
-        "caption": "¡Aterrizamos en el Goce Pagano!\n\nA la memoria del muerto, para honrar bailando y cantando a los que se nos fueron!\n\nOjo: Trae un paquete de chocolate de mesa y lo haremos llegar junto a Abaco a los damnificados de la emergencia en Chocó que AÚN continúa\n\n🕛 Desde las 18:30 hrs\n📍 Goce Pagano, Diagonal 20a No. 0 - 82\n🎟️ Preventa, 40K\n💸 En taquilla, 50k\n🍫 Si traes chocolate de mesa para donar te mantenemos el precio de preventa en la taquilla\n🤳🏼 Nequi al número 316 4932906",
-        "preview": null,
-        "slides": null
-      },
-      {
-        "post_id": "17873536227593859",
-        "permalink": "https://www.instagram.com/p/Dd7mV70jn6J/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-10-01T00:15:22+0000",
-        "flyer": "flyers/17873536227593859-1.webp",
-        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
-        "preview": null,
-        "slides": 2
-      },
-      {
-        "post_id": "18079187786372305",
-        "permalink": "https://www.instagram.com/reel/Dd7pwCYOCNs/",
-        "media_type": "VIDEO",
-        "published": "2026-10-01T00:45:26+0000",
-        "flyer": "flyers/18079187786372305-0.webp",
-        "caption": "Un mes con eventos inolvidables!",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": true
-  },
-  {
-    "title": "Taller de bachata para las fiestas",
-    "event_type": "workshop",
-    "is_recurring": false,
-    "styles": [
-      "bachata"
-    ],
-    "organizer": "Clandisfrute",
-    "venue": "Zafra",
-    "address": "Cra 27a #52-31",
-    "area": "Galerías",
-    "date": "2026-10-24",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "sábado",
-    "start_time": "19:00",
-    "end_time": "21:00",
-    "prices": [
-      {
-        "label": "Preventa",
-        "amount_cop": 40000,
-        "condition": null
-      }
-    ],
-    "artists": [],
-    "activities": [
-      "taller de bachata"
-    ],
-    "contact": "3108519066",
-    "confidence": "high",
-    "doubts": [
-      "sin hora",
-      "sin dirección ni lugar especificado"
-    ],
-    "id": "taller-de-bachata-para-las-fiestas-24-oct",
-    "account": "clandisfrute",
-    "media": [
-      {
-        "post_id": "18112944323155166",
-        "permalink": "https://www.instagram.com/reel/DeuT0KBxtY3/",
-        "media_type": "VIDEO",
-        "published": "2026-10-20T16:55:14+0000",
-        "flyer": "flyers/18112944323155166-0.webp",
-        "caption": "ESTE SABADOOO😍🥳😍🥳🫵🏼\n\nReserva tu cupo con nosotros y haz algo diferente🙂‍↔️",
-        "preview": "previews/18112944323155166-0.mp4",
-        "slides": null
-      },
-      {
-        "post_id": "17880726486545830",
-        "permalink": "https://www.instagram.com/reel/DesEGAwP1_J/",
-        "media_type": "VIDEO",
-        "published": "2026-10-19T19:59:05+0000",
-        "flyer": "flyers/17880726486545830-0.webp",
-        "caption": "Dicen que si vas al espejo y gritas 3 veces \"Clandisfrute\", se aparece el espíritu del bailador💀\n\nRESERVA TU CUPIRRI\n#baile #plan",
-        "preview": null,
-        "slides": null
-      },
-      {
-        "post_id": "17953169631273846",
-        "permalink": "https://www.instagram.com/reel/DesDc33v1hK/",
-        "media_type": "VIDEO",
-        "published": "2026-10-19T19:53:31+0000",
-        "flyer": "flyers/17953169631273846-0.webp",
-        "caption": "Dicen que si vas al espejo y gritas 3 veces \"Clandisfrute\", se aparece el espíritu del bailador💀\n\nRESERVA TU CUPIRRI\n#baile #plan",
-        "preview": null,
-        "slides": null
-      },
-      {
-        "post_id": "18635439067042641",
-        "permalink": "https://www.instagram.com/reel/Dej_1LtxyUQ/",
-        "media_type": "VIDEO",
-        "published": "2026-10-16T16:47:56+0000",
-        "flyer": "flyers/18635439067042641-0.webp",
-        "caption": "A ver, pronúnciense🗣️🗣️\n\nSeguimos reservando cuposss no te vayas a quedar por fuera😼🌝🥳",
-        "preview": null,
-        "slides": null
-      },
-      {
-        "post_id": "18214099102317948",
-        "permalink": "https://www.instagram.com/reel/Dej_t5nRtal/",
-        "media_type": "VIDEO",
-        "published": "2026-10-16T16:47:04+0000",
-        "flyer": "flyers/18214099102317948-0.webp",
-        "caption": "A ver, pronúnciense🗣️🗣️\n\nSeguimos reservando cuposss no te vayas a quedar por fuera😼🌝🥳",
-        "preview": null,
-        "slides": null
-      },
-      {
-        "post_id": "18445356367126431",
-        "permalink": "https://www.instagram.com/reel/DeH7l9xv5xd/",
-        "media_type": "VIDEO",
-        "published": "2026-10-05T19:12:09+0000",
-        "flyer": "flyers/18445356367126431-0.webp",
-        "caption": "PENNYWISE SABE COSAS😈\n\nEl Claaan del disfrute convoca a toda persona que quiera aprender truquitos de bachata que le sirvan para los bares.\n\nEsta vez, convoca a todo aquel que quiera hacer un plancito de Halloween sorpresa jeje🌝.\n\nReservamos tu cupo desde hoy yyyyy dejaremos cupos limitados, tú sabes por qué 🙂‍↔️🤌🏽\n\nNOS FUIMOSSS🎃👻💀\n\n#bogotá #plan #planbogota #baile",
-        "preview": "previews/18445356367126431-0.mp4",
-        "slides": null
-      },
-      {
-        "post_id": "18116548465972121",
-        "permalink": "https://www.instagram.com/reel/DeH7cjuvN-x/",
-        "media_type": "VIDEO",
-        "published": "2026-10-05T19:10:57+0000",
-        "flyer": "flyers/18116548465972121-0.webp",
-        "caption": "PENNYWISE SABE COSAS😈\n\nEl Claaan del disfrute convoca a toda persona que quiera aprender truquitos de bachata que le sirvan para los bares.\n\nEsta vez, convoca a todo aquel que quiera hacer un plancito de Halloween sorpresa jeje🌝.\n\nReservamos tu cupo desde hoy yyyyy dejaremos cupos limitados, tú sabes por qué 🙂‍↔️🤌🏽\n\nNOS FUIMOSSS🎃👻💀\n\n#bogotá #plan #planbogota #baile",
-        "preview": "previews/18116548465972121-0.mp4",
-        "slides": null
-      }
-    ],
-    "bar": false
-  },
-  {
-    "title": "Halloween: Concurso de disfraces, fiesta y taller de baile",
-    "event_type": "social",
-    "is_recurring": false,
-    "styles": [
-      "bachata"
-    ],
-    "organizer": "Show Stars",
-    "venue": "Show Stars Academia de Baile",
-    "address": null,
-    "area": null,
-    "date": "2026-10-24",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "sábado",
-    "start_time": "19:00",
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Individual",
-        "amount_cop": 30000,
-        "condition": null
-      },
-      {
-        "label": "Pareja",
-        "amount_cop": 50000,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "Alex & Tati",
-      "Jean & Gaby"
-    ],
-    "activities": [
-      "concurso de disfraces",
-      "taller de baile",
-      "social"
-    ],
-    "contact": "3118344120",
-    "confidence": "high",
-    "doubts": [
-      "sin lugar especificado"
-    ],
-    "id": "halloween-concurso-de-disfraces-fiesta-y-taller-de-24-oct",
-    "account": "showstarscol",
-    "media": [
-      {
-        "post_id": "18117096400810935",
-        "permalink": "https://www.instagram.com/p/DevQQLPDTA5/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-10-21T01:42:51+0000",
-        "flyer": "flyers/18117096400810935-0.webp",
-        "caption": "🎃🔥 ¡ESTE HALLOWEEN SE BAILA HASTA QUE EL CUERPO AGUANTE! 🔥🕸️\n\n¿Ya tienes tu disfraz listo? 👀 Porque en SHOW STARS ACADEMIA DE BAILE tenemos un Halloween lleno de baile, sorpresas y mucha actitud. 🧛‍♂️💃\n\n✨ ¡DOS TALLERES IMPERDIBLES! ✨\n\n🩸 ALEX & TATI 👑\nPrepárate para aprender, disfrutar y llevar tu baile al siguiente nivel.\n\n⚰️ JEAN & GABY 🐍\nUna experiencia para soltar los pasos, conectar con la música y bailar sin miedo.\n\n🎭 Concurso de disfraces\n💃 Talleres de baile\n🔥 Fiesta para disfrutar al máximo\n🎶 70% bachata + 30% crossover\n\n📅 SÁBADO 24 DE OCTUBRE\n🕖 Taller de Alex & Tati: 7:00 p. m.\n🕗 Taller de Jean & Gaby: 8:00 p. m.\n\n💰 Pareja: $50K | Individual: $30K\n\n📲 ¡RESERVA TU CUPO YA!\nWhatsApp: 311 834 4120\n\n👻 Ven con tu pareja de baile, tus amigos o esa persona que siempre dice: “¡Algún día voy a aprender a bailar!”. 😏\n\n⚠️ Este Halloween, el único susto será quedarte sin cupo.\n\n💬 Comenta “HALLOWEEN” si vas a bailar con nosotros y etiqueta a tu cómplice de la noche. 🖤🎃\n\n#ShowStars #HalloweenBailable #Bachata #TallerDeBaile #fiestadehalloween",
-        "preview": null,
-        "slides": 2
-      },
-      {
-        "post_id": "18639910369054067",
-        "permalink": "https://www.instagram.com/p/DedpHKlRXBX/",
-        "media_type": "IMAGE",
-        "published": "2026-10-14T12:00:06+0000",
-        "flyer": "flyers/18639910369054067-0.webp",
-        "caption": "🎃🕸️ ESTE HALLOWEEN, EL MIEDO SE BAILA… ¡Y LA NOCHE SE ENCIENDE! 🖤🔥\n\nPrepárate para una noche de disfraces, baile, premios y mucha fiesta. 👻💃🕺\n\n🧛‍♀️ Concurso de disfraces con premios de hasta $100.000 COP 🏆\n\n🔥 Taller de baile + social crossover\n🖤 70% bachata | 30% crossover\n📅 Sábado 24 de octubre | 🕖 7:00 p. m.\n🎟️ Individual: $30K | Pareja: $50K\n\n💀 ¿Ya tienes tu disfraz? No te quedes por fuera de la noche más aterradoramente divertida.\n\n📩 Escríbenos “HALLOWEEN” por mensaje directo y te enviamos toda la información. 🎃\n\n#HalloweenDance #HalloweenBogotá #BachataBogotá #SocialDeBaile #ShowStars NocheDeHalloween",
-        "preview": null,
-        "slides": null
-      },
-      {
-        "post_id": "18088707512695517",
-        "permalink": "https://www.instagram.com/reel/DeiD-SiJ1bz/",
-        "media_type": "VIDEO",
-        "published": "2026-10-15T22:45:07+0000",
-        "flyer": "flyers/18088707512695517-0.webp",
-        "caption": "🔥🎃 ¡¿QUÉ ESTÁS ESPERANDO PARA VENIR A NUESTRO PRÓXIMO SOCIAL?! 👀🕺\n\n¡En Show Stars ya estamos listos para vivir una noche de miedo! 💀🔥 Este sábado 24 de octubre tenemos nuestra fiesta de HALLOWEEN, y tú no te puedes quedar por fuera.\n\n🎭 Concurso de disfraces \n💃 Taller de baile \n🎉 Fiesta crossover \n🏆 ¡Premios para los mejores disfraces!\n\n📅 Sábado 24 de octubre ⏰ 7:00 p. m. \n🕺 70% bachata + 30% crossover\n\n💰 Entradas: 👫 Pareja: $50.000 🙋 Individual: $30.000\n\n🏆 PREMIOS DEL CONCURSO: \n🥇 $100.000 COP \n🥈 $50.000 COP \n🥉 ¡Una camiseta Show Stars!\n\n📲 ¿Qué estás esperando para separar tu cupo? Escríbenos al 311 834 4120 y prepárate para una noche de baile, disfraces y mucha diversión. 🔥👻\n\nEtiqueta a tu pareja de baile y vengan con el mejor disfraz. 👇🎃\n\n#ShowStars #HalloweenShowStars #HalloweenBogotá #FiestaDeDisfraces #BachataBogotá BachataSocial",
-        "preview": "previews/18088707512695517-0.mp4",
-        "slides": null
-      },
-      {
-        "post_id": "18108641945256687",
-        "permalink": "https://www.instagram.com/reel/Dehpe6xM4sH/",
-        "media_type": "VIDEO",
-        "published": "2026-10-15T18:54:49+0000",
-        "flyer": "flyers/18108641945256687-0.webp",
-        "caption": "🔥🎃 ¡¿QUÉ ESTÁS ESPERANDO PARA VENIR A NUESTRO PRÓXIMO SOCIAL?! 👀🕺\n\n¡En Show Stars ya estamos listos para vivir una noche de miedo! 💀🔥 Este sábado 24 de octubre tenemos nuestra fiesta de HALLOWEEN, y tú no te puedes quedar por fuera.\n\n🎭 Concurso de disfraces \n💃 Taller de baile \n🎉 Fiesta crossover \n🏆 ¡Premios para los mejores disfraces!\n\n📅 Sábado 24 de octubre ⏰ 7:00 p. m. \n🕺 70% bachata + 30% crossover\n\n💰 Entradas: 👫 Pareja: $50.000 🙋 Individual: $30.000\n\n🏆 PREMIOS DEL CONCURSO: \n🥇 $100.000 COP \n🥈 $50.000 COP \n🥉 ¡Una camiseta Show Stars!\n\n📲 ¿Qué estás esperando para separar tu cupo? Escríbenos al 311 834 4120 y prepárate para una noche de baile, disfraces y mucha diversión. 🔥👻\n\nEtiqueta a tu pareja de baile y vengan con el mejor disfraz. 👇🎃\n\n#ShowStars #HalloweenShowStars #HalloweenBogotá #FiestaDeDisfraces #BachataBogotá BachataSocial",
-        "preview": "previews/18108641945256687-0.mp4",
-        "slides": null
-      }
-    ],
-    "bar": false
-  },
-  {
-    "title": "Noche de Salsa",
-    "event_type": "party",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "El Bochinche Café-Bar",
-    "venue": "El Bochinche Café-Bar",
-    "address": "Calle 22 #01-26",
-    "area": null,
-    "date": "2026-10-24",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "sábado",
-    "start_time": "19:30",
-    "end_time": "02:30",
-    "prices": [
-      {
-        "label": "Entrada libre",
-        "amount_cop": 0,
-        "condition": null
-      }
-    ],
-    "artists": [],
-    "activities": [],
-    "contact": null,
-    "confidence": "high",
-    "doubts": [],
-    "id": "noche-de-salsa-24-oct",
-    "account": "el_bochinche_cafe_",
-    "media": [
-      {
-        "post_id": "18111489839179212",
-        "permalink": "https://www.instagram.com/p/Dexjv5Spn6T/",
-        "media_type": "IMAGE",
-        "published": "2026-10-21T23:31:47+0000",
-        "flyer": "flyers/18111489839179212-0.webp",
-        "caption": "En las noches del bochinche se teje una red que atrapa amantes de la salsa 🕸️, enredados en los hilos solo les queda bailar y solo pueden soltarse con el sudor de haber sacado la danza que tenían en el cuerpo 🥵 \n\n🗓️ Sábado 24 \n🕣 De 7:30 pm a 2:30 am\n💸 Entrada libré \n📍 Calle 22 #01-26",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": true
-  },
-  {
-    "title": "Social de Halloween",
-    "event_type": "social",
-    "is_recurring": false,
-    "styles": [
-      "salsa",
-      "bachata"
-    ],
-    "organizer": "Bembé Academia de Baile",
-    "venue": "Bembé Academia de Baile",
-    "address": "Calle 53 # 25-35",
-    "area": "Galerías",
-    "date": "2026-10-24",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "sábado",
-    "start_time": "20:00",
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Entrada",
-        "amount_cop": 25000,
-        "condition": null
-      }
-    ],
-    "artists": [],
-    "activities": [
-      "show de bailarines",
-      "premio al mejor disfraz"
-    ],
-    "contact": "322 202197",
-    "confidence": "high",
-    "doubts": [
-      "El número de WhatsApp proporcionado en la imagen tiene 9 dígitos.",
-      "Los géneros de baile no están especificados explícitamente, se asumen salsa y bachata por el perfil de la academia."
-    ],
-    "id": "social-de-halloween-24-oct",
-    "account": "bembeacademiadebaile",
-    "media": [
-      {
-        "post_id": "18129749683771543",
-        "permalink": "https://www.instagram.com/p/Dd6j210BbxW/",
-        "media_type": "IMAGE",
-        "published": "2026-09-30T15:01:35+0000",
-        "flyer": "flyers/18129749683771543.webp",
-        "caption": "👻Este 24 de octubre prepárate para vivir nuestro SOCIAL DE HALLOWEEN en Bembé 🎃🔥\n\n✨ Show de bailarines\n👻 Premio al mejor disfraz\n🎶 Mucho baile, música y diversión\n\n¿Ya tienes tu disfraz listo? 😈🧛‍♀️🧟‍♂️",
-        "preview": null,
-        "slides": null
-      },
-      {
-        "post_id": "18132585646756879",
-        "permalink": "https://www.instagram.com/reel/DegN-EhhZgl/",
-        "media_type": "VIDEO",
-        "published": "2026-10-15T05:38:12+0000",
-        "flyer": "flyers/18132585646756879-0.webp",
-        "caption": "🎃Nos vemos  el 👻Sábado 24 de Octubre 💀\n\n👻Entras 🎃Disponibles Por 25 K 🎃\n\n#bembéacademiadebaile #halloween #salsa #bachata #social",
-        "preview": "previews/18132585646756879-0.mp4",
-        "slides": null
-      }
-    ],
-    "bar": false
-  },
-  {
-    "title": "Salsa en DIGITAL",
-    "event_type": "party",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "@lanenamagdalena",
-    "venue": "siga.bog",
-    "address": null,
-    "area": null,
-    "date": "2026-10-24",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "sábado",
-    "start_time": "20:00",
-    "end_time": "22:00",
-    "prices": [],
-    "artists": [
-      "@lanenamagdalena"
-    ],
-    "activities": [],
-    "contact": "@siga.bog",
-    "confidence": "high",
-    "doubts": [],
-    "id": "salsa-en-digital-24-oct",
-    "account": "lanenamagdalena",
-    "media": [
-      {
-        "post_id": "18105833054357942",
-        "permalink": "https://www.instagram.com/p/Dexrf3ejP7p/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-10-22T00:19:24+0000",
-        "flyer": "flyers/18105833054357942-0.webp",
-        "caption": "Aquí: las PRÓXIMAS FECHAS en que nos encontramos pa’ azotar baldosa (para ti que siempre andas preguntando que en dónde pongo música y tal) 🫵🏼✨❤️\n\n🍴24 OCT / Salsa en DIGITAL desde siga.bog (reserva tu \nmesa ya ya ya) 8-10PM\n\n🎈30 OCT / Desde las 8PM celebrando juntos el cumpleaños #7 de la Nena Magdalena en paradiscobardeescucha junto a amparo_arrebato y rollergal_ \n\nPor las fotos, gracias a casaparamo.co (mi lugar predilecto en Pasto) y a un_bejuco que las tomó. \n\nPD: ¡Para noviembre se viene anuncio especial para USA (específicamente la costa oeste, más específicamente San Diego y Los Ángeles 🤩)!\n\nTe veooo porái 💋",
-        "preview": null,
-        "slides": 3
-      }
-    ],
-    "bar": false
-  },
-  {
-    "title": "Noche de Boleros",
-    "event_type": "concert",
-    "is_recurring": false,
-    "styles": [
-      "otro"
-    ],
-    "organizer": "Casa de Citas",
-    "venue": "Casa de Citas",
-    "address": "Cra 3 #12B - 35",
-    "area": "La Candelaria",
-    "date": "2026-10-24",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "sábado",
-    "start_time": "20:30",
-    "end_time": null,
-    "prices": [
-      {
-        "label": "No Cover",
-        "amount_cop": 0,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "Jhon Álvaro Cardona",
-      "DJ Carlos"
-    ],
-    "activities": [
-      "música en vivo"
-    ],
-    "contact": "315 212 5733",
-    "confidence": "high",
-    "doubts": [],
-    "id": "noche-de-boleros-24-oct",
-    "account": "restaurantecasadecitas",
-    "media": [
-      {
-        "post_id": "18125872663893304",
-        "permalink": "https://www.instagram.com/p/DevXcEPtVmQ/",
-        "media_type": "IMAGE",
-        "published": "2026-10-21T02:45:41+0000",
-        "flyer": "flyers/18125872663893304-0.webp",
-        "caption": "Este sábado 24 de octubre: música en vivo, deliciosos platos, bebidas, DJ con Tumba Caribe y más... Les esperamos 🍷✨🎶",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": true
-  },
-  {
-    "title": "La Noche es de Salsa",
-    "event_type": "concert",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "Quema",
-    "venue": "Quema",
-    "address": null,
-    "area": null,
-    "date": "2026-10-24",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "sábado",
-    "start_time": "20:30",
-    "end_time": null,
-    "prices": [],
-    "artists": [],
-    "activities": [
-      "música en vivo"
-    ],
-    "contact": "@quemaquequema",
-    "confidence": "medium",
-    "doubts": [
-      "nombre de la banda no especificado",
-      "sin precio"
-    ],
-    "id": "la-noche-es-de-salsa-24-oct",
-    "account": "quemaquequema",
-    "media": [
-      {
-        "post_id": "17907916458579445",
-        "permalink": "https://www.instagram.com/p/De5KnKbmkj_/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-10-24T22:05:57+0000",
-        "flyer": "flyers/17907916458579445-1.webp",
-        "caption": "Hoy en Quema, La Noche es de Salsa 🔥\n\n🥁 Banda de salsa en vivo desde las 8:30pm\n🍤 Cena con los mejores sabores del pacifico y el caribe 🥃 Brindamos con cócteles clásicos\n\nVen, vive y siente la salsa con la punta del pie 🕺\n\n#restaurantequemaquequema #salsaenvivo #gruponiche #salseros #comidademar",
-        "preview": "previews/17907916458579445-1.mp4",
-        "slides": 4
-      }
-    ],
-    "bar": true
-  },
-  {
-    "title": "LATINHOLIC night",
-    "event_type": "social",
-    "is_recurring": false,
-    "styles": [
-      "salsa",
-      "bachata"
-    ],
-    "organizer": "Latinfusion & Danceholic",
-    "venue": "Danceholic Project",
-    "address": null,
-    "area": null,
-    "date": "2026-10-24",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "sábado",
-    "start_time": "21:00",
-    "end_time": "02:30",
-    "prices": [
-      {
-        "label": "General (incluye clase y bebida)",
-        "amount_cop": 30000,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "Frank de la torre",
-      "Camilo Barreto"
-    ],
-    "activities": [
-      "clase",
-      "social",
-      "showcases"
-    ],
-    "contact": "@danceholicproject",
-    "confidence": "high",
-    "doubts": [],
-    "id": "latinholic-night-24-oct",
-    "account": "danceholicproject",
-    "media": [
-      {
-        "post_id": "18383470903236364",
-        "permalink": "https://www.instagram.com/p/DeGOuqtRFo4/",
-        "media_type": "IMAGE",
-        "published": "2026-10-05T03:30:33+0000",
-        "flyer": "flyers/18383470903236364-0.webp",
-        "caption": "LATINHOLIC 🔥\n\n💃🏽🔥 UNA NOCHE PARA BAILAR, CONECTAR CON MÁS GENTE Y PASARLA BUENO.\n\nEsta vez cambiamos el salón de clases por una noche de SALSA & BACHATA en Danceholic. 🕺🏽❤️‍🔥\n\nNo importa si bailas hace años, si estás empezando o si simplemente quieres venir a disfrutar. Aquí vienes a bailar.\n\n🎶 Salsa\n🎶 Bachata\n🤝🏽 Social\n💫Showcases \n🔥 Buena música\n❤️‍🔥 Mucha energía\n\nVen con tu parche, con tu pareja… o ven solo/a. Seguro terminas bailando con alguien.\n\n📍: DANCEHOLIC PROJECT\n🗓️: SÁBADO 24 OCTUBRE \n⏰: 9:00PM \n💸: 30K ( Incluye bebida ) \n\nGuarda la fecha, invita a tu combo y nos vemos por la mansión 🕺🏽💃🏽 🚨 NO OLVIDES RESERVAR POR DM 🚨\n\n#DanceholicProject #Salsa #Bachata #SocialDance #bogota",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": false
-  },
-  {
-    "title": "Halloween: El miedo se baila",
-    "event_type": "social",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "Salsa & Ritmo Latino",
-    "venue": "CC. Plaza de las Américas",
-    "address": "Calle 6A Sur #71D-79",
-    "area": null,
-    "date": "2026-10-24",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "sábado",
-    "start_time": "21:00",
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Individual",
-        "amount_cop": 30000,
-        "condition": null
-      },
-      {
-        "label": "En pareja",
-        "amount_cop": 50000,
-        "condition": null
-      }
-    ],
-    "artists": [],
-    "activities": [
-      "fiesta de halloween",
-      "baile social"
-    ],
-    "contact": "WhatsApp 312 336 3405",
-    "confidence": "high",
-    "doubts": [],
-    "id": "halloween-el-miedo-se-baila-24-oct",
-    "account": "salsayritmolatino",
-    "media": [
-      {
-        "post_id": "17908404693579838",
-        "permalink": "https://www.instagram.com/p/Dexn8ZyGtHr/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-10-21T23:48:20+0000",
-        "flyer": "flyers/17908404693579838-6.webp",
-        "caption": "​👻 ¡Este Halloween, el miedo se baila! 💃🕺🎃\n\n​Prepárate para una noche inolvidable en Salsa y Ritmo Latino. Trae tu bebida favorita 🥂, luce tu mejor disfraz ¡habrá concurso y premios!🏆🎭 y disfruta de nuestros 2 ambientes con la mejor música, juegos, dinámicas y photoshoot temático 📸🔥. \n\n​📅 Fecha: 24 de Octubre\n⏰ Hora: 9:00 P.M.\n\n📍 Lugar: Calle 6A Sur #71D-79 (Sede CC. Plaza de las Américas) \n\n​🎟️ Aporte:\n• Individual: $30.000\n• En pareja: $50.000 \n\n​🚨 ¡Cupos limitados! No te quedes por fuera de la fiesta más candente de la temporada. \n\n​👉 Haz clic en el enlace del perfil o escríbenos al WhatsApp 312 336 3405 para reservar tu boleta AHORA MISMO. 📲✨ \n\n​#SalsaYRitmoLatino #Halloween2026 #FiestaDeHalloween #ElMiedoSeBaila",
-        "preview": null,
-        "slides": 7
-      },
-      {
-        "post_id": "17865890397679211",
-        "permalink": "https://www.instagram.com/p/Dek1K86C2hk/",
-        "media_type": "IMAGE",
-        "published": "2026-10-17T00:34:17+0000",
-        "flyer": "flyers/17865890397679211-0.webp",
-        "caption": "🎃🔥 ¡ESTE HALLOWEEN, EL MIEDO SE BAILA! 💃🕺🖤\nPrepárate para una noche llena de ritmo, pasión y misterio con Salsa & Ritmo Latino. 👻✨ Deja el miedo a un lado, saca tus mejores pasos y vive una experiencia donde la música y el baile serán los protagonistas. 🔥\n\n🗓️ Fecha: 24 de octubre\n🕘 Hora: 9:00 p. m.\n\n🎟️ VALOR DE LA ENTRADA\n🧛 Individual: $30.000\n🖤 En pareja: $50.000\n\n📅 Venta de entradas del 18 al 24 de octubre.\n\n🚨 ¡Los cupos son limitados! No te quedes por fuera de esta noche terroríficamente bailable.\n\n📍 Lugar: Sede CC. Plaza de las Américas\nCalle 6A Sur #71D-79\n📲 Reserva tu cupo por WhatsApp: 312 336 3405\n\n🎃 Halloween se vive mejor bailando… ¿te atreves a sacar tus mejores pasos? 🔥💃\n\n#Halloween #SalsaYRitmoLatino #ElMiedoSeBaila #FiestaDeHalloween SalsaEnBogotá",
         "preview": null,
         "slides": null
       }
@@ -29429,6 +28020,16 @@
         "slides": 4
       },
       {
+        "post_id": "17916255321487351",
+        "permalink": "https://www.instagram.com/reel/DhTAbiiM6aX/",
+        "media_type": "VIDEO",
+        "published": "2026-12-23T16:00:04+0000",
+        "flyer": "flyers/17916255321487351-0.webp",
+        "caption": "La Mesa del Rincón soltó el chisme navideño.\n\nAsí nació el Asalto Navideño, el disco que puso a sonar la Navidad con salsa brava 🎺\n⏳ Desde las 4 PM\n📍 Carrera 11 #70A-22\n📲 Reserva por WhatsApp: 313 830 8844\n\n¿A quién le caerías de asalto esta Navidad? Etiquétalo 👇",
+        "preview": "previews/17916255321487351-0.mp4",
+        "slides": null
+      },
+      {
         "post_id": "18023801894957206",
         "permalink": "https://www.instagram.com/reel/DhA-4RYM3X3/",
         "media_type": "VIDEO",
@@ -29506,6 +28107,97 @@
     "bar": true
   },
   {
+    "title": "Rumba Pagana",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "@elgocepagano",
+    "venue": "El Goce Pagano",
+    "address": "Diagonal 20A #0-82",
+    "area": null,
+    "date": "2026-12-23",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "miércoles",
+    "start_time": "17:30",
+    "end_time": null,
+    "prices": [],
+    "artists": [],
+    "activities": [
+      "rumba"
+    ],
+    "contact": "WhatsApp 3168710646",
+    "confidence": "high",
+    "doubts": [],
+    "id": "rumba-pagana-23-dic",
+    "account": "elgocepagano",
+    "media": [
+      {
+        "post_id": "18492788452119954",
+        "permalink": "https://www.instagram.com/p/DhTX3HRyxm3/",
+        "media_type": "IMAGE",
+        "published": "2026-12-23T19:24:49+0000",
+        "flyer": "flyers/18492788452119954-0.webp",
+        "caption": "Una noche con la mejor selección musical salsera!",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18122266892018794",
+        "permalink": "https://www.instagram.com/p/DhBg86vEpOh/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-16T20:57:53+0000",
+        "flyer": "flyers/18122266892018794-1.webp",
+        "caption": "🔥Concierto pagano, en elgocepagano 🔥\nRumba muy colombiana, sabor, calle y calentura en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
+        "preview": null,
+        "slides": 2
+      },
+      {
+        "post_id": "18096482984234634",
+        "permalink": "https://www.instagram.com/p/Dg-NeNHJWJC/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-15T14:09:56+0000",
+        "flyer": "flyers/18096482984234634-1.webp",
+        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
+        "preview": null,
+        "slides": 2
+      },
+      {
+        "post_id": "18446063635182255",
+        "permalink": "https://www.instagram.com/p/DgwDGJqDm2d/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-10T02:09:54+0000",
+        "flyer": "flyers/18446063635182255-1.webp",
+        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
+        "preview": null,
+        "slides": 2
+      },
+      {
+        "post_id": "17932741734428161",
+        "permalink": "https://www.instagram.com/p/DggcB3cDuCD/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-04T00:39:56+0000",
+        "flyer": "flyers/17932741734428161-1.webp",
+        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
+        "preview": null,
+        "slides": 2
+      },
+      {
+        "post_id": "18118446635026496",
+        "permalink": "https://www.instagram.com/p/DgatvSAH0J3/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-01T19:19:14+0000",
+        "flyer": "flyers/18118446635026496-1.webp",
+        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
+        "preview": null,
+        "slides": 2
+      }
+    ],
+    "bar": true
+  },
+  {
     "title": "Ven, no tardes tanto",
     "event_type": "party",
     "is_recurring": false,
@@ -29576,87 +28268,6 @@
         "caption": null,
         "preview": null,
         "slides": null
-      }
-    ],
-    "bar": true
-  },
-  {
-    "title": "Rumba Pagana",
-    "event_type": "party",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "@elgocepagano",
-    "venue": "El Goce Pagano",
-    "address": "Diagonal 20A #0-82",
-    "area": null,
-    "date": "2026-12-23",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "miércoles",
-    "start_time": "23:00",
-    "end_time": null,
-    "prices": [],
-    "artists": [],
-    "activities": [
-      "rumba"
-    ],
-    "contact": "WhatsApp 3168710646",
-    "confidence": "high",
-    "doubts": [],
-    "id": "rumba-pagana-23-dic",
-    "account": "elgocepagano",
-    "media": [
-      {
-        "post_id": "18122266892018794",
-        "permalink": "https://www.instagram.com/p/DhBg86vEpOh/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-12-16T20:57:53+0000",
-        "flyer": "flyers/18122266892018794-1.webp",
-        "caption": "🔥Concierto pagano, en elgocepagano 🔥\nRumba muy colombiana, sabor, calle y calentura en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
-        "preview": null,
-        "slides": 2
-      },
-      {
-        "post_id": "18096482984234634",
-        "permalink": "https://www.instagram.com/p/Dg-NeNHJWJC/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-12-15T14:09:56+0000",
-        "flyer": "flyers/18096482984234634-1.webp",
-        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
-        "preview": null,
-        "slides": 2
-      },
-      {
-        "post_id": "18446063635182255",
-        "permalink": "https://www.instagram.com/p/DgwDGJqDm2d/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-12-10T02:09:54+0000",
-        "flyer": "flyers/18446063635182255-1.webp",
-        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
-        "preview": null,
-        "slides": 2
-      },
-      {
-        "post_id": "17932741734428161",
-        "permalink": "https://www.instagram.com/p/DggcB3cDuCD/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-12-04T00:39:56+0000",
-        "flyer": "flyers/17932741734428161-1.webp",
-        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
-        "preview": null,
-        "slides": 2
-      },
-      {
-        "post_id": "18118446635026496",
-        "permalink": "https://www.instagram.com/p/DgatvSAH0J3/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-12-01T19:19:14+0000",
-        "flyer": "flyers/18118446635026496-1.webp",
-        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
-        "preview": null,
-        "slides": 2
       }
     ],
     "bar": true
@@ -29821,6 +28432,16 @@
         "caption": "En diciembre todos los días parecen viernes 🎄💃 Aprovecha nuestra programación en vivo para celebrar tus fiestas de empresa y despedidas de año 🪇\n\nTodos los jueves y sábados: orquestas en vivo 🎺\nAbiertos desde los martes con la rumba de nuestros djs 💿 \n⭐️ ¡Abrimos 24 y 31 de diciembre con fiesta y cena! \n\n➡️ Reservas: DM / 3176608742 / galeriacafelibro.com.co\n\n#Diciembre #GaleriaCafeLibro #Navidad #Fiesta #Salsa",
         "preview": null,
         "slides": null
+      },
+      {
+        "post_id": "17921443212472156",
+        "permalink": "https://www.instagram.com/reel/DhTSMNpsh0Y/",
+        "media_type": "VIDEO",
+        "published": "2026-12-23T18:35:46+0000",
+        "flyer": "flyers/17921443212472156-0.webp",
+        "caption": "🎄✨ ¡Esta Navidad y Año Nuevo se celebran en Galería Café Libro!\n\nReúnete con quienes más quieres, disfruta de una buena cena, brinda por los momentos vividos y prepárate para recibir el nuevo año entre música, baile y mucha alegría. 🥂❤️\n\nTenemos el ambiente perfecto para despedir el año como se merece.\n\n📍 Te esperamos en nuestras sedes.\n📲 Reserva tu mesa y celebra con nosotros.\n\n¡Que la Navidad y el Año Nuevo se vivan bailando! 💃🏻🎶",
+        "preview": "previews/17921443212472156-0.mp4",
+        "slides": null
       }
     ],
     "bar": true
@@ -29910,6 +28531,16 @@
     "id": "viernes-de-bulevar-feria-de-cali-25-dic-2",
     "account": "bulevarsalsabar",
     "media": [
+      {
+        "post_id": "18148666126523127",
+        "permalink": "https://www.instagram.com/reel/DhUDLl4ARrV/",
+        "media_type": "VIDEO",
+        "published": "2026-12-24T01:49:51+0000",
+        "flyer": "flyers/18148666126523127-0.webp",
+        "caption": "Estamos modo feria de Cali ❤️‍🔥✨😎\n\n✅Viernes 25 diciembre \n✅Sábado 26 diciembre",
+        "preview": "previews/18148666126523127-0.mp4",
+        "slides": null
+      },
       {
         "post_id": "18137420770695309",
         "permalink": "https://www.instagram.com/reel/DhRXSduAvA8/",
@@ -30202,6 +28833,16 @@
     "account": "bulevarsalsabar",
     "media": [
       {
+        "post_id": "18148666126523127",
+        "permalink": "https://www.instagram.com/reel/DhUDLl4ARrV/",
+        "media_type": "VIDEO",
+        "published": "2026-12-24T01:49:51+0000",
+        "flyer": "flyers/18148666126523127-0.webp",
+        "caption": "Estamos modo feria de Cali ❤️‍🔥✨😎\n\n✅Viernes 25 diciembre \n✅Sábado 26 diciembre",
+        "preview": "previews/18148666126523127-0.mp4",
+        "slides": null
+      },
+      {
         "post_id": "18137420770695309",
         "permalink": "https://www.instagram.com/reel/DhRXSduAvA8/",
         "media_type": "VIDEO",
@@ -30367,9 +29008,9 @@
     "is_recurring": false,
     "styles": [],
     "organizer": null,
-    "venue": null,
-    "address": null,
-    "area": null,
+    "venue": "La Diez Luxury",
+    "address": "Carrera 60 # 12 - 92",
+    "area": "Outlets de las Américas",
     "date": "2026-12-26",
     "end_date": null,
     "sessions": null,
@@ -30385,7 +29026,8 @@
     "confidence": "high",
     "doubts": [
       "sin precio",
-      "sin dirección exacta"
+      "sin dirección exacta",
+      "lugar deducido de la cuenta, no leído en la historia"
     ],
     "id": "gran-rumba-de-aguinaldos-26-dic",
     "account": "ladiezluxury_outlet",
@@ -30774,6 +29416,16 @@
         "caption": "En diciembre todos los días parecen viernes 🎄💃 Aprovecha nuestra programación en vivo para celebrar tus fiestas de empresa y despedidas de año 🪇\n\nTodos los jueves y sábados: orquestas en vivo 🎺\nAbiertos desde los martes con la rumba de nuestros djs 💿 \n⭐️ ¡Abrimos 24 y 31 de diciembre con fiesta y cena! \n\n➡️ Reservas: DM / 3176608742 / galeriacafelibro.com.co\n\n#Diciembre #GaleriaCafeLibro #Navidad #Fiesta #Salsa",
         "preview": null,
         "slides": null
+      },
+      {
+        "post_id": "17921443212472156",
+        "permalink": "https://www.instagram.com/reel/DhTSMNpsh0Y/",
+        "media_type": "VIDEO",
+        "published": "2026-12-23T18:35:46+0000",
+        "flyer": "flyers/17921443212472156-0.webp",
+        "caption": "🎄✨ ¡Esta Navidad y Año Nuevo se celebran en Galería Café Libro!\n\nReúnete con quienes más quieres, disfruta de una buena cena, brinda por los momentos vividos y prepárate para recibir el nuevo año entre música, baile y mucha alegría. 🥂❤️\n\nTenemos el ambiente perfecto para despedir el año como se merece.\n\n📍 Te esperamos en nuestras sedes.\n📲 Reserva tu mesa y celebra con nosotros.\n\n¡Que la Navidad y el Año Nuevo se vivan bailando! 💃🏻🎶",
+        "preview": "previews/17921443212472156-0.mp4",
+        "slides": null
       }
     ],
     "bar": true
@@ -30886,7 +29538,7 @@
     "end_time": null,
     "prices": [
       {
-        "label": "Entradas desde",
+        "label": "Entrada",
         "amount_cop": 80000,
         "condition": null
       }
@@ -30906,6 +29558,16 @@
     "id": "san-silvestre-fm-31-dic",
     "account": "elratonsalsaclub",
     "media": [
+      {
+        "post_id": "18143031247656578",
+        "permalink": "https://www.instagram.com/p/DhTxfiAR9Rq/",
+        "media_type": "IMAGE",
+        "published": "2026-12-23T23:08:47+0000",
+        "flyer": "flyers/18143031247656578-0.webp",
+        "caption": "Inicia 2027 con buena música y más rumba 🎶 🥂\n\nEste 31 de diciembre te invitamos a SAN SILVESTRE FM para que despidas el año viejo y empieces el año nuevo con la mejor actitud ⭐️\n\n📍 31 de diciembre\n\nEntradas desde $80k\n\nSintoniza la frecuencia de la última fiesta del año",
+        "preview": null,
+        "slides": null
+      },
       {
         "post_id": "18122704649008764",
         "permalink": "https://www.instagram.com/reel/DhRRLGShzT3/",
@@ -32010,6 +30672,52 @@
         "caption": "🔥 WORKSHOP DE APERTURA 2027 🔥\nInicia tu año bailando en nuestra Sede 127 ✨\n\n📅 Del martes 12 al domingo 17 de enero\n⏱️ Clases de 1 h 30 min con 13 profes invitados\n\n🗓️ HORARIO\n\nMARTES 12\n5:00 p. m. · Heels con Carolina Bonilla\n6:30 p. m. · Coreografía con Nai\n8:00 p. m. · Jazz Contemporáneo con Camilo Pardo\n\nMIÉRCOLES 13\n5:00 p. m. · Jazz Funk con Camilo Pardo\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Laura Casas\n\nJUEVES 14\n5:00 p. m. · Reggaetón con Carlos Santos\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Alejo Rivera\n\nVIERNES 15\n5:00 p. m. · Jazz Contempo con José Rincón\n6:30 p. m. · Reggaetón con Carlos Santos\n8:00 p. m. · Coreografía con Mafe Martínez\n\nSÁBADO 16\n2:00 p. m. · Commercial Dance con Kmo\n3:30 p. m. · Coreografía con Mafe Martínez\n5:00 p. m. · Reggaetón con Lala Correa\n6:30 p. m. · Stage Performance con Carl\n\nDOMINGO 17\n2:00 p. m. · Reggaetón con Carl\n3:30 p. m. · Coreografía con Lala Correa\n5:00 p. m. · Street Jazz con Blado\n\n💸 PREVENTA, del 7 al 31 de diciembre (members / externos)\n• Clase individual: $50.000 / $55.000\n• Paquete por día: $130.000 / $140.000\n• Paquete semana (19 clases): $275.000 / $300.000\n\n⚡ Entre más pronto compres, menos pagas: desde el 1 de enero suben los precios. Desliza hasta el final para ver todas las etapas 👉\n\n📲 Reserva tu cupo por WhatsApp al 311 780 0388 o escríbenos por DM. ¡Los cupos son limitados!\n\n📍 Bureo Dance Studio · Sede 127, Bogotá",
         "preview": null,
         "slides": 8
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Audiciones Grupo de Formación EBI Dance Company",
+    "event_type": "other",
+    "is_recurring": false,
+    "styles": [
+      "salsa cubana"
+    ],
+    "organizer": "EBI Dance Company",
+    "venue": "Almacol",
+    "address": "Calle 52 #17-06",
+    "area": null,
+    "date": "2027-01-16",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "10:00",
+    "end_time": null,
+    "prices": [],
+    "artists": [],
+    "activities": [
+      "audiciones",
+      "baila",
+      "aprende",
+      "crece"
+    ],
+    "contact": "@ebi_dancecompany",
+    "confidence": "high",
+    "doubts": [
+      "sin precio especificado"
+    ],
+    "id": "audiciones-grupo-de-formacion-ebi-dance-company-16-ene",
+    "account": "ebi_dancecompany",
+    "media": [
+      {
+        "post_id": "18156131545647169",
+        "permalink": "https://www.instagram.com/p/DhRb2AFpGwN/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-23T01:21:06+0000",
+        "flyer": "flyers/18156131545647169-0.webp",
+        "caption": "Una nueva etapa está por comenzar.\n\nEBI abre sus puertas a nuevos talentos y a quienes alguna vez hicieron parte de este camino y quieran volver a escribir una historia con nosotros.\n\nSi bailas salsa, casino o vienes de otras disciplinas y quieres asumir nuevos retos artísticos y competitivos, esta puede ser tu oportunidad.\n\n💃 Audiciones EBI 2027 📍 Bogotá 16 Enero 2027\n\nTambién habrá oportunidades de vinculación a proyectos específicos para bailarines independientes.\n\nEscríbenos y solicita la información de la convocatoria.\n#audiciones\n#formacion\n#salsacasino",
+        "preview": null,
+        "slides": 2
       }
     ],
     "bar": false
