@@ -9,7 +9,6 @@ import {
   capitalize,
   cardWhenLabel,
   eventDaysLabel,
-  FREE,
   formatMoney,
   formatTime,
   placeLabel,
@@ -102,9 +101,8 @@ function detailRows(event: DanceEvent): [string, string][] {
 export function sheetPrice(event: DanceEvent): string {
   const summary = priceSummary(event);
   if (!summary) return toConfirm();
-  const free = event.prices.every((price) => price.amount_cop === 0);
   const options = event.prices.length > 1 ? ` ${detailNote(`· ${event.prices.length} opciones`)}` : "";
-  return `${free ? FREE : escapeHtml(summary)}${options}`;
+  return `${escapeHtml(summary)}${options}`;
 }
 
 /**

@@ -29,7 +29,7 @@ jobs:
         with:
           fetch-depth: 2 # the PR's merge commit and main's: what the PR changes (below)
       # A PR that changes only data/ (the sweeps' data PRs) skips the unit tests: they test the code, which it leaves
-      # as it is, and none reads data/. The data check, the type check and the build still run. A test that broke with
+      # as it is, and the only two that read data/ (the flyers' versions, the link previews) check what the build does. The data check, the type check and the build still run. A test that broke with
       # the calendar blocked every sweep's data on 2–3 Nov 2026; now it fails on the next code PR instead.
       - name: What the PR changes
         id: changes

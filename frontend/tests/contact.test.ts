@@ -29,6 +29,11 @@ describe("contact links", () => {
     expect(contactLink("+57 316 495 2960")?.href).toBe("https://wa.me/573164952960");
   });
 
+  it("a number written with dots is a number, not a website", () => {
+    expect(contactLink("300.123.4567")?.href).toBe("https://wa.me/573001234567");
+    expect(contactLink("salsa.club")?.kind).toBe("web");
+  });
+
   it("an incomplete number isn't a link", () => {
     expect(contactLink("322 202197")).toBeNull();
   });

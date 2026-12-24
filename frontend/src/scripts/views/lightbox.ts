@@ -25,9 +25,6 @@ const stage = () => byId<HTMLDialogElement>("lightbox");
 
 let current: { event: DanceEvent; slides: EventMedia[]; index: number } | null = null;
 
-/** Whether the image is on show (keyboardNav.ts: its keys are the panel's). */
-export const stageOpen = (): boolean => stage().open;
-
 /** Show slide `index` (kept within the slides): its image, "2/6", the arrows at the ends hidden. */
 function showSlide(index: number) {
   if (!current) return;

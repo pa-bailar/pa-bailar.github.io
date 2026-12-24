@@ -230,7 +230,10 @@ The light theme's creams are the paper of 1970s salsa flyers and sleeves: the pa
   opens its own details and is its own Tab and arrow stop; the flyer and "Detalles" open the first. The place, price
   ("Desde" the lowest when they differ) and styles they share go at the foot. Before, it was one card per event: the
   same flyer nine times in a row on a phone. Events of the same post on other days keep their own cards (the day tells
-  them apart), and so do a series and an event over several days. With a filter on, only the rows that match are
+  them apart), and so do a series and an event over several days. **A post that gives each event its own flyer** (a
+  carousel: Galería Café Libro's concerts at its two places) keeps a card each too, unless they're parts of one bigger
+  event (the owner, 23 Dec 2026; `partsOfOne`): classes at one place (a studio's day over two flyers), or a name their
+  titles share ("… - XIX Festival Danza en la Ciudad"). With a filter on, only the rows that match are
   listed (the flyer still shows the whole day, as on Instagram); a schedule left with one row is an ordinary card. The
   list, the calendar's day and Guardados all do it (`lib/flyerGroups.ts`). On a narrow card (wide screens with the
   side panel open) the time goes over the title; with no time on any row (a bar's two concerts), there's no time column.
@@ -251,9 +254,11 @@ The light theme's creams are the paper of 1970s salsa flyers and sleeves: the pa
   heading), even once every session has passed (the code-quality pass of 8 Oct 2026: "2 sesiones · 7–9 oct" by a
   "07 OCT" sticker).
   The detail's "Cuándo" reads "4 sesiones: 8, 22, 29 nov y 6 dic · 2:00 p. m. – 5:00 p. m." ("horario de cada sesión
-  abajo" when their times differ), and shared texts the same; a period's shared list gives its next session.
+  abajo" when their times differ), and shared texts the same; a period's shared list gives the session it's listed
+  under there.
 - **Every @account is one link** (`lib/accountLink.ts`; `tests/accountLink.test.ts` fails on any other instagram.com profile link): wherever an account shows (card, details, Contacto, the footer's sources), it opens the profile inside the site, in the media viewer with Instagram's profile embed (`openProfileViewer` in `views/postViewer.ts`); a new tab still gets Instagram. Not a filter to the account: the owner dropped that on 4 October 2026 (an academy rarely has several events at once, and people expected its Instagram); not Instagram's app either, whose back button leaves the site.
-- **Free events** show their price as a green "Gratis" label (`--free` / `--on-free`, checked for contrast).
+- **Free events** show their price as a green "Gratis" label (`--free` / `--on-free`, checked for contrast): only when
+  every price is $0. One free for some ("Cumpleañeros gratis") shows what the others pay.
 - **Empty results** always offer a way out (see "Filters"): "Limpiar filtros", "Borrar la búsqueda".
 - **Dance styles** are one line of text joined by a middle dot glued to the previous word with a no-break space (`stylesLabel`), never separate elements with CSS separators. The dot stays centered between words, and a wrapped line never starts with a dot. Each is named as in the filters (`styleLabel`): "Salsa · Urbano · Otros ritmos", never the data's "otro".
 

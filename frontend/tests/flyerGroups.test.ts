@@ -27,6 +27,55 @@ describe("which events share a card", () => {
     expect(ids(cardItems([yoga, salsa, sunday]))).toEqual([["yoga-31-oct", "salsa-31-oct"], "salsa-1-nov"]);
   });
 
+  describe("a post with a flyer per event (the owner, 23 Dec 2026)", () => {
+    /** An event with its own slide of post p1. */
+    const own = (slide: number, overrides: Partial<DanceEvent>) =>
+      event({ media: [{ ...base.media[0]!, post_id: "p1", flyer: `flyers/p1-${slide}.webp` }], date: "2026-11-14", ...overrides });
+    const cards = (...events: DanceEvent[]) => ids(cardItems(events));
+
+    it("two events are two cards, each with its flyer", () => {
+      // @galeriacafelibro's concerts at its two places, 28 Nov 2026.
+      const parque = own(6, { id: "parque", title: "La Charanga New York", event_type: "concert", venue: "Galería Café Libro - Parque 93" });
+      const palermo = own(7, { id: "palermo", title: "Orquesta Punto Baré", event_type: "concert", venue: "Galería Café Libro - Palermo" });
+      expect(cards(parque, palermo)).toEqual(["parque", "palermo"]);
+      const html = eventCardGridHtml([parque, palermo]);
+      expect(html).toContain("p1-6.webp");
+      expect(html).toContain("p1-7.webp");
+      // @callejonsalsa's class and that night's party, at one place, 27 Nov.
+      const clase = own(0, { id: "clase", title: "Clase de salsa con Teffa Murcia", event_type: "workshop", venue: "Callejón" });
+      const previa = own(3, { id: "previa", title: "Salsa en la NEVERA: Previa Salsa al Parque", event_type: "party", venue: "Callejón" });
+      expect(cards(clase, previa)).toEqual(["clase", "previa"]);
+    });
+
+    it("the place's or the organizer's name in both titles doesn't make them one", () => {
+      const at = { event_type: "concert", organizer: "Galería Café Libro" } as const;
+      const one = own(1, { ...at, id: "a", title: "Son Capital - Galería Café Libro", venue: "Galería Café Libro Palermo" });
+      const two = own(2, { ...at, id: "b", title: "Punto Baré - Galería Café Libro", venue: "Galería Café Libro Parque 93" });
+      expect(cards(one, two)).toEqual(["a", "b"]);
+    });
+
+    it("parts of one bigger event share a card: a studio's classes, or a name in every title", () => {
+      const morning = own(2, { id: "dancehall", title: "Clase de Dancehall", event_type: "workshop", venue: "Bureo Sede 127" });
+      const night = own(3, { id: "salsa", title: "Clase de Salsa", event_type: "workshop", venue: "Bureo Sede 127" });
+      const elsewhere = own(4, { id: "norte", title: "Clase de Bachata", event_type: "workshop", venue: "Bureo Sede 109" });
+      expect(cards(morning, night, elsewhere)).toEqual([["dancehall", "salsa"], "norte"]);
+      const show = (id: string, slide: number, title: string) => own(slide, { id, title, event_type: "show", venue: `Teatro ${id}` });
+      const festival = "XIX Festival Danza en la Ciudad";
+      expect(cards(show("a", 0, `Ancestros - ${festival}`), show("b", 1, `Sentires - ${festival}`), show("c", 2, "CLAN"))).toEqual([
+        ["a", "b"],
+        "c",
+      ]);
+    });
+
+    it("events on one flyer stay together next to one with its own", () => {
+      // @studiolatindance, 31 Oct 2026: the Halloween social on its flyer, eight classes on the other.
+      const social = own(0, { id: "social", title: "Halloween en Studio Latin Dance", event_type: "social", venue: "Ambas sedes" });
+      const first = own(1, { id: "uno", title: "Bachata Básica", event_type: "workshop", venue: "Sede Fontibón" });
+      const second = own(1, { id: "dos", title: "Salsa Básica", event_type: "workshop", venue: "Sede Norte" });
+      expect(cards(social, first, second)).toEqual(["social", ["uno", "dos"]]);
+    });
+  });
+
   it("another post, or another account's, is another card", () => {
     const a = onFlyer("p1", { id: "a", date: "2026-10-31" });
     const b = onFlyer("p2", { id: "b", date: "2026-10-31" });
@@ -48,6 +97,12 @@ describe("which events share a card", () => {
     expect(flyerKey(series)).toBeNull();
     expect(flyerKey(festival)).toBeNull();
     expect(ids(cardItems([series, festival, day]))).toEqual(["series", "festival", "day"]);
+  });
+
+  it("two nights of a flyer both listed today (last night's still on after midnight) keep a card each", () => {
+    const friday = onFlyer("p1", { id: "vie", date: "2026-12-25", start_time: "21:00", end_time: "03:00" });
+    const saturday = onFlyer("p1", { id: "sab", date: "2026-12-26", start_time: "21:00", end_time: "03:00" });
+    expect(ids(cardItems([friday, saturday], () => "2026-12-26"))).toEqual(["vie", "sab"]);
   });
 
   it("goes by the day each is listed under (the calendar's day, a series' session)", () => {

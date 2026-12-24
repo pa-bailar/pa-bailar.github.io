@@ -49,6 +49,7 @@ export interface CardContent {
   title: string; // "Este finde en Bogotá"
   subtitle: string; // "Viernes 2 al domingo 4 de octubre"
   events: DanceEvent[];
+  days?: string[]; // the day each is listed under (a series: which of its sessions)
 }
 
 function loadImage(src: string): Promise<HTMLImageElement | null> {
@@ -88,7 +89,13 @@ function wrap(context: CanvasRenderingContext2D, text: string, width: number, li
   return kept;
 }
 
-function drawRow(context: CanvasRenderingContext2D, event: DanceEvent, thumb: HTMLImageElement | null, top: number) {
+interface Row {
+  event: DanceEvent;
+  listed?: string; // the day it's listed under
+  thumb: HTMLImageElement | null;
+}
+
+function drawRow(context: CanvasRenderingContext2D, { event, listed, thumb }: Row, top: number) {
   const radius = 6;
   context.save();
   context.beginPath();
@@ -96,7 +103,13 @@ function drawRow(context: CanvasRenderingContext2D, event: DanceEvent, thumb: HT
   context.clip();
   context.fillStyle = PALETTE.card;
   context.fillRect(PAD, top, THUMB, THUMB);
-  if (thumb) context.drawImage(thumb, PAD, top, THUMB, THUMB);
+  if (thumb) {
+    // The thumbnail is 3:4 and its place a square: its middle, not the whole of it squashed.
+    const side = Math.min(thumb.naturalWidth, thumb.naturalHeight);
+    const x = (thumb.naturalWidth - side) / 2;
+    const y = (thumb.naturalHeight - side) / 2;
+    context.drawImage(thumb, x, y, side, side, PAD, top, THUMB, THUMB);
+  }
   context.restore();
   context.strokeStyle = PALETTE.ink;
   context.lineWidth = 3;
@@ -109,7 +122,7 @@ function drawRow(context: CanvasRenderingContext2D, event: DanceEvent, thumb: HT
   context.textBaseline = "top";
   context.fillStyle = PALETTE.logo;
   context.font = FONTS.day;
-  context.fillText(shareRowWhen(event), left, top + 8); // a series: its next session's day and time
+  context.fillText(shareRowWhen(event, undefined, listed), left, top + 8);
   context.fillStyle = PALETTE.ink;
   context.font = FONTS.event;
   const titleLines = wrap(context, event.title, width, 2);
@@ -121,7 +134,7 @@ function drawRow(context: CanvasRenderingContext2D, event: DanceEvent, thumb: HT
 }
 
 /** The card as a JPEG file, ready for the share menu. */
-export async function drawShareCard({ title, subtitle, events }: CardContent): Promise<File> {
+export async function drawShareCard({ title, subtitle, events, days = [] }: CardContent): Promise<File> {
   // The page's fonts (Google Fonts) may not be loaded yet: drawing would fall back to plain ones.
   await Promise.all(Object.values(FONTS).map((font) => document.fonts.load(font).catch(() => [])));
   const shown = events.slice(0, MAX_ROWS);
@@ -152,7 +165,9 @@ export async function drawShareCard({ title, subtitle, events }: CardContent): P
   context.font = FONTS.subtitle;
   context.fillText(wrap(context, subtitle, WIDTH - PAD * 2, 1)[0] ?? subtitle, PAD, 340); // with filters, it can be long
 
-  shown.forEach((event, index) => drawRow(context, event, thumbs[index] ?? null, 430 + index * (THUMB + ROW_GAP)));
+  shown.forEach((event, index) =>
+    drawRow(context, { event, listed: days[index], thumb: thumbs[index] ?? null }, 430 + index * (THUMB + ROW_GAP)),
+  );
 
   const footerTop = HEIGHT - PAD - 48;
   const more = events.length - shown.length;

@@ -49,7 +49,7 @@ repositories (backend first, behind the new version).
 |---|---|---|
 | `post_id` | string | Instagram media id, or `public-<code>` for a post read from its public page, or `story-<hash>` for a story (letters, digits, `_` and `-` after `story-`) |
 | `permalink` | string | Link to the post: `https://www.instagram.com/<p, reel, reels or tv>/<code>/`. A story: the account's profile, `https://www.instagram.com/<account>/` (a story's own link dies after 24 hours); `<account>` is a username, not one of Instagram's paths (`p`, `reel`, `reels`, `tv`, `stories`, `explore`, `accounts`, `direct`) |
-| `media_type` | `IMAGE` · `CAROUSEL_ALBUM` · `VIDEO` · `STORY` | `STORY`: a screenshot of an Instagram story, added by hand (see [Stories](#stories)) |
+| `media_type` | `IMAGE` · `CAROUSEL_ALBUM` · `VIDEO` · `STORY` | `STORY`: an Instagram story, read by itself or from a screenshot added by hand (see [Stories](#stories)) |
 | `published` | string | Instagram timestamp, e.g. `2026-09-30T12:00:00+0000` |
 | `flyer` | string \| null | Path relative to `data/`, `flyers/<post id>-<slide>.webp`, or `flyers/<post id>.webp` for flyers saved before slides were in the name. Shared by events announced on the same image. |
 | `caption` | string \| null | Post text |
@@ -58,13 +58,15 @@ repositories (backend first, behind the new version).
 
 ### Stories
 
-An event can come from an Instagram story: the owner shares a screenshot of it with the admin page, and the
-backend reads it. Most such events never get a post, so a story can be an event's only media. Its `EventMedia`:
+An event can come from an Instagram story: the backend reads the accounts' stories some nights (since 22 Dec 2026), or
+the owner shares a screenshot of one with the admin page. Most such events never get a post, so a story can be an event's only media. Its `EventMedia`:
 
-- `media_type`: `"STORY"`; `post_id`: `story-<hash>` (of the image).
+- `media_type`: `"STORY"`; `post_id`: `story-<hash>`: 16 hex digits, Instagram's id of the story or a hash of the screenshot.
 - `permalink`: the account's profile, `https://www.instagram.com/<account>/`, never the story's own link.
-- `flyer`: the story cropped to its content, `flyers/story-<hash>-<slide>.webp`; never the full screenshot.
-- `caption`: null (the owner's notes aren't published). `published`: when the screenshot was taken.
+- `flyer`: the story's picture, `flyers/story-<hash>-<slide>.webp`; from a screenshot, cropped to the story's content,
+  never the full screenshot.
+- `caption`: null (the owner's notes aren't published). `published`: when the story was posted; from a screenshot that
+  doesn't show its age, when it was taken.
 - Everything else as for `IMAGE`.
 
 Once an event has a post with a flyer, the site shows the post and not the story (the same flyer, as a screenshot);
