@@ -9,10 +9,10 @@ import {
   dateOptions,
   groupByPeriod,
   listedDay,
-  matchesDates,
   matchesFilters,
   matchesStyles,
   periodDays,
+  shownDays,
   toggled,
 } from "../src/scripts/state";
 import { TYPE_ORDER, spanLabel } from "../src/scripts/lib/format";
@@ -27,7 +27,11 @@ import {
 } from "../src/scripts/lib/filterModel";
 import { emptyResultsHtml } from "../src/scripts/views/filters";
 import { emptyDayHtml } from "../src/scripts/views/calendarView";
+import type { DanceEvent } from "../src/scripts/types";
 import { event } from "./factories";
+
+/** Whether the list shows the event with these periods chosen in "Cuándo". */
+const onDates = (item: DanceEvent, dates: string[], today: string) => shownDays(item, { dates }, today).length > 0;
 
 // Wednesday 2026-10-07: tomorrow is Thursday (in "Esta semana"), the weekend is 9–11, next week 12–18.
 const TODAY = "2026-10-07";
@@ -58,16 +62,16 @@ describe("dates: any of the chosen periods", () => {
   const congress = on("congreso", "2026-10-05", { end_date: "2026-10-08" });
 
   it("an event is on during every period it runs through", () => {
-    expect(matchesDates(festival, ["fin-de-semana"], TODAY)).toBe(true);
-    expect(matchesDates(festival, ["proxima-semana"], TODAY)).toBe(true);
-    expect(matchesDates(festival, ["hoy", "esta-semana"], TODAY)).toBe(false);
-    expect(matchesDates(congress, ["hoy"], TODAY)).toBe(true);
-    expect(matchesDates(congress, [TOMORROW], TODAY)).toBe(true);
+    expect(onDates(festival, ["fin-de-semana"], TODAY)).toBe(true);
+    expect(onDates(festival, ["proxima-semana"], TODAY)).toBe(true);
+    expect(onDates(festival, ["hoy", "esta-semana"], TODAY)).toBe(false);
+    expect(onDates(congress, ["hoy"], TODAY)).toBe(true);
+    expect(onDates(congress, [TOMORROW], TODAY)).toBe(true);
   });
 
   it("several periods: an event on during any of them", () => {
     const all = [tomorrow, saturday, festival, congress];
-    const chosen = (dates: string[]) => all.filter((e) => matchesDates(e, dates, TODAY)).map((e) => e.id);
+    const chosen = (dates: string[]) => all.filter((e) => onDates(e, dates, TODAY)).map((e) => e.id);
     expect(chosen([TOMORROW])).toEqual(["manana", "congreso"]);
     expect(chosen(["hoy", "proxima-semana"])).toEqual(["festival", "congreso"]);
     expect(chosen([TOMORROW, "fin-de-semana"])).toEqual(["manana", "sabado", "festival", "congreso"]);
@@ -79,7 +83,7 @@ describe("dates: any of the chosen periods", () => {
     expect(listedDay(festival, { dates: ["proxima-semana"] }, TODAY)).toBe("2026-10-13");
     expect(listedDay(festival, {}, TODAY)).toBe("2026-10-11");
     const groups = (dates: string[]) =>
-      groupByPeriod([congress, tomorrow, saturday, festival].filter((e) => matchesDates(e, dates, TODAY)), TODAY, { dates }).map(
+      groupByPeriod([congress, tomorrow, saturday, festival].filter((e) => onDates(e, dates, TODAY)), TODAY, { dates }).map(
         (group) => [group.key, group.events.map((e) => e.id)],
       );
     expect(groups([TOMORROW, "proxima-semana"])).toEqual([

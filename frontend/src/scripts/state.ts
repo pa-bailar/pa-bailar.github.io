@@ -377,11 +377,6 @@ function inPeriods(dates: string[], today: string): DayTest {
   return (day) => (dates.includes(TOMORROW) && day === tomorrow) || dates.includes(keyOf(day).key);
 }
 
-/** Whether the event is on during any of the chosen periods (none chosen: every event). */
-export function matchesDates(event: DanceEvent, dates: string[], today = todayIso()): boolean {
-  return !dates.length || shownDays(event, { dates }, today).length > 0;
-}
-
 /**
  * The day the list shows the event under: shownDay, or with a date chosen or a day searched, its first day the
  * choices name (shownDays: a festival from Sunday to Tuesday, with only "Próxima semana" chosen, is listed on Monday; a

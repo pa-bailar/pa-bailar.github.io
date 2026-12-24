@@ -105,6 +105,12 @@ export function formatTime(time: string | null): string {
   return `${((hours + 11) % 12) + 1}:${String(minutes).padStart(2, "0")} ${suffix}`;
 }
 
+/** "hasta las 5:00 a. m.", "hasta la 1:30 a. m.": an end whose start isn't known. */
+export function untilLabel(end: string): string {
+  const time = formatTime(end);
+  return `hasta ${time.startsWith("1:") ? "la" : "las"} ${time}`;
+}
+
 /** "Sábado, 3 de octubre" */
 export function formatLongDate(iso: string): string {
   return capitalize(longDay.format(parseIsoDate(iso)));

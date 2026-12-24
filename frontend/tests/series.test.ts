@@ -17,7 +17,7 @@ import {
   groupByDay,
   groupByPeriod,
   listedDay,
-  matchesDates,
+  shownDays,
   TOMORROW,
   visibleEvents,
 } from "../src/scripts/state";
@@ -26,6 +26,9 @@ import { eventCardGridHtml } from "../src/scripts/views/eventCard";
 import { eventDrawerHtml, sessionsHtml } from "../src/scripts/views/eventDetail";
 import { filterModel } from "../src/scripts/lib/filterModel";
 import { event, seriesEvent, sessionsOn } from "./factories";
+
+/** Whether the list shows the event with these periods chosen in "Cuándo". */
+const onDates = (item: DanceEvent, dates: string[], today: string) => shownDays(item, { dates }, today).length > 0;
 
 // Sessions on Sundays 8, 22 and 29 November and 6 December 2026, 2:00 to 5:00 p. m.
 const series = seriesEvent();
@@ -134,14 +137,14 @@ describe("a series in the upcoming list (groupByPeriod)", () => {
 describe("a series in the date filters", () => {
   it("a period matches when a session to come falls in it, not the days between", () => {
     const today = "2026-11-23"; // Monday: the 29th this weekend, the 6th of December next week, nothing in between
-    expect(matchesDates(series, ["fin-de-semana"], today)).toBe(true);
-    expect(matchesDates(series, ["esta-semana"], today)).toBe(false);
-    expect(matchesDates(series, ["proxima-semana"], today)).toBe(true);
-    expect(matchesDates(series, ["2026-12"], "2026-11-18")).toBe(true);
-    expect(matchesDates(series, ["hoy"], today)).toBe(false);
+    expect(onDates(series, ["fin-de-semana"], today)).toBe(true);
+    expect(onDates(series, ["esta-semana"], today)).toBe(false);
+    expect(onDates(series, ["proxima-semana"], today)).toBe(true);
+    expect(onDates(series, ["2026-12"], "2026-11-18")).toBe(true);
+    expect(onDates(series, ["hoy"], today)).toBe(false);
     // Sessions already past don't count.
-    expect(matchesDates(series, ["hoy"], "2026-11-23")).toBe(false);
-    expect(matchesDates(series, ["hoy"], "2026-11-22")).toBe(true);
+    expect(onDates(series, ["hoy"], "2026-11-23")).toBe(false);
+    expect(onDates(series, ["hoy"], "2026-11-22")).toBe(true);
   });
 
   it("its periods are options, counting it once each; Mañana when a session is tomorrow", () => {

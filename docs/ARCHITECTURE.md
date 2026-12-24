@@ -676,7 +676,8 @@ Every browser on an iPhone is Safari's engine (WebKit), with its own limits:
 - **When an event is over** is one rule, `isUpcoming` in `lib/dates.ts` (before `endsAt`, compared with Bogotá's
   `nowInBogota`, "YYYY-MM-DD HH:MM"): at the end of its last day, except a **night past midnight** (a one-day event,
   or a series' last session, whose end time is before its start: 21:00–03:00, `end_date` null as `DATA.md` says),
-  which is on until its end time the morning after (listed under "Hoy" until then, `shownDay`). Every place that
+  which is on until its end time the morning after (listed under "Hoy" until then, `shownDay`). So is one whose start
+  isn't known and that ends in the small hours ("hasta las 5 a. m."). Every place that
   decides whether an event is past uses it: the list, "Guardados", the "Cuándo" options, a shared link, the event
   page and the 404 page. Over several days the times are the first day's start and the last day's end, so they never
   make a night past midnight.

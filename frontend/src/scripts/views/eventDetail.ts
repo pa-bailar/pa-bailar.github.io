@@ -19,6 +19,7 @@ import {
   stylesLabel,
   timeSpanLabel,
   typeLabel,
+  untilLabel,
 } from "../lib/format";
 import { isSeries, nextSession, todayIso } from "../lib/dates";
 import { contactLink, type ContactKind } from "../lib/contact";
@@ -52,7 +53,7 @@ function contactHtml(contact: string): string {
   return externalLinkHtml(link.href, content, { className, track });
 }
 
-/** A detail the post doesn't give: "Por confirmar", "hora por confirmar". */
+/** A detail the post doesn't give: "Por confirmar", "hora por confirmar", "hora por confirmar, hasta las 5:00 a. m.". */
 function toConfirm(text = "Por confirmar"): string {
   return `<span class="to-confirm">${text}</span>`;
 }
@@ -67,14 +68,16 @@ function detailNote(text: string): string {
  * come right after the time, the price as one line ("Desde $ 25.000 · 2 opciones"): what people look for first.
  */
 function detailRows(event: DanceEvent): [string, string][] {
-  const time = [formatTime(event.start_time), formatTime(event.end_time)].filter(Boolean).join(" – ");
+  const time = event.start_time ? [formatTime(event.start_time), formatTime(event.end_time)].filter(Boolean).join(" – ") : "";
+  // Only its end known: said as an end, never alone, where it read as the start ("Sandunguera", 23 Dec 2026).
+  const until = event.end_time ? `, ${untilLabel(event.end_time)}` : "";
   // A series whose sessions have different times gives each its own, in the list of sessions.
   const perSession = isSeries(event) && !sameSessionTimes(event.sessions);
   const timeHtml = perSession
     ? detailNote("horario de cada sesión abajo")
     : time
       ? escapeHtml(time)
-      : toConfirm("hora por confirmar");
+      : toConfirm(`hora por confirmar${until}`);
   const when = `${escapeHtml(eventDaysLabel(event))} · ${timeHtml}`;
   // The venue may be the organizer's own place (placeLabel leaves it out then): still the place to go.
   const place = placeLabel(event) || event.venue || "";
