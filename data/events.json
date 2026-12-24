@@ -28582,8 +28582,8 @@
       "salsa",
       "urbano"
     ],
-    "organizer": "Salsa al Perreo Bar",
-    "venue": "Salsa al Perreo Bar",
+    "organizer": "@salsaalperreo",
+    "venue": "Salsa al Perreo",
     "address": "Carrera 13 # 82 - 43",
     "area": "Zona T",
     "date": "2026-12-25",
@@ -28604,7 +28604,7 @@
       "rumba",
       "ingreso de bebidas"
     ],
-    "contact": "322 830 9511",
+    "contact": "WhatsApp 322 830 9511",
     "confidence": "high",
     "doubts": [
       "sin hora de inicio"
@@ -28631,70 +28631,6 @@
         "caption": null,
         "preview": null,
         "slides": null
-      }
-    ],
-    "bar": true
-  },
-  {
-    "title": "Borondo al ritmo de Cali",
-    "event_type": "party",
-    "is_recurring": false,
-    "styles": [
-      "salsa",
-      "dancehall",
-      "afro"
-    ],
-    "organizer": "Ritmo Moderno",
-    "venue": "Ritmo Moderno",
-    "address": "Carrera 4 # 17 - 39",
-    "area": "Centro",
-    "date": "2026-12-26",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "sábado",
-    "start_time": null,
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Preventa",
-        "amount_cop": 20000,
-        "condition": null
-      },
-      {
-        "label": "Puerta",
-        "amount_cop": 30000,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "Lion Bigmao",
-      "DJ Cali (@dianaguerrero95)",
-      "Dyno (@dynodeejay)",
-      "Mick Lasso (@davidlasso97)"
-    ],
-    "activities": [
-      "música en vivo",
-      "set de DJs",
-      "viche",
-      "lulada"
-    ],
-    "contact": "WhatsApp 3206040857",
-    "confidence": "high",
-    "doubts": [
-      "sin hora de inicio"
-    ],
-    "id": "borondo-al-ritmo-de-cali-26-dic",
-    "account": "ritmomoderno",
-    "media": [
-      {
-        "post_id": "18135016240932720",
-        "permalink": "https://www.instagram.com/p/DhRVuohFwGy/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-12-23T00:27:39+0000",
-        "flyer": "flyers/18135016240932720-0.webp",
-        "caption": "Como ya es tradición en la casa del ritmo \nDespedimos el año con un ¡ BORONDO AL RITMO DE CALI !\nNo vamos a la feria pero acá se arma con lulada, viche,\ndancehall, salsa y sonidos afrocaribeños.\nDesde  la sucursal del cielo llega DJ Cali (dianaguerrero95)  a celebrar su vids y su cumpleaños en su casa ritmomoderno\nDesde Palmira  uno de los representantes más aletosos, talentosos y calidosos del dancehall colombiano lionbigmao \nAdemás nutriendo este coctel valluno estarán : dynodeejay  davidlasso97 \n\nAproveche la pre venta 20k : 3206040857\nPuerta 30k \nShot de viche uhuru uhuru.viche  para las primeras 30 personas en llegar.\n\nFlyer por ___n_a_d_i_e___",
-        "preview": null,
-        "slides": 6
       }
     ],
     "bar": true
@@ -28871,6 +28807,66 @@
         "caption": null,
         "preview": null,
         "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Borondo al ritmo de Cali",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "dancehall",
+      "afro"
+    ],
+    "organizer": "Ritmo Moderno",
+    "venue": "Ritmo Moderno",
+    "address": "Cr 4 # 17 - 39",
+    "area": "Centro",
+    "date": "2026-12-26",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": null,
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Preventa",
+        "amount_cop": 20000,
+        "condition": null
+      },
+      {
+        "label": "Puerta",
+        "amount_cop": 30000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Lion Bigmao",
+      "DJ Cali",
+      "Dyno",
+      "Mick Lasso"
+    ],
+    "activities": [
+      "música en vivo",
+      "fiesta de fin de año"
+    ],
+    "contact": "3206040857",
+    "confidence": "high",
+    "doubts": [],
+    "id": "borondo-al-ritmo-de-cali-26-dic",
+    "account": "ritmomoderno",
+    "media": [
+      {
+        "post_id": "18135016240932720",
+        "permalink": "https://www.instagram.com/p/DhRVuohFwGy/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-23T00:27:39+0000",
+        "flyer": "flyers/18135016240932720-0.webp",
+        "caption": "Como ya es tradición en la casa del ritmo \nDespedimos el año con un ¡ BORONDO AL RITMO DE CALI !\nNo vamos a la feria pero acá se arma con lulada, viche,\ndancehall, salsa y sonidos afrocaribeños.\nDesde  la sucursal del cielo llega DJ Cali (dianaguerrero95)  a celebrar su vids y su cumpleaños en su casa ritmomoderno\nDesde Palmira  uno de los representantes más aletosos, talentosos y calidosos del dancehall colombiano lionbigmao \nAdemás nutriendo este coctel valluno estarán : dynodeejay  davidlasso97 \n\nAproveche la pre venta 20k : 3206040857\nPuerta 30k \nShot de viche uhuru uhuru.viche  para las primeras 30 personas en llegar.\n\nFlyer por ___n_a_d_i_e___",
+        "preview": null,
+        "slides": 6
       }
     ],
     "bar": true
@@ -30684,7 +30680,7 @@
       "salsa cubana"
     ],
     "organizer": "EBI Dance Company",
-    "venue": "Almacol",
+    "venue": "ALMACOL",
     "address": "Calle 52 #17-06",
     "area": null,
     "date": "2027-01-16",
@@ -30696,16 +30692,11 @@
     "prices": [],
     "artists": [],
     "activities": [
-      "audiciones",
-      "baila",
-      "aprende",
-      "crece"
+      "audiciones"
     ],
     "contact": "@ebi_dancecompany",
     "confidence": "high",
-    "doubts": [
-      "sin precio especificado"
-    ],
+    "doubts": [],
     "id": "audiciones-grupo-de-formacion-ebi-dance-company-16-ene",
     "account": "ebi_dancecompany",
     "media": [
