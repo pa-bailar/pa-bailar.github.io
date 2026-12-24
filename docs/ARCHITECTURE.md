@@ -12,7 +12,7 @@ Related documents in this repository:
 - [`DATA.md`](DATA.md): the data contract, every field of `events.json`.
 - [`DESIGN.md`](DESIGN.md): the design system, every visual rule.
 
-Last reviewed: 12 November 2026.
+Last reviewed: 24 December 2026.
 
 Contents:
 
@@ -783,10 +783,10 @@ frontend/
       theme.ts, themeConfig.ts   the Claro / Oscuro switch, its rule and colors
       views/              upcomingView, calendarView, savedView, viewNavigation, eventCard, carousel, lightbox, keyboardNav, tabOrder,
                           eventDetail, eventDetailActions, eventDrawer, drawerSheet, drawerGestures, drawerHistory, filters, filterPanels,
-                          jumpBar, pinnedBars, whenMenu, bottomNav, postsSheet, postViewer, inlinePlayer, clips, saveButton, saveNotice,
+                          jumpBar, pinnedBars, whenMenu, bottomNav, postsSheet, postViewer, inlinePlayer, clips, saveButton, saveNotice, savedMoveView,
                           notice, sharing, installPrompt, detailsHint, dayChange, secondTaps (HTML strings + their behavior)
-      lib/                dates, holidays, format, links, linkPreview, calendarFeed, contact, mediaLabel, filterModel, styleFamilies, search, searchWords, searchDays,
-                          saved, saveNotice, secondTap, share, shareText, shareSources, shareCard, analytics, dom, focus, icons, accountLink,
+      lib/                dates, holidays, format, links, linkPreview, calendarFeed, contact, mediaLabel, flyerGroups, filterModel, styleFamilies, search, searchWords, searchDays,
+                          saved, savedMove, saveNotice, secondTap, share, shareText, shareSources, shareCard, analytics, dom, focus, icons, accountLink,
                           externalLink, sheet, sheetMotion, motion, glide, cards, brandColors, instagramEmbed, loader, installPlace, onceFlag,
                           storedSwitch, storedValue, outsideClick, viewTitles
     styles/               tokens.css (design tokens), tokens-fallback.css (generated: the colors for iOS 16's Safari), base.css,
@@ -800,7 +800,7 @@ frontend/
 | `views/upcomingView.ts` | "Próximos"; where a shared link's event is (`sharedEventEntry`) |
 | `views/calendarView.ts` | "Calendario", with holidays; each day's events with the filters on (`calendarDays`); a day's dots on phones (`dotsHtml`, `MAX_DOTS_PER_DAY`); the selected day's heading; an empty day, and why (`emptyDayHtml`: the search, or the filters when the search alone finds that day's events) |
 | `views/eventCard.ts` | A card: flyer at its shape (or a video's clip), or a carousel of the event's posts; date sticker; the action row (Detalles, Compartir, the carousel's dots, Guardar); what its link says, its one Tab stop (`cardLabel`). A flyer's events of one day as one card with a schedule (`data-flyer-card`), each row its event's card (`data-event-card`, its own link and Guardar) |
-| `lib/flyerGroups.ts` | Which events share a card (`cardItems`, by account, main post and the day listed; never a series or an event over several days) and what a schedule says: its heading and rows' titles (`scheduleTitles`: a colon separates only with a space after it, never a time's), each row's place when they differ (`rowPlace`), its price (`schedulePrice`). Pure, tested |
+| `lib/flyerGroups.ts` | Which events share a card (`cardItems`, by account, main post and the day listed; events with a flyer each only when they're parts of one bigger event, `partsOfOne`; never a series or an event over several days) and what a schedule says: its heading and rows' titles (`scheduleTitles`: a colon separates only with a space after it, never a time's), each row's place when they differ (`rowPlace`), its price (`schedulePrice`). Pure, tested |
 | `views/lightbox.ts`, `components/Lightbox.astro` | A card's image big beside the side panel (wide screens with a mouse): a non-modal stage over the list up to the panel; its event is the panel's, it closes with it and shares its history entry |
 | `views/keyboardNav.ts` | The arrows between cards (`neighbor`, on the cards' boxes; `stepStop` with a flyer's schedule, row by row) and between events in the open details; Enter |
 | `views/tabOrder.ts` | Tab: one stop per event (a card's own controls out of the Tab order; a schedule's rows, one each), the side panel following it, never into the panel from outside, and out of it to the next event |
