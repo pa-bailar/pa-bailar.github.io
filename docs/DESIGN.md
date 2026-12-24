@@ -283,7 +283,7 @@ as before. What can be shared (`scripts/views/sharing.ts`):
   preview shows its own image (see "Link previews").
 - **A near period:** a share icon at the end of "Hoy", "Esta semana", "Este fin de semana" and "Próxima
   semana" (`.share-icon`): an image of its events and a list for WhatsApp, as filtered on screen (a
-  rhythm, a type or a search go in the subtitle; chosen dates are the periods themselves).
+  rhythm, a type, "Gratis" or a search go in the subtitle; chosen dates are the periods themselves).
 - **My plans:** in Guardados, "Tus 3 eventos guardados" with a small "Compartir" (`.plans-bar`, named "Compartir mis
   planes"; a light row, not a box: the owner, 5 Oct 2026): an image and a list where each event carries its own link.
 - **The image** (`lib/shareCard.ts`) is drawn in the browser at share time, so it always matches the day,
