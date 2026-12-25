@@ -6202,6 +6202,74 @@
     "bar": true
   },
   {
+    "title": "Taller de salsa caleña",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "salsa caleña"
+    ],
+    "organizer": "Bogotá Dance Club",
+    "venue": "Bogotá Dance Club",
+    "address": null,
+    "area": null,
+    "date": "2026-10-17",
+    "end_date": "2026-10-25",
+    "sessions": [
+      {
+        "date": "2026-10-17",
+        "start_time": "11:30",
+        "end_time": "13:30"
+      },
+      {
+        "date": "2026-10-18",
+        "start_time": "11:30",
+        "end_time": "13:30"
+      },
+      {
+        "date": "2026-10-24",
+        "start_time": "11:30",
+        "end_time": "13:30"
+      },
+      {
+        "date": "2026-10-25",
+        "start_time": "11:30",
+        "end_time": "13:30"
+      }
+    ],
+    "weekday": "sábado",
+    "start_time": "11:30",
+    "end_time": "13:30",
+    "prices": [
+      {
+        "label": "Inversión",
+        "amount_cop": 260000,
+        "condition": null
+      }
+    ],
+    "artists": [],
+    "activities": [
+      "taller de salsa caleña"
+    ],
+    "contact": "@bogotadanceclub.academy",
+    "confidence": "high",
+    "doubts": [],
+    "id": "taller-de-salsa-calena-17-oct",
+    "account": "bogotadanceclub.academy",
+    "media": [
+      {
+        "post_id": "18076363700727121",
+        "permalink": "https://www.instagram.com/reel/DehSpW3xKUX/",
+        "media_type": "VIDEO",
+        "published": "2026-10-15T15:39:06+0000",
+        "flyer": "archive/flyers/18076363700727121-0.webp",
+        "caption": "Si quieres entender mejor la salsa caleña, este video es para ti 🔥\n\n📅 17, 18, 24 y 25 de octubre\n🕦 11:30 a. m. a 1:30 p. m.\n📍 Bogotá Dance Club\n💰 Inversión: $260.000\n\n¿Te gustaría ser parte de esta nueva edición? 🔥🕺💛\nComenta 👇🏻👇🏻👇🏻\n\n#aprenderabailar #salsa #salsadancing #salsacaleña #dancereels",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
     "title": "Taller de Salsa Estilo Caleño",
     "event_type": "workshop",
     "is_recurring": false,
@@ -8396,6 +8464,116 @@
     "bar": true
   },
   {
+    "title": "Batalla Internacional ViaAlternativa 2026 - Hip Hop al Parque",
+    "event_type": "competition",
+    "is_recurring": false,
+    "styles": [
+      "urbano"
+    ],
+    "organizer": "Idartes",
+    "venue": "Parque Simón Bolívar",
+    "address": null,
+    "area": null,
+    "date": "2026-10-24",
+    "end_date": "2026-10-25",
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [
+      "Brothers Fresh",
+      "Capital Style",
+      "Último Enjambre",
+      "Old School Breakin Bogotá 80s"
+    ],
+    "activities": [
+      "batalla de breaking",
+      "presentación de colectivos de hip hop"
+    ],
+    "contact": "@danzaenlaciudad",
+    "confidence": "high",
+    "doubts": [
+      "no se especifican horarios de las batallas",
+      "no se menciona si tiene costo, aunque usualmente los eventos al parque son de entrada libre"
+    ],
+    "id": "batalla-internacional-viaalternativa-2026-hip-hop-24-oct",
+    "account": "danzaenlaciudad",
+    "media": [
+      {
+        "post_id": "18169493452415909",
+        "permalink": "https://www.instagram.com/p/DezunGCCVV2/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-22T19:25:05+0000",
+        "flyer": "archive/flyers/18169493452415909-4.webp",
+        "caption": "🌎 Desde Latinoamérica llegan 3 crews internacionales  y 1 crew nacional a la Batalla Internacional ViAlterna – BIVA\n\nSamuráis Veloces – Venezuela: cerca de 15 años representando el breaking venezolano en formación, creación y competencia.\n\nLos Más Buscados Crew – Costa Rica: desde 2005, usan el arte urbano como herramienta de transformación y formación para nuevas generaciones.\n\nDiamond Squad – Ecuador: desde Quito, llevan más de 17 años explorando el breaking con creatividad, dificultad y mucho estilo.\n\nPinaos Crew – Ibagué-Colombia: Su trayectoria refleja la evolución de la cultura urbana en la región, consolidándose como un colectivo de bailarines de alto nivel con representación a nivel local, nacional e internacional.\n\n⚡ Venezuela, Costa Rica, Ecuador e Ibagué-Colombia se encuentran en Bogotá para una batalla en la que se cruzan talento, estrategia, musicalidad, creatividad y energía.\n\n¡La pista de BIVA está lista!\n\n#HipHopAlParque2026 #DeLaEsquinaAlParque #BogotáMiCiudadMiCasa",
+        "preview": null,
+        "slides": 5
+      },
+      {
+        "post_id": "18107490263263993",
+        "permalink": "https://www.instagram.com/p/Dey7vWrkZNA/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-22T12:00:03+0000",
+        "flyer": "archive/flyers/18107490263263993-0.webp",
+        "caption": "💥 El Breaking se juzga con experiencia, criterio y conocimiento de la cultura.\n\nEn la Batalla Internacional ViAlterna – BIVA, presentamos al equipo que pondrá su experiencia y mirada en cada batalla:\n\nNathana: atleta, artista y jueza brasileña, con más de 10 años de trayectoria y experiencia en escenarios internacionales.\n\nLéo Caron: B-Boy de Montreal con más de 20 años en el Breaking y cerca de 60 primeros lugares en competencias.\n\nAlejo: bailarín, creador y gestor cultural de Soacha, con más de 20 años de trayectoria en la cultura hip hop.\n\n⚡ Tres trayectorias. Tres miradas. Una misma pista.\n\n#HipHopAlParque2026 #DeLaEsquinaAlParque #BogotáMiCiudadMiCasa",
+        "preview": null,
+        "slides": 3
+      },
+      {
+        "post_id": "18116587046115225",
+        "permalink": "https://www.instagram.com/p/DenWJELkf6N/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-18T00:00:10+0000",
+        "flyer": "archive/flyers/18116587046115225-1.webp",
+        "caption": "🎧 En BIVA, cada movimiento necesita un ritmo.\n\nDetrás de las tornamesas estará DJ Blanko, Dj, beat maker y coleccionista de vinilos con más de 20 años de trayectoria.\n\nFundador de Manos Duras Academia, ha representado a Colombia en competencias internacionales de scratch y llevado sus sets en vinilo a clubes y festivales dentro y fuera del país.\n\n🔥 Ahora, sus tornamesas llega a BIVA 2026 para ponerle ritmo a cada ronda.\n\n#HipHopAlParque2026 #DeLaEsquinaAlParque #BogotáMiCiudadMiCasa",
+        "preview": null,
+        "slides": 2
+      },
+      {
+        "post_id": "18383837752227944",
+        "permalink": "https://www.instagram.com/p/DeT_PobxuZB/",
+        "media_type": "IMAGE",
+        "published": "2026-10-17T19:02:20+0000",
+        "flyer": "archive/flyers/18383837752227944-0.webp",
+        "caption": "🎤🔥 ¡El talento y la cultura hip hop se encuentran en #HipHopAlParque2026!\n\nB.Boy Speedy, referente del breaking bogotano, será el host de la Batalla Internacional de Breaking BIVA 2026, aportando su experiencia en las batallas, la formación y la gestión cultural. 🎙️\n\nA su lado estará DJ Blanko, tornamesista, beat maker y coleccionista de vinilos, con una trayectoria que lo ha llevado a representar a Colombia en importantes competencias internacionales de scratch. 🎧💿\n\nDos referentes que conectan experiencia, técnica y pasión por la cultura hip hop.\n\n📅 24 y 25 de octubre\n📍 Parque Simón Bolívar\n\n#DeLaEsquinaAlParque #BogotáMiCiudadMiCasa",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18120497569984779",
+        "permalink": "https://www.instagram.com/p/DeknG0cEZOJ/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-16T22:30:43+0000",
+        "flyer": "archive/flyers/18120497569984779-1.webp",
+        "caption": "🎙️ En BIVA, la energía de la pista también se vive con el público.\n\nPresentamos a nuestro host: Speedy ⚡\n\nCon una amplia trayectoria””(...) en el breaking y la cultura hip hop de Bogotá, Speedy llega a esta edición como bailarín, formador, gestor cultural y animador de batallas, con experiencia en escenarios distritales, nacionales e internacionales, incluyendo varias ediciones de Hip Hop al Parque.\n\n🔥 En BIVA será quien acompañe cada ronda, conecte con el público y mantenga encendida la energía de la pista.\n\n#HipHopAlParque2026 #DeLaEsquinaAlParque #BogotáMiCiudadMiCasa",
+        "preview": null,
+        "slides": 2
+      },
+      {
+        "post_id": "18143567938610663",
+        "permalink": "https://www.instagram.com/p/DekjqLqEZlB/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-16T22:00:46+0000",
+        "flyer": "archive/flyers/18143567938610663-4.webp",
+        "caption": "🕺 Llega la Batalla Internacional ViAlterna – BIVA, un encuentro que reúne talento, trayectoria y diversidad en una misma pista.\n\nCuatro crews de Bogotá representan la fuerza y el legado del breaking de nuestra ciudad:\n\nÚltimo Enjambre: más de 8 años de trayectoria en la escena nacional e internacional.\n\nBrothers Fresh: una nueva generación que conecta formación, creación y competencia.\n\nOld School Breakin Bogotá 80s: 40 años preservando las raíces y la memoria del breaking capitalino.\n\nCapital Style: más de 10 años impulsando el hip hop desde Suba hacia escenarios y batallas.\n\nCuatro generaciones, estilos y territorios que se encuentran para demostrar que el breaking conecta a Bogotá con el mundo.\n\n#HipHopAlParque2026 #DeLaEsquinaAlParque #BogotáMiCiudadMiCasa”",
+        "preview": null,
+        "slides": 5
+      },
+      {
+        "post_id": "18145682326569942",
+        "permalink": "https://www.instagram.com/p/DeR0t7BRHn6/",
+        "media_type": "IMAGE",
+        "published": "2026-10-09T15:46:17+0000",
+        "flyer": "archive/flyers/18145682326569942-0.webp",
+        "caption": "🔥 ¡El breaking se toma Hip Hop al Parque 2026! 🕺🎶\n\nBrothers Fresh, Capital Style, Último Enjambre y Old School Breakin Bogotá llegan para demostrar que el hip hop es mucho más que baile: es cultura, disciplina, identidad y comunidad. 💥\n\nDesde las nuevas generaciones hasta quienes han mantenido viva la esencia del breaking durante décadas, estos colectivos representan el talento, la historia y la fuerza de la escena urbana bogotana. 🏙️🤘\n\n📍 Parque Simón Bolívar\n📅 24 y 25 de octubre\n\n#HipHopAlParque2026 #DeLaEsquinaAlParque #BogotáMiCiudadMiCasa",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
     "title": "Clase Dinamita de Heels",
     "event_type": "workshop",
     "is_recurring": false,
@@ -9536,5 +9714,159 @@
       }
     ],
     "bar": false
+  },
+  {
+    "title": "Clase especial: Salsa",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Zafra Dance Company",
+    "venue": "Zafra Dance Company",
+    "address": "Carrera 27A #52-31",
+    "area": "Galerías",
+    "date": "2026-10-25",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "domingo",
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "prices": [
+      {
+        "label": "1 persona",
+        "amount_cop": 40000,
+        "condition": null
+      },
+      {
+        "label": "2 personas",
+        "amount_cop": 70000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "barretoalexarte",
+      "amayapolen"
+    ],
+    "activities": [
+      "clase de salsa"
+    ],
+    "contact": "3164952960",
+    "confidence": "high",
+    "doubts": [],
+    "id": "clase-especial-salsa-25-oct",
+    "account": "zafradance",
+    "media": [
+      {
+        "post_id": "18113569163605668",
+        "permalink": "https://www.instagram.com/p/DesjcUpDcM8/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-20T00:32:48+0000",
+        "flyer": "archive/flyers/18113569163605668-1.webp",
+        "caption": "Super clase el próximo domingo 25 de octubre. \n9am Salsa\n10am Champeta \n\nProfes: barretoalexarte amayapolen \n\n#clasesdesalsaenbogota #clasedechampeta #champetaenbogota",
+        "preview": null,
+        "slides": 4
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Clase especial: Champeta",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "champeta"
+    ],
+    "organizer": "Zafra Dance Company",
+    "venue": "Zafra Dance Company",
+    "address": "Carrera 27A #52-31",
+    "area": "Galerías",
+    "date": "2026-10-25",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "domingo",
+    "start_time": "10:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "1 persona",
+        "amount_cop": 40000,
+        "condition": null
+      },
+      {
+        "label": "2 personas",
+        "amount_cop": 70000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "barretoalexarte",
+      "amayapolen"
+    ],
+    "activities": [
+      "clase de champeta"
+    ],
+    "contact": "3164952960",
+    "confidence": "high",
+    "doubts": [],
+    "id": "clase-especial-champeta-25-oct",
+    "account": "zafradance",
+    "media": [
+      {
+        "post_id": "18113569163605668",
+        "permalink": "https://www.instagram.com/p/DesjcUpDcM8/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-20T00:32:48+0000",
+        "flyer": "archive/flyers/18113569163605668-1.webp",
+        "caption": "Super clase el próximo domingo 25 de octubre. \n9am Salsa\n10am Champeta \n\nProfes: barretoalexarte amayapolen \n\n#clasesdesalsaenbogota #clasedechampeta #champetaenbogota",
+        "preview": null,
+        "slides": 4
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Halloween en Familia",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Tributo Salsa y Jazz",
+    "venue": "Tributo Salsa y Jazz",
+    "address": "Av. Boyacá #64c - 97",
+    "area": "Zona 6",
+    "date": "2026-10-25",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "domingo",
+    "start_time": "13:00",
+    "end_time": null,
+    "prices": [],
+    "artists": [],
+    "activities": [
+      "música en vivo",
+      "orquesta en vivo"
+    ],
+    "contact": "WhatsApp 3105714824",
+    "confidence": "high",
+    "doubts": [
+      "estilos deducidos del texto o de la cuenta, no leídos en el post"
+    ],
+    "id": "halloween-en-familia-25-oct",
+    "account": "tributo.salsayjazz",
+    "media": [
+      {
+        "post_id": "18018103730959212",
+        "permalink": "https://www.instagram.com/p/DezEsLSnKF4/",
+        "media_type": "IMAGE",
+        "published": "2026-10-22T13:18:46+0000",
+        "flyer": "archive/flyers/18018103730959212-0.webp",
+        "caption": "¡LLEGÓ EL DOMINGO PARA UN HALLOWEEN EN FAMILIA! 🎃👻\n\n Porque la diversión se comparte con los que más quieres, te esperamos en tu casa: ¡Tributo Salsa y Jazz!\n\nEste domingo 25 de octubre, ven con tu familia y vive una tarde de terror y mucha diversión. Prepárate para disfrutar de música en vivo, un ambiente único, sorpresas y mucho más. ¡Un plan espectacular para grandes y chicos! 🎶🧛‍♂️🕸️\n\n📍 Lugar: Av. Boyacá #64c - 97, ZONA 6\n⏰ Apertura: 1:00 PM | Orquesta en vivo\n⚠️ Todos los menores de edad deben estar acompañados de un adulto responsable.\n📲 Reservas: 310 5714 824\n\n¡Asegura tu mesa! RESERVA, ponte tu mejor disfraz, arma tu parche familiar y nos vemos para gozar todos juntos. 👇✨\nhttps://wa.me/573105714824",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
   }
 ]
