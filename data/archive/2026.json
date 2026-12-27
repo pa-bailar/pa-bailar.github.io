@@ -9966,5 +9966,103 @@
       }
     ],
     "bar": false
+  },
+  {
+    "title": "Semana Ryan: Dancehall con Erika Díaz",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "dancehall"
+    ],
+    "organizer": "Bureo Dance Studio",
+    "venue": "Bureo Dance Studio Sede 109",
+    "address": null,
+    "area": null,
+    "date": "2026-10-27",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "martes",
+    "start_time": "17:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Clases individuales 2x1",
+        "amount_cop": 50000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Erika Díaz"
+    ],
+    "activities": [
+      "clase de dancehall"
+    ],
+    "contact": "@bureodancestudio",
+    "confidence": "high",
+    "doubts": [],
+    "id": "semana-ryan-dancehall-con-erika-diaz-27-oct",
+    "account": "bureodancestudio",
+    "media": [
+      {
+        "post_id": "18109115036209896",
+        "permalink": "https://www.instagram.com/p/De-L6a-krDg/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-26T20:53:32+0000",
+        "flyer": "archive/flyers/18109115036209896-2.webp",
+        "caption": "🎃❤️‍🔥 SEMANA AWOOOWEEN - RYAN CASTRO 👹🔥\n\nUna semana para perrear y romperla en Bureo. Del lunes 16 al sábado 31 de octubre, ¡la pista es nuestra! Y recuerda: 2x1 en clases individuales por $50.000, o reserva con tu paquete de clases! \n\nEtiqueta a tu partner y prepárense para el perreo. 👀🔥\n\nEstaremos activos en todas nuestras sedes ✨",
+        "preview": null,
+        "slides": 8
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Semana Ryan: Sexy Style con Cata Velasco",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "urbano"
+    ],
+    "organizer": "Bureo Dance Studio",
+    "venue": "Bureo Dance Studio Sede 127",
+    "address": null,
+    "area": null,
+    "date": "2026-10-27",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "martes",
+    "start_time": "19:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Clases individuales 2x1",
+        "amount_cop": 50000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Cata Velasco"
+    ],
+    "activities": [
+      "clase de sexy style"
+    ],
+    "contact": "@bureodancestudio",
+    "confidence": "high",
+    "doubts": [],
+    "id": "semana-ryan-sexy-style-con-cata-velasco-27-oct",
+    "account": "bureodancestudio",
+    "media": [
+      {
+        "post_id": "18109115036209896",
+        "permalink": "https://www.instagram.com/p/De-L6a-krDg/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-26T20:53:32+0000",
+        "flyer": "archive/flyers/18109115036209896-2.webp",
+        "caption": "🎃❤️‍🔥 SEMANA AWOOOWEEN - RYAN CASTRO 👹🔥\n\nUna semana para perrear y romperla en Bureo. Del lunes 16 al sábado 31 de octubre, ¡la pista es nuestra! Y recuerda: 2x1 en clases individuales por $50.000, o reserva con tu paquete de clases! \n\nEtiqueta a tu partner y prepárense para el perreo. 👀🔥\n\nEstaremos activos en todas nuestras sedes ✨",
+        "preview": null,
+        "slides": 8
+      }
+    ],
+    "bar": false
   }
 ]

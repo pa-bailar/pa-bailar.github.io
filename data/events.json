@@ -65,104 +65,6 @@
     "bar": false
   },
   {
-    "title": "Semana Ryan: Dancehall con Erika Díaz",
-    "event_type": "workshop",
-    "is_recurring": false,
-    "styles": [
-      "dancehall"
-    ],
-    "organizer": "Bureo Dance Studio",
-    "venue": "Bureo Dance Studio Sede 109",
-    "address": null,
-    "area": null,
-    "date": "2026-10-27",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "martes",
-    "start_time": "17:00",
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Clases individuales 2x1",
-        "amount_cop": 50000,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "Erika Díaz"
-    ],
-    "activities": [
-      "clase de dancehall"
-    ],
-    "contact": "@bureodancestudio",
-    "confidence": "high",
-    "doubts": [],
-    "id": "semana-ryan-dancehall-con-erika-diaz-27-oct",
-    "account": "bureodancestudio",
-    "media": [
-      {
-        "post_id": "18109115036209896",
-        "permalink": "https://www.instagram.com/p/De-L6a-krDg/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-10-26T20:53:32+0000",
-        "flyer": "flyers/18109115036209896-2.webp",
-        "caption": "🎃❤️‍🔥 SEMANA AWOOOWEEN - RYAN CASTRO 👹🔥\n\nUna semana para perrear y romperla en Bureo. Del lunes 16 al sábado 31 de octubre, ¡la pista es nuestra! Y recuerda: 2x1 en clases individuales por $50.000, o reserva con tu paquete de clases! \n\nEtiqueta a tu partner y prepárense para el perreo. 👀🔥\n\nEstaremos activos en todas nuestras sedes ✨",
-        "preview": null,
-        "slides": 8
-      }
-    ],
-    "bar": false
-  },
-  {
-    "title": "Semana Ryan: Sexy Style con Cata Velasco",
-    "event_type": "workshop",
-    "is_recurring": false,
-    "styles": [
-      "urbano"
-    ],
-    "organizer": "Bureo Dance Studio",
-    "venue": "Bureo Dance Studio Sede 127",
-    "address": null,
-    "area": null,
-    "date": "2026-10-27",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "martes",
-    "start_time": "19:00",
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Clases individuales 2x1",
-        "amount_cop": 50000,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "Cata Velasco"
-    ],
-    "activities": [
-      "clase de sexy style"
-    ],
-    "contact": "@bureodancestudio",
-    "confidence": "high",
-    "doubts": [],
-    "id": "semana-ryan-sexy-style-con-cata-velasco-27-oct",
-    "account": "bureodancestudio",
-    "media": [
-      {
-        "post_id": "18109115036209896",
-        "permalink": "https://www.instagram.com/p/De-L6a-krDg/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-10-26T20:53:32+0000",
-        "flyer": "flyers/18109115036209896-2.webp",
-        "caption": "🎃❤️‍🔥 SEMANA AWOOOWEEN - RYAN CASTRO 👹🔥\n\nUna semana para perrear y romperla en Bureo. Del lunes 16 al sábado 31 de octubre, ¡la pista es nuestra! Y recuerda: 2x1 en clases individuales por $50.000, o reserva con tu paquete de clases! \n\nEtiqueta a tu partner y prepárense para el perreo. 👀🔥\n\nEstaremos activos en todas nuestras sedes ✨",
-        "preview": null,
-        "slides": 8
-      }
-    ],
-    "bar": false
-  },
-  {
     "title": "Clases de salsa y solista en vivo",
     "event_type": "workshop",
     "is_recurring": false,
@@ -28004,16 +27906,6 @@
         "slides": null
       },
       {
-        "post_id": "17921443212472156",
-        "permalink": "https://www.instagram.com/reel/DhTSMNpsh0Y/",
-        "media_type": "VIDEO",
-        "published": "2026-12-23T18:35:46+0000",
-        "flyer": "flyers/17921443212472156-0.webp",
-        "caption": "🎄✨ ¡Esta Navidad y Año Nuevo se celebran en Galería Café Libro!\n\nReúnete con quienes más quieres, disfruta de una buena cena, brinda por los momentos vividos y prepárate para recibir el nuevo año entre música, baile y mucha alegría. 🥂❤️\n\nTenemos el ambiente perfecto para despedir el año como se merece.\n\n📍 Te esperamos en nuestras sedes.\n📲 Reserva tu mesa y celebra con nosotros.\n\n¡Que la Navidad y el Año Nuevo se vivan bailando! 💃🏻🎶",
-        "preview": "previews/17921443212472156-0.mp4",
-        "slides": null
-      },
-      {
         "post_id": "story-3855c463c6b16c5c",
         "permalink": "https://www.instagram.com/galeriacafelibro/",
         "media_type": "STORY",
@@ -28482,51 +28374,40 @@
     "bar": true
   },
   {
-    "title": "Rumba Salsera con Nick Salas Orquesta",
-    "event_type": "concert",
+    "title": "Feria de Cali en Ramona",
+    "event_type": "party",
     "is_recurring": false,
     "styles": [
       "salsa"
     ],
-    "organizer": "Galería Café Libro",
-    "venue": "Galería Café Libro - Sede Parque 93",
-    "address": "Cra 11A # 93-42",
-    "area": "Parque 93",
+    "organizer": "Ramona",
+    "venue": "Ramona",
+    "address": "Calle 45 # 15-18",
+    "area": "Teusaquillo",
     "date": "2026-12-26",
-    "end_date": null,
+    "end_date": "2026-12-29",
     "sessions": null,
     "weekday": "sábado",
     "start_time": null,
     "end_time": null,
-    "prices": [
-      {
-        "label": "Cover",
-        "amount_cop": 25000,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "Nick Salas Orquesta"
-    ],
-    "activities": [
-      "música en vivo",
-      "rumba"
-    ],
-    "contact": "www.galeriacafelibro.com.co",
+    "prices": [],
+    "artists": [],
+    "activities": [],
+    "contact": "@ramonabogota",
     "confidence": "high",
     "doubts": [
-      "sin hora de inicio"
+      "sin hora de inicio ni detalles de cover o entrada"
     ],
-    "id": "rumba-salsera-con-nick-salas-orquesta-26-dic",
-    "account": "galeriacafelibro",
+    "id": "feria-de-cali-en-ramona-26-dic",
+    "account": "ramonabogota",
     "media": [
       {
-        "post_id": "story-385a857f00b0a905",
-        "permalink": "https://www.instagram.com/galeriacafelibro/",
-        "media_type": "STORY",
-        "published": "2026-12-26T14:02:35+0000",
-        "flyer": "flyers/story-385a857f00b0a905-0.webp",
-        "caption": null,
+        "post_id": "18118541312168477",
+        "permalink": "https://www.instagram.com/reel/Dha_oDwxAz5/",
+        "media_type": "VIDEO",
+        "published": "2026-12-26T18:29:20+0000",
+        "flyer": "flyers/18118541312168477-0.webp",
+        "caption": "¡La Feria de Cali se vive en Ramona! 💃🔥\n\n¡Hoy comienza la fiesta! Del 26 al 29 de diciembre, Bogotá se llena de sabor caleño, mucho ritmo y, por supuesto, la mejor salsa. ❤️\n\nPrepara los zapatos, reúne a tus amigos y ven a bailar, cantar y celebrar con nosotros. Porque cuando suena la salsa, nadie se queda sentado. 🎶\n\n📍 Calle 45 #15-18, Teusaquillo.\n📅 Del 26 al 29 de diciembre.\n\nRamona, café de día y salsa de noche. 🌙\n\n#FeriaDeCali #FeriaDeCaliEnBogotá #RamonaBogotá #SalsaEnBogotá CulturaSalsera",
         "preview": null,
         "slides": null
       }
@@ -28683,6 +28564,68 @@
         "media_type": "STORY",
         "published": "2026-12-24T00:20:35+0000",
         "flyer": "flyers/story-3853e6daf844de0c-0.webp",
+        "caption": null,
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Rumba Salsera con Nick Salas Orquesta",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Galería Café Libro",
+    "venue": "Galería Café Libro",
+    "address": "Cra 11A #93-42",
+    "area": "Parque 93",
+    "date": "2026-12-26",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "17:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 25000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Nick Salas Orquesta"
+    ],
+    "activities": [
+      "música en vivo",
+      "rumba"
+    ],
+    "contact": "317 660 8742",
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio"
+    ],
+    "id": "rumba-salsera-con-nick-salas-orquesta-26-dic",
+    "account": "galeriacafelibro",
+    "media": [
+      {
+        "post_id": "18084300587773268",
+        "permalink": "https://www.instagram.com/p/DhaVGr_sw27/",
+        "media_type": "IMAGE",
+        "published": "2026-12-26T12:18:24+0000",
+        "flyer": "flyers/18084300587773268-0.webp",
+        "caption": "Salsa y control 🔥 Hoy nos vemos con nuestra rumbita en sede Parque 93. En vivo: ns.orquesta ¡Se sienten las vibras de la Feria en Bogotá! 🌟\n\nAbiertos desde 5pm para gozar ✨",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "story-385a857f00b0a905",
+        "permalink": "https://www.instagram.com/galeriacafelibro/",
+        "media_type": "STORY",
+        "published": "2026-12-26T14:02:35+0000",
+        "flyer": "flyers/story-385a857f00b0a905-0.webp",
         "caption": null,
         "preview": null,
         "slides": null
@@ -29216,16 +29159,6 @@
         "caption": "En diciembre todos los días parecen viernes 🎄💃 Aprovecha nuestra programación en vivo para celebrar tus fiestas de empresa y despedidas de año 🪇\n\nTodos los jueves y sábados: orquestas en vivo 🎺\nAbiertos desde los martes con la rumba de nuestros djs 💿 \n⭐️ ¡Abrimos 24 y 31 de diciembre con fiesta y cena! \n\n➡️ Reservas: DM / 3176608742 / galeriacafelibro.com.co\n\n#Diciembre #GaleriaCafeLibro #Navidad #Fiesta #Salsa",
         "preview": null,
         "slides": null
-      },
-      {
-        "post_id": "17921443212472156",
-        "permalink": "https://www.instagram.com/reel/DhTSMNpsh0Y/",
-        "media_type": "VIDEO",
-        "published": "2026-12-23T18:35:46+0000",
-        "flyer": "flyers/17921443212472156-0.webp",
-        "caption": "🎄✨ ¡Esta Navidad y Año Nuevo se celebran en Galería Café Libro!\n\nReúnete con quienes más quieres, disfruta de una buena cena, brinda por los momentos vividos y prepárate para recibir el nuevo año entre música, baile y mucha alegría. 🥂❤️\n\nTenemos el ambiente perfecto para despedir el año como se merece.\n\n📍 Te esperamos en nuestras sedes.\n📲 Reserva tu mesa y celebra con nosotros.\n\n¡Que la Navidad y el Año Nuevo se vivan bailando! 💃🏻🎶",
-        "preview": "previews/17921443212472156-0.mp4",
-        "slides": null
       }
     ],
     "bar": true
@@ -29365,6 +29298,16 @@
         "published": "2026-12-23T23:08:47+0000",
         "flyer": "flyers/18143031247656578-0.webp",
         "caption": "Inicia 2027 con buena música y más rumba 🎶 🥂\n\nEste 31 de diciembre te invitamos a SAN SILVESTRE FM para que despidas el año viejo y empieces el año nuevo con la mejor actitud ⭐️\n\n📍 31 de diciembre\n\nEntradas desde $80k\n\nSintoniza la frecuencia de la última fiesta del año",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18108474527449660",
+        "permalink": "https://www.instagram.com/reel/Dhbmz1IxDCU/",
+        "media_type": "VIDEO",
+        "published": "2026-12-27T00:09:35+0000",
+        "flyer": "flyers/18108474527449660-0.webp",
+        "caption": "¡Que el último baile del año sea inolvidable! 🔥🥂\n\nSan Silvestre se celebra en El Ratón: una noche para brindar, bailar hasta que salga el sol y despedir el 2026 con la mejor energía.\n\nLa cita está hecha ¿Ya tienes tu parche? 🪩\n\n#ElRatón #SanSilvestre #FiestaDeFinDeAño #NewYearsEve #VamosABailar",
         "preview": null,
         "slides": null
       },
