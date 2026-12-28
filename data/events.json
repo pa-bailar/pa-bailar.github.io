@@ -1,317 +1,5 @@
 [
   {
-    "title": "Bachata Lady Style",
-    "event_type": "workshop",
-    "is_recurring": false,
-    "styles": [
-      "bachata"
-    ],
-    "organizer": "Original Step",
-    "venue": "Original Step",
-    "address": "Cra. 27A #52-31",
-    "area": null,
-    "date": "2026-10-21",
-    "end_date": "2026-10-28",
-    "sessions": [
-      {
-        "date": "2026-10-21",
-        "start_time": "20:15",
-        "end_time": "21:45"
-      },
-      {
-        "date": "2026-10-28",
-        "start_time": "20:15",
-        "end_time": "21:45"
-      }
-    ],
-    "weekday": "miércoles",
-    "start_time": "20:15",
-    "end_time": "21:45",
-    "prices": [
-      {
-        "label": "2 clases",
-        "amount_cop": 40000,
-        "condition": null
-      },
-      {
-        "label": "1 clase",
-        "amount_cop": 30000,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "Zams Freites"
-    ],
-    "activities": [
-      "clase de bachata lady style"
-    ],
-    "contact": "+573212499241",
-    "confidence": "high",
-    "doubts": [],
-    "id": "bachata-lady-style-21-oct",
-    "account": "originalstepdance",
-    "media": [
-      {
-        "post_id": "18635975734061813",
-        "permalink": "https://www.instagram.com/p/DewVMAGIcMM/",
-        "media_type": "IMAGE",
-        "published": "2026-10-21T11:47:05+0000",
-        "flyer": "flyers/18635975734061813-0.webp",
-        "caption": "👠✨ ¡BACHATA LADY STYLE CON ZAIVIS! ✨👠\n\nEste miércoles 21 y 28 de octubre tendremos a la hermosa zaivisfreites acompañándonos en dos clases especiales de Bachata Lady Style en Original Step 💃🏻💖\n\nDos noches para trabajar nuestra técnica, estilo, elegancia, expresión corporal y, sobre todo, ¡bailar con mucha actitud! ❤️‍🔥\n\nY aprovecha nuestros precios especiales 🔥\n\n💖 2 clases por solo $40.000\n💖 1 clase por $30.000\n\n🕣 8:15 p. m. – 9:45 p. m.\n📍 Cra. 27A #52-31, Bogotá\n📲 Info: +57 321 249 9241\n\nEtiqueta a esa amiga con la que quieres venir 👯‍♀️💕 ¡Las esperamos para disfrutar juntas de mucha bachata!\n\n#ladystylebogota #bachataladystyle #bachateras #originalstepdance bachatabogota",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": false
-  },
-  {
-    "title": "Clases de salsa y solista en vivo",
-    "event_type": "workshop",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "Quema",
-    "venue": "Quema",
-    "address": null,
-    "area": null,
-    "date": "2026-10-28",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "miércoles",
-    "start_time": null,
-    "end_time": null,
-    "prices": [],
-    "artists": [],
-    "activities": [
-      "clases de salsa",
-      "solista en vivo"
-    ],
-    "contact": "@quemaquequema",
-    "confidence": "high",
-    "doubts": [
-      "sin hora de inicio",
-      "sin precio"
-    ],
-    "id": "clases-de-salsa-y-solista-en-vivo-28-oct",
-    "account": "quemaquequema",
-    "media": [
-      {
-        "post_id": "18124365596318990",
-        "permalink": "https://www.instagram.com/reel/DfBDXM1Pinq/",
-        "media_type": "VIDEO",
-        "published": "2026-10-27T23:36:52+0000",
-        "flyer": "flyers/18124365596318990-0.webp",
-        "caption": "¡Mañana se baila! 💃 Clases de salsa y solista en vivo.\n\nVen a aprender, a soltar los pies y a disfrutar de buena música 🎶\n\n📅 Miércoles 28 de octubre\n🕺 Puedes venir con o sin pareja\n🥘 Cena Cocina de las Costas\n\nBailemos salsa al estilo de Roberto Roena y Rafael Felo Bacallao.\nNos vemos en Quema 🔥\n\n#restaurantequemaquequema #clasesdesalsa #solistaenvivo #bailarsalsa #robertoroena",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": true
-  },
-  {
-    "title": "Miércoles de Hector Lavoe y Marc Anthony",
-    "event_type": "party",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "Bilongo",
-    "venue": "Bilongo",
-    "address": null,
-    "area": null,
-    "date": "2026-10-28",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "miércoles",
-    "start_time": null,
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Cover",
-        "amount_cop": 25000,
-        "condition": null
-      }
-    ],
-    "artists": [],
-    "activities": [],
-    "contact": "@bilongocolombia",
-    "confidence": "high",
-    "doubts": [
-      "sin hora de inicio"
-    ],
-    "id": "miercoles-de-hector-lavoe-y-marc-anthony-28-oct",
-    "account": "bilongocolombia",
-    "media": [
-      {
-        "post_id": "17872240320644614",
-        "permalink": "https://www.instagram.com/reel/De-el-dREIi/",
-        "media_type": "VIDEO",
-        "published": "2026-10-26T23:38:03+0000",
-        "flyer": "flyers/17872240320644614-0.webp",
-        "caption": "El universo sí sabe lo que hace. 😂❤️‍🔥\nUno tampoco va a contradecir las señales. 👀\n\nCaé a los últimos especiales de octubre: miércoles de Hector Lavoe y Marc Anthony / jueves de la Feria de Cali / sábado Latin Sessions. 🎶\n\nCover 25k\nReservas: DM 📩\n\n#SalsaBogotá #SalsaEnBogotá #SalsaYAmor #Bilongo",
-        "preview": "previews/17872240320644614-0.mp4",
-        "slides": null
-      }
-    ],
-    "bar": true
-  },
-  {
-    "title": "Semana Ryan: Coreografía con Dani Almanza",
-    "event_type": "workshop",
-    "is_recurring": false,
-    "styles": [
-      "urbano"
-    ],
-    "organizer": "Bureo Dance Studio",
-    "venue": "Bureo Dance Studio Sede 109",
-    "address": null,
-    "area": null,
-    "date": "2026-10-28",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "miércoles",
-    "start_time": "18:00",
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Clases individuales 2x1",
-        "amount_cop": 50000,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "Dani Almanza"
-    ],
-    "activities": [
-      "clase de coreografía"
-    ],
-    "contact": "@bureodancestudio",
-    "confidence": "high",
-    "doubts": [],
-    "id": "semana-ryan-coreografia-con-dani-almanza-28-oct",
-    "account": "bureodancestudio",
-    "media": [
-      {
-        "post_id": "18109115036209896",
-        "permalink": "https://www.instagram.com/p/De-L6a-krDg/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-10-26T20:53:32+0000",
-        "flyer": "flyers/18109115036209896-3.webp",
-        "caption": "🎃❤️‍🔥 SEMANA AWOOOWEEN - RYAN CASTRO 👹🔥\n\nUna semana para perrear y romperla en Bureo. Del lunes 16 al sábado 31 de octubre, ¡la pista es nuestra! Y recuerda: 2x1 en clases individuales por $50.000, o reserva con tu paquete de clases! \n\nEtiqueta a tu partner y prepárense para el perreo. 👀🔥\n\nEstaremos activos en todas nuestras sedes ✨",
-        "preview": null,
-        "slides": 8
-      }
-    ],
-    "bar": false
-  },
-  {
-    "title": "Noche de Salsa y Bachata",
-    "event_type": "workshop",
-    "is_recurring": false,
-    "styles": [
-      "salsa",
-      "bachata"
-    ],
-    "organizer": "A Seis Manos",
-    "venue": "A Seis Manos",
-    "address": "Calle 22 # 8 - 60",
-    "area": "Centro",
-    "date": "2026-10-28",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "miércoles",
-    "start_time": "19:00",
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Individual",
-        "amount_cop": 25000,
-        "condition": "$5.000 consumibles"
-      },
-      {
-        "label": "Promo pareja",
-        "amount_cop": 30000,
-        "condition": "Sin consumible"
-      }
-    ],
-    "artists": [
-      "@esteban_1024"
-    ],
-    "activities": [
-      "clase de salsa",
-      "clase de bachata",
-      "rumba"
-    ],
-    "contact": "313 3682909",
-    "confidence": "high",
-    "doubts": [],
-    "id": "noche-de-salsa-y-bachata-28-oct",
-    "account": "aseismanos",
-    "media": [
-      {
-        "post_id": "18049538348817953",
-        "permalink": "https://www.instagram.com/p/De-CM8TRYMK/",
-        "media_type": "IMAGE",
-        "published": "2026-10-26T19:28:43+0000",
-        "flyer": "flyers/18049538348817953-0.webp",
-        "caption": "💃🔥 ¡MIÉRCOLES 28 de octubre • 7:00 P.M.\nNOCHE DE SALSA Y BACHATA EN A SEIS MANOS! \n\n¿Mitad de semana? ¡Perfecta excusa para bailar! Con el mejor profe esteban_1024\n\nVen a aprender, practicar y disfrutar una noche llena de salsa, bachata, buena música y mucho sabor. No importa si estás empezando o ya tienes tus pasos: aquí vienes a bailar, soltar el cuerpo y pasarla bueno. \n\n📅 Miércoles 7 de octubre\n⏰ 7:00 p. m.\n💃 Clase de Salsa + Bachata\n\n🎟️$25.000 por persona ($5.000 consumibles)\n👫 Promo pareja: $30.000 (Sin consumibles)\n🍹 Happy hour para participantes toda la noche \n📞Reservas 313 3682909\n\nY después de la clase… ¡que siga la rumba! 🎶🍸\n\n📍 A Seis Manos \nCalle 22 # 8-60 • Bogotá Centro\n\nVen solo, con tu parche o con tu pareja. Aquí siempre hay con quién bailar. 💃🕺",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": true
-  },
-  {
-    "title": "Semana Ryan: Reggaeton con Jujo",
-    "event_type": "workshop",
-    "is_recurring": false,
-    "styles": [
-      "urbano"
-    ],
-    "organizer": "Bureo Dance Studio",
-    "venue": "Bureo Dance Studio Sede 127",
-    "address": null,
-    "area": null,
-    "date": "2026-10-28",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "miércoles",
-    "start_time": "20:00",
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Clases individuales 2x1",
-        "amount_cop": 50000,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "Jujo"
-    ],
-    "activities": [
-      "clase de reggaeton"
-    ],
-    "contact": "@bureodancestudio",
-    "confidence": "high",
-    "doubts": [],
-    "id": "semana-ryan-reggaeton-con-jujo-28-oct",
-    "account": "bureodancestudio",
-    "media": [
-      {
-        "post_id": "18109115036209896",
-        "permalink": "https://www.instagram.com/p/De-L6a-krDg/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-10-26T20:53:32+0000",
-        "flyer": "flyers/18109115036209896-3.webp",
-        "caption": "🎃❤️‍🔥 SEMANA AWOOOWEEN - RYAN CASTRO 👹🔥\n\nUna semana para perrear y romperla en Bureo. Del lunes 16 al sábado 31 de octubre, ¡la pista es nuestra! Y recuerda: 2x1 en clases individuales por $50.000, o reserva con tu paquete de clases! \n\nEtiqueta a tu partner y prepárense para el perreo. 👀🔥\n\nEstaremos activos en todas nuestras sedes ✨",
-        "preview": null,
-        "slides": 8
-      }
-    ],
-    "bar": false
-  },
-  {
     "title": "Jueves de la Feria de Cali",
     "event_type": "party",
     "is_recurring": false,
@@ -28391,7 +28079,9 @@
     "start_time": null,
     "end_time": null,
     "prices": [],
-    "artists": [],
+    "artists": [
+      "Grupo Niche"
+    ],
     "activities": [],
     "contact": "@ramonabogota",
     "confidence": "high",
@@ -28401,6 +28091,16 @@
     "id": "feria-de-cali-en-ramona-26-dic",
     "account": "ramonabogota",
     "media": [
+      {
+        "post_id": "17983001793159620",
+        "permalink": "https://www.instagram.com/reel/DheWr-aR9hy/",
+        "media_type": "VIDEO",
+        "published": "2026-12-28T01:47:30+0000",
+        "flyer": "flyers/17983001793159620-0.webp",
+        "caption": "¡Cali está de Feria y en Bogotá también se siente la alegría! 💃🏽❤️\n\nDel 26 al 29 de diciembre, celebremos la salsa, su historia y ese sabor que nos une. La Feria de Cali se vive en Ramona, con buena música, grandes recuerdos y muchas ganas de bailar.\n\nPorque Cali pone la tradición, Bogotá pone el encuentro y la salsa nos une. ¡Que viva la Feria!\n\n📍 Calle 45 nº 15-18, Teusaquillo. ¡Te esperamos para vivir la Feria en Ramona!\n\n#FeriaDeCali #SalsaEnBogota #GrupoNiche #PlanesEnBogota #salsa",
+        "preview": null,
+        "slides": null
+      },
       {
         "post_id": "18118541312168477",
         "permalink": "https://www.instagram.com/reel/Dha_oDwxAz5/",
@@ -28999,6 +28699,56 @@
         "published": "2026-12-27T00:11:20+0000",
         "flyer": "flyers/story-385b9c294e8eea84-0.webp",
         "caption": null,
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Clase de baile gratis con Hernán Rincón",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "@ramonabogota",
+    "venue": "Ramona",
+    "address": "Calle 45 nº 15-18",
+    "area": "Teusaquillo",
+    "date": "2026-12-30",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "miércoles",
+    "start_time": "18:30",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Gratis",
+        "amount_cop": 0,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Hernán Rincón"
+    ],
+    "activities": [
+      "clase de baile",
+      "clase de salsa"
+    ],
+    "contact": "@hernancho_rincon",
+    "confidence": "high",
+    "doubts": [],
+    "id": "clase-de-baile-gratis-con-hernan-rincon-30-dic",
+    "account": "ramonabogota",
+    "media": [
+      {
+        "post_id": "18664681633017605",
+        "permalink": "https://www.instagram.com/reel/DheKkdRRkkc/",
+        "media_type": "VIDEO",
+        "published": "2026-12-28T00:03:15+0000",
+        "flyer": "flyers/18664681633017605-0.webp",
+        "caption": "¡Aprende a bailar en Ramona es GRATIS! 💃🕺\n\nVen a disfrutar de una clase de baile con el profesor Hernán Rincón (hernancho_rincon). No importa si apenas estás comenzando, lo importante es venir con ganas de aprender y disfrutar.\n\n🗓️ Miércoles 30 de diciembre\n🕡 6:30 p. m.\n📍 Ramona, Calle 45 nº 15-18, Teusaquillo, Bogotá.\n\n¡Etiqueta a esa persona con la que quieres venir y comparte este Reel para que se anime a bailar contigo!\n\n#ClasesDeBaile #BaileGratis #SalsaEnBogota #PlanesEnBogota #salsa",
         "preview": null,
         "slides": null
       }
