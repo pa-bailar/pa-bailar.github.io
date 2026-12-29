@@ -28869,14 +28869,14 @@
     "bar": true
   },
   {
-    "title": "Gerband",
+    "title": "Gerband - Sábado de Orquesta y Sabor",
     "event_type": "concert",
     "is_recurring": false,
     "styles": [
       "salsa"
     ],
-    "organizer": "Salsa Camara",
-    "venue": "Salsa Camara",
+    "organizer": "Salsa Cámara",
+    "venue": "Salsa Cámara",
     "address": "Carrera 11 #70A-22",
     "area": null,
     "date": "2027-01-02",
@@ -28895,12 +28895,12 @@
     "artists": [
       "Gerband"
     ],
-    "activities": [],
-    "contact": "WhatsApp 313 830 8844",
-    "confidence": "high",
-    "doubts": [
-      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+    "activities": [
+      "música en vivo"
     ],
+    "contact": "WhatsApp 3138308844",
+    "confidence": "high",
+    "doubts": [],
     "id": "gerband-2-ene",
     "account": "salsacamaraoficial",
     "media": [
