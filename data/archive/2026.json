@@ -10376,5 +10376,369 @@
       }
     ],
     "bar": false
+  },
+  {
+    "title": "Jueves de la Feria de Cali",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Bilongo",
+    "venue": "Bilongo",
+    "address": null,
+    "area": null,
+    "date": "2026-10-29",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": null,
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 25000,
+        "condition": null
+      }
+    ],
+    "artists": [],
+    "activities": [],
+    "contact": "@bilongocolombia",
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio"
+    ],
+    "id": "jueves-de-la-feria-de-cali-29-oct",
+    "account": "bilongocolombia",
+    "media": [
+      {
+        "post_id": "17872240320644614",
+        "permalink": "https://www.instagram.com/reel/De-el-dREIi/",
+        "media_type": "VIDEO",
+        "published": "2026-10-26T23:38:03+0000",
+        "flyer": "archive/flyers/17872240320644614-0.webp",
+        "caption": "El universo sí sabe lo que hace. 😂❤️‍🔥\nUno tampoco va a contradecir las señales. 👀\n\nCaé a los últimos especiales de octubre: miércoles de Hector Lavoe y Marc Anthony / jueves de la Feria de Cali / sábado Latin Sessions. 🎶\n\nCover 25k\nReservas: DM 📩\n\n#SalsaBogotá #SalsaEnBogotá #SalsaYAmor #Bilongo",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Jueves de Son Gozón / Zafra Son",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "son"
+    ],
+    "organizer": "Salsa Camará",
+    "venue": "Salsa Camará",
+    "address": "Carrera 11 #70A - 22",
+    "area": null,
+    "date": "2026-10-29",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": "16:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Aporte cultural",
+        "amount_cop": 15000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Zafra Son"
+    ],
+    "activities": [
+      "música en vivo"
+    ],
+    "contact": "WhatsApp 313 830 8844",
+    "confidence": "high",
+    "doubts": [
+      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+    ],
+    "id": "jueves-de-son-gozon-zafra-son-29-oct",
+    "account": "salsacamaraoficial",
+    "media": [
+      {
+        "post_id": "18136692793633800",
+        "permalink": "https://www.instagram.com/p/De-cwVIland/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-26T23:20:42+0000",
+        "flyer": "archive/flyers/18136692793633800-0.webp",
+        "caption": "Conoce nuestro repertorio salsero de este fin de semana de terror salsero\n📆 Jueves 29de Octubre\n🎺 Zafra Son\n🎟️ Aporte cultural: 15K\n\n📆 Sábado de 31 de Octubre\n🎺 Alex Rebambarambá\n🎟️ Aporte cultural: 20K\n\n⏳ Desde las 4 PM\n📍 Carrera 11 #70A-22\n📲 Reserva por WhatsApp: 313 830 8844",
+        "preview": null,
+        "slides": 4
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Rumba en Vivo con Kabala Ensamble",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Galería Café Libro",
+    "venue": "Galería Café Libro - Sede Parque 93",
+    "address": "Cra 11A # 93-42",
+    "area": "Parque 93",
+    "date": "2026-10-29",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": "17:00",
+    "end_time": "03:00",
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 20000,
+        "condition": null
+      },
+      {
+        "label": "Cumpleañeros",
+        "amount_cop": 0,
+        "condition": "te invitamos 2 covers"
+      }
+    ],
+    "artists": [
+      "Kabala Ensamble"
+    ],
+    "activities": [
+      "rumba en vivo",
+      "clase de salsa",
+      "happy hour"
+    ],
+    "contact": "WhatsApp 3176608742",
+    "confidence": "high",
+    "doubts": [],
+    "id": "rumba-en-vivo-con-kabala-ensamble-29-oct",
+    "account": "galeriacafelibro",
+    "media": [
+      {
+        "post_id": "18633584032045840",
+        "permalink": "https://www.instagram.com/p/DfAMWL6Mmvx/",
+        "media_type": "IMAGE",
+        "published": "2026-10-27T17:00:06+0000",
+        "flyer": "archive/flyers/18633584032045840-0.webp",
+        "caption": "❤️‍🔥 Este jueves el modo salsa es con kabalaensamble una de las agrupaciones ganadoras de Salsa al Parque 2026 ✨ La previa de Halloween va con todos los poderes y la magia salsera en nuestro escenario de sede Parque 93.\n\n💃 Abiertos de 5pm a 3 am • Happy Hour hasta 8pm\n🎂 Si celebras tu cumple los jueves: te invitamos 2 covers, coctel y te decoramos sin costo 🎶\n🎟️$20.000 • disponibles en taquilla\n\n#salsa #jueves #bogotá #galeriacafelibro",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Pop Up Class Afro con Chiky",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "afro"
+    ],
+    "organizer": "Danceholic Project",
+    "venue": "Danceholic Project",
+    "address": "Calle 57 # 13-76",
+    "area": "Chapinero",
+    "date": "2026-10-29",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": "19:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "General",
+        "amount_cop": 35000,
+        "condition": null
+      },
+      {
+        "label": "Afiliados Danceholic",
+        "amount_cop": 0,
+        "condition": "incluido con el carnet"
+      }
+    ],
+    "artists": [
+      "Chiky"
+    ],
+    "activities": [
+      "clase de afro"
+    ],
+    "contact": "@danceholicproject",
+    "confidence": "high",
+    "doubts": [],
+    "id": "pop-up-class-afro-con-chiky-29-oct",
+    "account": "danceholicproject",
+    "media": [
+      {
+        "post_id": "18110369294237107",
+        "permalink": "https://www.instagram.com/p/DfFav2kkWoQ/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-29T16:17:50+0000",
+        "flyer": "archive/flyers/18110369294237107-0.webp",
+        "caption": "POP UP CLASS 🔥 \n\nLas sorpresas en la mansión no paran , para HOY JUEVES 26 DE OCTUBRE tenemos como invitado Especial  a uno de los pioneros del Afro en Colombia chikydanceroficial desde Cartagena 🇨🇴 quien estará compartiendo un poco de su danza y conocimiento en la Mansión 🔥\n\nFECHA: ( HOY ) JUEVES 29 DE OCTUBRE \nHORA: 7:00PM\nVALOR : 35K\nLUGAR: DANCEHOLIC PROJECT ( Calle 57 13 76\nChapinero\nPOST: para las personas afiliadas a Danceholic Project, esta clase no tiene ningún costo adicional (se cuenta como una clase con el carnet)\nEs importante reservar para la clase !\n\nDesign : jaydanceholic 🎨\n#danceholicproject #popupclass #afro",
+        "preview": null,
+        "slides": 2
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Semana Ryan: Sexy Style con Tito",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "urbano"
+    ],
+    "organizer": "Bureo Dance Studio",
+    "venue": "Bureo Dance Studio Sede 109",
+    "address": null,
+    "area": "Calle 127",
+    "date": "2026-10-29",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": "19:00",
+    "end_time": "21:30",
+    "prices": [
+      {
+        "label": "Clases individuales 2x1",
+        "amount_cop": 50000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Tito"
+    ],
+    "activities": [
+      "clase de sexy style"
+    ],
+    "contact": "@bureodancestudio",
+    "confidence": "high",
+    "doubts": [
+      "sin dirección exacta"
+    ],
+    "id": "semana-ryan-heels-con-maju-pardo-29-oct",
+    "account": "bureodancestudio",
+    "media": [
+      {
+        "post_id": "18027253727876420",
+        "permalink": "https://www.instagram.com/p/DfAr_5LH--S/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-27T20:12:23+0000",
+        "flyer": "archive/flyers/18027253727876420-0.webp",
+        "caption": "❤️‍🔥 BOGOTÁ, PREPÁRATE PARA BAILAR CON ARIANA. arianadraganoiu \n\nActualmente hace parte de la gira de Beéle y ha trabajado en escenarios y proyectos junto a grandes artistas de la industria como Maluma, Quevedo, Emilia Mernes, entre otros. 🇪🇸✨\n\nAhora llega a Bureo Dance Studio para compartir su estilo, energía y experiencia en una masterclass de coreografía que no te puedes perder.\n\n📅 Jueves 29 de octubre\n⏰ 8:00 p. m. – 9:30 p. m.\n📍 Bureo Dance Studio sede 109 \n\n🎟️ Inversión:\n• Members Bureo: $60.000\n• Externos: $70.000\n\n⚡ Cupos limitados. Reserva tu lugar y vive esta experiencia con una bailarina que está llevando su talento a grandes escenarios internacionales.\n\nNos vemos en el salón. 🔥",
+        "preview": null,
+        "slides": 2
+      },
+      {
+        "post_id": "18109115036209896",
+        "permalink": "https://www.instagram.com/p/De-L6a-krDg/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-26T20:53:32+0000",
+        "flyer": "archive/flyers/18109115036209896-4.webp",
+        "caption": "🎃❤️‍🔥 SEMANA AWOOOWEEN - RYAN CASTRO 👹🔥\n\nUna semana para perrear y romperla en Bureo. Del lunes 16 al sábado 31 de octubre, ¡la pista es nuestra! Y recuerda: 2x1 en clases individuales por $50.000, o reserva con tu paquete de clases! \n\nEtiqueta a tu partner y prepárense para el perreo. 👀🔥\n\nEstaremos activos en todas nuestras sedes ✨",
+        "preview": null,
+        "slides": 8
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Salsa Funk Samba",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "otro"
+    ],
+    "organizer": "El Bochinche Café Bar",
+    "venue": "El Bochinche Café Bar",
+    "address": "Calle 22 # 01-26",
+    "area": null,
+    "date": "2026-10-29",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": "20:00",
+    "end_time": "02:30",
+    "prices": [
+      {
+        "label": "Entrada libre",
+        "amount_cop": 0,
+        "condition": null
+      }
+    ],
+    "artists": [],
+    "activities": [],
+    "contact": "@el_bochinche_cafe_",
+    "confidence": "high",
+    "doubts": [],
+    "id": "salsa-funk-samba-29-oct",
+    "account": "el_bochinche_cafe_",
+    "media": [
+      {
+        "post_id": "17963230950210525",
+        "permalink": "https://www.instagram.com/p/DfDImVdlLYS/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-28T19:00:02+0000",
+        "flyer": "archive/flyers/17963230950210525-0.webp",
+        "caption": "Nos reunimos este jueves para celebrar la esperanza y el poder de la colectividad, que sostiene ideas, vidas y territorios🇧🇷\n\nCelebramos la victoria de Lula y con ella la posibilidad de imaginar otros futuros para nuestra América Latina.\n\nTe veo en la pista para brindar, bailar y politizar la guachafita ❤️⭐️🇧🇷\n\nBrasil, esta noche danzamos contigo y pa’ ti. 🪅",
+        "preview": null,
+        "slides": 3
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Semana Ryan: Heels con Maju Pardo",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "heels"
+    ],
+    "organizer": "Bureo Dance Studio",
+    "venue": "Bureo Dance Studio Sede 127",
+    "address": null,
+    "area": null,
+    "date": "2026-10-29",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": "20:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Clases individuales 2x1",
+        "amount_cop": 50000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Maju Pardo"
+    ],
+    "activities": [
+      "clase de heels"
+    ],
+    "contact": "@bureodancestudio",
+    "confidence": "high",
+    "doubts": [],
+    "id": "semana-ryan-sexy-style-con-tito-29-oct",
+    "account": "bureodancestudio",
+    "media": [
+      {
+        "post_id": "18109115036209896",
+        "permalink": "https://www.instagram.com/p/De-L6a-krDg/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-26T20:53:32+0000",
+        "flyer": "archive/flyers/18109115036209896-4.webp",
+        "caption": "🎃❤️‍🔥 SEMANA AWOOOWEEN - RYAN CASTRO 👹🔥\n\nUna semana para perrear y romperla en Bureo. Del lunes 16 al sábado 31 de octubre, ¡la pista es nuestra! Y recuerda: 2x1 en clases individuales por $50.000, o reserva con tu paquete de clases! \n\nEtiqueta a tu partner y prepárense para el perreo. 👀🔥\n\nEstaremos activos en todas nuestras sedes ✨",
+        "preview": null,
+        "slides": 8
+      }
+    ],
+    "bar": false
   }
 ]
