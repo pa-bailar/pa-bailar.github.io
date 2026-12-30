@@ -28630,12 +28630,12 @@
     "end_time": null,
     "prices": [
       {
-        "label": "Menú adultos",
+        "label": "Menú Adultos",
         "amount_cop": 240000,
         "condition": null
       },
       {
-        "label": "Menú infantil",
+        "label": "Menú Infantil",
         "amount_cop": 150000,
         "condition": null
       }
@@ -28657,6 +28657,16 @@
     "id": "cena-de-ano-nuevo-en-casa-de-citas-31-dic",
     "account": "restaurantecasadecitas",
     "media": [
+      {
+        "post_id": "18120334487174480",
+        "permalink": "https://www.instagram.com/p/Dhi-j3rlNJc/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-29T20:51:32+0000",
+        "flyer": "flyers/18120334487174480-0.webp",
+        "caption": "Año nuevo en Casa de citas 🥂🎆🎶🎹\n31 DE DICIEMBRE \n- Cóctel de bienvenida \n- Entrada, plato especial, bebida y postre \n- Menú infantil \n- 12 Uvas \n- Brindis se media noche \n- Música en vivo \n- DJ con rumba sabrosa\nLes esperamos para despedir el año con muy buena música y una deliciosa cena 🍷✨\n.\n#cena #centro #bogota #anonuevo #musicaenvivo",
+        "preview": null,
+        "slides": 2
+      },
       {
         "post_id": "18075080591788435",
         "permalink": "https://www.instagram.com/p/DhHTQ5JDQur/",
@@ -28803,6 +28813,50 @@
     "bar": true
   },
   {
+    "title": "Fiesta de Fin de Año",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Quema",
+    "venue": "Quema",
+    "address": null,
+    "area": null,
+    "date": "2026-12-31",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "jueves",
+    "start_time": "19:00",
+    "end_time": "03:00",
+    "prices": [],
+    "artists": [],
+    "activities": [
+      "música en vivo",
+      "brindis"
+    ],
+    "contact": "@quemaquequema",
+    "confidence": "high",
+    "doubts": [
+      "requiere reserva, precio no especificado"
+    ],
+    "id": "fiesta-de-fin-de-ano-31-dic",
+    "account": "quemaquequema",
+    "media": [
+      {
+        "post_id": "18001814274059794",
+        "permalink": "https://www.instagram.com/reel/DhjORPrves7/",
+        "media_type": "VIDEO",
+        "published": "2026-12-29T23:09:47+0000",
+        "flyer": "flyers/18001814274059794-0.webp",
+        "caption": "El año se apaga 🔥 Quema se prende\n\nEl 31 de diciembre despedimos el 2026 como se debe 💃\n\n🎶 Música en vivo - Decembrina, Salsa y Tropical\n🍽️ Brasas y Cocina de las Costas\n🥂 Brindis y abrazos a las 12\n🕘 De 7:00pm a 3:00am\n\nQue el último baile del año sea el mejor y que el 2027 te encuentre prendido 💃🕺\n\nLas mesas se están llenando 👉 Reserva la tuya\n\n#añoviejo #añonuevo #2027 #fiestafindeaño #restaurantequemaquequema",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
     "title": "Noche de Salsa (Fiesta de Año Nuevo)",
     "event_type": "party",
     "is_recurring": false,
@@ -28811,22 +28865,17 @@
     ],
     "organizer": "El Bochinche Café - Bar",
     "venue": "El Bochinche Café - Bar",
-    "address": null,
+    "address": "Calle 22 # 01 - 26",
     "area": null,
     "date": "2026-12-31",
     "end_date": null,
     "sessions": null,
     "weekday": "jueves",
-    "start_time": null,
-    "end_time": null,
+    "start_time": "19:30",
+    "end_time": "02:50",
     "prices": [
       {
-        "label": "Cena",
-        "amount_cop": 45000,
-        "condition": "reserva hasta el 30 de diciembre"
-      },
-      {
-        "label": "Entrada",
+        "label": "Entrada Libre",
         "amount_cop": 0,
         "condition": null
       }
@@ -28846,12 +28895,22 @@
     "account": "el_bochinche_cafe_",
     "media": [
       {
+        "post_id": "17951392785396891",
+        "permalink": "https://www.instagram.com/p/DhizzB0HwLY/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-12-29T19:17:29+0000",
+        "flyer": "flyers/17951392785396891-0.webp",
+        "caption": "“La última” vez de TODO, no se repite. Por eso soñamos con compartir a tu lado, nuestra última fiesta de sólo Salsa, este ⭐️31 de diciembre⭐️.\n\nDejemos los problemas para después del 10 de enero💅🏽. Por ahora, se vive, se bebe y se baila en El Bochinche, hasta el último segundo del 2026😮‍💨\n\n¡Y después no digas que no te avisamos! 🔥\n\n📅 Jueves 31 de diciembre.\n🕗 7:30 PM – 2:50 AM.\n📍 Calle 22 # 01-26, El Bochinche Café-Bar.\n🎟️ ENTRADA LIBRE.",
+        "preview": null,
+        "slides": 2
+      },
+      {
         "post_id": "18109264154532783",
         "permalink": "https://www.instagram.com/p/DhgvbvPnyAU/",
         "media_type": "CAROUSEL_ALBUM",
         "published": "2026-12-29T00:00:03+0000",
         "flyer": "flyers/18109264154532783-0.webp",
-        "caption": "Antes de bailar hasta que duelan las rodillas, el deber es sentarnos a la mesa y disfrutar con quienes amamos.🍾\n\nDespidamos el año con una cena que esté a la altura de nuestros esfuerzos y ganas de celebrar.🌟\n\n✨LA CENA ES OPCIONAL✨. Puedes hacer parte de ese momento de la noche, o unirte al parche cuando empiece la fiesta. La entrada al establecimiento es libre 🌟. Recuerda confirmar la reserva de tu cena con el pago total y tu nombre completo, escribiendo al 3118006519 ☎️ (fecha límite miércoles 30 de diciembre).",
+        "caption": "Antes de bailar hasta que duelan las rodillas, el deber es sentarnos a la mesa y disfrutar con quienes amamos.🍾\n\nDespidamos el año con una cena que esté a la altura de nuestros esfuerzos y ganas de celebrar.🌟\n\n✨LA CENA ES OPCIONAL✨. Puedes hacer parte de ese momento de la noche, o unirte al parche cuando empiece la fiesta. La entrada al establecimiento es libre 🌟. Recuerda confirmar la reserva de tu cena con el pago total y tu nombre completo, escribiendo al 3203177086 ☎️ (fecha límite miércoles 30 de diciembre).",
         "preview": null,
         "slides": 3
       },
