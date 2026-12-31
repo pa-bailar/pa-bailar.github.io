@@ -11286,6 +11286,118 @@
     "bar": true
   },
   {
+    "title": "Halloween Salsero - El Tour de la Salsa Vol. 1",
+    "event_type": "social",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Salsa Culto",
+    "venue": "Botánico Hostel",
+    "address": "Carrera 2 # 9-87",
+    "area": "La Candelaria",
+    "date": "2026-10-30",
+    "end_date": "2026-10-31",
+    "sessions": null,
+    "weekday": "miércoles",
+    "start_time": "19:00",
+    "end_time": "03:00",
+    "prices": [
+      {
+        "label": "Preventa individual",
+        "amount_cop": 45000,
+        "condition": null
+      },
+      {
+        "label": "Preventa pareja",
+        "amount_cop": 80000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Sonido Oriente",
+      "Amparo Arrebato",
+      "Hermanos Baez"
+    ],
+    "activities": [
+      "clase de salsa",
+      "tinder salsero",
+      "brindis de bienvenida",
+      "concurso de disfraces",
+      "remate en El Candelario"
+    ],
+    "contact": "www.salsaculto.com",
+    "confidence": "high",
+    "doubts": [
+      "sin precio"
+    ],
+    "id": "halloween-salsero-el-tour-de-la-salsa-vol-1-30-oct",
+    "account": "salsaculto",
+    "media": [
+      {
+        "post_id": "18102242303666042",
+        "permalink": "https://www.instagram.com/p/DfFk6lxDr3m/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-29T17:46:41+0000",
+        "flyer": "archive/flyers/18102242303666042-1.webp",
+        "caption": "En Halloween muchas fiestas pero pocas que realmente te entreguen las 3B: Buenos bonitos y bailables, la nueva seleccion de germanbaila para el que se quiere mover por Bogotá.\nViernes: salsaculto botanicohostel Sábado y Domigno:\nbogotadanceclub \nDomigno en familia: elgocepagano \n\nNos vemos en la pista 🕺",
+        "preview": null,
+        "slides": 7
+      },
+      {
+        "post_id": "18491833246105558",
+        "permalink": "https://www.instagram.com/p/De-PHfCRqQy/",
+        "media_type": "IMAGE",
+        "published": "2026-10-26T21:31:32+0000",
+        "flyer": "archive/flyers/18491833246105558-0.webp",
+        "caption": "Hay canciones que te recuerdan lo que falta… 🎺\nY a esta pista le faltas tú. «Falta» de los Hermanos Lebrón, salsa de la que se lleva en el pecho, y una noche entera para bailarla como se debe.\n\n🎃 Halloween Salsero · viernes 30 de octubre\n📍 Botánico Hostel · con acceso a El Candelario\n👉 Compra tu entrada en el link de la bio. Aquí no sobra nadie, ¡pero tú sí haces falta!",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18131908702689686",
+        "permalink": "https://www.instagram.com/p/Det8VUckXeA/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-20T13:29:32+0000",
+        "flyer": "archive/flyers/18131908702689686-1.webp",
+        "caption": "🎃🍊 ¡Azúcar, que llegó Halloween y aquí nadie se queda sentado! 👻💃🏽\n\nSi Celia y Tito nos enseñaron algo, es que la salsa tiene sabor, energía y tumbao para encender cualquier pista. Y este Halloween, ¡el susto es quedarse sin bailar! 🔥\n\nEste 30 y 31 de octubre, nos encontramos en el Halloween Salsero de Salsa Culto, en Botánico Hostel, La Candelaria, para dos noches de baile, disfraces y conexiones salseras.\n\n🕺 Clase de salsa, Tinder Salsero, Hermanos Baez, DJ invitado y remate en El Candelario hasta las 3:00 a. m.\n\n🏆 Venga con su mejor disfraz: el ganador se lleva una noche para dos en la Habitación Heliconia, con desayuno incluido.\n\n🎟️ Entradas desde $45.000. Link en la bio.\n\n¡Que suene la salsa, que aparezcan los disfraces y que retumbe La Candelaria! 🎺🎃\n\nPremio sujeto a disponibilidad y reserva previa.",
+        "preview": null,
+        "slides": 2
+      },
+      {
+        "post_id": "18111348329605436",
+        "permalink": "https://www.instagram.com/p/Dej5ixDkUO7/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-16T15:52:45+0000",
+        "flyer": "archive/flyers/18111348329605436-4.webp",
+        "caption": "🧛‍♂️ Policarpa bailando con Drácula: así arranca el Halloween más salsero de Bogotá.\n\n🎃 Dos noches, 30 y 31 de octubre, en la casa de Policarpa Salavarrieta (Botánico Hostel, La Candelaria). Clase de salsa, tinder salsero, Hermanos Baez, DJ invitado y remate en El Candelario hasta las 3:00 a. m. 🌙\n\n🏆 El mejor disfraz se gana una noche para 2 en la Habitación Heliconia, con desayuno incluido 🌿\n\n🎟️ Desde $45.000 · Link en la bio\nPremio sujeto a disponibilidad y reserva previa.",
+        "preview": null,
+        "slides": 5
+      },
+      {
+        "post_id": "18096377078463597",
+        "permalink": "https://www.instagram.com/reel/DfFE6FmxqyI/",
+        "media_type": "VIDEO",
+        "published": "2026-10-29T13:09:19+0000",
+        "flyer": "archive/flyers/18096377078463597-0.webp",
+        "caption": "Tin marín de dos pingüé… ¿con quién me tocará bailar? 💃🕺\n\nEn nuestro “Tour de la Salsa” el azar hizo de las suyas: llegaste solo, sola o con tu parche, y el Tinder Salsero te puso pareja de baile en un abrir y cerrar de clave. 🔥\n\nAquí el match no se desliza: se baila. Sin perfiles, sin chats eternos, sin filtros. Una mirada, una mano extendida y que la pista decida.\n\n¿Quién fue tu cúcara mácara esa noche? Etiquétalo 👇\n\n🎃 Mañana, viernes 30 de octubre, el Tinder Salsero vuelve en el Halloween Salsero del Tour de la Salsa en Botánico Hostel, La Candelaria: clase de salsa, trago de bienvenida, DJ invitado, concurso de disfraces y remate en El Candelario.\n\n🎟️ Entradas en www.salsaculto.com (link en la bio)",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18633902146045749",
+        "permalink": "https://www.instagram.com/reel/DerqZlUh4VH/",
+        "media_type": "VIDEO",
+        "published": "2026-10-19T16:18:14+0000",
+        "flyer": "archive/flyers/18633902146045749-0.webp",
+        "caption": "Dicen que en la casa de Policarpa Salavarrieta todavía se escucha música de noche… 👻\nEste 30 y 31 de octubre vamos a comprobarlo.\n\nEl Tour de la Salsa llega a Botánico Hostel, en el corazón de La Candelaria, con un Halloween salsero de dos días: Policarpa ya escogió pareja de baile (sí, es Drácula 🧛‍♂️), ¿y tú?\n\n🍹 Trago de bienvenida · 👟 Clase de salsa · ❤️ Tinder salsero\n🎺 Hermanos Baez (7:00 a 10:00 p. m.) · 🎧 Sonido Oriente el viernes y Amparo Arrebato el sábado (10:00 p. m. a 12:00 m.)\n🌙 Remate en el reconocido bar El Candelario hasta las 3:00 a. m.\n\nVen disfrazado de tu canción de salsa favorita 🎃\n🎟️ Entradas en el link de la bio · Cupos limitados · +18\n\n#TourDeLaSalsa #HalloweenSalsero #SalsaBogotá #LaCandelaria",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
     "title": "Semana Ryan: Coreografía con Didac",
     "event_type": "workshop",
     "is_recurring": false,
@@ -11809,5 +11921,2096 @@
       }
     ],
     "bar": false
+  },
+  {
+    "title": "A la memoria del muerto con Los Emperadores",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Galería Café Libro",
+    "venue": "Galería Café Libro Sede Palermo",
+    "address": "Transversal 15B # 46-38",
+    "area": "Palermo",
+    "date": "2026-10-31",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": null,
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 20000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Los Emperadores"
+    ],
+    "activities": [
+      "salsa en vivo",
+      "altar y fiesta para honrar a los santos salseros",
+      "premios a los mejores disfraces"
+    ],
+    "contact": "3176608742",
+    "confidence": "high",
+    "doubts": [
+      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+    ],
+    "id": "a-la-memoria-del-muerto-con-los-emperadores-31-oct",
+    "account": "galeriacafelibro",
+    "media": [
+      {
+        "post_id": "18120360382972135",
+        "permalink": "https://www.instagram.com/p/DfLJQ3tI7Ai/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-31T21:40:03+0000",
+        "flyer": "archive/flyers/18120360382972135-3.webp",
+        "caption": "🎃👻 ¡TRES PLANES DE HALLOWEEN, UN MISMO TEMPLO SALSERO! 🔥\n\nEn Galería Café Libro tenemos todo listo para que vivas una noche de miedo, pero de la buena: música, baile, disfraces y mucho sabor. 💃🏻🕺🏻\n\nY para empezar la rumba como se debe, tenemos HAPPY HOUR de 5:00 a 8:00 p. m. 🍹\n\n¡Arma tu parche, elige tu sede, ponte tu mejor disfraz y ven a celebrar Halloween con nosotros! ❤️‍🔥\n\n📍 Sede Parque 93: salsa en vivo con Nick Salas\n📍galeriacafelibropalermo ¡A la memoria del muerto! Salsa en vivo con Los Emperadores\n📍 saloncafebohemia La noche de blanco con Dj Gordo Castillo + La Melodia de los Oviedo como djs invitados",
+        "preview": null,
+        "slides": 4
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Clan del Solar presenta: Huye que te coje la muerte",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Casa Quiebra-Canto",
+    "venue": "Casa Quiebra-Canto",
+    "address": "Carrera 5 # 17 - 76",
+    "area": null,
+    "date": "2026-10-31",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": null,
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Preventa",
+        "amount_cop": 25000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Clan del Solar"
+    ],
+    "activities": [
+      "concierto",
+      "música en vivo",
+      "fiesta de halloween"
+    ],
+    "contact": "@casaquiebracanto",
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio"
+    ],
+    "id": "clan-del-solar-presenta-huye-que-te-coje-la-muerte-31-oct",
+    "account": "casaquiebracanto",
+    "media": [
+      {
+        "post_id": "17995534296013468",
+        "permalink": "https://www.instagram.com/p/De9xDBHxN4S/",
+        "media_type": "IMAGE",
+        "published": "2026-10-26T16:58:49+0000",
+        "flyer": "archive/flyers/17995534296013468-0.webp",
+        "caption": "Hallowen en su salsa , ven y vive con nosotros un fin de semana lleno de musica en vivo y buena rumba",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18120237215051986",
+        "permalink": "https://www.instagram.com/reel/DfL4xLPkVOr/",
+        "media_type": "VIDEO",
+        "published": "2026-11-01T04:35:55+0000",
+        "flyer": "archive/flyers/18120237215051986-0.webp",
+        "caption": "clandelsolar pa ponerte a gozarrrr",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18182672851380892",
+        "permalink": "https://www.instagram.com/reel/De_1jhgRuEn/",
+        "media_type": "VIDEO",
+        "published": "2026-10-27T12:17:12+0000",
+        "flyer": "archive/flyers/18182672851380892-0.webp",
+        "caption": "iHUYE QUE TE COJE LA MUERTE!\nEste Halloween, la muerte viene bailando...y jel que no baile, se lo lleva!\nCLAN DEL SOLAR te espera para una noche de salsa, rumba y desenfreno. Una fiesta para bailar hasta que el cuerpo aguante.. i o hasta que la muerte nos separe!\nSábado 31 de octubre Quiebracanto Preventa: $25.000 Info y reservas: 301 239 8194 Boletería en Tikzet\nDisfrazate, armá el parche y asegurá tu entrada antes de que la muerte te coja sin boleta.\niNOS VEMOS EN LA PISTA...SI LA MUERTE NOS DEJA!",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "El Cementerio de las canciones vivas",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "son"
+    ],
+    "organizer": "Callejón Salsa & Mecato",
+    "venue": "Callejón Salsa & Mecato",
+    "address": "Calle 12D # 3-84",
+    "area": "La Candelaria",
+    "date": "2026-10-31",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [],
+    "activities": [
+      "fiesta de halloween"
+    ],
+    "contact": "@callejonsalsa",
+    "confidence": "high",
+    "doubts": [
+      "sin precio",
+      "sin hora de inicio"
+    ],
+    "id": "el-cementerio-de-las-canciones-vivas-31-oct",
+    "account": "callejonsalsa",
+    "media": [
+      {
+        "post_id": "17926999539201250",
+        "permalink": "https://www.instagram.com/p/DfFgRE_h4OI/",
+        "media_type": "IMAGE",
+        "published": "2026-10-29T17:06:07+0000",
+        "flyer": "archive/flyers/17926999539201250-0.webp",
+        "caption": "EL CEMENTERIO DE LAS CANCIONES VIVAS\nEste Halloween, algunas canciones se niegan a morir.\n\n🪦 ¿QUÉ CANCIÓN MERECE SER RESUCITADA?\n\nTodos tenemos una canción que nunca deberíamos dejar morir. Una que nos recuerda un amor, una época, una noche inolvidable o una historia que todavía llevamos dentro.\n\n¡Nomínala!\n\n🎵 Escribe en los comentarios el título y el intérprete. 🖤 Cuéntanos por qué merece volver a sonar.\n\nAlgunas de estas canciones resucitarán el 31 de octubre en Callejón Salsa & Mecato.\n\nNo nos mandes tu disfraz. Cuéntanos tu canción.",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18087098468708994",
+        "permalink": "https://www.instagram.com/p/DfAdNUBJL0X/",
+        "media_type": "IMAGE",
+        "published": "2026-10-27T18:03:11+0000",
+        "flyer": "archive/flyers/18087098468708994-0.webp",
+        "caption": "Semana movida en Callejón, y planes diferentes para que vengan a encontrarse aquí toda la semana. Mañana continuamos nuestros miércoles de Tango (tango, milonga, fox, bolero, etc.), bastante falta que nos hacia un lugar de Tango en La Candelaria, pues aquí lo tienen. El viernes nos acompañarán la profe Teffa teffa_mg con una clase de salsa para todos, y seguir la rumba con negritolealsalsaconbuengusto El sábado de halloween una noche para revivir canciones que se niegan a morir, con \"El Cementerio de las canciones vivas\". El domingo de 12:00 m a 8:00 p.m. conmemoraremos el día de muertos y de las almas con un tardeo a ritmo de sonidos tropicales de antaño con serenamorenamusic y maurosatori y feria de emprendimientos. No se pierdan esta semana en Callejón que va estar de miedo!! \n📍 Callejón Salsa & Mecato | Calle 12D #3-84 La Candelaria",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "¡Embrújate con Salsa! - Sábado",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Galería Café Libro",
+    "venue": "Galería Café Libro",
+    "address": "Cra 11A # 93-42",
+    "area": "Parque 93 / Palermo",
+    "date": "2026-10-31",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": null,
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 25000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "ns.orquesta",
+      "Los Emperadores",
+      "3 djs residentes"
+    ],
+    "activities": [
+      "concurso de disfraces"
+    ],
+    "contact": "317 660 8742",
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio",
+      "sin precio de entrada"
+    ],
+    "id": "embrujate-con-salsa-sabado-31-oct",
+    "account": "galeriacafelibro",
+    "media": [
+      {
+        "post_id": "18120360382972135",
+        "permalink": "https://www.instagram.com/p/DfLJQ3tI7Ai/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-31T21:40:03+0000",
+        "flyer": "archive/flyers/18120360382972135-0.webp",
+        "caption": "🎃👻 ¡TRES PLANES DE HALLOWEEN, UN MISMO TEMPLO SALSERO! 🔥\n\nEn Galería Café Libro tenemos todo listo para que vivas una noche de miedo, pero de la buena: música, baile, disfraces y mucho sabor. 💃🏻🕺🏻\n\nY para empezar la rumba como se debe, tenemos HAPPY HOUR de 5:00 a 8:00 p. m. 🍹\n\n¡Arma tu parche, elige tu sede, ponte tu mejor disfraz y ven a celebrar Halloween con nosotros! ❤️‍🔥\n\n📍 Sede Parque 93: salsa en vivo con Nick Salas\n📍galeriacafelibropalermo ¡A la memoria del muerto! Salsa en vivo con Los Emperadores\n📍 saloncafebohemia La noche de blanco con Dj Gordo Castillo + La Melodia de los Oviedo como djs invitados",
+        "preview": null,
+        "slides": 4
+      },
+      {
+        "post_id": "17927148462200673",
+        "permalink": "https://www.instagram.com/p/DfIH8gko1AU/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-30T17:31:16+0000",
+        "flyer": "archive/flyers/17927148462200673-0.webp",
+        "caption": "🎃 Hay cosas que dan miedo hasta en la pista de baile… que te saquen a bailar y no se sepan un paso, que el DJ ponga tu canción favorita y estés en el baño o que la orquesta diga «¡la última!» cuando apenas estás calentando motores. 😂💀\n\n¿Cuál de estas te ha pasado? 👀\n\n¡Este Halloween, que el único embrujo sea el de la salsa y que lo vivas en Galeria Cafe Libro! 💃🔥",
+        "preview": null,
+        "slides": 6
+      },
+      {
+        "post_id": "18076711859739400",
+        "permalink": "https://www.instagram.com/p/DewpRHLMJr_/",
+        "media_type": "IMAGE",
+        "published": "2026-10-21T14:48:25+0000",
+        "flyer": "archive/flyers/18076711859739400-0.webp",
+        "caption": "Falta muy poco para EMBRUJARNOS CON SALSA 🎃👻 Y el sábado 31 de octubre la fiesta es con orquesta en vivo: ns.orquesta + 3 djs residentes de Galeria Café Libro poniendo lo mejor del repertorio 🔥 \n\nPREMIOS A LOS MEJORES DISFRACES 🧙🧛 Primer, segundo y tercer lugar ¡tema libre! 🥇🥈🥉\n\nTe recibimos con shot de bienvenida 🥂 ¿Qué salsitas te embrujan en Halloween? 🧙 ¡Reserva tu cupo para esta rumba!\n\n🎟️ $25.000 • disponibles en galeriacafelibro.com.co\nReservas: 3176608742 o DM",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18393602263163041",
+        "permalink": "https://www.instagram.com/p/Deb3d1YjMxP/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-13T13:00:04+0000",
+        "flyer": "archive/flyers/18393602263163041-0.webp",
+        "caption": "🎃🪄Este Halloween ¡EMBRÚJATE CON SALSA! 🌟🧙‍♀️🧙‍♂️\n\nDos noches de fiesta salsera con premios a los mejores disfraces, 🎭🧛‍♀️ sorpresas durante toda la noche y tres sedes vestidas de magia 🧚🏻 Desliza para ver nuestros premios ➡️\n\nViernes 30: 💿 3 djs residentes, entrada libre, trago de bienvenida y premios para los 3 mejores disfraces (categoría libre)\n\nSábado 31: 🎺 Música en vivo con ns.orquesta en sede Parque 93 y con Los Emperadores en sede Palermo; 3 djs residentes, trago de bienvenida, premios a los 3 mejores disfraces (categoría libre). Cover: $25.000\n\n💬 ¿Quieres reservar tu mesa? Comenta 𝗘𝗠𝗕𝗥𝗨𝗝𝗢 y te enviamos la información por DM. 🎃\n\n🎟️ Entradas y reservas: galeriacafelibro.com.co / 3176608742 / 6012851794/ DM\n📍 Galeria Cafe Libro • Sedes:\nParque 93\ngaleriacafelibrosedepalermo \nsaloncafebohemia \n\n#Halloween #Salsa #SalsaEnBogotá #GaleriaCafeLibro",
+        "preview": null,
+        "slides": 2
+      },
+      {
+        "post_id": "18147032803605938",
+        "permalink": "https://www.instagram.com/reel/DfGRnOjs_k8/",
+        "media_type": "VIDEO",
+        "published": "2026-10-30T00:18:18+0000",
+        "flyer": "archive/flyers/18147032803605938-0.webp",
+        "caption": "🧙‍♀️💃 ¡Embrújate con salsa! 🔥\n\nEstos son algunos de los temas que van a poner a mover los pies este 30 y 31 de octubre en Galería Café Libro. 🎶\n\nAhora cuéntanos, ¿cuál de estas canciones no puede faltar en la pista? 👀\n\nAlista el disfraz, llama a tu parche y ven a disfrutar Halloween al mejor ritmo de la salsa. ¡Nos vemos para embrujarnos bailando! 🕸️🪇",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18099594917097015",
+        "permalink": "https://www.instagram.com/reel/DfDYmLuROj9/",
+        "media_type": "VIDEO",
+        "published": "2026-10-28T21:20:06+0000",
+        "flyer": "archive/flyers/18099594917097015-0.webp",
+        "caption": "🎃🔥 ¡Este Halloween, déjate embrujar por la salsa!\n\nEste 30 y 31 de octubre, tenemos dos noches para bailar, disfrutar y vivir Halloween al mejor estilo de Galería Café Libro. 👻💃🏽\n\n🔥 Y el sábado 31, prepárate para gozar con Nick Salas Orquesta en vivo, 3 DJs salseros y premios a los mejores disfraces. ¡No te lo puedes perder!\n\n📍 Parque 93 | Cra. 11A #93-42\n🎟️ Cover: $25.000\n\n¿Ya tienes tu disfraz listo? 🧙‍♀️🕺🏽\n\n💬 Escribe “HECHIZADO” por DM y te ayudamos con tu reserva.\n\n¡Nos vemos en la pista! 🔥",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "17916286533542805",
+        "permalink": "https://www.instagram.com/reel/DfBNMXcMY-Z/",
+        "media_type": "VIDEO",
+        "published": "2026-10-28T01:03:15+0000",
+        "flyer": "archive/flyers/17916286533542805-0.webp",
+        "caption": "🧙🏽‍♂️💃🏽 ¡Embrújate con Salsa! 🔮🔥\n\nAlgunos salseros ya están hechizados con esas canciones que ponen a cualquiera a gozar. 🎶❤️‍🔥\n\nEste 30 y 31 de octubre, la cita es en Galería Café Libro para vivir dos noches de pura brujería salsera. 🪄\n\nDisfrázate y gana premios 💓🎟️\n\nY tú, ¿qué canción te embruja? 👀 Te leemos en los comentarios. 💬",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18219406894346651",
+        "permalink": "https://www.instagram.com/reel/DeiQXDAsuEw/",
+        "media_type": "VIDEO",
+        "published": "2026-10-16T00:35:31+0000",
+        "flyer": "archive/flyers/18219406894346651-0.webp",
+        "caption": "🎃🔥 ¡EMBRÚJATE EN GALERÍA CAFÉ LIBRO!\n\nEste Halloween, disfrázate como quieras y gana. 👻🥃 Tenemos 3 premios que están de otro nivel:\n\n🥇 Primer puesto: Ancheta Glenfiddich.\n🥈 Segundo puesto: Cata de Hendrick’s para 2 personas.\n🥉 Tercer puesto: Ancheta Monkey Shoulder.\n\n🎶 Y este 31 de octubre, la fiesta se prende con ns.orquesta , que nos acompañará para vivir una noche llena de salsa y mucha gozadera. 💃🏽\n\n📅 Viernes 30 y sábado 31 de octubre.\n📍 Salón Café Bohemia, Parque 93 y Palermo.\n\n¿Ya tienes pensado tu disfraz? 👀🕸️\n\n📲 Info y reservas: 317 660 8742 – 601 285 1794.\n\n#GaleríaCaféLibro #Halloween #Embrújate #BogotáDeNoche",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18098610047428299",
+        "permalink": "https://www.instagram.com/reel/Defkrb9sp7V/",
+        "media_type": "VIDEO",
+        "published": "2026-10-14T23:34:13+0000",
+        "flyer": "archive/flyers/18098610047428299-0.webp",
+        "caption": "🧙‍♀️🔥 ¡BOGOTÁ, PREPÁRATE PARA EMBRUJARTE CON SALSA! 💃🏽🕺🏽\n\nEste 30 y 31 de octubre, llega ¡Embrújate! a Galería Café Libro. 👀✨ Dos noches para bailar, disfrutar y dejarte llevar por el hechizo de la salsa. ❤️‍🔥\n\n🎭 Disfrázate como quieras y participa por increíbles premios:\n🥃 1.er puesto: Ancheta Glenfiddich.\n🍸 2.º puesto: Cata de Hendrick’s para 2 personas.\n🥃 3.er puesto: Ancheta Monkey Shoulder.\n\n📍 Galería Café Libro.\n\n📲 Info y reservas: 317 660 8742 – 601 285 1794.\n\n¿Ya estás listo para dejarte embrujar? 🔮🔥\n\n#EmbrújateConSalsa #GaleríaCaféLibro #Halloween2026 #SalsaEnBogotá",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Fiesta de disfraces: Piratas y Ron",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Quema Que Quema",
+    "venue": "Quema Que Quema",
+    "address": null,
+    "area": null,
+    "date": "2026-10-31",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [],
+    "activities": [
+      "fiesta de disfraces",
+      "música en vivo"
+    ],
+    "contact": "@quemaquequema",
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio",
+      "sin precio"
+    ],
+    "id": "fiesta-de-disfraces-piratas-y-ron-31-oct",
+    "account": "quemaquequema",
+    "media": [
+      {
+        "post_id": "18118124245815983",
+        "permalink": "https://www.instagram.com/p/DfLRSCAGs0t/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-31T22:50:34+0000",
+        "flyer": "archive/flyers/18118124245815983-0.webp",
+        "caption": "Hoy Noche de Salsa 🥃 con Piratas y Marineros ⚓️\n\nCelebraremos Halloween con lo mejor de la salsa \n\n🎶 Música en vivo \n🥘 Cena Cocina de las Costas\n🕺 A cantar y bailar toda la noche\n\nLos esperamos en el Hogar de la Salsa 🔥\n\n#restaurantequemaquequema #salsaenvivo #musicaenvivo #rubenblades #fiestadedisfraces",
+        "preview": null,
+        "slides": 4
+      },
+      {
+        "post_id": "18130732510876580",
+        "permalink": "https://www.instagram.com/reel/DfIt2B5POir/",
+        "media_type": "VIDEO",
+        "published": "2026-10-30T23:03:01+0000",
+        "flyer": "archive/flyers/18130732510876580-0.webp",
+        "caption": "Fin de Semana 🎭 De Salsa y Disfraces 🕺\n\nHoy y mañana el Hogar de la Salsa 🏠 los espera llenos de ritmo y sabor 💃\n\nLos esperamos disfrazados 🏴‍☠️ para que participen para el pase doble de Rubén Blades 🎤\n\nNos vemos en Quema 🔥 \n\n#restaurantequemaquequema #salsaenvivo #rubenblades #salseros #salsaparty",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18191617588404601",
+        "permalink": "https://www.instagram.com/reel/DfGaK4vP9S5/",
+        "media_type": "VIDEO",
+        "published": "2026-10-30T01:32:56+0000",
+        "flyer": "archive/flyers/18191617588404601-0.webp",
+        "caption": "Nos Disfrazamos este fin de semana 🎭\n\nFiestas de disfraces 🥁\n🇨🇺 Viernes 30 Oct: Epoca dorada cuba - Tributo a Celia Cruz y Son Cubano\n🏴‍☠️ Sábado 31 Oct: Piratas, Marineros y Ron - Ron del Caribe con Degustación \n\n🔥 Gana pase doble a Concierto Rubén Blades: con el mejor disfraz y compartiendo un video con las frases de Rubén, ubicadas en nuestros baños 🎟️ participa para ganar \n\nReserva tu mesa ahora 🕺\n\n#restaurantequemaquequema #rubenblades #celiacruz #soncubano #salsaenvivo",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18073007690759904",
+        "permalink": "https://www.instagram.com/reel/De-eTC8PWNJ/",
+        "media_type": "VIDEO",
+        "published": "2026-10-26T23:34:55+0000",
+        "flyer": "archive/flyers/18073007690759904-0.webp",
+        "caption": "Me quiere mandar pa’ la tumba fría 🎶\n\nNos estamos preparando para nuestras fiestas de disfraces 🔥\n\n🇨🇺 Octubre 30: Epoca dorada de cuba años 20, Tributo Celia Cruz y Son Cubano\n🏴‍☠️ Octubre 31: Piratas y Ron - Bebida de piratas y cocteles con ron \n\nFin de semana de disfraces y música en vivo 🎤 ¡Los esperamos! 🔥\n\n#restaurantequemaquequema #celiacruz #elgrancombodepuertorico #fiestadedisfraces #salsa",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Halloween en Pachanga & Pochola",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "urbano"
+    ],
+    "organizer": "Pachanga & Pochola",
+    "venue": "Pachanga & Pochola",
+    "address": "Calle 73 #14-53",
+    "area": "Chapinero",
+    "date": "2026-10-31",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": null,
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Con disfraz",
+        "amount_cop": 20000,
+        "condition": null
+      },
+      {
+        "label": "Sin disfraz",
+        "amount_cop": 35000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Nelson DJ",
+      "DJ Gracia",
+      "DJ Juli Savoy",
+      "Jesson DJ"
+    ],
+    "activities": [
+      "concurso de disfraces",
+      "fiesta"
+    ],
+    "contact": "313 289 1788",
+    "confidence": "high",
+    "doubts": [
+      "sin precio",
+      "sin hora de inicio"
+    ],
+    "id": "halloween-en-pachanga-pochola-31-oct",
+    "account": "pachanga_y_pochola",
+    "media": [
+      {
+        "post_id": "18210323335323212",
+        "permalink": "https://www.instagram.com/p/DeFq4IrR5Ox/",
+        "media_type": "IMAGE",
+        "published": "2026-10-04T22:09:19+0000",
+        "flyer": "archive/flyers/18210323335323212-0.webp",
+        "caption": "🎃🩸 BOGOTÁ, ¿ESTÁN PREPARADOS PARA UNA NOCHE DE TERROR, SALSA Y MUCHO FLOW? 🔥💀\n\nEste 31 de octubre, en Pachanga&Pochola, el miedo se baila y la noche se vive sin reglas. 👻🕺🏽 Una fiesta donde los disfraces, la buena salsa y los premios serán los protagonistas. 🏆🎃\n\n💰 ¡5 MILLONES EN PREMIOS! Y una pregunta: ¿ya tienes pensado tu disfraz? #salsa  #pachanga #lasalsavuelveabrillar",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "17970665442189537",
+        "permalink": "https://www.instagram.com/reel/DfISuubpLBO/",
+        "media_type": "VIDEO",
+        "published": "2026-10-30T19:07:17+0000",
+        "flyer": "archive/flyers/17970665442189537-0.webp",
+        "caption": "Solo nos separa una 1 día, nos vemos mañana, contaremos con los DJS jeisson_dj_salsa  julisavoydj \n\nTENEMOS 5 MILLONES EN PREMIOS 🥳🥳🥳🔥🔥\n#Halloweeen #pachanga",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "17913884763473376",
+        "permalink": "https://www.instagram.com/reel/DfDvSiBxqqp/",
+        "media_type": "VIDEO",
+        "published": "2026-10-29T00:39:41+0000",
+        "flyer": "archive/flyers/17913884763473376-0.webp",
+        "caption": "🌑🌿 LA TUNDA: LA LEYENDA QUE SIGUE ASUSTANDO AL PACÍFICO 👣😨\n\nTE ESPERAMOS ESTE 31 DE OCTUBRE \n\nCuentan los mayores que, en lo profundo de la selva del Pacífico colombiano, habita un ser misterioso conocido como *La Tunda*.\n\nDicen que puede adoptar la apariencia de alguien que conoces, incluso la de tu propia mamá, para engañarte y llevarte hacia el monte. 🌳👀\n\nPero hay algo que la delata: una de sus piernas tiene la forma de un molinillo de madera, mientras que la otra es humana.\n\nSegún cuentan las historias, La Tunda atrae a sus víctimas con comida, especialmente camarones y cangrejos, y las mantiene encantadas, perdidas entre los árboles, sin querer regresar a casa.\n\nCuando alguien desaparece, sus familiares y vecinos salen a buscarlo, llamándolo entre la selva y recurriendo a los sonidos de los instrumentos tradicionales y a los saberes de los mayores para intentar romper el encanto.\n\nAsí ha viajado esta leyenda de generación en generación, entre el miedo, el misterio y la tradición oral de nuestros pueblos afro del Pacífico. 🖤💚\n\nPorque nuestras leyendas no solo nos ponen los pelos de punta: también cuentan quiénes somos y de dónde venimos.\n\n¿Tú qué has escuchado de la Tunda? 😳🥵",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18101485001426929",
+        "permalink": "https://www.instagram.com/reel/DfA3mtoRjjq/",
+        "media_type": "VIDEO",
+        "published": "2026-10-27T22:03:50+0000",
+        "flyer": "archive/flyers/18101485001426929-0.webp",
+        "caption": "💋🔪 DE ASESINA A REINA DEL TERROR… ¡Y AHORA VIENE A RUMBEAR!😈🩸5 MILLONES EN PREMIOS 💵💵💸🤑\n\nTiffany, la novia de Chucky, pasó de ser una mujer obsesionada con el muñeco diabólico a convertirse en una de las figuras más icónicas del terror. 💀🖤\n\nPero esta vez cambió los crímenes por la rumba… 👀🔥 ¿Te atreves a encontrártela en Pachanga&Pochola?\n\n🎃 Este 31 de octubre, la noche será de miedo, disfraces y mucha fiesta. jeisson_dj_salsa  julisavoydj  nelsondj_oficial  graciadj_10 \n\nEtiqueta a tu cómplice de terror.👇🏽😂",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18023339954920628",
+        "permalink": "https://www.instagram.com/reel/DesQlEFReWO/",
+        "media_type": "VIDEO",
+        "published": "2026-10-19T21:49:22+0000",
+        "flyer": "archive/flyers/18023339954920628-0.webp",
+        "caption": "🎃🔥 ¡ESTE HALLOWEEN, EL TERROR SE BAILA EN PACHANGA💀🕺🏽\n\nEste 31 DE OCTUBRE prepárate para una noche de locura, disfraces, perreo y mucha fiesta. 👹🔥\n🎧 nelsondj_oficial, julisavoydj, jeisson_dj_salsa y graciadj_10 llegan con todo para hacerte vivir una noche de otro mundo. 🌑🔊\n\n💰 ¡🤑5 MILLONES EN PREMIOS! Sí, leíste bien… ¡cinco millones para ponerle más emoción a esta noche de terror! 🤑🏆\n\n🧟‍♀️ Ponte tu mejor disfraz, reúne a tu combo y ven a demostrar que hasta los monstruos saben rumbear.\n📍 Calle 73 #14-53, Chapinero.\n📲 Info: 313 289 1788.\n\nCover:20k con disfraz y 35k sin disfraz.👀\n\n#pachanga #halloween",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18105586774965643",
+        "permalink": "https://www.instagram.com/reel/Deas6USROzA/",
+        "media_type": "VIDEO",
+        "published": "2026-10-13T02:13:10+0000",
+        "flyer": "archive/flyers/18105586774965643-0.webp",
+        "caption": "🎃🔥 ¡ESTE HALLOWEEN, EL TERROR SE BAILA EN PACHANGA💀🕺🏽\n\nEste 31 DE OCTUBRE prepárate para una noche de locura, disfraces, perreo y mucha fiesta. 👹🔥\n🎧 NELSON DJ, DJ GRACIA, DJ JULI SAVOY y JESSON DJ llegan con todo para hacerte vivir una noche de otro mundo. 🌑🔊\n\n💰 ¡🤑5 MILLONES EN PREMIOS! Sí, leíste bien… ¡cinco millones para ponerle más emoción a esta noche de terror! 🤑🏆\n\n🧟‍♀️ Ponte tu mejor disfraz, reúne a tu combo y ven a demostrar que hasta los monstruos saben rumbear.\n📍 Calle 73 #14-53, Chapinero.\n📲 Info: 313 289 1788.\n\nCover:20k con disfraz y 35k sin disfraz.👀\n\n#pachanga #halloween",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Halloween en Studio Latin Dance",
+    "event_type": "social",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "bachata"
+    ],
+    "organizer": "Studio Latin Dance",
+    "venue": "Studio Latin Dance – Ambas Sedes",
+    "address": null,
+    "area": "Fontibón",
+    "date": "2026-10-31",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": null,
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Entrada",
+        "amount_cop": 0,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Luis Bachata"
+    ],
+    "activities": [
+      "clases completamente gratis",
+      "concurso de disfraces"
+    ],
+    "contact": "@studiolatindance",
+    "confidence": "high",
+    "doubts": [
+      "no se especifica horario de inicio exacto"
+    ],
+    "id": "halloween-en-studio-latin-dance-31-oct",
+    "account": "studiolatindance",
+    "media": [
+      {
+        "post_id": "18129170569836055",
+        "permalink": "https://www.instagram.com/p/De-yNVxlq69/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-27T02:28:10+0000",
+        "flyer": "archive/flyers/18129170569836055-0.webp",
+        "caption": "CONCURSO DE DISFRACES Y MUCHAS CLASES GRATIS 🎃 Prográmate este 31 de octubre y disfruta de nuestras clases en cada sede TOTALMENTE GRATIS, trae a tu amigo, tu familia o quien tú quieras y si vienen disfrazados podrán participar por grandes descuentos para que no dejes de bailar 💃 \n\nDale like, comenta y comparte 😎 \n\nTe dejamos las clases y el horario de cada sede ❤️\n\n📍 SEDE FONTIBÓN\n\n9:00 a. m. – Yoga\nProfesora: Adriana Hormaza\n\n10:00 a. m. – Bachata Básica\nProfesor: Álvaro Vela\n\n10:00 a. m. – Bachata Intermedia\nProfesor: Cristian Pantoja\n\n11:00 a. m. – Salsa Básica\nProfesor: Álvaro Vela\n\n11:00 a. m. – Salsa Intermedia\nProfesor: Juan Ma Quintero\n\n📍 SEDE NORTE\n\n6:00 p. m. – Salsa Básica\nProfesor: Álvaro Vela\n\n6:00 p. m. – Salsa Intermedia\nProfesor: Juan Ma Quintero\n\n7:30 p. m. – Bachata Básica\nProfesora: Natalia Rey\n\n7:30 p. m. – Bachata Intermedia\nProfesor: Cristian Pantoja\n\nLOS ESPERAMOS 🔥🎃",
+        "preview": null,
+        "slides": 3
+      },
+      {
+        "post_id": "18105295001014078",
+        "permalink": "https://www.instagram.com/reel/DfDoPhqOjFv/",
+        "media_type": "VIDEO",
+        "published": "2026-10-28T23:38:42+0000",
+        "flyer": "archive/flyers/18105295001014078-0.webp",
+        "caption": "🎃 ESTE 31 DE OCTUBRE, ALGO OSCURO SE APODERA DE STUDIO LATIN DANCE… 🩸\n\nHay noches en las que es mejor no preguntar qué está pasando… y esta será una de ellas. 👁️\n\nLas puertas estarán abiertas, pero esta vez no sabemos quiénes se atreverán a entrar. 💀\n\n👻 ¡HALLOWEEN EN STUDIO LATIN DANCE!\n\n🔥 Clases completamente GRATIS para todo el público.\n\n🎭 CONCURSO DE DISFRACES al finalizar nuestras clases.\n\n📅 Sábado 31 de octubre.\n\n📍 Studio Latin Dance – Ambas Sedes.\n\nVen con tu mejor disfraz, trae a tus amigos y prepárate para vivir una experiencia fuera de lo normal.\n\n🩸 La entrada es gratis… el miedo corre por tu cuenta.\n\n¿Te atreves a acompañarnos? 👀\n\n📽️ Productor: oggun_media_house deivy.gm\n🕺🏽 Actor: luis_bachata\n\n#StudioLatinDance #Halloween2026 #HalloweenBogota #Fontibon #ClasesDeBaile ConcursoDeDisfraces HalloweenParty",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Halloween Salsero",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Salsa & Son",
+    "venue": "Salsa y Son",
+    "address": "Cra. 14 # 82 - 87",
+    "area": "Zona T",
+    "date": "2026-10-31",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [],
+    "activities": [
+      "concurso de disfraces",
+      "rumba"
+    ],
+    "contact": "WhatsApp 3227283910",
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio ni precio de entrada"
+    ],
+    "id": "halloween-salsero-31-oct",
+    "account": "salsaysonoficial",
+    "media": [
+      {
+        "post_id": "18072466343732193",
+        "permalink": "https://www.instagram.com/p/DeS1L_9PEPw/",
+        "media_type": "IMAGE",
+        "published": "2026-10-10T00:48:36+0000",
+        "flyer": "archive/flyers/18072466343732193-0.webp",
+        "caption": "🧛🏻‍♂️🩸 HALLOWEEN SALSERO — SALSA Y SON 🎃🔥\n\nEste sábado 31 de octubre, la noche se viste de misterio, sabor y mucha salsa. 💃🏻🕺🏻\n\nPrepárate para vivir una noche de disfraces, rumba y sorpresas en una experiencia donde el terror se baila al ritmo de la salsa. 🥀🎶\n\n🏆 PREMIOS AL MEJOR DISFRAZ: $600.000\n\n📍 Salsa y Son — Zona T, Bogotá\n📌 Cra. 14 #82-87\n📲 Reservas: 322 728 3910\n\n🕸️ Tu disfraz, tu actitud y la mejor energía salsera. ¿Ya tienes listo tu personaje para esta noche?\n\nEste Halloween, el miedo se siente… ¡pero la salsa se baila! 🔥💀\n\n#HalloweenSalsero #SalsaYSon #HalloweenBogotá #RumbaSalsera ZonaT",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18119565430959380",
+        "permalink": "https://www.instagram.com/reel/De10Dw5hHxs/",
+        "media_type": "VIDEO",
+        "published": "2026-10-23T14:51:38+0000",
+        "flyer": "archive/flyers/18119565430959380-0.webp",
+        "caption": "🔥 OCTUBRE SE VIVE EN SALSA Y SON 🔥\n\nTres fechas, tres razones para vivir noches inolvidables. 💃🏻🕺🏻\n\n📅 JUEVES 22 DE OCTUBRE\n💃 Clases de salsa para encender la pista.\n\n🎤 SÁBADO 24 DE OCTUBRE\n🔥 Argy Gómez en vivo.\n🎟️ Cover: $20.000.\n\n🎃 SÁBADO 31 DE OCTUBRE\n👻 ¡Prepárate para Halloween!\n🏆 $600.000 de premio al mejor disfraz.\n\n✨ La música, el baile y las mejores noches se viven en SALSA Y SON.\n\n📲 Reserva tu lugar y asegura tu mesa.\n¡Nos vemos en la pista! 🔥\n\n#SalsaYSon #AgendaDeOctubre #Salsa #Halloween #Bogotá",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18477036196112927",
+        "permalink": "https://www.instagram.com/reel/Deu45n1s85_/",
+        "media_type": "VIDEO",
+        "published": "2026-10-20T22:19:11+0000",
+        "flyer": "archive/flyers/18477036196112927-0.webp",
+        "caption": "🔥 OCTUBRE SE VIVE EN SALSA Y SON 🔥\n\n¡Prográmate y prepárate para un mes lleno de ritmo, sabor y noches inolvidables! 💃🏻🕺🏻\n\n📅 22 DE OCTUBRE: Clases de baile 💃\n🎤 24 DE OCTUBRE: Argy Gómez\n🎃 31 DE OCTUBRE: ¡Una noche de Halloween que no te puedes perder!\n\n✨ La música, el baile y la mejor energía te esperan en Salsa y Son.\n\n📲 Reserva tu mesa con anticipación y vive cada fecha como se merece.\n\n📍 Salsa y Son, Bogotá\n🥂 ¡Tu próximo gran plan está aquí!\n\n#SalsaYSon #PrográmateEnOctubre #BogotáNocturna #Salsa #AgendaDeOctubre",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "La Guillaera - El Verdadero Perreo",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "urbano"
+    ],
+    "organizer": "El Bochinche",
+    "venue": "El Bochinche",
+    "address": "Calle 22 #1-26",
+    "area": "Centro",
+    "date": "2026-10-31",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": null,
+    "end_time": null,
+    "prices": [
+      {
+        "label": "preventa",
+        "amount_cop": 20000,
+        "condition": null
+      },
+      {
+        "label": "taquilla",
+        "amount_cop": 30000,
+        "condition": null
+      }
+    ],
+    "artists": [],
+    "activities": [
+      "concurso"
+    ],
+    "contact": "@el_bochinche_cafe_",
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio",
+      "sin precio"
+    ],
+    "id": "la-guillaera-31-oct",
+    "account": "valkandela",
+    "media": [
+      {
+        "post_id": "18118313924044117",
+        "permalink": "https://www.instagram.com/p/DehvTBfCVxy/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-15T19:44:45+0000",
+        "flyer": "archive/flyers/18118313924044117-1.webp",
+        "caption": "Octubre es el mes para sacar tus múltiples personalidades y El Bochi se disfrazará de muchas cosas: de rockera, de reguee y de perreadora 🔥 no te pierdas ninguno de estos tres eventos que mostrarán lo multifacéticas que podemos ser ✨\n\nToda la información de cada evento la puedes encontrar en nuestro feed",
+        "preview": null,
+        "slides": 2
+      },
+      {
+        "post_id": "18106590419580056",
+        "permalink": "https://www.instagram.com/reel/Ddr2p6AuB2s/",
+        "media_type": "VIDEO",
+        "published": "2026-09-24T21:36:54+0000",
+        "flyer": "archive/flyers/18106590419580056-0.webp",
+        "caption": "El señor, por ejemplo, va a ir a La Guillaera, DEFINITIVAMENTE😂.\nEste 31 de octubre, El Bochinche se prende y abre sus puertas a una noche de SÓLO clásicos del Reggaetón \nLlega desde Medellín 💎 La Guillaera 💎, a calentar la fría. \n\nAdquiere tus entradas 🎫\n⭐️20K preventa\n⭐️30K taquilla\n🎟️ 317 085 7229\n\nCÓDIGO DE VESTIMENTA: \nReggaetón dosmilero. 🪩\n🏆Premio al mejor disfraz. \n\nPura rozaera’ de cuerpo y más na’ 😮‍💨\n🗓️ 31 de octubre \n📍 El Bochinche Café Bar — Calle 22 #1-26, Centro",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18112997326873834",
+        "permalink": "https://www.instagram.com/reel/DdR9EPSs1Kg/",
+        "media_type": "VIDEO",
+        "published": "2026-09-14T20:08:18+0000",
+        "flyer": "archive/flyers/18112997326873834-0.webp",
+        "caption": "Por allá te espero, mi Bby wow 🪩💅🏽. Muero por bailar contigo como pa’ que nos ganemos el concurso 😮‍💨\nEste 31 de octubre, el_bochinche_cafe_  se prende con La Guillaera💿\n\nAdquiere tu entrada:\n🎫3170857229",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Latin Sessions",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Bilongo",
+    "venue": "Bilongo",
+    "address": null,
+    "area": null,
+    "date": "2026-10-31",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": null,
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Cover",
+        "amount_cop": 25000,
+        "condition": null
+      }
+    ],
+    "artists": [],
+    "activities": [],
+    "contact": "@bilongocolombia",
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio"
+    ],
+    "id": "latin-sessions-31-oct",
+    "account": "bilongocolombia",
+    "media": [
+      {
+        "post_id": "17872240320644614",
+        "permalink": "https://www.instagram.com/reel/De-el-dREIi/",
+        "media_type": "VIDEO",
+        "published": "2026-10-26T23:38:03+0000",
+        "flyer": "archive/flyers/17872240320644614-0.webp",
+        "caption": "El universo sí sabe lo que hace. 😂❤️‍🔥\nUno tampoco va a contradecir las señales. 👀\n\nCaé a los últimos especiales de octubre: miércoles de Hector Lavoe y Marc Anthony / jueves de la Feria de Cali / sábado Latin Sessions. 🎶\n\nCover 25k\nReservas: DM 📩\n\n#SalsaBogotá #SalsaEnBogotá #SalsaYAmor #Bilongo",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Noche de Blanco",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Galería Café Libro",
+    "venue": "Salón Café Bohemia",
+    "address": "Transversal 15B # 46-38",
+    "area": "Palermo",
+    "date": "2026-10-31",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [
+      "Javier \"El Gordo\" Castillo",
+      "La Melodía de los Oviedo",
+      "Raúl",
+      "Leo"
+    ],
+    "activities": [
+      "premios a los mejores disfraces"
+    ],
+    "contact": "3176608742",
+    "confidence": "high",
+    "doubts": [
+      "sin precio en el flyer",
+      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+    ],
+    "id": "noche-de-blanco-31-oct",
+    "account": "galeriacafelibro",
+    "media": [
+      {
+        "post_id": "18120360382972135",
+        "permalink": "https://www.instagram.com/p/DfLJQ3tI7Ai/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-31T21:40:03+0000",
+        "flyer": "archive/flyers/18120360382972135-2.webp",
+        "caption": "🎃👻 ¡TRES PLANES DE HALLOWEEN, UN MISMO TEMPLO SALSERO! 🔥\n\nEn Galería Café Libro tenemos todo listo para que vivas una noche de miedo, pero de la buena: música, baile, disfraces y mucho sabor. 💃🏻🕺🏻\n\nY para empezar la rumba como se debe, tenemos HAPPY HOUR de 5:00 a 8:00 p. m. 🍹\n\n¡Arma tu parche, elige tu sede, ponte tu mejor disfraz y ven a celebrar Halloween con nosotros! ❤️‍🔥\n\n📍 Sede Parque 93: salsa en vivo con Nick Salas\n📍galeriacafelibropalermo ¡A la memoria del muerto! Salsa en vivo con Los Emperadores\n📍 saloncafebohemia La noche de blanco con Dj Gordo Castillo + La Melodia de los Oviedo como djs invitados",
+        "preview": null,
+        "slides": 4
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Bbyb",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "El Goce Pagano",
+    "venue": "El Goce Pagano",
+    "address": "Diagonal 20A N. 0-82",
+    "area": null,
+    "date": "2026-10-31",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [
+      "Bbyb"
+    ],
+    "activities": [
+      "concierto salsero"
+    ],
+    "contact": "WhatsApp 3168710646",
+    "confidence": "high",
+    "doubts": [
+      "sin hora",
+      "sin precio"
+    ],
+    "id": "salsoteca-dc-bbyb-31-oct",
+    "account": "elgocepagano",
+    "media": [
+      {
+        "post_id": "17873536227593859",
+        "permalink": "https://www.instagram.com/p/Dd7mV70jn6J/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-01T00:15:22+0000",
+        "flyer": "archive/flyers/17873536227593859-1.webp",
+        "caption": "🔥Concierto salsero, en elgocepagano 🔥\nSalsa bogotana, sabor, calle y goce en una sola noche\n\n🕔 Puertas: 6 pm | 🎶 Shows: 11 pm y 1 am\n📍 Diagonal 20A No. 82 – Bogotá\n\n✨🔥¡A bailar!🔥✨\nCover 20k\n#salsaenvivo #salsa\n#concierto #envivo\n#conciertobogota #salsaenbogotá",
+        "preview": null,
+        "slides": 2
+      },
+      {
+        "post_id": "18079187786372305",
+        "permalink": "https://www.instagram.com/reel/Dd7pwCYOCNs/",
+        "media_type": "VIDEO",
+        "published": "2026-10-01T00:45:26+0000",
+        "flyer": "archive/flyers/18079187786372305-0.webp",
+        "caption": "Un mes con eventos inolvidables!",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Un Halloween de Película",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "La Diez Luxury",
+    "venue": "La Diez Luxury",
+    "address": "Outlets de las Américas",
+    "area": "Outlets de las Américas",
+    "date": "2026-10-31",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": null,
+    "end_time": null,
+    "prices": [],
+    "artists": [],
+    "activities": [
+      "fiesta de disfraces",
+      "rumba"
+    ],
+    "contact": "@ladiezluxury_outlet",
+    "confidence": "high",
+    "doubts": [
+      "sin hora de inicio",
+      "sin precio",
+      "estilos deducidos del texto o de la cuenta, no leídos en el post"
+    ],
+    "id": "un-halloween-de-pelicula-31-oct",
+    "account": "ladiezluxury_outlet",
+    "media": [
+      {
+        "post_id": "17940706092390244",
+        "permalink": "https://www.instagram.com/reel/DfARjjKM4sv/",
+        "media_type": "VIDEO",
+        "published": "2026-10-27T16:22:54+0000",
+        "flyer": "archive/flyers/17940706092390244-0.webp",
+        "caption": "🎬👻 ¡Este Halloween, tú eres protagonista!\n\nEl sábado 31 de octubre, los personajes salen de la pantalla para tomarse La Diez Luxury. 🕷️🔥\n\n🎭 Ven disfrazado de tu personaje de película favorito y participa por premios en efectivo para los mejores disfraces. 💸🏆\n\nUna noche de película merece un elenco completo… etiqueta a quienes vienen contigo. 👇🍻\n\n📍 La Diez Luxury · Outlets de las Américas, Bogotá.\n\n#halloweenbogota #ladiezluxury #halloweendepelícula #fiestadedisfraces",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "17864341272692986",
+        "permalink": "https://www.instagram.com/reel/De18t1eMlvs/",
+        "media_type": "VIDEO",
+        "published": "2026-10-23T16:08:18+0000",
+        "flyer": "archive/flyers/17864341272692986-0.webp",
+        "caption": "🎬🎃 ¡Este Halloween, el protagonista eres tú!\n\nEl sábado 31 de octubre, llega a La Diez Luxury con un look inspirado en tu personaje favorito y vive con nosotros UN HALLOWEEN DE PELÍCULA. 🍿🕸️🔥\n\nPrepara tu disfraz, reúne a tus amigos y ven a protagonizar una noche para recordar. 💃🕺\n\n📍 La Diez Luxury · Outlets de las Américas\n\n👇 ¿Qué personaje vas a ser? ¡Te leemos! 👀\n\n#ladiezluxury #halloweendepelícula #halloweenbogotá #rumbaenbogotá",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Bachata Básica",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "bachata"
+    ],
+    "organizer": "Studio Latin Dance",
+    "venue": "Studio Latin Dance Sede Fontibón",
+    "address": null,
+    "area": "Fontibón",
+    "date": "2026-10-31",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "10:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Entrada",
+        "amount_cop": 0,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Álvaro Vela"
+    ],
+    "activities": [
+      "clase de bachata"
+    ],
+    "contact": "@studiolatindance",
+    "confidence": "high",
+    "doubts": [],
+    "id": "bachata-basica-31-oct",
+    "account": "studiolatindance",
+    "media": [
+      {
+        "post_id": "18129170569836055",
+        "permalink": "https://www.instagram.com/p/De-yNVxlq69/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-27T02:28:10+0000",
+        "flyer": "archive/flyers/18129170569836055-1.webp",
+        "caption": "CONCURSO DE DISFRACES Y MUCHAS CLASES GRATIS 🎃 Prográmate este 31 de octubre y disfruta de nuestras clases en cada sede TOTALMENTE GRATIS, trae a tu amigo, tu familia o quien tú quieras y si vienen disfrazados podrán participar por grandes descuentos para que no dejes de bailar 💃 \n\nDale like, comenta y comparte 😎 \n\nTe dejamos las clases y el horario de cada sede ❤️\n\n📍 SEDE FONTIBÓN\n\n9:00 a. m. – Yoga\nProfesora: Adriana Hormaza\n\n10:00 a. m. – Bachata Básica\nProfesor: Álvaro Vela\n\n10:00 a. m. – Bachata Intermedia\nProfesor: Cristian Pantoja\n\n11:00 a. m. – Salsa Básica\nProfesor: Álvaro Vela\n\n11:00 a. m. – Salsa Intermedia\nProfesor: Juan Ma Quintero\n\n📍 SEDE NORTE\n\n6:00 p. m. – Salsa Básica\nProfesor: Álvaro Vela\n\n6:00 p. m. – Salsa Intermedia\nProfesor: Juan Ma Quintero\n\n7:30 p. m. – Bachata Básica\nProfesora: Natalia Rey\n\n7:30 p. m. – Bachata Intermedia\nProfesor: Cristian Pantoja\n\nLOS ESPERAMOS 🔥🎃",
+        "preview": null,
+        "slides": 3
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Bachata Intermedia",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "bachata"
+    ],
+    "organizer": "Studio Latin Dance",
+    "venue": "Studio Latin Dance Sede Fontibón",
+    "address": null,
+    "area": "Fontibón",
+    "date": "2026-10-31",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "10:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Entrada",
+        "amount_cop": 0,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Cristian Pantoja"
+    ],
+    "activities": [
+      "clase de bachata"
+    ],
+    "contact": "@studiolatindance",
+    "confidence": "high",
+    "doubts": [],
+    "id": "bachata-intermedia-31-oct",
+    "account": "studiolatindance",
+    "media": [
+      {
+        "post_id": "18129170569836055",
+        "permalink": "https://www.instagram.com/p/De-yNVxlq69/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-27T02:28:10+0000",
+        "flyer": "archive/flyers/18129170569836055-1.webp",
+        "caption": "CONCURSO DE DISFRACES Y MUCHAS CLASES GRATIS 🎃 Prográmate este 31 de octubre y disfruta de nuestras clases en cada sede TOTALMENTE GRATIS, trae a tu amigo, tu familia o quien tú quieras y si vienen disfrazados podrán participar por grandes descuentos para que no dejes de bailar 💃 \n\nDale like, comenta y comparte 😎 \n\nTe dejamos las clases y el horario de cada sede ❤️\n\n📍 SEDE FONTIBÓN\n\n9:00 a. m. – Yoga\nProfesora: Adriana Hormaza\n\n10:00 a. m. – Bachata Básica\nProfesor: Álvaro Vela\n\n10:00 a. m. – Bachata Intermedia\nProfesor: Cristian Pantoja\n\n11:00 a. m. – Salsa Básica\nProfesor: Álvaro Vela\n\n11:00 a. m. – Salsa Intermedia\nProfesor: Juan Ma Quintero\n\n📍 SEDE NORTE\n\n6:00 p. m. – Salsa Básica\nProfesor: Álvaro Vela\n\n6:00 p. m. – Salsa Intermedia\nProfesor: Juan Ma Quintero\n\n7:30 p. m. – Bachata Básica\nProfesora: Natalia Rey\n\n7:30 p. m. – Bachata Intermedia\nProfesor: Cristian Pantoja\n\nLOS ESPERAMOS 🔥🎃",
+        "preview": null,
+        "slides": 3
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Halloween Clase Kids",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Salsa & Ritmo Latino",
+    "venue": "Sede CC. Plaza de las Américas",
+    "address": "Calle 6A Sur #71D-79",
+    "area": null,
+    "date": "2026-10-31",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "10:30",
+    "end_time": null,
+    "prices": [],
+    "artists": [],
+    "activities": [
+      "clase de kids",
+      "juegos"
+    ],
+    "contact": "WhatsApp 3123363405",
+    "confidence": "high",
+    "doubts": [],
+    "id": "halloween-clase-kids-31-oct",
+    "account": "salsayritmolatino",
+    "media": [
+      {
+        "post_id": "17914963158287588",
+        "permalink": "https://www.instagram.com/p/DfDBnyLCPJw/",
+        "media_type": "IMAGE",
+        "published": "2026-10-28T17:59:55+0000",
+        "flyer": "archive/flyers/17914963158287588-0.webp",
+        "caption": "🎃 ¡Celebra Halloween con Salsa, Ritmo & Latino! 👻🧛‍♂️\n\nDisfruta una mañana llena de juegos, risas y diversión para los más pequeños. 🧡🕸️ ¡Ven disfrazado y trae algo para compartir!\n\n📅 31 de octubre | ⏰ 10:30 a. m. Clase de Kids\n📍 Calle 6A Sur #71D-79, Sede CC. Plaza de las Américas\n📲 WhatsApp: 312 336 3405\n\n#HalloweenInfantil #HalloweenEnBogotá #PlanesParaNiños #SalsaRitmoLatino",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Salsa Básica",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Studio Latin Dance",
+    "venue": "Studio Latin Dance Sede Fontibón",
+    "address": null,
+    "area": "Fontibón",
+    "date": "2026-10-31",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "11:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Entrada",
+        "amount_cop": 0,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Álvaro Vela"
+    ],
+    "activities": [
+      "clase de salsa"
+    ],
+    "contact": "@studiolatindance",
+    "confidence": "high",
+    "doubts": [],
+    "id": "salsa-basica-31-oct",
+    "account": "studiolatindance",
+    "media": [
+      {
+        "post_id": "18129170569836055",
+        "permalink": "https://www.instagram.com/p/De-yNVxlq69/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-27T02:28:10+0000",
+        "flyer": "archive/flyers/18129170569836055-1.webp",
+        "caption": "CONCURSO DE DISFRACES Y MUCHAS CLASES GRATIS 🎃 Prográmate este 31 de octubre y disfruta de nuestras clases en cada sede TOTALMENTE GRATIS, trae a tu amigo, tu familia o quien tú quieras y si vienen disfrazados podrán participar por grandes descuentos para que no dejes de bailar 💃 \n\nDale like, comenta y comparte 😎 \n\nTe dejamos las clases y el horario de cada sede ❤️\n\n📍 SEDE FONTIBÓN\n\n9:00 a. m. – Yoga\nProfesora: Adriana Hormaza\n\n10:00 a. m. – Bachata Básica\nProfesor: Álvaro Vela\n\n10:00 a. m. – Bachata Intermedia\nProfesor: Cristian Pantoja\n\n11:00 a. m. – Salsa Básica\nProfesor: Álvaro Vela\n\n11:00 a. m. – Salsa Intermedia\nProfesor: Juan Ma Quintero\n\n📍 SEDE NORTE\n\n6:00 p. m. – Salsa Básica\nProfesor: Álvaro Vela\n\n6:00 p. m. – Salsa Intermedia\nProfesor: Juan Ma Quintero\n\n7:30 p. m. – Bachata Básica\nProfesora: Natalia Rey\n\n7:30 p. m. – Bachata Intermedia\nProfesor: Cristian Pantoja\n\nLOS ESPERAMOS 🔥🎃",
+        "preview": null,
+        "slides": 3
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Salsa Intermedia",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Studio Latin Dance",
+    "venue": "Studio Latin Dance Sede Fontibón",
+    "address": null,
+    "area": "Fontibón",
+    "date": "2026-10-31",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "11:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Entrada",
+        "amount_cop": 0,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Juan Ma Quintero"
+    ],
+    "activities": [
+      "clase de salsa"
+    ],
+    "contact": "@studiolatindance",
+    "confidence": "high",
+    "doubts": [],
+    "id": "salsa-intermedia-31-oct",
+    "account": "studiolatindance",
+    "media": [
+      {
+        "post_id": "18129170569836055",
+        "permalink": "https://www.instagram.com/p/De-yNVxlq69/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-27T02:28:10+0000",
+        "flyer": "archive/flyers/18129170569836055-1.webp",
+        "caption": "CONCURSO DE DISFRACES Y MUCHAS CLASES GRATIS 🎃 Prográmate este 31 de octubre y disfruta de nuestras clases en cada sede TOTALMENTE GRATIS, trae a tu amigo, tu familia o quien tú quieras y si vienen disfrazados podrán participar por grandes descuentos para que no dejes de bailar 💃 \n\nDale like, comenta y comparte 😎 \n\nTe dejamos las clases y el horario de cada sede ❤️\n\n📍 SEDE FONTIBÓN\n\n9:00 a. m. – Yoga\nProfesora: Adriana Hormaza\n\n10:00 a. m. – Bachata Básica\nProfesor: Álvaro Vela\n\n10:00 a. m. – Bachata Intermedia\nProfesor: Cristian Pantoja\n\n11:00 a. m. – Salsa Básica\nProfesor: Álvaro Vela\n\n11:00 a. m. – Salsa Intermedia\nProfesor: Juan Ma Quintero\n\n📍 SEDE NORTE\n\n6:00 p. m. – Salsa Básica\nProfesor: Álvaro Vela\n\n6:00 p. m. – Salsa Intermedia\nProfesor: Juan Ma Quintero\n\n7:30 p. m. – Bachata Básica\nProfesora: Natalia Rey\n\n7:30 p. m. – Bachata Intermedia\nProfesor: Cristian Pantoja\n\nLOS ESPERAMOS 🔥🎃",
+        "preview": null,
+        "slides": 3
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Semana Ryan: Reggaeton con Lu Guerrero",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "urbano"
+    ],
+    "organizer": "Bureo Dance Studio",
+    "venue": "Bureo Dance Studio Sede 127",
+    "address": null,
+    "area": null,
+    "date": "2026-10-31",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "12:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Clases individuales 2x1",
+        "amount_cop": 50000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Lu Guerrero"
+    ],
+    "activities": [
+      "clase de reggaeton"
+    ],
+    "contact": "@bureodancestudio",
+    "confidence": "high",
+    "doubts": [],
+    "id": "semana-ryan-reggaeton-con-lu-guerrero-31-oct",
+    "account": "bureodancestudio",
+    "media": [
+      {
+        "post_id": "18109115036209896",
+        "permalink": "https://www.instagram.com/p/De-L6a-krDg/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-26T20:53:32+0000",
+        "flyer": "archive/flyers/18109115036209896-6.webp",
+        "caption": "🎃❤️‍🔥 SEMANA AWOOOWEEN - RYAN CASTRO 👹🔥\n\nUna semana para perrear y romperla en Bureo. Del lunes 16 al sábado 31 de octubre, ¡la pista es nuestra! Y recuerda: 2x1 en clases individuales por $50.000, o reserva con tu paquete de clases! \n\nEtiqueta a tu partner y prepárense para el perreo. 👀🔥\n\nEstaremos activos en todas nuestras sedes ✨",
+        "preview": null,
+        "slides": 8
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Semana Ryan: Reggaeton con Mutante",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "urbano"
+    ],
+    "organizer": "Bureo Dance Studio",
+    "venue": "Bureo Dance Studio Sede 109",
+    "address": null,
+    "area": null,
+    "date": "2026-10-31",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "13:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Clases individuales 2x1",
+        "amount_cop": 50000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Mutante"
+    ],
+    "activities": [
+      "clase de reggaeton"
+    ],
+    "contact": "@bureodancestudio",
+    "confidence": "high",
+    "doubts": [],
+    "id": "semana-ryan-reggaeton-con-mutante-31-oct",
+    "account": "bureodancestudio",
+    "media": [
+      {
+        "post_id": "18109115036209896",
+        "permalink": "https://www.instagram.com/p/De-L6a-krDg/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-26T20:53:32+0000",
+        "flyer": "archive/flyers/18109115036209896-6.webp",
+        "caption": "🎃❤️‍🔥 SEMANA AWOOOWEEN - RYAN CASTRO 👹🔥\n\nUna semana para perrear y romperla en Bureo. Del lunes 16 al sábado 31 de octubre, ¡la pista es nuestra! Y recuerda: 2x1 en clases individuales por $50.000, o reserva con tu paquete de clases! \n\nEtiqueta a tu partner y prepárense para el perreo. 👀🔥\n\nEstaremos activos en todas nuestras sedes ✨",
+        "preview": null,
+        "slides": 8
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Tardeo Salsero",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Bulevar Salsa Bar",
+    "venue": "Bulevar Rooftop",
+    "address": "Carrera 13 # 82 - 37",
+    "area": "Zona T",
+    "date": "2026-10-31",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "13:00",
+    "end_time": "18:00",
+    "prices": [],
+    "artists": [],
+    "activities": [],
+    "contact": "3124245746",
+    "confidence": "high",
+    "doubts": [
+      "sin precio"
+    ],
+    "id": "tardeo-salsero-31-oct",
+    "account": "bulevarsalsabar",
+    "media": [
+      {
+        "post_id": "18120854485948258",
+        "permalink": "https://www.instagram.com/reel/DfFfjnbAlEv/",
+        "media_type": "VIDEO",
+        "published": "2026-10-29T17:02:11+0000",
+        "flyer": "archive/flyers/18120854485948258-0.webp",
+        "caption": "Próximo Tardeo de Bulevar 🌇😎🍹\n\nSábado 31 Octubre \n⏰Desde la 1 PM hasta las 6 PM\nBULEVAR ROOFTOP\n📍Carrera 13 # 82 - 37 ( Zona T )\n\nÚltimas Entradas\n📲312 424 5746",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18177526777443153",
+        "permalink": "https://www.instagram.com/reel/DekA5TlglMX/",
+        "media_type": "VIDEO",
+        "published": "2026-10-16T16:58:11+0000",
+        "flyer": "archive/flyers/18177526777443153-0.webp",
+        "caption": "Próximo Tardeo De Bulevar 🎃👻💀 \n\nSábado 31 Octubre \nDesde la 1PM hasta las 6PM\nBULEVAR ROOFTOP\n📍Carrera 13 # 82 - 37",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "La fiesta de Halloween que estabas esperando",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "otro"
+    ],
+    "organizer": "@elratonsalsaclub",
+    "venue": "El Ratón Salsa Club",
+    "address": "Cra 14A # 82-14",
+    "area": "Zona T",
+    "date": "2026-10-31",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "15:00",
+    "end_time": "03:00",
+    "prices": [
+      {
+        "label": "Hasta el 23 Oct",
+        "amount_cop": 50000,
+        "condition": "hasta el 23 de octubre"
+      },
+      {
+        "label": "Del 24 al 30 Oct",
+        "amount_cop": 70000,
+        "condition": "del 24 al 30 de octubre"
+      },
+      {
+        "label": "En puerta (31 Oct)",
+        "amount_cop": 90000,
+        "condition": null
+      }
+    ],
+    "artists": [],
+    "activities": [
+      "lo mejor de la salsa en vivo",
+      "happy hour",
+      "premios en consumo al mejor disfraz"
+    ],
+    "contact": "@elratonsalsaclub",
+    "confidence": "high",
+    "doubts": [
+      "sin precio"
+    ],
+    "id": "la-fiesta-de-halloween-que-estabas-esperando-31-oct",
+    "account": "elratonsalsaclub",
+    "media": [
+      {
+        "post_id": "18382835053236107",
+        "permalink": "https://www.instagram.com/reel/DfAz7xehlYN/",
+        "media_type": "VIDEO",
+        "published": "2026-10-27T21:28:32+0000",
+        "flyer": "archive/flyers/18382835053236107-0.webp",
+        "caption": "🌇AFTERNOON HALLOWEEN PARTY👻 +25: ¡LA FIESTA SE PRENDE! 🪩🔥\n\nDISFRAZ OPCIONAL pero con premio al mejor look 🏆\n\n📍 Tres ambientes: salsa, rock house y world music\n\n🌇 Tardeo de 3:00 a 6:00 p. m. y fiesta toda la noche 🌙🎶\n\n📲 Etiqueta a tu combo y prepárense para bailar. 🥂🖤\n\n📍 Cra. 14A #82-14\n📲 WhatsApp: 312 844 7099 / 312 833 3069/ 3206356047\n\n#HalloweenParty #Halloween25Plus #Tardeo\n#Afternoon SalsaRockCrossover",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "17987552085087938",
+        "permalink": "https://www.instagram.com/reel/DemyU6KyXdY/",
+        "media_type": "VIDEO",
+        "published": "2026-10-17T18:47:50+0000",
+        "flyer": "archive/flyers/17987552085087938-0.webp",
+        "caption": "Un edificio, tres pisos y una sola noche para vivir la fiesta de Halloween más grande de la Zona T. \n\n​• El Ratón: Salsa en vivo y la mejor vista en la terraza.\n• El Gato: House y sonido 90s.\n• Orno: Crossover noventero para cantar y bailar. \n\n​🔥 Happy Hour en todos los tragos de 3 a 6 PM + Premios en consumo al mejor disfraz (disfrazarte es opcional). \n\n​🎟️ Boletería:\n​Hasta el 23 Oct: $50k \n​Del 24 al 30 Oct: $70k \n​En puerta (31 Oct): $90k \n\n​Sábado 31 OCT | Desde las 3:00 PM\n📍 Cra. 14A # 82-14 \n\n​Asegura tus entradas al precio preventa escribiéndonos directo al link de la bio. ⚡\n\n​#elgatobogota #90sclub #90slovers #RumbaBogotá #zonat",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18191728312410541",
+        "permalink": "https://www.instagram.com/reel/DeiDhU0R6q5/",
+        "media_type": "VIDEO",
+        "published": "2026-10-15T22:50:13+0000",
+        "flyer": "archive/flyers/18191728312410541-0.webp",
+        "caption": "¿Aún sin plan para el 31? 🎃\n\nVen a vivir la mejor fiesta de Halloween de la ciudad en un solo :\n\n​• Orno Cantina: Crossover noventero con todo lo que cantabas y bailabas ( 1er piso)\n• El Gato: House y rock alternativo de los 90's 🐈‍⬛ (2do piso)\n• El Ratón Salsa Club: Salsa en vivo, orquesta y fiesta en la terraza 🐭 ( 3er piso)\n\n​🔥 Happy Hour (3:00 PM a 6:00 PM) + Concurso al Mejor Disfraz con premios. \n\n⛔️ NO ES OBLIGATORIO EL DISFRAZ ⛔️\n\n​Sábado 31 OCT | Desde las 3:00 PM\n📍 Cra. 14A # 82-14, Zona T \n\n​🎟️ Asegura tus entradas antes de que se agoten. Ve al link de nuestra bio o escríbenos directamente para comprar tu boleta. \n\n​#halloween # fiestahalloween  #afternoon #rumba #RumbaBogotá #zonat",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18157825405525306",
+        "permalink": "https://www.instagram.com/reel/Dd4RibnRExW/",
+        "media_type": "VIDEO",
+        "published": "2026-09-29T17:16:16+0000",
+        "flyer": "archive/flyers/18157825405525306-0.webp",
+        "caption": "🎃 La fiesta de Halloween que estabas esperando 🎃 \n\nDe 3pm a 3am este 31 de Octubre, un solo edificio, 3 pisos y 3 experiencias imperdibles en un solo lugar:\n\n🐭 El Ratón Salsa Club: Lo mejor de la salsa en vivo.\n🐈‍⬛ El Gato 90’s Club: La nostalgia pura y los hits de los 90s.\n🎤 Orno Cantina: Crossover noventero para cantar y celebrar a otro nivel. \n\n⚡ ¡OJO! La preventa ya está activa y la boletería vuela:\n\n🎟️ Hasta el 15 de Octubre: $50.000\n🎟️ Del 16 al 30 de Octubre: $70.000\n🚪 Día del evento (31 de Oct): $90.000 en puerta \n\n💥 Bonus exclusivo:\n🍹 Happy Hour de 3:00 PM a 6:00 PM en todos los tragos.\n🎭 Premios en consumo al mejor disfraz (no es obligatorio ir disfrazado)\n \n📅 ¿Cuándo? 31 de Octubre\n📍 ¿Dónde? Cra 14A # 82-14\n \n👉 Asegura tu entrada al mejor precio antes de que se agoten. \n\n¡Haz clic en el Link de nuestra Bio y compra tu Boleta hoy mismo! 🎟️📲 \n\n#HalloweenParty #Afternoon #ElRatonSalsaClub #ElGato90s #OrnoCantina",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Tardeo Latino, Tarde de Bailoween",
+    "event_type": "social",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "bachata",
+      "merengue",
+      "urbano"
+    ],
+    "organizer": "Bogotá Dance Club",
+    "venue": "Bogotá Dance Club",
+    "address": "Calle 25F #36-15",
+    "area": null,
+    "date": "2026-10-31",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "15:00",
+    "end_time": "22:00",
+    "prices": [
+      {
+        "label": "1ra Etapa",
+        "amount_cop": 25000,
+        "condition": null
+      },
+      {
+        "label": "2da Etapa",
+        "amount_cop": 30000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Michi Gyal"
+    ],
+    "activities": [
+      "clase de baile",
+      "fiesta",
+      "concurso de disfraces"
+    ],
+    "contact": "3114964964",
+    "confidence": "high",
+    "doubts": [
+      "sin precio específico",
+      "sin hora de inicio"
+    ],
+    "id": "tardeo-latino-tarde-de-bailoween-31-oct",
+    "account": "bogotadanceclub",
+    "media": [
+      {
+        "post_id": "18102242303666042",
+        "permalink": "https://www.instagram.com/p/DfFk6lxDr3m/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-29T17:46:41+0000",
+        "flyer": "archive/flyers/18102242303666042-2.webp",
+        "caption": "En Halloween muchas fiestas pero pocas que realmente te entreguen las 3B: Buenos bonitos y bailables, la nueva seleccion de germanbaila para el que se quiere mover por Bogotá.\nViernes: salsaculto botanicohostel Sábado y Domigno:\nbogotadanceclub \nDomigno en familia: elgocepagano \n\nNos vemos en la pista 🕺",
+        "preview": null,
+        "slides": 7
+      },
+      {
+        "post_id": "18120053069064798",
+        "permalink": "https://www.instagram.com/p/DexnoB9ucuF/",
+        "media_type": "IMAGE",
+        "published": "2026-10-21T23:53:11+0000",
+        "flyer": "archive/flyers/18120053069064798-0.webp",
+        "caption": "Este 31 de octubre, las criaturas del más allá salen de sus tumbas, porque hay una fiesta que ni la muerte se quiere perder 💀🔥 \n\nY ojo, porque tu disfraz podría hacerte salir de la fiesta con los bolsillos más llenos… 💸🏆 \n¡Tendremos premio en efectivo para el mejor disfraz! \n\nAdemás nuestra DJ invitada es La Reina del Perreo michigyal.dj 💿 que va a poner a arder la pista 😈\n\n📢 Comunidad bailadora de 18 a 45 años ✨\n🗓️ 31 de octubre | 🕒 3 PM a 10 PM\n📍 Calle 25F #36-15 - Bogotá Dance Club\n\n💃 Clase de baile prefiesta (para calentar motores)\n\n💵 Cover 1.ª etapa: $25.000\n💸 Cover 2.ª etapa: $30.000\n💰 Cover en puerta: ???\n(Incluye clase de baile + 1 bebida)\n\nEn este BAILOWEEEN ni los muertos se quedan sentados 🔥\n🎃 Desempolva tu mejor disfraz, saca los pasos prohibidos y prepárate porque nos vamos de rumba hasta el más allá 🪩✨\n\n#halloween #halloweenbogotá #fiestadehalloween🎃 #planesenbogotá",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18064359695716768",
+        "permalink": "https://www.instagram.com/reel/DfGePICOpIU/",
+        "media_type": "VIDEO",
+        "published": "2026-10-30T02:09:13+0000",
+        "flyer": "archive/flyers/18064359695716768-0.webp",
+        "caption": "Mándale este video a tu amigo el que siempre saca excusas para salir 👻🎃 \n\nNo se pueden perder nuestra fiesta de BAILOWEEN ✨ este sábado 31 de octubre desde las 3PM 🔥\n\nComenta este video si quieres más información 👇🏻\n\n#restricciónvehicular #motos #planesenbogotá #halloween #halloweenbogotá",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18129032911858808",
+        "permalink": "https://www.instagram.com/reel/DfBNlsHOf4B/",
+        "media_type": "VIDEO",
+        "published": "2026-10-28T01:10:09+0000",
+        "flyer": "archive/flyers/18129032911858808-0.webp",
+        "caption": "Abrimos 2da etapa de pre venta porque la primera está agotada 🔥para nuestra fiesta de BAILOWEEN este 31 de octubre 👻\n\nVamos a tener show de baile, clase pre fiesta, concurso al mejor disfraz y rumba traída desde el inframundo 💀🪩\n\nNo te quedes sin tu cupo, comenta este video y te enviamos toda la info 🎃👇🏻\n\n#baile #planesenbogotá #halloween #halloweenbogotá #salsa",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18166871767470506",
+        "permalink": "https://www.instagram.com/reel/De-fZYHu-8q/",
+        "media_type": "VIDEO",
+        "published": "2026-10-26T23:45:28+0000",
+        "flyer": "archive/flyers/18166871767470506-0.webp",
+        "caption": "Este 31 de octubre, las criaturas del más allá salen de sus tumbas, porque hay una fiesta que ni la muerte se quiere perder 💀🔥 \n\nY ojo, porque tu disfraz podría hacerte salir de la fiesta con los bolsillos más llenos… 💸🏆 \n¡Tendremos premio en efectivo para el mejor disfraz! \n\nAdemás nuestra DJ invitada es Michi Gyal: La Reina del Perreo 💿 que va a poner a arder la pista 😈\n\n📢 Comunidad bailadora de 18 a 45 años ✨\n🗓️ 31 de octubre | 🕒 3 PM a 10 PM\n📍 Calle 25F #36-15 - Bogotá Dance Club\n\n💃 Clase de baile prefiesta (para calentar motores)\n\n💵 Cover 1.ª etapa: $25.000\n💸 Cover 2.ª etapa: $30.000\n💰 Cover en puerta: ???\n(Incluye clase de baile + 1 bebida)\n\nEn este BAILOWEEEN ni los muertos se quedan sentados 🔥\n🎃 Desempolva tu mejor disfraz, saca los pasos prohibidos y prepárate porque nos vamos de rumba hasta el más allá 🪩✨\n\n#halloween #halloweenbogotá #planesenbogotá #quehacerenbogotá",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18125128118296355",
+        "permalink": "https://www.instagram.com/reel/De8HeTKuM3p/",
+        "media_type": "VIDEO",
+        "published": "2026-10-26T01:40:17+0000",
+        "flyer": "archive/flyers/18125128118296355-0.webp",
+        "caption": "Ya está abierta la 1RA ETAPA DE PREVENTA 🔥 de nuestra fiesta de Halloween este sábado 31 de octubre 🎃👻\n\n💀 Este BAILOWEEN ni los muertos se quedan quietos y tu disfraz podría hacerte ganar 💸🏆 ¡Premio en efectivo para el mejor! Además, llega Michi Gyal, la Reina del Perreo 💿😈\n\n📢 Comunidad bailadora de 18 a 45 años ✨\n🗓️ 31 de octubre | 🕒 3 PM a 10 PM\n📍 Calle 25F #36-15 - Bogotá Dance Club\n\n💃 Clase de baile prefiesta + 1 bebida\n💵 1.ª etapa: $25.000 | 2.ª etapa: $30.000\n\n🎃 ¡Asegura tu entrada en preventa, desempolva tu disfraz y prepárate para una rumba de miedo! 🔥🪩\n\n#halloweenbogotá #halloween #planesenbogotá #octubrebogota",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Gran Rumba de Halloween / Alex Rebambarambá",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Salsa Camará",
+    "venue": "Salsa Camará",
+    "address": "Carrera 11 #70A - 22",
+    "area": null,
+    "date": "2026-10-31",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "16:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Aporte cultural",
+        "amount_cop": 20000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Alex Rebambarambá"
+    ],
+    "activities": [
+      "fiesta de disfraces",
+      "música en vivo"
+    ],
+    "contact": "WhatsApp 313 830 8844",
+    "confidence": "high",
+    "doubts": [
+      "varios eventos en una publicación, leída por un modelo ligero: confirma horas y precios"
+    ],
+    "id": "gran-rumba-de-halloween-alex-rebambaramba-31-oct",
+    "account": "salsacamaraoficial",
+    "media": [
+      {
+        "post_id": "18133512238745603",
+        "permalink": "https://www.instagram.com/p/DfLbpkYFb9E/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-11-01T00:21:10+0000",
+        "flyer": "archive/flyers/18133512238745603-0.webp",
+        "caption": "Ven con tu mejor disfraz y participa en 3 increíbles premios.\n\nTe esperamos en nuestra gran fiesta de disfraces el sábado 31\n\n⏳ Desde las 4 PM\n📍 Carrera 11 #70A-22\n📲 Reserva por WhatsApp: 313 830 8844",
+        "preview": null,
+        "slides": 8
+      },
+      {
+        "post_id": "18136692793633800",
+        "permalink": "https://www.instagram.com/p/De-cwVIland/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-26T23:20:42+0000",
+        "flyer": "archive/flyers/18136692793633800-2.webp",
+        "caption": "Conoce nuestro repertorio salsero de este fin de semana de terror salsero\n📆 Jueves 29de Octubre\n🎺 Zafra Son\n🎟️ Aporte cultural: 15K\n\n📆 Sábado de 31 de Octubre\n🎺 Alex Rebambarambá\n🎟️ Aporte cultural: 20K\n\n⏳ Desde las 4 PM\n📍 Carrera 11 #70A-22\n📲 Reserva por WhatsApp: 313 830 8844",
+        "preview": null,
+        "slides": 4
+      },
+      {
+        "post_id": "18642227152042717",
+        "permalink": "https://www.instagram.com/reel/DfDjbfDxSs1/",
+        "media_type": "VIDEO",
+        "published": "2026-10-28T22:55:27+0000",
+        "flyer": "archive/flyers/18642227152042717-0.webp",
+        "caption": "Un tema de terror que disfrutarás bailar este Halloween en nuestra pista.\n\n¡Te esperamos!🔥🔥\n\n⏳ Desde las 4 PM\n📍 Carrera 11 #70A-22\n📲 Reserva por WhatsApp: 313 830 8844",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Halloween Social",
+    "event_type": "social",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "bachata"
+    ],
+    "organizer": "d'Living",
+    "venue": "Torre de las Américas",
+    "address": "Cll 25 #27B-83",
+    "area": null,
+    "date": "2026-10-31",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "16:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Preventa",
+        "amount_cop": 15000,
+        "condition": null
+      },
+      {
+        "label": "Taquilla",
+        "amount_cop": 20000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "camilo_barretto",
+      "frank.de.latorre"
+    ],
+    "activities": [
+      "clases abiertas",
+      "concurso de disfraces"
+    ],
+    "contact": "@dlivingstudio",
+    "confidence": "high",
+    "doubts": [
+      "sin precio",
+      "sin hora de inicio"
+    ],
+    "id": "halloween-social-31-oct",
+    "account": "dlivingstudio",
+    "media": [
+      {
+        "post_id": "18119702666117750",
+        "permalink": "https://www.instagram.com/p/DfIp54qPByL/",
+        "media_type": "IMAGE",
+        "published": "2026-10-30T22:29:00+0000",
+        "flyer": "archive/flyers/18119702666117750-0.webp",
+        "caption": "¡ÚLTIMO DÍA DE PREVENTA!\n\nNos vemos mañana 🫵🏻",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "17904095547356280",
+        "permalink": "https://www.instagram.com/p/DeFXmqxPo-A/",
+        "media_type": "IMAGE",
+        "published": "2026-10-04T19:22:29+0000",
+        "flyer": "archive/flyers/17904095547356280-0.webp",
+        "caption": "🎃 Este Halloween, es en d’Living 👻\n\nPrepárate para nuestro social de Halloween: una noche llena de música, baile y sorpresas, con camilo_barretto y frank.de.latorre poniendo el ambiente para que no pares de bailar. 🕺🏻💃🏻\n\nY porque en D’Living nos gusta que el baile también sea una experiencia, tendremos clases abiertas incluidas con tu entrada 😏 para aprender, compartir y llegar al social con toda la actitud. 🔥\n\nAdemás, 👻 CONCURSO DE DISFRACES\nPrepara tu mejor personaje porque tendremos varios premios para los mejores 🎭🏆\n\n📅 31 de octubre\n🕘 9:00 p. m.\n📍 Cll 25 #27B-83 — Torre de las Américas\n🎟️ Preventa $15K | Taquilla $20K\n\n¿Ya tienes tu disfraz? Porque nosotros ya tenemos la fiesta. 🧟‍♀️🎃",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18375670156215988",
+        "permalink": "https://www.instagram.com/reel/DfLShfIvbfl/",
+        "media_type": "VIDEO",
+        "published": "2026-10-31T23:03:04+0000",
+        "flyer": "archive/flyers/18375670156215988-0.webp",
+        "caption": "Ya estamos listos! Solo faltas tú 🤩🤩",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "17890852734619311",
+        "permalink": "https://www.instagram.com/reel/DfGONHavpUE/",
+        "media_type": "VIDEO",
+        "published": "2026-10-30T00:02:18+0000",
+        "flyer": "archive/flyers/17890852734619311-0.webp",
+        "caption": "¿Cansado de buscar un buen plan y terminar haciendo lo mismo de siempre?\n¡Pues deje de buscar, que aquí tenemos el parche! 😎🔥\n\nEste 31 de octubre en d’Living tenemos EL PLAN:\n\n🎧 DJ camilo_barretto y DJ frank.de.latorre estarán poniendo la música para que no pares de bailar.\n✨ Con tu entrada disfruta de nuestras clases de salsa y bachata, en un salón para nivel inicial y en el otro nivel avanzando con davidruizdancer y armenta.julian29 \n🎃 Tendremos sorpresas, concurso de disfraces con premios y muchas ganas de bailar.\n💃 Puedes venir disfrazado, sin disfraz, con tus amigos, con tu pareja o incluso animarte a venir solo. ¡Aquí siempre hay espacio para bailar!\n\nY ojo, que todavía puedes aprovechar la PREVENTA a $15.000. Después, en puerta, estará a $20.000.\n\n📅 31 de octubre\n🕘 9:00 p. m.\n📍 Calle 25 #27B-83, Torre de las Américas.\n\n¡Ven a vivirlo con nosotros!\nEste Halloween, el susto sería perderte la fiesta. 👻",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18098264585424678",
+        "permalink": "https://www.instagram.com/reel/DfD0ud8Pr0N/",
+        "media_type": "VIDEO",
+        "published": "2026-10-29T01:27:06+0000",
+        "flyer": "archive/flyers/18098264585424678-0.webp",
+        "caption": "👀 ¿Todavía estás pensando si venir o no? ¡NO SEAS RIDÍCULA, ANDREA! 😭🔥\n\nLa fecha se acerca y nosotros tenemos todo listo para una noche de mucho baile, disfraces, DJs invitados y sorpresas que no te vas a querer perder. 👻🪩\n\n🕸️ ¿Vienes disfrazado o sin disfraz? ¡No importa! Lo importante es que vengas con ganas de bailar y pasarla brutal. 🖤\n\n🚨 ¡Aprovecha la PREVENTA por $15.000 antes de que se acabe! En puerta estará a $20.000.\n\n📅 31 de octubre\n⏰ 9:00 p. m.\n📍 Calle 25 #27B-83, Torre de las Américas",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18288798955295340",
+        "permalink": "https://www.instagram.com/reel/DfAPo1oPnUI/",
+        "media_type": "VIDEO",
+        "published": "2026-10-27T16:06:07+0000",
+        "flyer": "archive/flyers/18288798955295340-0.webp",
+        "caption": "🎃👻 En d’Living ya estamos preparando todo para Halloween… ¿y ustedes? 😂\n\nEste 31 de octubre tenemos una cita en d’Living 🕸️🔥\n\n🧛🏻‍♀️ Disfraces, baile, DJs invitados y muchas sorpresas.\n🎟️ Preventa: $15.000 | Puerta: $20.000\n🕘 Desde las 9:00 p. m.\n📍 Calle 25 #27B-83, Torre de las Américas.\n\n¡Vayan alistando ese disfraz que nos vemos en la pista! 🪩💃🏻",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18118286756007245",
+        "permalink": "https://www.instagram.com/reel/Dew2gzlv5WW/",
+        "media_type": "VIDEO",
+        "published": "2026-10-21T16:37:31+0000",
+        "flyer": "archive/flyers/18118286756007245-0.webp",
+        "caption": "👻🎃 Hay cosas que sí dan miedo… como pasar la vida sin bailar, perderse una clase o quedarse con las ganas de aprender ese paso 😱💃🏻\n\n¡Que el miedo no te paralice, que te ponga a bailar! 🔥\nEn d’Living siempre hay un ritmo esperándote ❤️‍🔥\n\nY recuerda… este 31 de octubre tenemos fiesta de Halloween. 👀🎃 ¿Te lo vas a perder?",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "17963777985234544",
+        "permalink": "https://www.instagram.com/reel/DeqD9bQvqvw/",
+        "media_type": "VIDEO",
+        "published": "2026-10-19T01:27:42+0000",
+        "flyer": "archive/flyers/17963777985234544-0.webp",
+        "caption": "POV: te contrataron para promocionar Halloween y te lo tomaste demasiado en serio 😭🤸🏽‍♂️🍑\n\nJAJAJA, y hablando del tema… 👀🎃\n\nEste 31 DE OCTUBRE tenemos una cita en dlivingstudio 🪩🔥\n\n🎧 DJs invitados\n👻 Sorpresas\n💃 Mucho baile y cero ganas de irse temprano.\n\n¿Ya tienes tu disfraz listo? 💀👇\nAPROVECHA LA PREVENTA (15k) 🤯",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18096949412401891",
+        "permalink": "https://www.instagram.com/reel/DeiPHURvkDM/",
+        "media_type": "VIDEO",
+        "published": "2026-10-16T00:23:57+0000",
+        "flyer": "archive/flyers/18096949412401891-0.webp",
+        "caption": "💃🏽🚨 Si hay que revolear las patas, ¡se revuelan!\n\nY si es en Halloween, mejor todavía. 🎃👻\n\nEste 31 de octubre tenemos una cita en d’Living para bailar, disfrutar y pasar una noche de locura. 🔥\n\n¿Ya tienes tu entrada? Aprovecha la preventa 👀👇🏽",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "17879468097554912",
+        "permalink": "https://www.instagram.com/reel/DeVLiDLP40l/",
+        "media_type": "VIDEO",
+        "published": "2026-10-10T22:42:48+0000",
+        "flyer": "archive/flyers/17879468097554912-0.webp",
+        "caption": "Hay noches para salir y noches que prometen convertirse en leyenda 👻 Este 31 de octubre, nos vemos en dlivingstudio ¿Estás listo? 🎃",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Rumba que da miedo",
+    "event_type": "concert",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Tributo Salsa y Jazz",
+    "venue": "Tributo Salsa y Jazz",
+    "address": "Av. Boyacá #64c - 97",
+    "area": "Zona 6",
+    "date": "2026-10-31",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "18:00",
+    "end_time": null,
+    "prices": [],
+    "artists": [
+      "Tributo Orquesta"
+    ],
+    "activities": [
+      "rumba",
+      "orquesta en vivo",
+      "fiesta de Halloween"
+    ],
+    "contact": "WhatsApp 310 5714 824",
+    "confidence": "high",
+    "doubts": [
+      "sin precio de entrada"
+    ],
+    "id": "rumba-que-da-miedo-31-oct",
+    "account": "tributo.salsayjazz",
+    "media": [
+      {
+        "post_id": "18132893572746661",
+        "permalink": "https://www.instagram.com/p/DfFLz7eoU9E/",
+        "media_type": "IMAGE",
+        "published": "2026-10-29T14:07:19+0000",
+        "flyer": "archive/flyers/18132893572746661-0.webp",
+        "caption": "¡PREPÁRATE PARA UNA RUMBA QUE DA MIEDO! 🎃💀💃🕺🔥 \n\nPorque la mejor fiesta de Halloween se vive en tu casa: ¡Tributo Salsa y Jazz! Este sábado 31 de octubre, alísta tu mejor disfraz y ven a disfrutar de una noche espeluznantemente sabrosa. \n\nSaca tus mejores pasos, comparte unos buenos tragos con tus amigos y déjate llevar por el poder y la sabrosura de Tributo Orquesta en vivo. \n\n¡Pura candela para encender la pista de ultratumba! 🥂🎺🔥 \n\n📍 Lugar: Av. Boyacá #64c - 97 (Zona 6) \n⏰ Apertura: 6:00 PM | Orquesta en vivo: 10:00 PM \n📲 Reservas: 310 5714 824 \n\n¡Asegura tu mesa antes de que se llene! \n\nRESERVA, arma tu parche con el mejor disfraz y nos vemos este sábado para gozar sin sustos. 👇✨https://wa.me/573105714824",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "Salsa Básica",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Studio Latin Dance",
+    "venue": "Studio Latin Dance Sede Norte",
+    "address": null,
+    "area": "Norte",
+    "date": "2026-10-31",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "18:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Entrada",
+        "amount_cop": 0,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Álvaro Vela"
+    ],
+    "activities": [
+      "clase de salsa"
+    ],
+    "contact": "@studiolatindance",
+    "confidence": "high",
+    "doubts": [],
+    "id": "salsa-basica-31-oct-2",
+    "account": "studiolatindance",
+    "media": [
+      {
+        "post_id": "18129170569836055",
+        "permalink": "https://www.instagram.com/p/De-yNVxlq69/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-27T02:28:10+0000",
+        "flyer": "archive/flyers/18129170569836055-1.webp",
+        "caption": "CONCURSO DE DISFRACES Y MUCHAS CLASES GRATIS 🎃 Prográmate este 31 de octubre y disfruta de nuestras clases en cada sede TOTALMENTE GRATIS, trae a tu amigo, tu familia o quien tú quieras y si vienen disfrazados podrán participar por grandes descuentos para que no dejes de bailar 💃 \n\nDale like, comenta y comparte 😎 \n\nTe dejamos las clases y el horario de cada sede ❤️\n\n📍 SEDE FONTIBÓN\n\n9:00 a. m. – Yoga\nProfesora: Adriana Hormaza\n\n10:00 a. m. – Bachata Básica\nProfesor: Álvaro Vela\n\n10:00 a. m. – Bachata Intermedia\nProfesor: Cristian Pantoja\n\n11:00 a. m. – Salsa Básica\nProfesor: Álvaro Vela\n\n11:00 a. m. – Salsa Intermedia\nProfesor: Juan Ma Quintero\n\n📍 SEDE NORTE\n\n6:00 p. m. – Salsa Básica\nProfesor: Álvaro Vela\n\n6:00 p. m. – Salsa Intermedia\nProfesor: Juan Ma Quintero\n\n7:30 p. m. – Bachata Básica\nProfesora: Natalia Rey\n\n7:30 p. m. – Bachata Intermedia\nProfesor: Cristian Pantoja\n\nLOS ESPERAMOS 🔥🎃",
+        "preview": null,
+        "slides": 3
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Salsa Intermedia",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Studio Latin Dance",
+    "venue": "Studio Latin Dance Sede Norte",
+    "address": null,
+    "area": "Norte",
+    "date": "2026-10-31",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "18:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Entrada",
+        "amount_cop": 0,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Juan Ma Quintero"
+    ],
+    "activities": [
+      "clase de salsa"
+    ],
+    "contact": "@studiolatindance",
+    "confidence": "high",
+    "doubts": [],
+    "id": "salsa-intermedia-31-oct-2",
+    "account": "studiolatindance",
+    "media": [
+      {
+        "post_id": "18129170569836055",
+        "permalink": "https://www.instagram.com/p/De-yNVxlq69/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-27T02:28:10+0000",
+        "flyer": "archive/flyers/18129170569836055-1.webp",
+        "caption": "CONCURSO DE DISFRACES Y MUCHAS CLASES GRATIS 🎃 Prográmate este 31 de octubre y disfruta de nuestras clases en cada sede TOTALMENTE GRATIS, trae a tu amigo, tu familia o quien tú quieras y si vienen disfrazados podrán participar por grandes descuentos para que no dejes de bailar 💃 \n\nDale like, comenta y comparte 😎 \n\nTe dejamos las clases y el horario de cada sede ❤️\n\n📍 SEDE FONTIBÓN\n\n9:00 a. m. – Yoga\nProfesora: Adriana Hormaza\n\n10:00 a. m. – Bachata Básica\nProfesor: Álvaro Vela\n\n10:00 a. m. – Bachata Intermedia\nProfesor: Cristian Pantoja\n\n11:00 a. m. – Salsa Básica\nProfesor: Álvaro Vela\n\n11:00 a. m. – Salsa Intermedia\nProfesor: Juan Ma Quintero\n\n📍 SEDE NORTE\n\n6:00 p. m. – Salsa Básica\nProfesor: Álvaro Vela\n\n6:00 p. m. – Salsa Intermedia\nProfesor: Juan Ma Quintero\n\n7:30 p. m. – Bachata Básica\nProfesora: Natalia Rey\n\n7:30 p. m. – Bachata Intermedia\nProfesor: Cristian Pantoja\n\nLOS ESPERAMOS 🔥🎃",
+        "preview": null,
+        "slides": 3
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Bachata Básica",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "bachata"
+    ],
+    "organizer": "Studio Latin Dance",
+    "venue": "Studio Latin Dance Sede Norte",
+    "address": null,
+    "area": "Norte",
+    "date": "2026-10-31",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "19:30",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Entrada",
+        "amount_cop": 0,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Natalia Rey"
+    ],
+    "activities": [
+      "clase de bachata"
+    ],
+    "contact": "@studiolatindance",
+    "confidence": "high",
+    "doubts": [],
+    "id": "bachata-basica-31-oct-2",
+    "account": "studiolatindance",
+    "media": [
+      {
+        "post_id": "18129170569836055",
+        "permalink": "https://www.instagram.com/p/De-yNVxlq69/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-27T02:28:10+0000",
+        "flyer": "archive/flyers/18129170569836055-1.webp",
+        "caption": "CONCURSO DE DISFRACES Y MUCHAS CLASES GRATIS 🎃 Prográmate este 31 de octubre y disfruta de nuestras clases en cada sede TOTALMENTE GRATIS, trae a tu amigo, tu familia o quien tú quieras y si vienen disfrazados podrán participar por grandes descuentos para que no dejes de bailar 💃 \n\nDale like, comenta y comparte 😎 \n\nTe dejamos las clases y el horario de cada sede ❤️\n\n📍 SEDE FONTIBÓN\n\n9:00 a. m. – Yoga\nProfesora: Adriana Hormaza\n\n10:00 a. m. – Bachata Básica\nProfesor: Álvaro Vela\n\n10:00 a. m. – Bachata Intermedia\nProfesor: Cristian Pantoja\n\n11:00 a. m. – Salsa Básica\nProfesor: Álvaro Vela\n\n11:00 a. m. – Salsa Intermedia\nProfesor: Juan Ma Quintero\n\n📍 SEDE NORTE\n\n6:00 p. m. – Salsa Básica\nProfesor: Álvaro Vela\n\n6:00 p. m. – Salsa Intermedia\nProfesor: Juan Ma Quintero\n\n7:30 p. m. – Bachata Básica\nProfesora: Natalia Rey\n\n7:30 p. m. – Bachata Intermedia\nProfesor: Cristian Pantoja\n\nLOS ESPERAMOS 🔥🎃",
+        "preview": null,
+        "slides": 3
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Bachata Intermedia",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "bachata"
+    ],
+    "organizer": "Studio Latin Dance",
+    "venue": "Studio Latin Dance Sede Norte",
+    "address": null,
+    "area": "Norte",
+    "date": "2026-10-31",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "19:30",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Entrada",
+        "amount_cop": 0,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Cristian Pantoja"
+    ],
+    "activities": [
+      "clase de bachata"
+    ],
+    "contact": "@studiolatindance",
+    "confidence": "high",
+    "doubts": [],
+    "id": "bachata-intermedia-31-oct-2",
+    "account": "studiolatindance",
+    "media": [
+      {
+        "post_id": "18129170569836055",
+        "permalink": "https://www.instagram.com/p/De-yNVxlq69/",
+        "media_type": "CAROUSEL_ALBUM",
+        "published": "2026-10-27T02:28:10+0000",
+        "flyer": "archive/flyers/18129170569836055-1.webp",
+        "caption": "CONCURSO DE DISFRACES Y MUCHAS CLASES GRATIS 🎃 Prográmate este 31 de octubre y disfruta de nuestras clases en cada sede TOTALMENTE GRATIS, trae a tu amigo, tu familia o quien tú quieras y si vienen disfrazados podrán participar por grandes descuentos para que no dejes de bailar 💃 \n\nDale like, comenta y comparte 😎 \n\nTe dejamos las clases y el horario de cada sede ❤️\n\n📍 SEDE FONTIBÓN\n\n9:00 a. m. – Yoga\nProfesora: Adriana Hormaza\n\n10:00 a. m. – Bachata Básica\nProfesor: Álvaro Vela\n\n10:00 a. m. – Bachata Intermedia\nProfesor: Cristian Pantoja\n\n11:00 a. m. – Salsa Básica\nProfesor: Álvaro Vela\n\n11:00 a. m. – Salsa Intermedia\nProfesor: Juan Ma Quintero\n\n📍 SEDE NORTE\n\n6:00 p. m. – Salsa Básica\nProfesor: Álvaro Vela\n\n6:00 p. m. – Salsa Intermedia\nProfesor: Juan Ma Quintero\n\n7:30 p. m. – Bachata Básica\nProfesora: Natalia Rey\n\n7:30 p. m. – Bachata Intermedia\nProfesor: Cristian Pantoja\n\nLOS ESPERAMOS 🔥🎃",
+        "preview": null,
+        "slides": 3
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "La Danza de los Vampiros",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "El Panteón de la Salsa",
+    "venue": "El Panteón de la Salsa",
+    "address": "Carrera 71D No. 2A - 13 Sur, 2° Piso",
+    "area": "Plaza de las Américas",
+    "date": "2026-10-31",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "20:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "No cover",
+        "amount_cop": 0,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "Andres \"El Chico\" Cervantes",
+      "Negro Salsero"
+    ],
+    "activities": [
+      "rifa de 1 güiro",
+      "obsequios a los mejores disfraces"
+    ],
+    "contact": "@el_panteon_de_la_salsa",
+    "confidence": "high",
+    "doubts": [],
+    "id": "la-danza-de-los-vampiros-31-oct",
+    "account": "el_panteon_de_la_salsa",
+    "media": [
+      {
+        "post_id": "18093203198692387",
+        "permalink": "https://www.instagram.com/reel/DfFH30PgsIs/",
+        "media_type": "VIDEO",
+        "published": "2026-10-29T13:35:16+0000",
+        "flyer": "archive/flyers/18093203198692387-0.webp",
+        "caption": "#halloween \nProgramando \nnegro_salsero & djelchicocervantes \n#nocover",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18056492690804265",
+        "permalink": "https://www.instagram.com/reel/De98L1JAz0M/",
+        "media_type": "VIDEO",
+        "published": "2026-10-26T18:36:46+0000",
+        "flyer": "archive/flyers/18056492690804265-0.webp",
+        "caption": "#halloween \nProgramando \nnegro_salsero \n&\ndjelchicocervantes",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
+  },
+  {
+    "title": "¡Quiero Cumbia Para Mí! - Fiesta de disfraces",
+    "event_type": "party",
+    "is_recurring": false,
+    "styles": [
+      "salsa cubana"
+    ],
+    "organizer": "Restaurante Casa de Citas",
+    "venue": "Restaurante Casa de Citas",
+    "address": "Cra 3 # 12B - 35",
+    "area": "La Candelaria",
+    "date": "2026-10-31",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "s1bado",
+    "start_time": "20:30",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "No Cover",
+        "amount_cop": 0,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "La Tambora de Gilbert",
+      "DJ Carlos"
+    ],
+    "activities": [
+      "fiesta de disfraces",
+      "música en vivo"
+    ],
+    "contact": "315 212 5733",
+    "confidence": "high",
+    "doubts": [
+      "El afiche dice 2025 por error"
+    ],
+    "id": "quiero-cumbia-para-mi-fiesta-de-disfraces-31-oct",
+    "account": "restaurantecasadecitas",
+    "media": [
+      {
+        "post_id": "18435589861199911",
+        "permalink": "https://www.instagram.com/p/De-1RkstLYj/",
+        "media_type": "IMAGE",
+        "published": "2026-10-27T02:55:00+0000",
+        "flyer": "archive/flyers/18435589861199911-0.webp",
+        "caption": "👻 Noche de Halloween 🎃 \nFiesta de disfraces con música colombiana en Casa de citas 💃🏽🎶🍷\nLes esperamos este sábado 31 de octubre para una noche de gozadera. NO COVER.",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "18108423959218539",
+        "permalink": "https://www.instagram.com/p/De0Uhovt_Xq/",
+        "media_type": "IMAGE",
+        "published": "2026-10-23T00:56:26+0000",
+        "flyer": "archive/flyers/18108423959218539-0.webp",
+        "caption": "🎃👻 CUMBIA Y HALLOWEEN 👻🕸️🎃\nFiesta de disfraces con música colombiana en vivo\n DJ - Rumba Caribe (salsa, música cubana y más)\nSábado 31 de octubre. NO COVER \nLes esperamos 🍷✨🎃",
+        "preview": null,
+        "slides": null
+      }
+    ],
+    "bar": true
   }
 ]
