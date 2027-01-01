@@ -25618,6 +25618,16 @@
         "slides": null
       },
       {
+        "post_id": "story-386790ba3430bb5c",
+        "permalink": "https://www.instagram.com/galeriacafelibro/",
+        "media_type": "STORY",
+        "published": "2026-12-31T15:37:15+0000",
+        "flyer": "flyers/story-386790ba3430bb5c-0.webp",
+        "caption": null,
+        "preview": null,
+        "slides": null
+      },
+      {
         "post_id": "story-3865700876b1e3ba",
         "permalink": "https://www.instagram.com/galeriacafelibro/",
         "media_type": "STORY",
@@ -25869,7 +25879,9 @@
     "start_time": "19:00",
     "end_time": "03:00",
     "prices": [],
-    "artists": [],
+    "artists": [
+      "Fredy Gri y La Rockola"
+    ],
     "activities": [
       "música en vivo",
       "brindis"
@@ -25883,12 +25895,52 @@
     "account": "quemaquequema",
     "media": [
       {
+        "post_id": "18098508752300578",
+        "permalink": "https://www.instagram.com/p/DhnbmdEPnC_/",
+        "media_type": "IMAGE",
+        "published": "2026-12-31T14:22:46+0000",
+        "flyer": "flyers/18098508752300578-0.webp",
+        "caption": "Entre Todos Cantaremos 🎶 Llenos de Felicidad 🎉\n\nEsta noche nuestra fiesta Fin de Año San Silvestre 🎉 cantaremos los mejores clásicos 🎶\n\nCerramos el año con lo mejor de diciembre 🏠 en el Hogar de la Salsa\n\nEnvíaselo a la persona para desearle un feliz año 🎶 \n\n#restaurantequemaquequema #felizaño #paradedicar #diciembre2026 #añonuevo",
+        "preview": null,
+        "slides": null
+      },
+      {
         "post_id": "18001814274059794",
         "permalink": "https://www.instagram.com/reel/DhjORPrves7/",
         "media_type": "VIDEO",
         "published": "2026-12-29T23:09:47+0000",
         "flyer": "flyers/18001814274059794-0.webp",
         "caption": "El año se apaga 🔥 Quema se prende\n\nEl 31 de diciembre despedimos el 2026 como se debe 💃\n\n🎶 Música en vivo - Decembrina, Salsa y Tropical\n🍽️ Brasas y Cocina de las Costas\n🥂 Brindis y abrazos a las 12\n🕘 De 7:00pm a 3:00am\n\nQue el último baile del año sea el mejor y que el 2027 te encuentre prendido 💃🕺\n\nLas mesas se están llenando 👉 Reserva la tuya\n\n#añoviejo #añonuevo #2027 #fiestafindeaño #restaurantequemaquequema",
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "story-3867e271663f9d09",
+        "permalink": "https://www.instagram.com/quemaquequema/",
+        "media_type": "STORY",
+        "published": "2026-12-31T18:35:45+0000",
+        "flyer": "flyers/story-3867e271663f9d09-0.webp",
+        "caption": null,
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "story-3867d726813e1b8e",
+        "permalink": "https://www.instagram.com/quemaquequema/",
+        "media_type": "STORY",
+        "published": "2026-12-31T18:11:05+0000",
+        "flyer": "flyers/story-3867d726813e1b8e-0.webp",
+        "caption": null,
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "story-38677043a53fb1af",
+        "permalink": "https://www.instagram.com/quemaquequema/",
+        "media_type": "STORY",
+        "published": "2026-12-31T14:26:20+0000",
+        "flyer": "flyers/story-38677043a53fb1af-0.webp",
+        "caption": null,
         "preview": null,
         "slides": null
       }
@@ -25962,6 +26014,26 @@
         "caption": "Si pensabas quedarte en casa esperando que termine el año…🙂‍↔️\n tenemos malas noticias 😮‍💨💅🏽.\n\n⭐️En El Bochinche todavía hay salsa, cumbia, baile y razones de sobra para perder la compostura.\n🔥 23, 26, 30 y 31 de diciembre; regresamos el  7 de enero recargadxs con el mismo sabor.\n\n¡Las últimas fiestas están servidas y tú tienes que estar en la pista!",
         "preview": null,
         "slides": 3
+      },
+      {
+        "post_id": "story-38689228ad00d5bf",
+        "permalink": "https://www.instagram.com/valkandela/",
+        "media_type": "STORY",
+        "published": "2027-01-01T00:59:37+0000",
+        "flyer": "flyers/story-38689228ad00d5bf-0.webp",
+        "caption": null,
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "story-38689180e649d44e",
+        "permalink": "https://www.instagram.com/el_bochinche_cafe_/",
+        "media_type": "STORY",
+        "published": "2027-01-01T00:58:11+0000",
+        "flyer": "flyers/story-38689180e649d44e-0.webp",
+        "caption": null,
+        "preview": null,
+        "slides": null
       }
     ],
     "bar": true
@@ -26135,6 +26207,58 @@
     "bar": true
   },
   {
+    "title": "Semana de Clases Especiales - Empezamos el Año Bailando",
+    "event_type": "workshop",
+    "is_recurring": false,
+    "styles": [
+      "salsa",
+      "urbano",
+      "afro",
+      "otro"
+    ],
+    "organizer": "Proyecto Urban Dance",
+    "venue": "Proyecto Urban Dance",
+    "address": null,
+    "area": null,
+    "date": "2027-01-04",
+    "end_date": "2027-01-08",
+    "sessions": null,
+    "weekday": "lunes",
+    "start_time": null,
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Invitados (por clase)",
+        "amount_cop": 40000,
+        "condition": null
+      }
+    ],
+    "artists": [],
+    "activities": [
+      "clases especiales"
+    ],
+    "contact": "@proyectourbandance",
+    "confidence": "high",
+    "doubts": [
+      "sin horario específico de cada clase"
+    ],
+    "id": "semana-de-clases-especiales-empezamos-el-ano-4-ene",
+    "account": "proyectourbandance",
+    "media": [
+      {
+        "post_id": "17981726267938818",
+        "permalink": "https://www.instagram.com/reel/Dhk-CTKukn4/",
+        "media_type": "VIDEO",
+        "published": "2026-12-30T15:26:26+0000",
+        "flyer": "flyers/17981726267938818-0.webp",
+        "caption": "¡Empezamos el 2027 bailando! Del 4 al 8 de enero, vive una semana de clases especiales en PUD: Jazz Broadway, Reggaetón, Afro, Hip Hop y Salsa. Cinco estilos, cinco maestros y nuevas oportunidades para aprender, disfrutar y crecer a través de la danza. Si eres alumno PUD, reserva con tu plan. Invitados: $40.000 por clase. Reserva tu cupo y comienza el año en movimiento. PUD, Arte bien hecho.",
+        "preview": "previews/17981726267938818-0.mp4",
+        "slides": null
+      }
+    ],
+    "bar": false
+  },
+  {
     "title": "Semana de Entrenamiento",
     "event_type": "workshop",
     "is_recurring": false,
@@ -26200,6 +26324,16 @@
         "caption": "Semana de Entrenamiento 🔥\n\n​Arrancamos enero de 2027 subiendo el nivel en la pista 🔥💃🕺\n\n​Llega la Semana de Entrenamiento de Bachata y Salsa en Distrito Social, 5 días intensivos enfocados en 100% baile social junto a Duane Abreu y Sebastián Agudelo.\n \n​📌 ¿Qué vamos a trabajar?\n\n🔸 ​Bachata Social, Bachata Sensual y Bachazouk\n🔸 ​Salsa Social, Salsa On1 y Salsa Caleña\n🔸 ​Técnica, estilo, musicalidad, leading y following \n \n​🗓️ Fechas: Del lunes 4 al viernes 8 de enero de 2027\n\n🕒 Horarios diarios:\n \n🔸​ 6:30 PM: Salsa\n🔸​ 7:30 PM: Bachata\n🔸​ 8:30 PM a 10:30 PM: Práctica social\n \n​💸 Inversión:\n\n💶 ​5 días: $100.000 (solo) | $180.000 (pareja)\n💶 ​1 día: $50.000 (solo) | $90.000 (pareja) \n\n​📍 Lugar: Distrito Social — Cra 29 #68-18\n\n🎟️ Reserva tu cupo en: APPDANZA.COM \n\n​¡Desliza para ver todos los detalles y asegura tu lugar desde ya! 👇🔥\n\n#bachata #salsa #colombia #bogota",
         "preview": null,
         "slides": 5
+      },
+      {
+        "post_id": "story-3867722672840d3f",
+        "permalink": "https://www.instagram.com/bachatamania_bogota/",
+        "media_type": "STORY",
+        "published": "2026-12-31T14:30:27+0000",
+        "flyer": "flyers/story-3867722672840d3f-0.webp",
+        "caption": null,
+        "preview": null,
+        "slides": null
       },
       {
         "post_id": "story-385a92c079bcd03e",
@@ -26399,6 +26533,16 @@
         "caption": "🔥 WORKSHOP DE APERTURA 2027 🔥\nInicia tu año bailando en nuestra Sede 127 ✨\n\n📅 Del martes 12 al domingo 17 de enero\n⏱️ Clases de 1 h 30 min con 13 profes invitados\n\n🗓️ HORARIO\n\nMARTES 12\n5:00 p. m. · Heels con Carolina Bonilla\n6:30 p. m. · Coreografía con Nai\n8:00 p. m. · Jazz Contemporáneo con Camilo Pardo\n\nMIÉRCOLES 13\n5:00 p. m. · Jazz Funk con Camilo Pardo\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Laura Casas\n\nJUEVES 14\n5:00 p. m. · Reggaetón con Carlos Santos\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Alejo Rivera\n\nVIERNES 15\n5:00 p. m. · Jazz Contempo con José Rincón\n6:30 p. m. · Reggaetón con Carlos Santos\n8:00 p. m. · Coreografía con Mafe Martínez\n\nSÁBADO 16\n2:00 p. m. · Commercial Dance con Kmo\n3:30 p. m. · Coreografía con Mafe Martínez\n5:00 p. m. · Reggaetón con Lala Correa\n6:30 p. m. · Stage Performance con Carl\n\nDOMINGO 17\n2:00 p. m. · Reggaetón con Carl\n3:30 p. m. · Coreografía con Lala Correa\n5:00 p. m. · Street Jazz con Blado\n\n💸 PREVENTA, del 7 al 31 de diciembre (members / externos)\n• Clase individual: $50.000 / $55.000\n• Paquete por día: $130.000 / $140.000\n• Paquete semana (19 clases): $275.000 / $300.000\n\n⚡ Entre más pronto compres, menos pagas: desde el 1 de enero suben los precios. Desliza hasta el final para ver todas las etapas 👉\n\n📲 Reserva tu cupo por WhatsApp al 311 780 0388 o escríbenos por DM. ¡Los cupos son limitados!\n\n📍 Bureo Dance Studio · Sede 127, Bogotá",
         "preview": null,
         "slides": 8
+      },
+      {
+        "post_id": "story-3868a33d208a95e5",
+        "permalink": "https://www.instagram.com/bureodancestudio/",
+        "media_type": "STORY",
+        "published": "2027-01-01T01:36:55+0000",
+        "flyer": "flyers/story-3868a33d208a95e5-0.webp",
+        "caption": null,
+        "preview": null,
+        "slides": null
       },
       {
         "post_id": "story-3865c39fe54bccf1",
@@ -27927,6 +28071,80 @@
         "caption": "🔥 WORKSHOP DE APERTURA 2027 🔥\nInicia tu año bailando en nuestra Sede 127 ✨\n\n📅 Del martes 12 al domingo 17 de enero\n⏱️ Clases de 1 h 30 min con 13 profes invitados\n\n🗓️ HORARIO\n\nMARTES 12\n5:00 p. m. · Heels con Carolina Bonilla\n6:30 p. m. · Coreografía con Nai\n8:00 p. m. · Jazz Contemporáneo con Camilo Pardo\n\nMIÉRCOLES 13\n5:00 p. m. · Jazz Funk con Camilo Pardo\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Laura Casas\n\nJUEVES 14\n5:00 p. m. · Reggaetón con Carlos Santos\n6:30 p. m. · Delosrios Movement con De los Ríos\n8:00 p. m. · Coreografía con Alejo Rivera\n\nVIERNES 15\n5:00 p. m. · Jazz Contempo con José Rincón\n6:30 p. m. · Reggaetón con Carlos Santos\n8:00 p. m. · Coreografía con Mafe Martínez\n\nSÁBADO 16\n2:00 p. m. · Commercial Dance con Kmo\n3:30 p. m. · Coreografía con Mafe Martínez\n5:00 p. m. · Reggaetón con Lala Correa\n6:30 p. m. · Stage Performance con Carl\n\nDOMINGO 17\n2:00 p. m. · Reggaetón con Carl\n3:30 p. m. · Coreografía con Lala Correa\n5:00 p. m. · Street Jazz con Blado\n\n💸 PREVENTA, del 7 al 31 de diciembre (members / externos)\n• Clase individual: $50.000 / $55.000\n• Paquete por día: $130.000 / $140.000\n• Paquete semana (19 clases): $275.000 / $300.000\n\n⚡ Entre más pronto compres, menos pagas: desde el 1 de enero suben los precios. Desliza hasta el final para ver todas las etapas 👉\n\n📲 Reserva tu cupo por WhatsApp al 311 780 0388 o escríbenos por DM. ¡Los cupos son limitados!\n\n📍 Bureo Dance Studio · Sede 127, Bogotá",
         "preview": null,
         "slides": 8
+      }
+    ],
+    "bar": false
+  },
+  {
+    "title": "Social Pal Parche",
+    "event_type": "social",
+    "is_recurring": false,
+    "styles": [
+      "salsa"
+    ],
+    "organizer": "Jaleo",
+    "venue": "Campus Omega",
+    "address": "Carrera 14A # 83-77",
+    "area": null,
+    "date": "2027-01-23",
+    "end_date": null,
+    "sessions": null,
+    "weekday": "sábado",
+    "start_time": "20:00",
+    "end_time": null,
+    "prices": [
+      {
+        "label": "Finales (en vivo)",
+        "amount_cop": 20000,
+        "condition": null
+      },
+      {
+        "label": "Preventa (sin clase)",
+        "amount_cop": 25000,
+        "condition": null
+      },
+      {
+        "label": "Taquilla",
+        "amount_cop": 40000,
+        "condition": null
+      }
+    ],
+    "artists": [
+      "DJ Camilo Barreto",
+      "DJ Feyder"
+    ],
+    "activities": [
+      "talleres de baile",
+      "jack & jill salsa en pareja",
+      "premiación en efectivo"
+    ],
+    "contact": "@jaleocompetencia_",
+    "confidence": "high",
+    "doubts": [
+      "estilo de baile no mencionado explícitamente"
+    ],
+    "id": "social-pal-parche-23-ene",
+    "account": "dannysalsita.lafabrica",
+    "media": [
+      {
+        "post_id": "story-386841206b846274",
+        "permalink": "https://www.instagram.com/jen.ssy/",
+        "media_type": "STORY",
+        "published": "2026-12-31T22:02:36+0000",
+        "flyer": "flyers/story-386841206b846274-0.webp",
+        "caption": null,
+        "preview": null,
+        "slides": null
+      },
+      {
+        "post_id": "story-3867b05245095b73",
+        "permalink": "https://www.instagram.com/dannysalsita.lafabrica/",
+        "media_type": "STORY",
+        "published": "2026-12-31T16:46:16+0000",
+        "flyer": "flyers/story-3867b05245095b73-0.webp",
+        "caption": null,
+        "preview": null,
+        "slides": null
       }
     ],
     "bar": false
