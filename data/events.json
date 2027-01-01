@@ -1,47 +1,5 @@
 [
   {
-    "title": "Halloween en Bulevar",
-    "event_type": "party",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "Bulevar Salsa Bar",
-    "venue": "Bulevar Salsa Bar",
-    "address": null,
-    "area": null,
-    "date": "2026-10-30",
-    "end_date": "2026-11-01",
-    "sessions": null,
-    "weekday": "viernes",
-    "start_time": null,
-    "end_time": null,
-    "prices": [],
-    "artists": [],
-    "activities": [],
-    "contact": "@bulevarsalsabar",
-    "confidence": "high",
-    "doubts": [
-      "hora de inicio no especificada",
-      "precio del cover no especificado"
-    ],
-    "id": "halloween-en-bulevar-30-oct",
-    "account": "bulevarsalsabar",
-    "media": [
-      {
-        "post_id": "18137588845726793",
-        "permalink": "https://www.instagram.com/reel/De8M9UhRZlU/",
-        "media_type": "VIDEO",
-        "published": "2026-10-26T02:27:14+0000",
-        "flyer": "flyers/18137588845726793-0.webp",
-        "caption": "Halloween en Bulevar 👻🎃❤️‍🔥\n📆Viernes, sábado y Domingo ( Golazo )\nEn ambas sedes Chapinero y Zona T ✅",
-        "preview": "previews/18137588845726793-0.mp4",
-        "slides": null
-      }
-    ],
-    "bar": true
-  },
-  {
     "title": "Distrito Social Aniversario",
     "event_type": "festival",
     "is_recurring": false,
@@ -496,60 +454,6 @@
     "bar": false
   },
   {
-    "title": "Entre Ritmos y Latidos — The Musical",
-    "event_type": "show",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "Ritmos Academia de Baile",
-    "venue": "Teatro Libre Chapinero",
-    "address": null,
-    "area": "Chapinero",
-    "date": "2026-11-01",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "domingo",
-    "start_time": null,
-    "end_time": null,
-    "prices": [],
-    "artists": [],
-    "activities": [
-      "obra de teatro musical",
-      "show de salsa"
-    ],
-    "contact": "@ritmosacademiadebaile",
-    "confidence": "high",
-    "doubts": [
-      "no se especifica hora ni precios de las boletas"
-    ],
-    "id": "entre-ritmos-y-latidos-the-musical-1-nov",
-    "account": "ritmosacademiadebaile",
-    "media": [
-      {
-        "post_id": "18069630428738274",
-        "permalink": "https://www.instagram.com/p/DdP-4xctgJ4/",
-        "media_type": "IMAGE",
-        "published": "2026-09-14T01:54:59+0000",
-        "flyer": "flyers/18069630428738274-0.webp",
-        "caption": "ENTRE RITMOS Y LATIDOS \n  THE MUSICAL \n  01/11/2026\n\nUn lugar, múltiples historias, una sola pasión. 🎶🥁🎭\n\n¿Qué sucede cuando diferentes vidas coinciden en una misma pista de baile?\n\nPronto conocerás a los personajes y los secretos que laten en el escenario. \n\n#salsa #musical #ritmos",
-        "preview": null,
-        "slides": null
-      },
-      {
-        "post_id": "18199884541372721",
-        "permalink": "https://www.instagram.com/p/Dc9vgbzts-c/",
-        "media_type": "IMAGE",
-        "published": "2026-09-07T01:34:46+0000",
-        "flyer": "flyers/18199884541372721-0.webp",
-        "caption": "🎭 ENTRE RITMOS Y LATIDOS — THE MUSICAL ❤️‍🔥\n\nEn un barrio donde cada persona carga su propia historia, sus sueños, problemas y luchas, una academia de salsa se convierte en el lugar donde sus vidas comienzan a cambiar.\n\nEntre la calle, la familia, las dificultades y las segundas oportunidades, descubrirán que bailar puede ser mucho más que aprender unos pasos: puede devolver la confianza, unir personas y transformar vidas.\n\nUna historia llena de salsa, música, baile, humor y emociones, inspirada en esas realidades que vivimos todos los días.\n\nPorque hay ritmos que se bailan…\ny otros que te cambian la vida. ❤️\n\n📅 1 de noviembre de 2026\n📍 Teatro Libre Chapinero — Bogotá\n\n🔥 Muy pronto conocerás sus historias.\n\n#EntreRitmosYLatidos #TheMusical #TeatroMusical #Salsa #Bogotá TeatroBogotá RitmosAcademiaDeBaile",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": false
-  },
-  {
     "title": "Curso Intensivo de Salsa - Chapinero",
     "event_type": "workshop",
     "is_recurring": false,
@@ -599,626 +503,6 @@
       }
     ],
     "bar": false
-  },
-  {
-    "title": "Inauguración Feel Academy: Clase de Rumba",
-    "event_type": "workshop",
-    "is_recurring": false,
-    "styles": [
-      "afro"
-    ],
-    "organizer": "Feel Academy",
-    "venue": "Feel Academy",
-    "address": "Carrera 22G #59A - 13 Sur, Tercer Piso",
-    "area": "Casa Linda",
-    "date": "2026-11-01",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "domingo",
-    "start_time": "10:00",
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Entrada gratis",
-        "amount_cop": 0,
-        "condition": null
-      }
-    ],
-    "artists": [],
-    "activities": [
-      "clase de rumba",
-      "inauguración"
-    ],
-    "contact": "3118377734",
-    "confidence": "high",
-    "doubts": [],
-    "id": "inauguracion-feel-academy-clase-de-rumba-1-nov",
-    "account": "academyfeel",
-    "media": [
-      {
-        "post_id": "18085885028707787",
-        "permalink": "https://www.instagram.com/p/DfKTeAMNN7T/",
-        "media_type": "IMAGE",
-        "published": "2026-10-31T13:54:18+0000",
-        "flyer": "flyers/18085885028707787-0.webp",
-        "caption": "Te invitamos a la Inauguración de nuestra nueva casita 🤍🖤\n\nTendremos clases totalmente gratis para todas las edades 🥰\n\n📆 01 de Noviembre \n🕣 10 am \n📍 Barrio Casa linda \nCarrera 22g #59 a - 13 sur \n*TERCER PISO* Cooratiendas\n\nTe esperamos !!\n\n#salsa #bachata #academia #feelacademy",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": false
-  },
-  {
-    "title": "Inauguración Feel Academy: Clase de Salsa",
-    "event_type": "workshop",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "Feel Academy",
-    "venue": "Feel Academy",
-    "address": "Carrera 22G #59A - 13 Sur, Tercer Piso",
-    "area": "Casa Linda",
-    "date": "2026-11-01",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "domingo",
-    "start_time": "11:00",
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Entrada gratis",
-        "amount_cop": 0,
-        "condition": null
-      }
-    ],
-    "artists": [],
-    "activities": [
-      "clase de salsa",
-      "inauguración"
-    ],
-    "contact": "3118377734",
-    "confidence": "high",
-    "doubts": [],
-    "id": "inauguracion-feel-academy-clase-de-salsa-1-nov",
-    "account": "academyfeel",
-    "media": [
-      {
-        "post_id": "18085885028707787",
-        "permalink": "https://www.instagram.com/p/DfKTeAMNN7T/",
-        "media_type": "IMAGE",
-        "published": "2026-10-31T13:54:18+0000",
-        "flyer": "flyers/18085885028707787-0.webp",
-        "caption": "Te invitamos a la Inauguración de nuestra nueva casita 🤍🖤\n\nTendremos clases totalmente gratis para todas las edades 🥰\n\n📆 01 de Noviembre \n🕣 10 am \n📍 Barrio Casa linda \nCarrera 22g #59 a - 13 sur \n*TERCER PISO* Cooratiendas\n\nTe esperamos !!\n\n#salsa #bachata #academia #feelacademy",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": false
-  },
-  {
-    "title": "Día de Muertos y de las Almas",
-    "event_type": "party",
-    "is_recurring": false,
-    "styles": [
-      "salsa",
-      "otro"
-    ],
-    "organizer": "Callejón Salsa & Mecato",
-    "venue": "Callejón Salsa & Mecato",
-    "address": "Calle 12D # 3-84",
-    "area": "La Candelaria",
-    "date": "2026-11-01",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "domingo",
-    "start_time": "12:00",
-    "end_time": "20:00",
-    "prices": [
-      {
-        "label": "Entrada Libre",
-        "amount_cop": 0,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "Serena Morena",
-      "Mauro Satori"
-    ],
-    "activities": [
-      "tardeo",
-      "feria de emprendimientos"
-    ],
-    "contact": "@callejonsalsa",
-    "confidence": "high",
-    "doubts": [
-      "sin precio especificado"
-    ],
-    "id": "dia-de-muertos-y-de-las-almas-1-nov",
-    "account": "callejonsalsa",
-    "media": [
-      {
-        "post_id": "17941771815495133",
-        "permalink": "https://www.instagram.com/p/DfHtpoJxsZq/",
-        "media_type": "IMAGE",
-        "published": "2026-10-30T13:41:33+0000",
-        "flyer": "flyers/17941771815495133-0.webp",
-        "caption": "DÍA DE MUERTOS Y DE LAS ALMAS\nMaravilloso Tardeo a ritmo de sonidos tropicales de antaño\n\nDJ Set:\n* Serena Morena serenamorenamusic2\n* Mauro Satori maurosatori\n\nDomingo 1 de noviembre de 12:00 m. a 08:00 pm\n\n* Almuerzos de mar y río\n* Cervezas, licores y refrescos \n* Feria de emprendimientos \n\n¡ENTRADA LIBRE! \n#salsaymecato #alegriaysabor #tardeo #feria #domingos",
-        "preview": null,
-        "slides": null
-      },
-      {
-        "post_id": "18087098468708994",
-        "permalink": "https://www.instagram.com/p/DfAdNUBJL0X/",
-        "media_type": "IMAGE",
-        "published": "2026-10-27T18:03:11+0000",
-        "flyer": "flyers/18087098468708994-0.webp",
-        "caption": "Semana movida en Callejón, y planes diferentes para que vengan a encontrarse aquí toda la semana. Mañana continuamos nuestros miércoles de Tango (tango, milonga, fox, bolero, etc.), bastante falta que nos hacia un lugar de Tango en La Candelaria, pues aquí lo tienen. El viernes nos acompañarán la profe Teffa teffa_mg con una clase de salsa para todos, y seguir la rumba con negritolealsalsaconbuengusto El sábado de halloween una noche para revivir canciones que se niegan a morir, con \"El Cementerio de las canciones vivas\". El domingo de 12:00 m a 8:00 p.m. conmemoraremos el día de muertos y de las almas con un tardeo a ritmo de sonidos tropicales de antaño con serenamorenamusic y maurosatori y feria de emprendimientos. No se pierdan esta semana en Callejón que va estar de miedo!! \n📍 Callejón Salsa & Mecato | Calle 12D #3-84 La Candelaria",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": true
-  },
-  {
-    "title": "Inauguración Feel Academy: Clase Niños",
-    "event_type": "workshop",
-    "is_recurring": false,
-    "styles": [],
-    "organizer": "Feel Academy",
-    "venue": "Feel Academy",
-    "address": "Carrera 22G #59A - 13 Sur, Tercer Piso",
-    "area": "Casa Linda",
-    "date": "2026-11-01",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "domingo",
-    "start_time": "12:00",
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Entrada gratis",
-        "amount_cop": 0,
-        "condition": null
-      }
-    ],
-    "artists": [],
-    "activities": [
-      "clase para niños",
-      "inauguración"
-    ],
-    "contact": "3118377734",
-    "confidence": "high",
-    "doubts": [],
-    "id": "inauguracion-feel-academy-clase-ninos-1-nov",
-    "account": "academyfeel",
-    "media": [
-      {
-        "post_id": "18085885028707787",
-        "permalink": "https://www.instagram.com/p/DfKTeAMNN7T/",
-        "media_type": "IMAGE",
-        "published": "2026-10-31T13:54:18+0000",
-        "flyer": "flyers/18085885028707787-0.webp",
-        "caption": "Te invitamos a la Inauguración de nuestra nueva casita 🤍🖤\n\nTendremos clases totalmente gratis para todas las edades 🥰\n\n📆 01 de Noviembre \n🕣 10 am \n📍 Barrio Casa linda \nCarrera 22g #59 a - 13 sur \n*TERCER PISO* Cooratiendas\n\nTe esperamos !!\n\n#salsa #bachata #academia #feelacademy",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": false
-  },
-  {
-    "title": "Venezuela en su Sazón",
-    "event_type": "concert",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "Tributo Salsa y Jazz",
-    "venue": "Tributo Salsa y Jazz",
-    "address": "Av. Boyacá #64c - 97",
-    "area": "Zona 6",
-    "date": "2026-11-01",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "domingo",
-    "start_time": "13:00",
-    "end_time": null,
-    "prices": [],
-    "artists": [
-      "4K Team Orquesta"
-    ],
-    "activities": [
-      "orquesta en vivo",
-      "música en vivo"
-    ],
-    "contact": "WhatsApp 3105714824",
-    "confidence": "high",
-    "doubts": [],
-    "id": "venezuela-en-su-sazon-1-nov",
-    "account": "tributo.salsayjazz",
-    "media": [
-      {
-        "post_id": "18081747686374065",
-        "permalink": "https://www.instagram.com/reel/DfApBzqAX4z/",
-        "media_type": "VIDEO",
-        "published": "2026-10-27T19:46:45+0000",
-        "flyer": "flyers/18081747686374065-0.webp",
-        "caption": "¡LLEGÓ EL DOMINGO PARA VIVIR 'VENEZUELA EN SU SAZÓN'! 🎶🔥 \n\nPorque los domingos se disfrutan en familia y con sabor como en casa, te esperamos en tu casa: ¡Tributo Salsa y Jazz! \n\nEste domingo 01 de noviembre, prepárate para una tarde llena de alegría, nostalgia, excelente ambiente y toda la sabrosura de la mejor música en vivo a cargo de 4K Team Orquesta. \n\nVen a compartir con tus amigos y familia de una jornada inolvidable cargada de puro ritmo y tradición. ¡El plan perfecto para sentir el sabor de casa! 🥂🎺💥✨ \n📍 Lugar: Av. Boyacá #64c - 97 (Zona 6) ⏰ Apertura: 1:00 PM | Orquesta en vivo 📲 Reservas: 310 5714 824 \n\n¡Asegura tu mesa antes de que se llene! RESERVA, arma tu parche y nos vemos este domingo para gozar juntos. 👇✨\n\nhttps://wa.me/573105714824",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": true
-  },
-  {
-    "title": "Coca-Cola Bailable - Especial de Halloween",
-    "event_type": "social",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "German Baila",
-    "venue": "El Goce Pagano",
-    "address": "Diag. 20A #0-82",
-    "area": "Centro",
-    "date": "2026-11-01",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "domingo",
-    "start_time": "14:00",
-    "end_time": "22:00",
-    "prices": [
-      {
-        "label": "Cover",
-        "amount_cop": 20000,
-        "condition": "incluye clase y bebida"
-      }
-    ],
-    "artists": [
-      "@germanbaila"
-    ],
-    "activities": [
-      "clase de salsa",
-      "concurso de disfraces familiar"
-    ],
-    "contact": "322 2282646",
-    "confidence": "high",
-    "doubts": [],
-    "id": "coca-cola-bailable-1-nov",
-    "account": "germanbaila",
-    "media": [
-      {
-        "post_id": "18102242303666042",
-        "permalink": "https://www.instagram.com/p/DfFk6lxDr3m/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-10-29T17:46:41+0000",
-        "flyer": "flyers/18102242303666042-3.webp",
-        "caption": "En Halloween muchas fiestas pero pocas que realmente te entreguen las 3B: Buenos bonitos y bailables, la nueva seleccion de germanbaila para el que se quiere mover por Bogotá.\nViernes: salsaculto botanicohostel Sábado y Domigno:\nbogotadanceclub \nDomigno en familia: elgocepagano \n\nNos vemos en la pista 🕺",
-        "preview": null,
-        "slides": 7
-      },
-      {
-        "post_id": "18152848375551212",
-        "permalink": "https://www.instagram.com/p/DfAoF1UAe-Y/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-10-27T19:38:14+0000",
-        "flyer": "flyers/18152848375551212-3.webp",
-        "caption": "Este domingo 1 de noviembre celebramos Halloween en familia, bailando y concursando en la Coca-Cola Bailable de germanbaila y elgocepagano desde las 2PM \n\nLa fiesta que une a las diferentes generaciones en torno a la pista de baile. \n\nConsigue ya tu entrada 🎃\n🎟️ Cover: $20K\n💃🥤 Incluye clase y bebida\n📍 Diagonal 20A #0-82",
-        "preview": null,
-        "slides": 4
-      },
-      {
-        "post_id": "18383386795238938",
-        "permalink": "https://www.instagram.com/p/DexWCl1h9tY/",
-        "media_type": "IMAGE",
-        "published": "2026-10-21T21:11:57+0000",
-        "flyer": "flyers/18383386795238938-0.webp",
-        "caption": "Halloween Bogotá se celebra mejor en familia, bailando en la 🥤 Coca-Cola Bailable 💃 de germanbaila y elgocepagano este domingo 1 de noviembre desde las 2PM con clase de baile, concurso de disfraces y actividades para toda la familia. \n🎟️ Cover $20K\n💃 Incluye clase y bebida 🥤\n🪩 Fiesta salsera familiar \n📍 Diagonal 20A #0-82 Bogotá",
-        "preview": null,
-        "slides": null
-      },
-      {
-        "post_id": "18101146832394814",
-        "permalink": "https://www.instagram.com/reel/DfKycpnTXtH/",
-        "media_type": "VIDEO",
-        "published": "2026-10-31T18:23:05+0000",
-        "flyer": "flyers/18101146832394814-0.webp",
-        "caption": "Nos vemos mañana en la Coca-Cola Bailable de disfraces, la fiesta salsera de las familias bogotanas en elgocepagano desde las 2PM \n📍 Diagonal 20A #0-82 \n🎟️ Cover $20K",
-        "preview": "previews/18101146832394814-0.mp4",
-        "slides": null
-      },
-      {
-        "post_id": "18108958007211175",
-        "permalink": "https://www.instagram.com/reel/DfIdA40B5cf/",
-        "media_type": "VIDEO",
-        "published": "2026-10-30T20:40:40+0000",
-        "flyer": "flyers/18108958007211175-0.webp",
-        "caption": "Este domingo 1 de noviembre se baila salsa y nos disfrazamos en familia desde las 2PM. \n🥳 Fiesta Salsera de Disfraces 💃 Ambiente Familiar.\n🕺 Clase con germanbaila 3PM\n🎃 Concurso y actividades\n🎟️ Cover $20K incluye una bebida🥤\n👑 Consigue tus entradas en TuBaile.com/eventos o al ☎️ 322 228 2646\n📍 Diagonal 20A #0-82 - elgocepagano",
-        "preview": "previews/18108958007211175-0.mp4",
-        "slides": null
-      }
-    ],
-    "bar": false
-  },
-  {
-    "title": "IX Encuentro de Escuelas y Academias de Ballet 2026",
-    "event_type": "show",
-    "is_recurring": false,
-    "styles": [
-      "otro"
-    ],
-    "organizer": "Gerencia de Danza de Idartes",
-    "venue": "Teatro Municipal Jorge Eliécer Gaitán",
-    "address": "Carrera 7 No. 22-47",
-    "area": null,
-    "date": "2026-11-01",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "domingo",
-    "start_time": "15:00",
-    "end_time": null,
-    "prices": [],
-    "artists": [
-      "Escuela de Danza Petipa",
-      "Ballet Tosín Compañía Juvenil",
-      "Psoas Coreolab",
-      "Fundación La Coartada Centro Cultural"
-    ],
-    "activities": [
-      "presentaciones de ballet"
-    ],
-    "contact": "@danzaenlaciudad",
-    "confidence": "high",
-    "doubts": [],
-    "id": "ix-encuentro-de-escuelas-y-academias-de-ballet-1-nov",
-    "account": "danzaenlaciudad",
-    "media": [
-      {
-        "post_id": "17954626458326665",
-        "permalink": "https://www.instagram.com/p/DfFfk4xkU00/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-10-29T17:00:04+0000",
-        "flyer": "flyers/17954626458326665-0.webp",
-        "caption": "El talento, la disciplina y la pasión por la danza se toman el escenario en un encuentro que celebra el trabajo de escuelas, academias y compañías que, a través de sus procesos formativos y creativos, mantienen vivo el lenguaje del ballet y exploran nuevas posibilidades del movimiento. 🎭🌟\n\nDesde la Gerencia de Danza de Idartes, lo invitamos a conocer las agrupaciones que harán parte de esta edición y las propuestas artísticas con las que compartirán su talento, sensibilidad y dedicación. ❤️‍🔥\n\n🩰 Escuela de Danza Petipa | Alta Tensión\nCon más de dos décadas de trayectoria, esta escuela bogotana combina el rigor técnico del ballet clásico con la exploración de otros lenguajes de la danza, formando bailarines desde la técnica clásica hacia la creación contemporánea. ✨\n\n⭐ Ballet Tosín Compañía Juvenil | Barras y Estrellas\nCon una trayectoria que se remonta a 1982, esta compañía ha tenido representación en escenarios nacionales e internacionales, destacándose por un repertorio que integra obras clásicas, neoclásicas y de danza contemporánea. 🌎🩰\n\n🎶 Psoas Coreolab | Danubio Azul\nUn proyecto creativo y pedagógico que, desde su llegada a Bogotá en 1995, ha impulsado la experimentación coreográfica y la formación de bailarines, promoviendo el encuentro entre la técnica, la creación y la experiencia escénica. 💫\n\n🕊️ Fundación La Coartada Centro Cultural | Pájaros en la cabeza (fragmento)\nDesde 2017, esta fundación desarrolla procesos de formación, investigación y creación artística que conectan la danza con otras disciplinas, construyendo espacios de aprendizaje, intercambio y exploración para nuevas generaciones de artistas. 🎨🤍\n\nCada agrupación trae consigo una historia, una manera de sentir la danza y un proceso artístico que enriquece el panorama cultural de nuestra ciudad. 🌟\n\n#EncuentroDeBallet2026 #BogotáMiCiudadMiCasa",
-        "preview": null,
-        "slides": 5
-      },
-      {
-        "post_id": "17991728157075405",
-        "permalink": "https://www.instagram.com/p/De-HgLtJ90C/",
-        "media_type": "IMAGE",
-        "published": "2026-10-26T21:00:04+0000",
-        "flyer": "flyers/17991728157075405-0.webp",
-        "caption": "Llega el IX Encuentro de Escuelas y Academias de Ballet 2026 , un espacio donde el talento, la disciplina y la pasión por la danza se unen para celebrar la magia del ballet clásico, la danza neoclásica y moderna. 🩰\n\nOrganizado por la Gerencia de Danza de Idartes, este encuentro reúne a escuelas, academias y compañías que, a través de sus procesos formativos y artísticos, dan vida a propuestas escénicas y hacen brillar el talento dancístico de nuestra ciudad. 👏\n\n🌟 Una oportunidad para reconocer a nuevas promesas y agrupaciones consolidadas, fortalecer los procesos de formación y celebrar el ballet como una expresión artística fundamental en el panorama cultural de Bogotá. \n\n#EncuentroDeBallet2026 #BalletEnBogotá #BogotáMiCiudadMiCasa",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": false
-  },
-  {
-    "title": "IX Encuentro de Escuelas y Academias de Ballet",
-    "event_type": "show",
-    "is_recurring": false,
-    "styles": [
-      "otro"
-    ],
-    "organizer": "La Coartada Centro Cultural",
-    "venue": "Teatro Jorge Eliécer Gaitán",
-    "address": null,
-    "area": null,
-    "date": "2026-11-01",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "domingo",
-    "start_time": "15:00",
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Entrada libre",
-        "amount_cop": 0,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "La Coartada Centro Cultural"
-    ],
-    "activities": [
-      "gala de ballet",
-      "presentación de danza"
-    ],
-    "contact": "@lacoartadacentrocultural",
-    "confidence": "high",
-    "doubts": [],
-    "id": "ix-encuentro-de-escuelas-y-academias-de-ballet-1-nov-2",
-    "account": "lacoartadacentrocultural",
-    "media": [
-      {
-        "post_id": "18107387047983002",
-        "permalink": "https://www.instagram.com/p/DfNITdukRVy/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-11-01T16:10:36+0000",
-        "flyer": "flyers/18107387047983002-0.webp",
-        "caption": "🩰 HOY 3PM LA COARTADA BAILA JUNTO A TRES GRUPOS EN EL teatrojeg EN EL IX ENCUENTRO DE ESCUELAS Y ACADEMIAS DE BALLET 2026.\n\n‼️ENTRADA LIBRE‼️",
-        "preview": null,
-        "slides": 2
-      },
-      {
-        "post_id": "18373804897209049",
-        "permalink": "https://www.instagram.com/p/DfCy2n5xXPA/",
-        "media_type": "IMAGE",
-        "published": "2026-10-28T16:51:35+0000",
-        "flyer": "flyers/18373804897209049-0.webp",
-        "caption": "🗓️🩰 Este Domingo, 1 de noviembre, a las 3pm en el teatrojeg bailarán los 4 grupos ganadores del IX ENCUENTRO DE ESCUELAS Y ACADEMIAS DE BALLET del 2026.\n\n🐦‍🔥 Te esperamos desde las 2pm para que te acomodes y nos acompañes en esta gala en la que LA COARTADA CENTRO CULTURAL bailará con un fragmento de Pájaros en la cabeza.\n\n🎟️ ENTRADA LIBRE‼️\n\nIntérpretes: inflorescensia.11 alejagolondrina silviii_sm _mgabrielam isa_feliza semiuusroue mielazucaradaa keyrah_kyrh \nVoz: lorito_hormaza \nEdición: Laura Zapata \nDirección, texto y coreografía: violetamanceramurcia avilaperdomo",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": false
-  },
-  {
-    "title": "Domingo Súper Bailable: Viejoteca de Disfraces",
-    "event_type": "social",
-    "is_recurring": false,
-    "styles": [
-      "salsa",
-      "merengue",
-      "otro"
-    ],
-    "organizer": "Bogotá Dance Club",
-    "venue": "Bogotá Dance Club",
-    "address": "Calle 25F # 36-15",
-    "area": null,
-    "date": "2026-11-01",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "domingo",
-    "start_time": "15:00",
-    "end_time": "22:00",
-    "prices": [
-      {
-        "label": "Cover",
-        "amount_cop": 30000,
-        "condition": "incluye 2 bebidas"
-      }
-    ],
-    "artists": [
-      "Ger Band Latin Group"
-    ],
-    "activities": [
-      "baile social",
-      "concurso de disfraces",
-      "música en vivo"
-    ],
-    "contact": "WhatsApp 3114964964",
-    "confidence": "high",
-    "doubts": [],
-    "id": "domingo-super-bailable-viejoteca-de-disfraces-1-nov",
-    "account": "bogotadanceclub",
-    "media": [
-      {
-        "post_id": "18102242303666042",
-        "permalink": "https://www.instagram.com/p/DfFk6lxDr3m/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-10-29T17:46:41+0000",
-        "flyer": "flyers/18102242303666042-4.webp",
-        "caption": "En Halloween muchas fiestas pero pocas que realmente te entreguen las 3B: Buenos bonitos y bailables, la nueva seleccion de germanbaila para el que se quiere mover por Bogotá.\nViernes: salsaculto botanicohostel Sábado y Domigno:\nbogotadanceclub \nDomigno en familia: elgocepagano \n\nNos vemos en la pista 🕺",
-        "preview": null,
-        "slides": 7
-      },
-      {
-        "post_id": "17988473114886155",
-        "permalink": "https://www.instagram.com/p/DfCuFAzgvpL/",
-        "media_type": "IMAGE",
-        "published": "2026-10-28T15:10:40+0000",
-        "flyer": "flyers/17988473114886155-0.webp",
-        "caption": "🎃 VIEJOTECA DE DISFRACES 🎃\n🕺✨ ¡ESTE DOMINGO 1 DE NOVIEMBRE LA FIESTA DE HALLOWEEN SE VIVE EN LOS 60s, 70s Y 80s! 💃🪩\n\n¿Listo para viajar en el tiempo y romper la pista de baile? 🔥 Te esperamos en nuestro Domingo Súper Bailable desde las 3:00 P.M. para celebrar un Halloween inolvidable cargado de ritmo, nostalgia y pura diversión. 🎃💃\n\n🏆 ¡PREPARA TU MEJOR LOOK RETRO! 🏆\nTendremos un súper Concurso de Disfraces temático de los años 60’s, 70’s y 80’s. Saca tus pantalones de bota ancha, el neón, las chaquetas de cuero o las lentejuelas, ¡y ven a competir por grandes premios!\n\n🎶 Buenísimo ambiente, la mejor música para bailar sin parar y una vibra única que no te puedes perder.\n\n📅 ¿Cuándo? Domingo, 1 de Noviembre\n🕒 ¿Hora? Desde las 3:00 P.M.\n📍 ¿Dónde? Bogota Dance Club I Calle 25f # 36-15\n\n¡Que no te lo cuenten! Reúne a tu grupo de amigos, alista el disfraz y ven a darlo todo en la pista. 🔥",
-        "preview": null,
-        "slides": null
-      }
-    ],
-    "bar": false
-  },
-  {
-    "title": "Tropicana Ensamble",
-    "event_type": "concert",
-    "is_recurring": false,
-    "styles": [
-      "salsa"
-    ],
-    "organizer": "Salsa Cámara",
-    "venue": "Salsa Cámara",
-    "address": "Carrera 11 #70A-22",
-    "area": null,
-    "date": "2026-11-01",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "domingo",
-    "start_time": "16:00",
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Aporte cultural",
-        "amount_cop": 15000,
-        "condition": null
-      }
-    ],
-    "artists": [
-      "Tropicana Ensamble"
-    ],
-    "activities": [
-      "música en vivo"
-    ],
-    "contact": "WhatsApp 313 830 8844",
-    "confidence": "high",
-    "doubts": [],
-    "id": "tropicana-ensamble-1-nov",
-    "account": "salsacamaraoficial",
-    "media": [
-      {
-        "post_id": "18030287705691316",
-        "permalink": "https://www.instagram.com/p/DfGJGBaldr_/",
-        "media_type": "CAROUSEL_ALBUM",
-        "published": "2026-10-29T23:02:49+0000",
-        "flyer": "flyers/18030287705691316-0.webp",
-        "caption": "El lunes es feriado así que el domingo se goza🔥🔥🔥\n\n⏳ Desde las 4 PM\n📍 Carrera 11 #70A-22\n📲 Reserva por WhatsApp: 313 830 8844",
-        "preview": null,
-        "slides": 2
-      }
-    ],
-    "bar": true
-  },
-  {
-    "title": "La Miniteca de El Panteón de la Salsa Vol. 14",
-    "event_type": "party",
-    "is_recurring": false,
-    "styles": [
-      "salsa",
-      "otro"
-    ],
-    "organizer": "El Panteón de la Salsa",
-    "venue": "El Panteón de la Salsa",
-    "address": "Carrera 71D No. 2A - 13 Sur, Piso 2",
-    "area": "Plaza de las Américas",
-    "date": "2026-11-01",
-    "end_date": null,
-    "sessions": null,
-    "weekday": "domingo",
-    "start_time": "20:00",
-    "end_time": null,
-    "prices": [
-      {
-        "label": "Cover",
-        "amount_cop": 10000,
-        "condition": "Consumo mínimo"
-      }
-    ],
-    "artists": [
-      "Oscar Cortes",
-      "Raul Cajiao"
-    ],
-    "activities": [
-      "Música de los años 70s, 80s y 90s",
-      "Show sorpresa"
-    ],
-    "contact": "@el_panteon_de_la_salsa",
-    "confidence": "high",
-    "doubts": [],
-    "id": "la-miniteca-de-el-panteon-de-la-salsa-vol-14-1-nov",
-    "account": "el_panteon_de_la_salsa",
-    "media": [
-      {
-        "post_id": "17894898411674762",
-        "permalink": "https://www.instagram.com/reel/DeM8T4HA5Xp/",
-        "media_type": "VIDEO",
-        "published": "2026-10-07T17:57:18+0000",
-        "flyer": "flyers/17894898411674762-0.webp",
-        "caption": "regresa la #miniteca de El Panteón de la Salsa\nRecordando las mejores rumbas de los #70s  #80s  y #90s \nProgramando  raulcajiao & oscar.j.cortes.3 \n#notelopuedesperder",
-        "preview": "previews/17894898411674762-0.mp4",
-        "slides": null
-      }
-    ],
-    "bar": true
   },
   {
     "title": "La Máquina del Tiempo",
@@ -25618,6 +24902,16 @@
         "slides": null
       },
       {
+        "post_id": "18121971566610986",
+        "permalink": "https://www.instagram.com/reel/Dhnn9zWMJku/",
+        "media_type": "VIDEO",
+        "published": "2026-12-31T16:13:56+0000",
+        "flyer": "flyers/18121971566610986-0.webp",
+        "caption": "¡El último baile del 2026 tiene que ser en Galería Café Libro! 💃🪩\n\nHoy tenemos una cita para despedir el año con mucha salsa, música y sabor. Reúne a tu parche, alístate y ven a recibir el 2027 bailando como nos gusta.\n\nSi ya tienes tu entrada, te esperamos. Si no, esta noche tenemos casa llena 🎟️ Entradas agotadas\n\n📍Galería Café Libro.",
+        "preview": "previews/18121971566610986-0.mp4",
+        "slides": null
+      },
+      {
         "post_id": "story-386790ba3430bb5c",
         "permalink": "https://www.instagram.com/galeriacafelibro/",
         "media_type": "STORY",
@@ -28080,11 +27374,12 @@
     "event_type": "social",
     "is_recurring": false,
     "styles": [
-      "salsa"
+      "salsa",
+      "bachata"
     ],
     "organizer": "Jaleo",
     "venue": "Campus Omega",
-    "address": "Carrera 14A # 83-77",
+    "address": "Carrera 14A #83-77",
     "area": null,
     "date": "2027-01-23",
     "end_date": null,
@@ -28094,12 +27389,12 @@
     "end_time": null,
     "prices": [
       {
-        "label": "Finales (en vivo)",
+        "label": "Fieles",
         "amount_cop": 20000,
-        "condition": null
+        "condition": "30 cupos"
       },
       {
-        "label": "Preventa (sin clase)",
+        "label": "Preventa",
         "amount_cop": 25000,
         "condition": null
       },
@@ -28114,8 +27409,9 @@
       "DJ Feyder"
     ],
     "activities": [
-      "talleres de baile",
-      "jack & jill salsa en pareja",
+      "clases de salsa",
+      "clases de bachata",
+      "competencia Jack & Jill",
       "premiación en efectivo"
     ],
     "contact": "@jaleocompetencia_",
@@ -28126,6 +27422,16 @@
     "id": "social-pal-parche-23-ene",
     "account": "dannysalsita.lafabrica",
     "media": [
+      {
+        "post_id": "18033614960698703",
+        "permalink": "https://www.instagram.com/p/Dhnpb_6Cr2p/",
+        "media_type": "IMAGE",
+        "published": "2026-12-31T16:27:48+0000",
+        "flyer": "flyers/18033614960698703-0.webp",
+        "caption": "🎶 SOCIAL PAL PARCHE + JACK AND JILL SALSERO 💃🏻🕺\nEL PRIMERO DE 2️⃣0️⃣2️⃣7️⃣\n\nUna experiencia de baile que no te puedes perder.\n\n🏆 ¿QUÉ TENDREMOS?\n🔥 Clases de salsa y bachata (incluidos en cover )\n💃 Competencia JACK & JILL – Salsa en pareja.\n💰 Premiación en efectivo💵💵\n🎧 Música con nuestros DJs invitados.\n\n🎧 LINE UP\ncamilo_barretto\ndjfeyder\n\n📅 23 DE ENERO\n🕗 INICIO: 8:00 P. M.\n\n📍 CAMPUS OMEGA\nCarrera 14A #83-77\n\n🎟️ VALOR DE ENTRADAS\n\n⭐ Fieles: $20.000 (30 cupos)\n🔥 Preventa: $25.000\n🚪 Taquilla: $40.000\n\n⚠️ ¡No esperes hasta el último momento! Asegura tu entrada en preventa y ahorra $15.000.\n\nEtiqueta a tu parche de baile, comparte esta publicación y alista los zapatos… ¡porque en SOCIAL PAL PARCHE se baila hasta que el cuerpo aguante! 💥🔥\n\n📲 Escríbenos por DM y asegura tu entrada.\n\n#SocialPalParche #Jaleo #SalsaBogota #SocialDeBaile BogotaBaila JackAndJill Bailad",
+        "preview": null,
+        "slides": null
+      },
       {
         "post_id": "story-386841206b846274",
         "permalink": "https://www.instagram.com/jen.ssy/",
